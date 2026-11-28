@@ -45,14 +45,14 @@ function bindShare(){$$('[data-nshare]').forEach(b=>b.onclick=()=>{const url=b.d
 const CAT={ielts:'en',pte:'en',jlpt:'ja',topik:'ko',hsk:'zh'};
 function home(){
   document.title=t('free_mock')+' - Victory Scholars Academy';
-  app().innerHTML=header(t('free_mock'),esc(t('home_sub')))+`<div class="acts top"><a class="btn back" href="${backHref()}" id="backSite">← ${esc(t('back_site'))}</a> ${fileBtn('hFile','📥 '+t('open_file'))}</div><h2 class="choose">${esc(t('choose_test'))}</h2><div class="tabs cats" role="tablist">${['all','en','ja','ko','zh'].filter(c=>c==='all'||IDX.tests.some(x=>(CAT[x.id]||'all')===c)).map(c=>`<button type="button" role="tab" class="tab" data-cat="${c}" aria-selected="false">${esc(t('tab_'+c))}</button>`).join('')}</div><div class="grid">${IDX.tests.map(x=>`<a class="card test" data-cat="${CAT[x.id]||'all'}" href="?test=${x.id}&lang=${LANG}"><span class="flag">${x.icon||''}</span><b>${esc(x.title)}</b><small>${esc(L(x.desc))}</small><span class="status ${x.ready?'ok':'soon'}">${x.ready?esc(t('available')):esc(t('coming_soon'))}</span></a>`).join('')}</div>
+  app().innerHTML=header(t('free_mock'),esc(t('home_sub')))+`<div class="acts top"><a class="btn back" href="${backHref()}" id="backSite">← ${esc(t('back_site'))}</a> ${fileBtn('hFile','📥 '+t('open_file'))} <button class="btn app-dl" id="appDl" type="button">📲 ${esc(t('app_download'))}</button></div><h2 class="choose">${esc(t('choose_test'))}</h2><div class="tabs cats" role="tablist">${['all','en','ja','ko','zh'].filter(c=>c==='all'||IDX.tests.some(x=>(CAT[x.id]||'all')===c)).map(c=>`<button type="button" role="tab" class="tab" data-cat="${c}" aria-selected="false">${esc(t('tab_'+c))}</button>`).join('')}</div><div class="grid">${IDX.tests.map(x=>`<a class="card test" data-cat="${CAT[x.id]||'all'}" href="?test=${x.id}&lang=${LANG}"><span class="flag">${x.icon||''}</span><b>${esc(x.title)}</b><small>${esc(L(x.desc))}</small><span class="status ${x.ready?'ok':'soon'}">${x.ready?esc(t('available')):esc(t('coming_soon'))}</span></a>`).join('')}</div>
 ${shareBar('shHome',t('invite_title'),pageUrl(),t('invite_msg').replace('{test}',t('all_free')))}
   <section class="note">${esc(t('disclaimer'))}<br><a href="?mode=guru&lang=${LANG}">👩‍🏫 ${esc(t('teacher_mode'))}</a></section>`+footer();
   bindLang(); bindFile('hFile',openStudentFile);
   const setCat=c=>{$$('.tabs.cats .tab').forEach(b=>{const on=b.dataset.cat===c;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});$$('.grid .card.test').forEach(a=>a.hidden=!(c==='all'||a.dataset.cat===c))};
   $$('.tabs.cats .tab').forEach(b=>b.onclick=()=>setCat(b.dataset.cat));
   const qc=Q.get('cat'); setCat(['en','ja','ko','zh'].includes(qc)?qc:'all');
-  bindShare(); appPrompt();
+  bindShare(); appPrompt(); appDlBtn();
   $('#backSite').onclick=e=>{try{if(document.referrer&&new URL(document.referrer).host.includes('talentededucationgroup')&&history.length>1){e.preventDefault();history.back()}}catch(_){}};
 }
 function footer(){return `<footer><p>${esc(t('footer_vsa'))}</p><p><a class="btn gold" href="https://linktr.ee/talentededucationgroup" target="_blank" rel="noopener">💬 ${esc(t('ask_consultant'))}</a></p><p class="small">© Talented Education Group · ${esc(t('privacy'))}</p></footer>`}
@@ -704,9 +704,11 @@ if(/[?&]debug=1\b/.test(location.search))window.__mt={get RUN(){return RUN},rend
    for 14 days, and in print. Nothing is sent anywhere; the choice is kept in this browser only. */
 let INSTALL_EVT=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INSTALL_EVT=e;const b=$('#apInstall');if(b)b.hidden=false});
-window.addEventListener('appinstalled',()=>{const p=$('#appPop');p&&p.remove();store.set('app_pop_until',Date.now()+3650*864e5)});
-function appPrompt(){
-  try{if(!matchMedia('(pointer: coarse)').matches)return;if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;if(Date.now()<(store.get('app_pop_until',0)||0))return}catch(_){}
+window.addEventListener('appinstalled',()=>{const p=$('#appPop');p&&p.remove();const b=$('#appDl');b&&b.remove();store.set('app_pop_until',Date.now()+3650*864e5)});
+function appDlBtn(){const b=$('#appDl');if(!b)return;try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.remove();return}}catch(_){}
+  b.onclick=async()=>{if(INSTALL_EVT){INSTALL_EVT.prompt();try{const r=await INSTALL_EVT.userChoice;if(r&&r.outcome==='accepted'){b.remove();const p=$('#appPop');p&&p.remove()}}catch(_){}INSTALL_EVT=null;return}const p=$('#appPop');if(p){p.scrollIntoView({block:'nearest'});return}appPrompt(true)}}
+function appPrompt(force){
+  try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;if(!force&&!matchMedia('(pointer: coarse)').matches)return;if(!force&&Date.now()<(store.get('app_pop_until',0)||0))return}catch(_){}
   if($('#appPop'))return;
   const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   const d=document.createElement('div');d.id='appPop';d.className='app-pop';d.setAttribute('role','dialog');d.setAttribute('aria-label',t('app_title'));

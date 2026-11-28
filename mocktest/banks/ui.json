@@ -4265,5 +4265,22 @@
   "it": "Sponsorizzato da",
   "nl": "Gesponsord door",
   "ru": "При поддержке"
+ },
+ "app_download": {
+  "id": "Download app",
+  "en": "Download app",
+  "th": "ดาวน์โหลดแอป",
+  "vi": "Tải ứng dụng",
+  "zh": "下载应用",
+  "ja": "アプリをダウンロード",
+  "ko": "앱 다운로드",
+  "km": "ទាញយកកម្មវិធី",
+  "fr": "Télécharger l'app",
+  "pt": "Baixar o app",
+  "es": "Descargar la app",
+  "de": "App herunterladen",
+  "it": "Scarica l'app",
+  "nl": "App downloaden",
+  "ru": "Скачать приложение"
  }
 }

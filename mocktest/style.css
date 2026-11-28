@@ -256,3 +256,6 @@ h2.choose{margin:18px 0 8px;font-size:1.1rem}
 .brand.vsa .bt b{font-size:1.02rem}
 .brand.vsa .bt small{font-weight:500;font-size:.74rem;color:var(--muted);display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .brand.vsa .bt small img{height:14px;width:auto}
+/* Download app button (home) */
+.btn.app-dl{background:#001f41;color:#fff;border-color:#001f41}
+@media print{.btn.app-dl{display:none!important}}

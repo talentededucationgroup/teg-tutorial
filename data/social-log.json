@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 179,
-   "date": "2026-11-27",
-   "key": "trust:2026-11-27",
-   "file": "Talented Australia Promo November 2026.png",
-   "provider": "-",
-   "layout": "K",
-   "palette": "N10",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + harga besar di bawah",
-   "photo": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "v": 13,
-   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "font": "mont",
-   "deco": "stripes",
-   "cta": "split",
-   "sig": "9613fefe3cc6",
-   "rendered_at": "2026-11-27T19:08:00+07:00"
-  },
-  {
    "no": 180,
    "date": "2026-11-27",
    "key": "mix:2026-11-27:kami",
@@ -5520,7 +5501,7 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "key": "mix:2026-11-28:info",
    "file": "Talented Australia Program November 2026.png",
    "provider": "-",
@@ -5532,10 +5513,10 @@
    "v": 13,
    "credit": null,
    "font": "mont",
-   "deco": "dots",
+   "deco": "none",
    "cta": "ticket",
-   "sig": "93ed53e0530a",
-   "rendered_at": "2026-11-28T06:36:33+07:00"
+   "sig": "b27787d5b52a",
+   "rendered_at": "2026-11-29T06:22:28+07:00"
   },
   {
    "no": 301,
@@ -5688,6 +5669,25 @@
    "cta": "sticker",
    "sig": "4969f1897439",
    "rendered_at": "2026-11-29T06:17:21+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-28",
+   "key": "news:au-onshore-application-charge-2026-11-28",
+   "file": "Talented Australia Info Visa November 2026 3.png",
+   "provider": "-",
+   "layout": "I",
+   "palette": "N6",
+   "format": "Feed 4:5",
+   "layout_name": "Foto lingkaran + blok warna",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "mont",
+   "deco": "arc",
+   "cta": "split",
+   "sig": "3127d365bb81",
+   "rendered_at": "2026-11-29T06:22:31+07:00"
   }
  ]
 }

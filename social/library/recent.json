@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/talented-umum/expo-gembala-baik-005.jpg",
+  "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/photos/49ae9196acd9d88e.jpg",
@@ -27,6 +29,8 @@
   "program:2026-11-28:n": "social/library/talented-umum/info-session-singkawang-125.jpg",
   "program:2026-11-27:a": "social/library/topic-school/5.jpg",
   "program:2026-11-27:a#2": "social/photos/49ae9196acd9d88e.jpg",
-  "scholarship:au-utas-tasmanian-aurora-excellence|open": "social/library/talented-umum/bandara-kedatangan-sydney.jpg"
+  "scholarship:au-utas-tasmanian-aurora-excellence|open": "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
+  "mix:2026-11-28:info": "social/library/talented-umum/career-day-immanuel-012.jpg",
+  "news:au-onshore-application-charge-2026-11-28": "social/library/talented-umum/expo-gembala-baik-005.jpg"
  }
 }

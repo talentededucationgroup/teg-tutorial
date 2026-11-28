@@ -6,6 +6,7 @@
 "au-family-members-2026-10",
 "au-gs-financial-consultation-2026-11",
 "au-npl-2027",
+"au-onshore-application-charge-2026-11-28",
 "au-visa-fee-asean-2026-07",
 "ca-cap-2026",
 "ca-levels-2027-2029",
@@ -4711,7 +4712,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:ch-eskas-2027|open",
 "scholarship:ae-murdoch-dubai-academic-merit|open",
 "scholarship:th-rsu-ric-network-scholarship",
 "scholarship:es-nebrija-southeast-asia-scholarship",
@@ -4760,6 +4760,7 @@
 "jobs:2026-11-28-228",
 "jobs:2026-11-28-183",
 "jobs:2026-11-29-189",
-"scholarship:au-utas-tasmanian-aurora-excellence|open"
+"scholarship:au-utas-tasmanian-aurora-excellence|open",
+"news:au-onshore-application-charge-2026-11-28"
 ]
 }

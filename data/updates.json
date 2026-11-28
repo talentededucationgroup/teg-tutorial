@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29T06:17:13+07:00",
+ "version": "2026-11-29T06:22:24+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -237,6 +237,43 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
+  {
+   "id": "news:au-onshore-application-charge-2026-11-28",
+   "kind": "news",
+   "date": "2026-11-27",
+   "priority": 2,
+   "title": {
+    "id": "📰 Australia: biaya tambahan AUD 1.500 untuk visa yang diajukan di Australia mulai 28 Nov 2026",
+    "en": "📰 Australia: extra AUD 1,500 charge for visas applied for in Australia from 28 Nov 2026",
+    "th": "📰 ออสเตรเลีย: ค่าธรรมเนียมเพิ่ม AUD 1,500 สำหรับวีซ่าที่ยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
+    "vi": "📰 Úc: phụ phí AUD 1.500 cho visa nộp tại Úc từ 28/11/2026",
+    "zh": "📰 澳大利亚：自2026年11月28日起在澳境内申请签证需额外缴纳 AUD 1,500",
+    "ja": "📰 オーストラリア：2026年11月28日から国内申請のビザに AUD 1,500 の追加料金",
+    "ko": "📰 호주: 2026년 11월 28일부터 호주 내 신청 비자에 AUD 1,500 추가 요금",
+    "km": "📰 អូស្ត្រាលី៖ ថ្លៃបន្ថែម AUD 1,500 សម្រាប់ទិដ្ឋាការដែលដាក់ពាក្យនៅក្នុងអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
+    "fr": "📰 Australie : frais supplémentaires de AUD 1 500 pour les visas demandés en Australie dès le 28 nov. 2026",
+    "pt": "📰 Austrália: taxa extra de AUD 1.500 para vistos solicitados na Austrália a partir de 28/11/2026",
+    "es": "📰 Australia: cargo adicional de AUD 1.500 para visados solicitados en Australia desde el 28/11/2026",
+    "de": "📰 Australien: AUD 1.500 Zusatzgebühr für im Inland beantragte Visa ab 28.11.2026",
+    "it": "📰 Australia: supplemento di AUD 1.500 per i visti richiesti in Australia dal 28/11/2026",
+    "nl": "📰 Australië: extra AUD 1.500 voor visa die in Australië worden aangevraagd vanaf 28-11-2026",
+    "ru": "📰 Австралия: доплата AUD 1 500 за визы, поданные внутри страны, с 28.11.2026"
+   },
+   "tab": "news",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "country": "AU",
+   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
+   "category": "fees",
+   "effective": "2026-11-28",
+   "fee_checked": "2026-11-29",
+   "card": {
+    "headline": "BIAYA ONSHORE VISA AUSTRALIA",
+    "hero": "+AUD 1.500"
+   },
+   "facts": {
+    "summary": "Sejak 28 Nov 2026 (F2026L01607), pemohon yang berada di Australia saat mengajukan visa Student (500) tarif umum AUD 2.500, Temporary Graduate (485) dan beberapa visa partner/keluarga membayar onshore application charge AUD 1.500 per pemohon, di luar biaya visa. Menurut teks instrumen, visa 500 berpaspor Indonesia/ASEAN, kursus ELICOS/non-award dan paspor Pasifik memakai tarif khusus yang tidak dikenai biaya ini, sedangkan pemohon 485 di Australia (termasuk WNI) kini membayar AUD 5.750 + 1.500 = AUD 7.250. Permohonan sebelum 28 Nov 2026 tidak terkena; cek total di Visa Pricing Estimator sebelum membayar."
+   }
   },
   {
    "id": "scholarship:kr-kaist-scholarship-undergraduate-2027|open",
@@ -1104,35 +1141,35 @@
    "date": "2026-11-24",
    "priority": 2,
    "title": {
-    "id": "📰 Visa 485 Australia: AUD 5.750 sejak 1 Jul 2026",
-    "en": "📰 Australia: Temporary Graduate visa (subclass 485) fee is now AUD 5,750 since 1 Jul 2026",
-    "th": "📰 ออสเตรเลีย: ค่าวีซ่า Temporary Graduate (subclass 485) เป็น AUD 5,750 ตั้งแต่ 1 ก.ค. 2026",
-    "vi": "📰 Úc: lệ phí visa Temporary Graduate (subclass 485) nay là AUD 5.750 từ 1/7/2026",
-    "zh": "📰 澳大利亚：Temporary Graduate 签证（subclass 485）自 2026年7月1日起费用为 AUD 5,750",
-    "ja": "📰 オーストラリア：Temporary Graduate ビザ（subclass 485）の申請料は2026年7月1日から AUD 5,750",
-    "ko": "📰 호주: Temporary Graduate 비자(subclass 485) 수수료 2026년 7월 1일부터 AUD 5,750",
-    "km": "📰 អូស្ត្រាលី៖ ថ្លៃទិដ្ឋាការ Temporary Graduate (subclass 485) ឥឡូវ AUD 5,750 ចាប់ពី 1 កក្កដា 2026",
-    "fr": "📰 Australie : le visa Temporary Graduate (subclass 485) coûte désormais AUD 5 750 depuis le 1er juil. 2026",
-    "pt": "📰 Austrália: taxa do visto Temporary Graduate (subclass 485) agora é AUD 5.750 desde 1º jul. 2026",
-    "es": "📰 Australia: la tasa del visado Temporary Graduate (subclass 485) es ahora AUD 5.750 desde el 1 jul. 2026",
-    "de": "📰 Australien: Gebühr für das Temporary Graduate Visum (subclass 485) beträgt seit 1. Juli 2026 AUD 5.750",
-    "it": "📰 Australia: la tassa del visto Temporary Graduate (subclass 485) è ora AUD 5.750 dal 1° lug. 2026",
-    "nl": "📰 Australië: tarief Temporary Graduate visum (subclass 485) is sinds 1 juli 2026 AUD 5.750",
-    "ru": "📰 Австралия: сбор за визу Temporary Graduate (subclass 485) с 1 июля 2026 г. составляет AUD 5 750"
+    "id": "📰 Australia: visa 485 AUD 5.750, ditambah AUD 1.500 bila diajukan di Australia sejak 28 Nov 2026",
+    "en": "📰 Australia: 485 visa AUD 5,750, plus AUD 1,500 if applied for in Australia from 28 Nov 2026",
+    "th": "📰 ออสเตรเลีย: วีซ่า 485 AUD 5,750 และเพิ่ม AUD 1,500 หากยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
+    "vi": "📰 Úc: visa 485 AUD 5.750, cộng AUD 1.500 nếu nộp tại Úc từ 28/11/2026",
+    "zh": "📰 澳大利亚：485签证 AUD 5,750，自2026年11月28日起在澳境内申请另加 AUD 1,500",
+    "ja": "📰 オーストラリア：485ビザ AUD 5,750、2026年11月28日から国内申請は AUD 1,500 加算",
+    "ko": "📰 호주: 485 비자 AUD 5,750, 2026년 11월 28일부터 호주 내 신청 시 AUD 1,500 추가",
+    "km": "📰 អូស្ត្រាលី៖ ទិដ្ឋាការ 485 AUD 5,750 បូក AUD 1,500 ប្រសិនបើដាក់ពាក្យនៅអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
+    "fr": "📰 Australie : visa 485 à AUD 5 750, plus AUD 1 500 si demandé en Australie dès le 28 nov. 2026",
+    "pt": "📰 Austrália: visto 485 AUD 5.750, mais AUD 1.500 se solicitado na Austrália a partir de 28/11/2026",
+    "es": "📰 Australia: visado 485 AUD 5.750, más AUD 1.500 si se solicita en Australia desde el 28/11/2026",
+    "de": "📰 Australien: 485-Visum AUD 5.750, plus AUD 1.500 bei Antrag im Inland ab 28.11.2026",
+    "it": "📰 Australia: visto 485 AUD 5.750, più AUD 1.500 se richiesto in Australia dal 28/11/2026",
+    "nl": "📰 Australië: 485-visum AUD 5.750, plus AUD 1.500 bij aanvraag in Australië vanaf 28-11-2026",
+    "ru": "📰 Австралия: виза 485 стоит AUD 5 750, плюс AUD 1 500 при подаче в стране с 28.11.2026"
    },
    "tab": "news",
    "url": "https://pricelist.talentededucationgroup.com/?tab=news",
    "country": "AU",
-   "source": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase",
+   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
    "category": "visa",
    "effective": "2026-07-01",
-   "fee_checked": "2026-11-24",
+   "fee_checked": "2026-11-29",
    "card": {
-    "headline": "BIAYA VISA 485 AUSTRALIA",
-    "hero": "AUD 5.750"
+    "headline": "BIAYA VISA 485 (DIAJUKAN DI AUSTRALIA)",
+    "hero": "AUD 7.250"
    },
    "facts": {
-    "summary": "Biaya aplikasi 485 untuk pemohon utama kini AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026, dan AUD 2.300 sebelum itu). Biaya anggota keluarga juga naik; cek angka pastinya di Visa Pricing Estimator Home Affairs sebelum mengajukan, karena tarif bisa berubah tiap 1 Juli. Masukkan biaya ini ke rencana dana setelah lulus. WNI masih boleh mengikutkan keluarga (aturan baru sejak 13 Nov 2026), asalkan diajukan bersamaan."
+    "summary": "Biaya aplikasi 485 untuk pemohon utama AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026). Sejak 28 Nov 2026, pemohon yang berada di Australia saat mengajukan juga membayar onshore application charge AUD 1.500 per pemohon (termasuk anggota keluarga), sehingga pemohon utama membayar AUD 7.250. Cek angka pasti di Visa Pricing Estimator Home Affairs dan masukkan biaya ini ke rencana dana setelah lulus."
    }
   },
   {
@@ -2863,31 +2900,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "accommodation:snapshot-2026-11-18",
-   "kind": "accommodation",
-   "date": "2026-11-18",
-   "priority": 1,
-   "title": {
-    "id": "🏠 18 pilihan akomodasi pelajar dengan harga per minggu",
-    "en": "🏠 18 student accommodation options with weekly prices",
-    "th": "🏠 ที่พักนักเรียน 18 แห่งพร้อมราคาต่อสัปดาห์",
-    "vi": "🏠 18 lựa chọn chỗ ở sinh viên kèm giá theo tuần",
-    "zh": "🏠 18 个学生住宿选择（含每周价格）",
-    "ja": "🏠 週単位の料金付き学生向け住まい 18 件",
-    "ko": "🏠 주간 요금이 표시된 학생 숙소 18곳",
-    "km": "🏠 ជម្រើសកន្លែងស្នាក់នៅសិស្ស 18 ជាមួយតម្លៃប្រចាំសប្តាហ៍",
-    "fr": "🏠 18 logements étudiants avec prix à la semaine",
-    "pt": "🏠 18 opções de acomodação estudantil com preço semanal",
-    "es": "🏠 18 opciones de alojamiento estudiantil con precio semanal",
-    "de": "🏠 18 Studentenunterkünfte mit Wochenpreisen",
-    "it": "🏠 18 alloggi per studenti con prezzi settimanali",
-    "nl": "🏠 18 studentenwoningen met weekprijzen",
-    "ru": "🏠 18 вариантов студенческого жилья с ценами за неделю"
-   },
-   "tab": "accommodation",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
   }
  ]
 }

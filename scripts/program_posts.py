@@ -17,7 +17,7 @@ FID = {'Business & Management': 'Bisnis & Manajemen', 'IT, Data & Cyber Security
        'Education & Training': 'Pendidikan & Mengajar', 'Design, Media & Arts': 'Desain, Media & Seni',
        'Community Services & Early Childhood': 'Early Childhood & Community Services', 'Science & Environment': 'Sains & Lingkungan',
        'Law & Criminology': 'Hukum & Kriminologi'}
-HOLD_PROGRAMS = [('Keystone College of Business and Technology', 'Dip Of Business', 'Offshore')]  # (sekolah, program, sisi)
+HOLD_PROGRAMS = []  # (sekolah, program, sisi)
 VET = ('Certificate III', 'Certificate IV', 'Diploma', 'Advanced Diploma')
 PER = {'Kursus': 'program', 'Course': 'program', 'Term': 'term', 'Trimester': 'trimester', 'Semester': 'semester', 'Unit': 'unit', 'Tahun': 'tahun', 'Year': 'tahun'}
 # foto topik per bidang (social/library/topic-<x>); bila library belum ada -> topik kampus 'school'
@@ -75,8 +75,8 @@ def load():
         # QA 28/11/2026 (Wintec Certificate in Exercise): program sport/exercise jangan dipromosikan sebagai 'Kesehatan & Keperawatan'
         if r.get('field') == 'Health & Nursing' and _re.search(r'\bsport|exercise|fitness|recreation', p, _re.I) and not _re.search(r'physio|clinical', p, _re.I):
             continue
-        # QA 28/11/2026 (KCBT Dip of Business offshore): harga di bawah price list resmi sekolah - jangan dipromosikan sampai pemilik konfirmasi
-        if any(h[0] in str(r.get('school')) and h[1] == p and h[2] == r.get('side') for h in HOLD_PROGRAMS):
+        # QA 28/11/2026 (KCBT Dip of Business): harga yang masih 'perlu dikonfirmasi' / estimasi CRICOS tidak dipromosikan di sosmed
+        if _re.search(r'konfirmasi|estimasi register', str(r.get('note') or ''), _re.I) or any(h[0] in str(r.get('school')) and h[1] == p and h[2] == r.get('side') for h in HOLD_PROGRAMS):
             continue
         # kursus dibayar sekali (period 'Kursus') & < 12 bulan: estimasi per tahun menyesatkan -> pakai biaya seluruh program
         if per0 in ('Kursus', 'Course') and (r.get('durationMonths') or 12) < 12:

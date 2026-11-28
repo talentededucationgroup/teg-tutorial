@@ -1249,7 +1249,16 @@ def make_card(kind, title, key, sub=None, country=None, provider=None, spec=None
             photo, credit = get_photo(country or 'ANY', key, 'Talented Umum')
         else:
             photo, credit = None, None
-        if not (credit and 'Wikimedia' not in credit) and kind in ('news', 'scholarship', 'promo'):
+        if _ccode(country) not in ('AU', 'NZ', 'ANY') and kind in ('scholarship', 'news', 'promo') \
+                and int(hashlib.sha256((key + '#c').encode()).hexdigest(), 16) % 10 < 6:
+            # negara selain AU/NZ (pemilik 29/11/2026: 'kami urus negara lain juga'): 60% foto kota/kampus negara itu
+            # (Wikimedia Commons berlisensi terbuka, dikreditkan di caption), sisanya foto topik - tidak lagi seragam
+            p_, c_ = get_photo(country, key)
+            if p_ is not None:
+                photo, credit, topic_ok = p_, c_, True
+        if topic_ok:
+            pass
+        elif not (credit and 'Wikimedia' not in credit) and kind in ('news', 'scholarship', 'promo'):
             # topic photo (curated CC0/PD/CC BY, no lettering) - owner 20/11/2026; fallback: typography card.
             # Scholarships/promos must post on the day they open (owner 20/11/2026), so they never wait for a provider photo.
             photo, credit = get_photo(country or 'ANY', key, 'Topik ' + ((spec or {}).get('topic') or {'news': 'visa', 'scholarship': 'school', 'promo': 'fees'}[kind]))

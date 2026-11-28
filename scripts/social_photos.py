@@ -22,6 +22,22 @@ PLACES = {
     'SG': ['Singapore skyline', 'Marina Bay'], 'TW': ['Taipei'], 'CN': ['Shanghai skyline', 'Beijing'],
     'SE': ['Stockholm'], 'HU': ['Budapest'], 'TR': ['Istanbul'], 'BN': ['Bandar Seri Begawan'],
     'ES': ['Madrid', 'Barcelona'], 'CH': ['Zurich', 'Geneva'], 'MY': ['Kuala Lumpur skyline'],
+    'IT': ['Rome', 'Milan', 'Florence'],
+    'AT': ['Vienna', 'Salzburg'],
+    'PL': ['Warsaw', 'Krakow'],
+    'CZ': ['Prague', 'Brno'],
+    'DK': ['Copenhagen', 'Aarhus'],
+    'FI': ['Helsinki', 'Tampere'],
+    'NO': ['Oslo', 'Bergen'],
+    'BE': ['Brussels', 'Ghent'],
+    'PT': ['Lisbon', 'Porto'],
+    'HK': ['Hong Kong skyline'],
+    'TH': ['Bangkok skyline', 'Chiang Mai'],
+    'AE': ['Dubai skyline', 'Abu Dhabi'],
+    'MT': ['Valletta', 'Sliema'],
+    'CY': ['Nicosia', 'Limassol'],
+    'GR': ['Athens', 'Thessaloniki'],
+    'PH': ['Manila skyline', 'Cebu City'],
     'EU': ['Brussels', 'Vienna'], 'ANY': ['Sydney Opera House', 'London skyline', 'Toronto skyline', 'Auckland skyline'],
 }
 ALIAS = {'australia': 'AU', 'selandia baru': 'NZ', 'new zealand': 'NZ', 'inggris': 'GB', 'uk': 'GB', 'united kingdom': 'GB',
@@ -30,7 +46,7 @@ ALIAS = {'australia': 'AU', 'selandia baru': 'NZ', 'new zealand': 'NZ', 'inggris
          'jepang': 'JP', 'japan': 'JP', 'korea selatan': 'KR', 'south korea': 'KR', 'singapura': 'SG', 'singapore': 'SG',
          'taiwan': 'TW', 'tiongkok': 'CN', 'china': 'CN', 'swedia': 'SE', 'hongaria': 'HU', 'türkiye': 'TR', 'turki': 'TR',
          'brunei darussalam': 'BN', 'spanyol': 'ES', 'spain': 'ES', 'swiss': 'CH', 'switzerland': 'CH', 'malaysia': 'MY',
-         'eropa (multi-negara)': 'EU'}
+         'eropa (multi-negara)': 'EU', 'italia': 'IT', 'italy': 'IT', 'austria': 'AT', 'polandia': 'PL', 'poland': 'PL', 'ceko': 'CZ', 'czech republic': 'CZ', 'czechia': 'CZ', 'denmark': 'DK', 'finlandia': 'FI', 'finland': 'FI', 'norwegia': 'NO', 'norway': 'NO', 'belgia': 'BE', 'belgium': 'BE', 'portugal': 'PT', 'hong kong': 'HK', 'thailand': 'TH', 'uni emirat arab': 'AE', 'united arab emirates': 'AE', 'uae': 'AE', 'malta': 'MT', 'siprus': 'CY', 'cyprus': 'CY', 'yunani': 'GR', 'greece': 'GR', 'filipina': 'PH', 'philippines': 'PH'}
 LIC = {'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/', 'PUBLIC DOMAIN': '',
        'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0',
        'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5', 'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0'}
@@ -110,6 +126,36 @@ def resolve_provider(provider):
     return None
 
 
+RECENT = os.path.join(ROOT, 'social', 'library', 'recent.json')
+
+
+def _pick_fresh(cands, seed, keep=60):
+    """Pilih foto berbeda dari yang dipakai di posting terakhir (pemilik 29/11/2026: 'kenapa selalu pakai foto yang sama').
+    Urutan mulai dari hash seed (stabil per posting), lewati foto yang ada di daftar 'recent', simpan pilihan."""
+    try:
+        rec = json.load(open(RECENT, encoding='utf-8'))
+    except Exception:
+        rec = {'items': []}
+    used = rec.get('items', [])
+    start = int(hashlib.sha256(seed.encode()).hexdigest(), 16) % len(cands)
+    order = cands[start:] + cands[:start]
+    rel = lambda p: os.path.relpath(p, ROOT) if os.path.isabs(p) else p
+    hit = rec.get('by_seed', {}).get(seed)
+    for p in cands:
+        if hit and rel(p) == hit:  # posting yang sama dibuat ulang -> foto yang sama
+            return p
+    # foto yang belum dipakai dulu; kalau semua baru dipakai, ambil yang paling lama tidak dipakai
+    pick = max(order, key=lambda p: (used.index(rel(p)) if rel(p) in used else 10**6))
+    rec['items'] = ([rel(pick)] + [u for u in used if u != rel(pick)])[:keep]
+    bs = rec.get('by_seed', {}); bs[seed] = rel(pick)
+    rec['by_seed'] = dict(list(bs.items())[-300:])
+    try:
+        json.dump(rec, open(RECENT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+    return pick
+
+
 def get_photo(country, seed, provider=None):
     """Return (PIL.Image or None, credit str or None). Never raises.
     1) social/library/<provider-slug>/*.jpg|png = official brochure/marketing images supplied by the
@@ -121,7 +167,7 @@ def get_photo(country, seed, provider=None):
             sl = resolve_provider(provider) or (('topic-' + slug(provider[6:])) if provider.startswith('Topik ') else slug(provider))
             lib = sorted(glob.glob(os.path.join(ROOT, 'social', 'library', sl, '*.[jp][pn]g')))
             if lib:
-                pick = lib[int(hashlib.sha256(seed.encode()).hexdigest(), 16) % len(lib)]
+                pick = _pick_fresh(lib, seed)
                 cr = f"Foto: {provider}"
                 try:
                     cj = json.load(open(os.path.join(os.path.dirname(pick), 'credits.json'), encoding='utf-8'))
@@ -132,10 +178,10 @@ def get_photo(country, seed, provider=None):
         m = load()
         cc = code(country)
         pool = [i for i in m['items'] if i.get('country') == cc and not i.get('blocked')]
-        if len(pool) < 3:  # top up the pool (only works where Commons is reachable, e.g. GitHub Actions)
+        if len(pool) < 6:  # top up the pool (only works where Commons is reachable, e.g. GitHub Actions)
             used = {i['file_page'] for i in m['items']}
             for place in PLACES[cc]:
-                if len([i for i in m['items'] if i.get('country') == cc and not i.get('blocked')]) >= 3:
+                if len([i for i in m['items'] if i.get('country') == cc and not i.get('blocked')]) >= 6:
                     break
                 try:
                     f = _search(place, used)
@@ -155,7 +201,8 @@ def get_photo(country, seed, provider=None):
             pool = [i for i in m['items'] if i.get('country') == cc and not i.get('blocked')]
         if not pool:
             return None, None
-        pick = pool[int(hashlib.sha256(seed.encode()).hexdigest(), 16) % len(pool)]
+        files = [i['file'] for i in pool]
+        pick = next(i for i in pool if i['file'] == _pick_fresh(files, seed))
         im = Image.open(os.path.join(ROOT, pick['file'])).convert('RGB')
         return im, f"Foto: {pick['author']} / Wikimedia Commons, {pick['license']}"
     except Exception as e:

@@ -1,12 +1,12 @@
 {
- "version": "2026-11-27",
- "updated_at": "2026-11-27T06:45:00+07:00",
+ "version": "2026-11-29",
+ "updated_at": "2026-11-29T06:30:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 125,
  "counts": {
-  "Buka": 74,
+  "Buka": 75,
   "Tahunan - jadwal berikutnya belum diumumkan": 48,
-  "Segera dibuka": 3
+  "Segera dibuka": 2
  },
  "ui": {
   "title": {
@@ -8586,14 +8586,14 @@
    "amount": "Potongan tuition 50%",
    "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
    "english_test": "",
-   "status": "Segera dibuka",
-   "open_date": "",
-   "deadline": "2027-04-30",
-   "intake": "Semester 2 2027",
+   "status": "Buka",
+   "open_date": "2026-09-14",
+   "deadline": "2026-11-30",
+   "intake": "Semester 1 2027 (Semester 2 2027 tutup 30 April 2027)",
    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-29",
    "partner": true,
-   "notes": "Ronde Semester 1 2027 (buka 14 Sep, tutup 15 Nov 2026) sudah tutup; ronde Semester 2 2027 tanggal buka TBC, tutup 30 April 2027. Pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara.",
+   "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
    "i18n": {
     "en": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8604,8 +8604,8 @@
      "amount": "50% tuition reduction",
      "eligibility": "New full-time international students starting in 2027; for Indonesian SMA/SMK graduates min. 90% average in semesters 5 & 6 (equivalent to ATAR 90), or GPA 6.5/7; not sponsored or holding another UTAS scholarship.",
      "english_test": "",
-     "intake": "Semester 2 2027",
-     "notes": "The Semester 1 2027 round (opened 14 Sep, closed 15 Nov 2026) is closed; the Semester 2 2027 round opening date is TBC, closing 30 April 2027. Eligible applicants are invited to complete a form, a 300-500 word personal statement and an interview."
+     "intake": "Semester 1 2027 (Semester 2 2027 closes 30 April 2027)",
+     "notes": "Semester 1 2027 round: opened 14 Sep 2026, closing date extended to 30 Nov 2026 per the official page (previously 15 Nov). Semester 2 2027 round: opening date TBC, closing 30 April 2027. You must first receive a UTAS offer; eligible applicants are then invited to complete a form, a 300-500 word personal statement and an interview."
     },
     "th": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8616,8 +8616,8 @@
      "amount": "ลดค่าเล่าเรียน 50%",
      "eligibility": "นักศึกษาต่างชาติใหม่เต็มเวลาที่เริ่มเรียนปี 2027 ผู้จบ SMA/SMK อินโดนีเซียต้องมีเกรดเฉลี่ยภาคเรียนที่ 5 และ 6 อย่างน้อย 90% (เทียบเท่า ATAR 90) หรือ GPA 6.5/7 ไม่มีผู้สนับสนุนหรือทุน UTAS อื่น",
      "english_test": "",
-     "intake": "ภาคเรียนที่ 2 ปี 2027",
-     "notes": "รอบภาคเรียนที่ 1 ปี 2027 (เปิด 14 ก.ย. ปิด 15 พ.ย. 2026) ปิดแล้ว รอบภาคเรียนที่ 2 ปี 2027 ยังไม่ยืนยันวันเปิด ปิด 30 เม.ย. 2027 ผู้มีคุณสมบัติจะได้รับเชิญให้กรอกแบบฟอร์ม เขียนเรียงความ 300-500 คำ และสัมภาษณ์"
+     "intake": "ภาคเรียนที่ 1 ปี 2027 (ภาคเรียนที่ 2 ปี 2027 ปิด 30 เม.ย. 2027)",
+     "notes": "รอบภาคเรียนที่ 1 ปี 2027: เปิด 14 ก.ย. 2026 ขยายวันปิดเป็น 30 พ.ย. 2026 ตามหน้าเว็บทางการ (เดิม 15 พ.ย.) รอบภาคเรียนที่ 2 ปี 2027: ยังไม่ยืนยันวันเปิด ปิด 30 เม.ย. 2027 ต้องได้รับข้อเสนอจาก UTAS ก่อน ผู้มีคุณสมบัติจะได้รับเชิญให้กรอกแบบฟอร์ม เขียนเรียงความ 300-500 คำ และสัมภาษณ์"
     },
     "vi": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8628,8 +8628,8 @@
      "amount": "Giảm 50% học phí",
      "eligibility": "Sinh viên quốc tế mới học toàn thời gian bắt đầu năm 2027; học sinh tốt nghiệp SMA/SMK Indonesia có điểm trung bình tối thiểu 90% học kỳ 5 và 6 (tương đương ATAR 90) hoặc GPA 6,5/7; không có tài trợ hay học bổng UTAS khác.",
      "english_test": "",
-     "intake": "Học kỳ 2 năm 2027",
-     "notes": "Đợt Học kỳ 1 năm 2027 (mở 14/9, đóng 15/11/2026) đã đóng; đợt Học kỳ 2 năm 2027: ngày mở chưa xác nhận, đóng 30/4/2027. Ứng viên đủ điều kiện được mời điền biểu mẫu, viết bài tự giới thiệu 300-500 từ và phỏng vấn."
+     "intake": "Học kỳ 1 năm 2027 (Học kỳ 2 năm 2027 đóng 30/4/2027)",
+     "notes": "Đợt Học kỳ 1 năm 2027: mở 14/9/2026, hạn chót được gia hạn đến 30/11/2026 theo trang chính thức (trước đây 15/11). Đợt Học kỳ 2 năm 2027: ngày mở chưa xác nhận, đóng 30/4/2027. Cần có thư mời nhập học (offer) của UTAS trước; ứng viên đủ điều kiện được mời điền biểu mẫu, viết bài tự giới thiệu 300-500 từ và phỏng vấn."
     },
     "zh": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8640,8 +8640,8 @@
      "amount": "学费减免 50%",
      "eligibility": "2027年入学的全日制国际新生；印尼 SMA/SMK 毕业生第5、6学期平均成绩不低于90%（相当于 ATAR 90）或 GPA 6.5/7；无赞助且未获其他 UTAS 奖学金。",
      "english_test": "",
-     "intake": "2027年第2学期",
-     "notes": "2027年第1学期轮次（9月14日开放，2026年11月15日截止）已结束；2027年第2学期轮次开放日期待定，2027年4月30日截止。符合条件的申请人将受邀填写表格、撰写300-500字个人陈述并参加面试。"
+     "intake": "2027年第1学期（2027年第2学期于2027年4月30日截止）",
+     "notes": "2027年第1学期轮次：2026年9月14日开放，根据官方页面截止日期延长至2026年11月30日（原为11月15日）。2027年第2学期轮次：开放日期待定，2027年4月30日截止。须先获得UTAS录取通知；符合条件的申请人将受邀填写表格、撰写300-500字个人陈述并参加面试。"
     },
     "ja": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8652,8 +8652,8 @@
      "amount": "授業料50%減額",
      "eligibility": "2027年入学のフルタイム留学生新入生。インドネシアの SMA/SMK 卒業生は第5・6学期平均90%以上（ATAR 90 相当）または GPA 6.5/7。スポンサーや他の UTAS 奨学金を受けていないこと。",
      "english_test": "",
-     "intake": "2027年第2学期",
-     "notes": "2027年第1学期の募集（9月14日開始、2026年11月15日締切）は終了。2027年第2学期の募集は開始日未定、締切2027年4月30日。要件を満たす応募者はフォーム、300〜500語の自己推薦文、面接に招待される。"
+     "intake": "2027年第1学期（2027年第2学期は2027年4月30日締切）",
+     "notes": "2027年第1学期の募集：2026年9月14日開始、公式ページによると締切が2026年11月30日に延長（従来は11月15日）。2027年第2学期の募集：開始日未定、締切2027年4月30日。まずUTASのオファーが必要。要件を満たす応募者はフォーム、300〜500語の自己推薦文、面接に招待される。"
     },
     "ko": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8664,8 +8664,8 @@
      "amount": "학비 50% 감면",
      "eligibility": "2027년 입학 전일제 신입 유학생; 인도네시아 SMA/SMK 졸업생은 5·6학기 평균 90% 이상(ATAR 90 상당) 또는 GPA 6.5/7; 후원이나 다른 UTAS 장학금 미수혜자.",
      "english_test": "",
-     "intake": "2027년 2학기",
-     "notes": "2027년 1학기 모집(9월 14일 개시, 2026년 11월 15일 마감)은 종료; 2027년 2학기 모집은 개시일 미정, 2027년 4월 30일 마감. 자격을 갖춘 지원자는 양식 작성, 300~500단어 자기소개서, 면접에 초대됨."
+     "intake": "2027년 1학기 (2027년 2학기는 2027년 4월 30일 마감)",
+     "notes": "2027년 1학기 모집: 2026년 9월 14일 개시, 공식 페이지에 따라 마감일이 2026년 11월 30일로 연장(기존 11월 15일). 2027년 2학기 모집: 개시일 미정, 2027년 4월 30일 마감. 먼저 UTAS 오퍼를 받아야 하며, 자격을 갖춘 지원자는 양식 작성, 300~500단어 자기소개서, 면접에 초대됨."
     },
     "km": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8676,8 +8676,8 @@
      "amount": "បញ្ចុះថ្លៃសិក្សា 50%",
      "eligibility": "និស្សិតអន្តរជាតិថ្មីពេញម៉ោងចាប់ផ្តើមឆ្នាំ 2027 សម្រាប់អ្នកបញ្ចប់ SMA/SMK ឥណ្ឌូនេស៊ី មធ្យមភាគឆមាសទី 5 និង 6 យ៉ាងតិច 90% (ស្មើ ATAR 90) ឬ GPA 6.5/7 មិនមានអ្នកឧបត្ថម្ភ ឬអាហារូបករណ៍ UTAS ផ្សេង",
      "english_test": "",
-     "intake": "ឆមាសទី 2 ឆ្នាំ 2027",
-     "notes": "ជុំឆមាសទី 1 ឆ្នាំ 2027 (បើក 14 កញ្ញា បិទ 15 វិច្ឆិកា 2026) បានបិទ ជុំឆមាសទី 2 ឆ្នាំ 2027 ថ្ងៃបើកមិនទាន់បញ្ជាក់ បិទថ្ងៃទី 30 មេសា 2027។ បេក្ខជនមានលក្ខណៈសម្បត្តិនឹងត្រូវអញ្ជើញឱ្យបំពេញទម្រង់ សរសេរសេចក្តីថ្លែងការណ៍ផ្ទាល់ខ្លួន 300-500 ពាក្យ និងសម្ភាសន៍។"
+     "intake": "ឆមាសទី 1 ឆ្នាំ 2027 (ឆមាសទី 2 ឆ្នាំ 2027 បិទ 30 មេសា 2027)",
+     "notes": "ជុំឆមាសទី 1 ឆ្នាំ 2027៖ បើក 14 កញ្ញា 2026 ថ្ងៃផុតកំណត់ត្រូវបានពន្យារដល់ 30 វិច្ឆិកា 2026 តាមទំព័រផ្លូវការ (ពីមុន 15 វិច្ឆិកា)។ ជុំឆមាសទី 2 ឆ្នាំ 2027៖ ថ្ងៃបើកមិនទាន់បញ្ជាក់ បិទ 30 មេសា 2027។ ត្រូវទទួលបាន offer ពី UTAS ជាមុនសិន បេក្ខជនមានលក្ខណៈសម្បត្តិនឹងត្រូវអញ្ជើញឱ្យបំពេញទម្រង់ សរសេរសេចក្តីថ្លែងការណ៍ផ្ទាល់ខ្លួន 300-500 ពាក្យ និងសម្ភាសន៍។"
     },
     "fr": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8688,8 +8688,8 @@
      "amount": "Réduction de 50 % des frais de scolarité",
      "eligibility": "Nouveaux étudiants internationaux à temps plein débutant en 2027 ; diplômés SMA/SMK indonésiens : moyenne min. 90 % aux semestres 5 et 6 (équivalent ATAR 90) ou GPA 6,5/7 ; non sponsorisés ni titulaires d'une autre bourse UTAS.",
      "english_test": "",
-     "intake": "Semestre 2 2027",
-     "notes": "Le tour du Semestre 1 2027 (ouvert le 14 sept., clos le 15 nov. 2026) est clos ; tour du Semestre 2 2027 : ouverture à confirmer, clôture le 30 avril 2027. Les candidats éligibles sont invités à remplir un formulaire, une lettre personnelle de 300-500 mots et un entretien."
+     "intake": "Semestre 1 2027 (Semestre 2 2027 : clôture le 30 avril 2027)",
+     "notes": "Tour du Semestre 1 2027 : ouvert le 14 sept. 2026, date limite prolongée au 30 nov. 2026 selon la page officielle (auparavant 15 nov.). Tour du Semestre 2 2027 : ouverture à confirmer, clôture le 30 avril 2027. Il faut d'abord recevoir une offre de l'UTAS ; les candidats éligibles sont ensuite invités à remplir un formulaire, une lettre personnelle de 300-500 mots et un entretien."
     },
     "pt": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8700,8 +8700,8 @@
      "amount": "Desconto de 50% na anuidade",
      "eligibility": "Novos estudantes internacionais em tempo integral começando em 2027; formados SMA/SMK da Indonésia com média mín. de 90% nos semestres 5 e 6 (equivalente a ATAR 90) ou GPA 6,5/7; sem patrocínio ou outra bolsa UTAS.",
      "english_test": "",
-     "intake": "Semestre 2 2027",
-     "notes": "A rodada do Semestre 1 2027 (abriu em 14 set, fechou em 15 nov 2026) está encerrada; rodada do Semestre 2 2027: abertura a confirmar, encerramento em 30 de abril de 2027. Candidatos elegíveis são convidados a preencher um formulário, uma declaração pessoal de 300-500 palavras e uma entrevista."
+     "intake": "Semestre 1 2027 (Semestre 2 2027 fecha em 30 de abril de 2027)",
+     "notes": "Rodada do Semestre 1 2027: abriu em 14 set 2026, prazo prorrogado para 30 nov 2026 segundo a página oficial (antes 15 nov). Rodada do Semestre 2 2027: abertura a confirmar, encerramento em 30 de abril de 2027. É preciso receber primeiro uma oferta da UTAS; candidatos elegíveis são convidados a preencher um formulário, uma declaração pessoal de 300-500 palavras e uma entrevista."
     },
     "es": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8712,8 +8712,8 @@
      "amount": "Reducción del 50 % de la matrícula",
      "eligibility": "Nuevos estudiantes internacionales a tiempo completo que empiezan en 2027; egresados SMA/SMK de Indonesia con promedio mín. 90 % en los semestres 5 y 6 (equivalente a ATAR 90) o GPA 6,5/7; sin patrocinio ni otra beca UTAS.",
      "english_test": "",
-     "intake": "Semestre 2 2027",
-     "notes": "La ronda del Semestre 1 2027 (abrió el 14 sep, cerró el 15 nov 2026) está cerrada; ronda del Semestre 2 2027: apertura por confirmar, cierre el 30 de abril de 2027. Los candidatos elegibles son invitados a completar un formulario, una declaración personal de 300-500 palabras y una entrevista."
+     "intake": "Semestre 1 2027 (Semestre 2 2027 cierra el 30 de abril de 2027)",
+     "notes": "Ronda del Semestre 1 2027: abrió el 14 sep 2026, plazo ampliado al 30 nov 2026 según la página oficial (antes 15 nov). Ronda del Semestre 2 2027: apertura por confirmar, cierre el 30 de abril de 2027. Primero hay que recibir una oferta de UTAS; los candidatos elegibles son invitados a completar un formulario, una declaración personal de 300-500 palabras y una entrevista."
     },
     "de": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8724,8 +8724,8 @@
      "amount": "50 % Studiengebührenermäßigung",
      "eligibility": "Neue internationale Vollzeitstudierende mit Studienbeginn 2027; indonesische SMA/SMK-Absolventen mit mind. 90 % Durchschnitt in Semester 5 und 6 (entspricht ATAR 90) oder GPA 6,5/7; keine Sponsoren oder anderen UTAS-Stipendien.",
      "english_test": "",
-     "intake": "Semester 2 2027",
-     "notes": "Die Runde für Semester 1 2027 (geöffnet 14. Sep., geschlossen 15. Nov. 2026) ist beendet; Runde für Semester 2 2027: Öffnung noch offen (TBC), Schluss 30. April 2027. Geeignete Bewerber werden zu Formular, persönlichem Statement (300-500 Wörter) und Interview eingeladen."
+     "intake": "Semester 1 2027 (Semester 2 2027 schließt am 30. April 2027)",
+     "notes": "Runde für Semester 1 2027: geöffnet am 14. Sep. 2026, Frist laut offizieller Seite bis 30. Nov. 2026 verlängert (zuvor 15. Nov.). Runde für Semester 2 2027: Öffnung noch offen (TBC), Schluss 30. April 2027. Zuerst ist ein UTAS-Angebot nötig; geeignete Bewerber werden zu Formular, persönlichem Statement (300-500 Wörter) und Interview eingeladen."
     },
     "it": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8736,8 +8736,8 @@
      "amount": "Riduzione del 50% della retta",
      "eligibility": "Nuovi studenti internazionali a tempo pieno che iniziano nel 2027; diplomati SMA/SMK indonesiani con media min. 90% nei semestri 5 e 6 (equivalente ATAR 90) o GPA 6,5/7; non sponsorizzati né titolari di altra borsa UTAS.",
      "english_test": "",
-     "intake": "Semestre 2 2027",
-     "notes": "Il turno del Semestre 1 2027 (aperto il 14 set, chiuso il 15 nov 2026) è chiuso; turno del Semestre 2 2027: apertura da confermare, chiusura il 30 aprile 2027. I candidati idonei sono invitati a compilare un modulo, una dichiarazione personale di 300-500 parole e un colloquio."
+     "intake": "Semestre 1 2027 (Semestre 2 2027 chiude il 30 aprile 2027)",
+     "notes": "Turno del Semestre 1 2027: aperto il 14 set 2026, scadenza prorogata al 30 nov 2026 secondo la pagina ufficiale (prima 15 nov). Turno del Semestre 2 2027: apertura da confermare, chiusura il 30 aprile 2027. Occorre prima ricevere un'offerta UTAS; i candidati idonei sono invitati a compilare un modulo, una dichiarazione personale di 300-500 parole e un colloquio."
     },
     "nl": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8748,8 +8748,8 @@
      "amount": "50% collegegeldkorting",
      "eligibility": "Nieuwe voltijdse internationale studenten die in 2027 beginnen; Indonesische SMA/SMK-afgestudeerden met min. 90% gemiddeld in semester 5 en 6 (gelijk aan ATAR 90) of GPA 6,5/7; geen sponsor of andere UTAS-beurs.",
      "english_test": "",
-     "intake": "Semester 2 2027",
-     "notes": "De ronde voor Semester 1 2027 (open 14 sep, gesloten 15 nov 2026) is gesloten; ronde Semester 2 2027: opening nog te bevestigen, sluiting 30 april 2027. Geschikte kandidaten worden uitgenodigd voor een formulier, een persoonlijke verklaring van 300-500 woorden en een interview."
+     "intake": "Semester 1 2027 (Semester 2 2027 sluit op 30 april 2027)",
+     "notes": "Ronde Semester 1 2027: geopend op 14 sep 2026, deadline volgens de officiële pagina verlengd tot 30 nov 2026 (eerder 15 nov). Ronde Semester 2 2027: opening nog te bevestigen, sluiting 30 april 2027. Eerst is een aanbod van UTAS nodig; geschikte kandidaten worden uitgenodigd voor een formulier, een persoonlijke verklaring van 300-500 woorden en een interview."
     },
     "ru": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8760,8 +8760,8 @@
      "amount": "Скидка 50% на обучение",
      "eligibility": "Новые иностранные студенты очной формы, начинающие в 2027 г.; выпускники индонезийских SMA/SMK со средним баллом не ниже 90% за 5-й и 6-й семестры (эквивалент ATAR 90) или GPA 6,5/7; без спонсора и других стипендий UTAS.",
      "english_test": "",
-     "intake": "Семестр 2 2027",
-     "notes": "Раунд на Семестр 1 2027 (открыт 14 сент., закрыт 15 нояб. 2026 г.) завершён; раунд на Семестр 2 2027: дата открытия уточняется, закрытие 30 апреля 2027 г. Подходящих кандидатов приглашают заполнить форму, написать эссе 300-500 слов и пройти собеседование."
+     "intake": "Семестр 1 2027 (Семестр 2 2027: закрытие 30 апреля 2027 г.)",
+     "notes": "Раунд на Семестр 1 2027: открыт 14 сент. 2026 г., срок продлён до 30 нояб. 2026 г. согласно официальной странице (ранее 15 нояб.). Раунд на Семестр 2 2027: дата открытия уточняется, закрытие 30 апреля 2027 г. Сначала нужно получить предложение (offer) UTAS; подходящих кандидатов приглашают заполнить форму, написать эссе 300-500 слов и пройти собеседование."
     }
    }
   },

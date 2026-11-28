@@ -160,6 +160,15 @@ def collect():
     return out
 
 
+JOBS_SOCIAL_RE = re.compile(r'\bloker\b|lowongan|job listing|kerja luar negeri', re.I)
+
+
+def no_jobs_social(e):
+    t = e.get('title')
+    t = ' '.join(t.values()) if isinstance(t, dict) else str(t or '')
+    return e.get('kind') == 'jobs' or bool(JOBS_SOCIAL_RE.search(t)) or 'tab=jobs' in str(e.get('url') or e.get('link') or '')
+
+
 def wall_keep(live, n=24):
     """Dinding website tidak boleh menyusut (pemilik 25/11/2026: 'kenapa sisa 2'): gabungkan dengan isi dinding sebelumnya
     (yang sudah pernah lolos/tayang), urut terbaru, maksimal n; poster yang kini ditolak QA tetap dibuang."""
@@ -174,7 +183,7 @@ def wall_keep(live, n=24):
                     or (rv.get(w.get('id'), {}).get('verdict') is None and (w.get('date') or '') < '2026-11-20'))
     keep = [w for w in old if w.get('id') not in ids and ok(w)
             and os.path.exists(os.path.join(ROOT, 'social', 'cards', urllib.parse.unquote(str(w.get('image', '')).rsplit('/', 1)[-1])))]
-    return sorted(live + keep, key=lambda w: (w.get('date') or '', w.get('id') or ''), reverse=True)[:n]
+    return sorted([w for w in live + keep if not no_jobs_social(w)], key=lambda w: (w.get('date') or '', w.get('id') or ''), reverse=True)[:n]
 
 
 def main():
@@ -377,6 +386,7 @@ def write_rss(items):
                           "caption": p.get('caption'), "sub": p.get('sub'), "spec": p.get('design'), "source": p.get('source_url'), "country": p.get('country') or 'ANY', "provider": p.get('provider'), "url": p.get('url') or SITE + '/'})
     # website promotion 3x per week (owner 20/11/2026): rotate data/site-promo.json
     sp2 = load('site-promo.json', {}) or {}
+    sp2['items'] = [i for i in sp2.get('items', []) if not i.get('disabled')]
     if sp2.get('items'):
         for back in range(0, 3):
             dd = NOW.date() - datetime.timedelta(days=back)
@@ -409,6 +419,9 @@ def write_rss(items):
     for e in sorted(extra + items[:30], key=lambda e: e['date'], reverse=True)[:40]:
         if e.get('kind') == 'sponsored' and not e.get('paid'):
             continue  # unpaid third parties are never promoted as sponsored on social media
+        if no_jobs_social(e):
+            continue  # pemilik 29/11/2026 (opsi 5): lowongan kerja TIDAK diposting di sosmed - risiko dianggap perekrutan/penempatan
+                      # pekerja migran tanpa izin (UU 18/2017) & citra Genuine Student; tab Lowongan di website tetap ada
         link = e['url'] + ('&' if '?' in e['url'] else '?') + 'utm_source=social&utm_medium=autopost&utm_campaign=' + e['kind']
         try:
             d = datetime.datetime.fromisoformat(e['date']).replace(hour=9, tzinfo=WIB)

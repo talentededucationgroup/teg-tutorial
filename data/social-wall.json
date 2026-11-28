@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28T21:18:45+07:00",
+ "version": "2026-11-29T04:56:58+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -418,6 +418,58 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/free-mock-test-unlimited%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/free-mock-test-unlimited%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:sg-ntu-asean-undergraduate-scholarship|open",
+   "kind": "scholarship",
+   "date": "2026-11-24",
+   "title": "Beasiswa dibuka: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=NTU%20ASEAN%20Undergraduate%20Scholarship",
+   "source": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship/asean-scholarship",
+   "caption": "NTU ASEAN Undergraduate Scholarship sedang dibuka, pendaftaran ditutup 20 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Singapura",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:nl-university-of-twente-scholarship|open",
+   "kind": "scholarship",
+   "date": "2026-11-24",
+   "title": "Beasiswa dibuka: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Twente%20Beasiswa%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Twente%20Scholarship%20%28UTS%29",
+   "source": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "caption": "University of Twente Scholarship (UTS) sedang dibuka, pendaftaran ditutup 1 April 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Belanda",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Twente%20Beasiswa%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Twente%20Beasiswa%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:au-uon-vc-international-academic-merit-2027|open",
+   "kind": "scholarship",
+   "date": "2026-11-24",
+   "title": "Beasiswa dibuka: Vice-Chancellor's International Academic Merit Scholarship 2027",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20International%20Academic%20Merit%20Scholarship%202027",
+   "source": "https://www.newcastle.edu.au/scholarships/UNI_059",
+   "caption": "Info beasiswa: Vice-Chancellor's International Academic Merit Scholarship 2027. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:au-uon-global-access-grant-2027|open",
+   "kind": "scholarship",
+   "date": "2026-11-24",
+   "title": "Beasiswa dibuka: Global Access Grant 2027",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Global%20Access%20Grant%202027",
+   "source": "https://www.newcastle.edu.au/scholarships/UNI_061",
+   "caption": "Info beasiswa: Global Access Grant 2027. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Newcastle%20Beasiswa%20November%202026%202%20Reel.mp4"
   }
  ]
 }

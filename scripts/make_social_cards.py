@@ -507,7 +507,7 @@ def derive(kind, title, sub, country, provider, spec):
         elif kind == 'accommodation':
             head = f'AKOMODASI PELAJAR {cn}'
         elif kind == 'jobs':
-            head = 'LOKER LUAR NEGERI'  # QA 24/11/2026: jangan klaim part-time/pelajar
+            head = 'INFO KERJA SESUAI HAK VISA'  # pemilik 29/11/2026: bukan 'loker', TEG bukan penyalur kerja
         elif kind == 'news':
             head = 'UPDATE VISA PELAJAR ' + (cn if cc != 'ANY' else '')
         else:
@@ -541,7 +541,7 @@ def derive(kind, title, sub, country, provider, spec):
             info.append((where + ' · ' if where else '') + 'Deadline ' + idate(dl))
         elif where:
             info.append(where)
-    foot = spec.get('footnote') or ('*Data: Jobs by Adzuna · syarat tiap lowongan berbeda.' if kind == 'jobs' else '*Syarat & ketentuan berlaku.' if kind != 'news' else '*Detail & link resmi di caption.')
+    foot = spec.get('footnote') or ('*Talented bukan agen penyalur kerja & tidak memproses lamaran · Data: Jobs by Adzuna.' if kind == 'jobs' else '*Syarat & ketentuan berlaku.' if kind != 'news' else '*Detail & link resmi di caption.')
     return {"t": t, "dl": dl, "hero": hero, "head": head, "info": info[:3], "price": spec.get('price'),
             "unit": spec.get('unit'), "foot": foot, "cc": cc, "prov": prov}
 

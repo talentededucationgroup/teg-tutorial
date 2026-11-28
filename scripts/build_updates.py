@@ -164,9 +164,13 @@ JOBS_SOCIAL_RE = re.compile(r'\bloker\b|lowongan|job listing|kerja luar negeri',
 
 
 def no_jobs_social(e):
+    """Pemilik 29/11/2026: lowongan hanya sesekali di sosmed (ringkasan otomatis tanggal 1 & 15 tiap bulan), selalu dengan
+    disclaimer 'Talented bukan agen penyalur kerja, kerja hanya sesuai hak kerja visa'. Selain itu tidak diposting."""
+    if e.get('kind') == 'jobs':
+        return str(e.get('date') or '')[8:10] not in ('01', '15')
     t = e.get('title')
     t = ' '.join(t.values()) if isinstance(t, dict) else str(t or '')
-    return e.get('kind') == 'jobs' or bool(JOBS_SOCIAL_RE.search(t)) or 'tab=jobs' in str(e.get('url') or e.get('link') or '')
+    return bool(JOBS_SOCIAL_RE.search(t)) or 'tab=jobs' in str(e.get('url') or e.get('link') or '')
 
 
 def wall_keep(live, n=24):
@@ -333,8 +337,10 @@ def caption(e, t):
             op = f"{t2}, lengkap dengan kisaran harga per minggu. Cek di {LT}"
             body = "Pilih yang dekat kampus dan cek dulu bond serta minimum stay. Jangan transfer uang sebelum lihat kamar atau kontrak resmi."
         else:
-            op = f"{t2}. Daftar lengkap, filter negara & link lamaran ada di {LT}"
-            body = ("Data lowongan dari Jobs by Adzuna (agregator lowongan), bukan rekrutmen Talented. Jenis kerja dan jam kerja beda-beda tiap lowongan, "
+            op = f"Info kerja sesuai hak kerja visa: {t2.lstrip('💼 ')}. Daftar & aturan jam kerja visa ada di {LT}"
+            body = ("Penting: Talented Education Group bukan agen penyalur tenaga kerja dan tidak memproses lamaran kerja. "
+                    "Bekerja di luar negeri hanya boleh sesuai hak kerja visa masing-masing.\n\n"
+                    "Data lowongan dari Jobs by Adzuna (agregator lowongan), bukan rekrutmen Talented. Jenis kerja dan jam kerja beda-beda tiap lowongan, "
                     "jadi cek detailnya dan batas jam kerja visa pelajarmu. Lowongan yang asli tidak pernah minta biaya pendaftaran.")
         if len(op) > 230:
             op = op[:226 - len(LT)].rsplit(' ', 1)[0] + '... ' + LT

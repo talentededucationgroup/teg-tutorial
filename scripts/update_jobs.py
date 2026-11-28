@@ -62,6 +62,9 @@ SUSPICIOUS = ['upfront fee', 'registration fee', 'pay a fee', 'pay to apply', 't
 LANGS = ('en', 'th', 'vi', 'zh', 'ja', 'ko', 'km', 'fr', 'pt', 'es', 'de', 'it', 'nl', 'ru')
 
 
+# pemilik 29/11/2026 (opsi 5): disclaimer bukan agen penyalur kerja, di depan semua bahasa
+DISC_PREFIX = {"id": "Talented Education Group bukan agen penyalur tenaga kerja dan tidak memproses lamaran kerja. Bekerja di luar negeri hanya sesuai hak kerja visa masing-masing.", "en": "Talented Education Group is not a recruitment or job placement agency and does not process job applications. Working overseas is only allowed within your visa's work rights.", "th": "Talented Education Group ไม่ใช่บริษัทจัดหางานและไม่ดำเนินการสมัครงาน การทำงานในต่างประเทศทำได้เฉพาะตามสิทธิ์การทำงานของวีซ่าแต่ละประเภทเท่านั้น", "vi": "Talented Education Group không phải công ty tuyển dụng hay môi giới việc làm và không xử lý hồ sơ xin việc. Làm việc ở nước ngoài chỉ được phép trong phạm vi quyền lao động của visa.", "zh": "Talented Education Group 不是招聘或劳务派遣机构，也不处理求职申请。在海外工作只能在签证允许的工作权限内进行。", "ja": "Talented Education Group は人材紹介・職業斡旋業者ではなく、求人応募の手続きも行いません。海外での就労はビザの就労条件の範囲内でのみ可能です。", "ko": "Talented Education Group은 인력 송출·취업 알선 업체가 아니며 취업 지원서를 처리하지 않습니다. 해외 취업은 비자의 근로 허용 범위 안에서만 가능합니다.", "km": "Talented Education Group មិនមែនជាភ្នាក់ងារជ្រើសរើស ឬបញ្ជូនកម្មករទេ ហើយមិនដំណើរការពាក្យសុំការងារទេ។ ការធ្វើការនៅបរទេសអនុញ្ញាតតែក្នុងសិទ្ធិការងាររបស់ទិដ្ឋាការប៉ុណ្ណោះ។", "fr": "Talented Education Group n'est pas une agence de recrutement ou de placement et ne traite pas les candidatures. Travailler à l'étranger n'est possible que dans la limite des droits de travail de votre visa.", "pt": "A Talented Education Group não é agência de recrutamento ou colocação e não processa candidaturas de emprego. Trabalhar no exterior só é permitido dentro dos direitos de trabalho do seu visto.", "es": "Talented Education Group no es una agencia de reclutamiento ni de colocación y no tramita solicitudes de empleo. Trabajar en el extranjero solo está permitido dentro de los derechos laborales de tu visado.", "de": "Talented Education Group ist keine Personal- oder Arbeitsvermittlung und bearbeitet keine Bewerbungen. Arbeiten im Ausland ist nur im Rahmen der Arbeitsrechte Ihres Visums erlaubt.", "it": "Talented Education Group non è un'agenzia di reclutamento o collocamento e non gestisce candidature di lavoro. Lavorare all'estero è consentito solo entro i diritti di lavoro del proprio visto.", "nl": "Talented Education Group is geen wervings- of uitzendbureau en verwerkt geen sollicitaties. Werken in het buitenland mag alleen binnen de werkrechten van je visum.", "ru": "Talented Education Group не является кадровым агентством или агентством по трудоустройству и не обрабатывает заявки на работу. Работать за рубежом можно только в рамках трудовых прав вашей визы."}
+
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -236,14 +239,14 @@ def main():
            'attribution': 'Jobs by Adzuna', 'schedule': SCHEDULE['id'],
            'countries': [v[0] for v in COUNTRY.values()],
            'updated_at': NOW.astimezone(WIB).isoformat(timespec='seconds'), 'posting_window_days': MAX_AGE_DAYS,
-           'disclaimer': DISC_I18N['id'],
+           'disclaimer': DISC_PREFIX['id'] + ' ' + DISC_I18N['id'],
            'labels_en': {'tidak dicantumkan': 'not stated', 'lihat iklan asli': 'see original ad',
                          'Lamar di situs asli (link)': 'Apply on the original site (link)'},
            'count': len(items),
            'items': sorted(items.values(), key=lambda i: (i['country'], i['city'], i['posted_date']), reverse=False),
            'held_for_review': held}
     for lg in LANGS:
-        out['title_' + lg], out['schedule_' + lg], out['disclaimer_' + lg] = TITLE[lg], SCHEDULE[lg], DISC_I18N[lg]
+        out['title_' + lg], out['schedule_' + lg], out['disclaimer_' + lg] = TITLE[lg], SCHEDULE[lg], DISC_PREFIX.get(lg, DISC_PREFIX['en']) + ' ' + DISC_I18N[lg]
     for k, v in keep.items():
         out.setdefault(k, v)
     tmp = OUT + '.tmp'

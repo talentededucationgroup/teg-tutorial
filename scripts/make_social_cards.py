@@ -172,7 +172,7 @@ def cta_band(canvas, top=740, bottom=916):
         bn = Image.open(BR('banner-app.png')).convert('RGBA')
         bn = bn.resize((960, int(bn.height * 960 / bn.width)), Image.LANCZOS)
         canvas.alpha_composite(bn, ((W - 960) // 2, bottom - bn.height))
-CNAME = {'AU': 'AUSTRALIA', 'NZ': 'SELANDIA BARU', 'GB': 'INGGRIS', 'CA': 'KANADA', 'US': 'AMERIKA', 'IE': 'IRLANDIA',
+CNAME = {'AU': 'AUSTRALIA', 'NZ': 'NEW ZEALAND', 'GB': 'INGGRIS', 'CA': 'KANADA', 'US': 'AMERIKA', 'IE': 'IRLANDIA',
          'DE': 'JERMAN', 'FR': 'PRANCIS', 'NL': 'BELANDA', 'JP': 'JEPANG', 'KR': 'KOREA', 'SG': 'SINGAPURA', 'TW': 'TAIWAN',
          'CN': 'TIONGKOK', 'SE': 'SWEDIA', 'HU': 'HONGARIA', 'TR': 'TURKI', 'BN': 'BRUNEI', 'ES': 'SPANYOL', 'CH': 'SWISS',
          'MY': 'MALAYSIA', 'EU': 'EROPA', 'ANY': 'LUAR NEGERI'}

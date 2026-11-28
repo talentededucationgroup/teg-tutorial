@@ -283,7 +283,7 @@ function destinations(p, r) {
   if (lang.includes("Mandarin") || /china|mandarin/i.test(p.bidang || ""))
     row("China", "Studi (bahasa / S1, mis. Zhejiang, UNNC, XJTLU)", "Cocok bila tujuannya studi", "Cek syarat visa X1/X2 resmi", "Program bahasa CNY 9.000/semester; S1 CNY 99.000–120.000/th", "Mandarin jadi keunggulan; bukan jalur kerja", "Pricelist: Country China");
   // NZ / UK – data belum diverifikasi di app
-  row("Selandia Baru / Inggris", "Student visa", "Cek syarat resmi", "—", "Cek pricelist (NZD / GBP)", "Syarat dana & English berbeda; belum dihitung otomatis di app", "Pricelist: Country New Zealand / United Kingdom");
+  row("New Zealand / Inggris", "Student visa", "Cek syarat resmi", "—", "Cek pricelist (NZD / GBP)", "Syarat dana & English berbeda; belum dihitung otomatis di app", "Pricelist: Country New Zealand / United Kingdom");
   if (fam) rows.forEach(x => { if (/Student visa/.test(x.jalur) && x.dest === "Australia") x.kenapa += "; bawa keluarga: tambah dana pasangan AUD 10.394 / anak AUD 4.449 (hanya di aplikasi pertama)"; });
   const order = {"Cocok": 0, "Memenuhi syarat dasar": 0, "Bisa dipertimbangkan": 1, "Opsi hemat": 1, "Cocok bila tujuannya studi": 1, "Perlu belajar bahasa Jepang (6–12 bln)": 1, "Perlu persiapan": 2, "Jangka menengah (6–12 bln)": 3, "Cek syarat resmi": 4, "Cek syarat sekolah": 4, "Belum disarankan": 5, "Rujuk agen migrasi": 5, "Tidak memenuhi": 6};
   return rows.sort((a, b) => (order[a.status] ?? 4) - (order[b.status] ?? 4));

@@ -712,7 +712,7 @@
    "url": "https://beasiswagaruda.kemdiktisaintek.go.id/buku-panduan-pendaftaran-beasiswa-garuda-2027.pdf",
    "source_checked": "2026-11-25",
    "partner": false,
-   "notes": "Pendaftaran 2027 (tujuan luar negeri) DIBUKA 12 Nov 2026-4 Jan 2027 di beasiswalpdp-terintegrasi.kemenkeu.go.id. Tes Bakat Skolastik 18-22 Jan 2027; pengumuman seleksi administrasi 5 Feb 2027; wawancara penempatan menyusul. Pilih 6 kampus (1 AS/Kanada, 1 Australia/Selandia Baru, 2 Eropa, 2 Asia); kampus & program akhir ditentukan saat wawancara penempatan. Tidak perlu LoA saat mendaftar. Penerima dapat menunda keberangkatan maks. 1 tahun; wajib kembali & berkontribusi di Indonesia 2x masa studi. Contoh kampus mitra: University of Sheffield (Inggris) menerima lulusan SMA dari sekolah yang diakui Garuda langsung ke S1 tertentu (Geography, International Relations and Politics, Digital Media and Society, Sociology) dengan rata-rata rapor 88-95%; Teknik lewat Sheffield Engineering Foundation Year (rata-rata min. 90% + nilai Matematika & Biologi/Kimia/Fisika). Siswa dari sekolah non-Garuda dinilai per kasus setelah menerima beasiswa. Konsultasikan pilihan kampus dengan Talented.",
+   "notes": "Pendaftaran 2027 (tujuan luar negeri) DIBUKA 12 Nov 2026-4 Jan 2027 di beasiswalpdp-terintegrasi.kemenkeu.go.id. Tes Bakat Skolastik 18-22 Jan 2027; pengumuman seleksi administrasi 5 Feb 2027; wawancara penempatan menyusul. Pilih 6 kampus (1 AS/Kanada, 1 Australia/New Zealand, 2 Eropa, 2 Asia); kampus & program akhir ditentukan saat wawancara penempatan. Tidak perlu LoA saat mendaftar. Penerima dapat menunda keberangkatan maks. 1 tahun; wajib kembali & berkontribusi di Indonesia 2x masa studi. Contoh kampus mitra: University of Sheffield (Inggris) menerima lulusan SMA dari sekolah yang diakui Garuda langsung ke S1 tertentu (Geography, International Relations and Politics, Digital Media and Society, Sociology) dengan rata-rata rapor 88-95%; Teknik lewat Sheffield Engineering Foundation Year (rata-rata min. 90% + nilai Matematika & Biologi/Kimia/Fisika). Siswa dari sekolah non-Garuda dinilai per kasus setelah menerima beasiswa. Konsultasikan pilihan kampus dengan Talented.",
    "i18n": {
     "en": {
      "name": "Garuda Undergraduate Scholarship (Overseas Bachelor's)",
@@ -4718,9 +4718,9 @@
   {
    "id": "nz-manaaki-scholarships",
    "name": "Manaaki New Zealand Scholarships",
-   "provider": "Pemerintah Selandia Baru (MFAT)",
+   "provider": "Pemerintah New Zealand (MFAT)",
    "type": "Pemerintah negara tujuan",
-   "country": "Selandia Baru",
+   "country": "New Zealand",
    "levels": [
     "S2",
     "S3",
@@ -4730,7 +4730,7 @@
    "funding": "Penuh",
    "coverage": "Tuition penuh, tunjangan hidup, tiket pesawat, asuransi",
    "amount": "",
-   "eligibility": "WNI untuk studi pascasarjana (Master/PhD) di institusi Selandia Baru; syarat rinci di situs resmi.",
+   "eligibility": "WNI untuk studi pascasarjana (Master/PhD) di institusi New Zealand; syarat rinci di situs resmi.",
    "english_test": "",
    "status": "Tahunan - jadwal berikutnya belum diumumkan",
    "open_date": "",
@@ -10520,7 +10520,7 @@
    "name": "VUW Undergraduate International Scholarship",
    "provider": "Te Herenga Waka - Victoria University of Wellington",
    "type": "Kampus / Sekolah",
-   "country": "Selandia Baru",
+   "country": "New Zealand",
    "levels": [
     "S1"
    ],
@@ -10714,7 +10714,7 @@
    "name": "VUW Postgraduate International Scholarship",
    "provider": "Te Herenga Waka - Victoria University of Wellington",
    "type": "Kampus / Sekolah",
-   "country": "Selandia Baru",
+   "country": "New Zealand",
    "levels": [
     "S2"
    ],
@@ -11687,7 +11687,7 @@
    "name": "Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027",
    "provider": "University of Waikato",
    "type": "Kampus / Sekolah",
-   "country": "Selandia Baru",
+   "country": "New Zealand",
    "levels": [
     "S1",
     "S2"

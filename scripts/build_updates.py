@@ -167,7 +167,7 @@ def no_jobs_social(e):
     """Pemilik 29/11/2026: lowongan hanya sesekali di sosmed (ringkasan otomatis tanggal 1 & 15 tiap bulan), selalu dengan
     disclaimer 'Talented bukan agen penyalur kerja, kerja hanya sesuai hak kerja visa'. Selain itu tidak diposting."""
     if e.get('kind') == 'jobs':
-        return str(e.get('date') or '')[8:10] not in ('01', '15')
+        return True  # pemilik 29/11/2026 04.57: 'pakai point 5 saja' - lowongan tidak pernah diposting di sosmed
     t = e.get('title')
     t = ' '.join(t.values()) if isinstance(t, dict) else str(t or '')
     return bool(JOBS_SOCIAL_RE.search(t)) or 'tab=jobs' in str(e.get('url') or e.get('link') or '')

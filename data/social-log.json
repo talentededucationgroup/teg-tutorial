@@ -5501,10 +5501,10 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "key": "program:2026-11-28:a",
-   "file": "Talented KCBT Promo November 2026.png",
-   "provider": "KCBT",
+   "file": "Talented Academies Australasia Promo November 2026.png",
+   "provider": "Academies Australasia",
    "layout": "H",
    "palette": "N1",
    "format": "Feed 4:5",
@@ -5512,15 +5512,15 @@
    "photo": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
    "v": 13,
    "credit": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
-   "font": "poppins",
+   "font": "anton",
    "deco": "blob",
-   "cta": "app",
-   "sig": "578774f865aa",
-   "rendered_at": "2026-11-28T06:17:39+07:00"
+   "cta": "split",
+   "sig": "a8826da4140a",
+   "rendered_at": "2026-11-29T06:02:39+07:00"
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "key": "program:2026-11-28:n",
    "file": "Talented Wintec Waikato Promo November 2026.png",
    "provider": "Wintec - Waikato",
@@ -5531,11 +5531,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "plus",
-   "cta": "pill",
-   "sig": "c14d18944e86",
-   "rendered_at": "2026-11-28T06:17:42+07:00"
+   "cta": "split",
+   "sig": "997ed55144b0",
+   "rendered_at": "2026-11-29T06:02:47+07:00"
   },
   {
    "no": 301,

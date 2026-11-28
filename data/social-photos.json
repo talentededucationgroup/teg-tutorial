@@ -477,6 +477,33 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0",
    "country": "AU",
    "file": "social/photos/49ae9196acd9d88e.jpg"
+  },
+  {
+   "place": "Auckland skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_-_Auckland,_NZ_-_DSC07092.jpg",
+   "author": "Daderot",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "NZ",
+   "file": "social/photos/87c23f7d1d33fab4.jpg"
+  },
+  {
+   "place": "Wellington harbour",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Wellington_Harbour_in_May_2026.jpg",
+   "author": "AlphaLemur",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "country": "NZ",
+   "file": "social/photos/5f2dd1aee28895bb.jpg"
+  },
+  {
+   "place": "Queenstown",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Queenstown_from_Bob%27s_Peak.jpg",
+   "author": "Lawrence Murray from Perth, Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "country": "NZ",
+   "file": "social/photos/69e6a34e609546a3.jpg"
   }
  ]
 }

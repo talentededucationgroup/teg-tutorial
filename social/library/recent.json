@@ -1,12 +1,13 @@
 {
  "items": [
+  "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
+  "social/photos/5488e103133fcb35.jpg",
   "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-school/5.jpg",
   "social/photos/bcc575da2a33cafe.jpg",
   "social/library/topic-health/ed5614d8c6.jpg",
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
-  "social/photos/5488e103133fcb35.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
   "social/photos/69e6a34e609546a3.jpg",
   "social/library/topic-school/6.jpg",
@@ -25,6 +26,7 @@
   "program:2026-11-28:a": "social/library/topic-school/6.jpg",
   "program:2026-11-28:n": "social/library/talented-umum/info-session-singkawang-125.jpg",
   "program:2026-11-27:a": "social/library/topic-school/5.jpg",
-  "program:2026-11-27:a#2": "social/photos/49ae9196acd9d88e.jpg"
+  "program:2026-11-27:a#2": "social/photos/49ae9196acd9d88e.jpg",
+  "scholarship:au-utas-tasmanian-aurora-excellence|open": "social/library/talented-umum/bandara-kedatangan-sydney.jpg"
  }
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29T06:12:42+07:00",
+ "version": "2026-11-29T06:17:13+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,46 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-utas-tasmanian-aurora-excellence|open",
+   "kind": "scholarship",
+   "date": "2026-11-29",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "en": "🎓 Scholarship open: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "th": "🎓 เปิดรับทุน: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "vi": "🎓 Học bổng đang mở: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "zh": "🎓 奖学金开放申请：Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "ja": "🎓 奨学金募集中：Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "ko": "🎓 장학금 모집 중: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "fr": "🎓 Bourse ouverte : Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "pt": "🎓 Bolsa aberta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "es": "🎓 Beca abierta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "de": "🎓 Stipendium offen: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "it": "🎓 Borsa aperta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "nl": "🎓 Beurs open: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
+    "ru": "🎓 Открыт приём на стипендию: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Tasmanian%20Aurora%20Excellence%20Scholarship",
+   "country": "Australia",
+   "provider": "University of Tasmania (UTAS)",
+   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "Potongan tuition selama masa studi (maks. 5 tahun FTE); tidak mencakup SSAF, akomodasi, asuransi, buku",
+    "amount": "Potongan tuition 50%",
+    "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
+    "english_test": "",
+    "deadline": "2026-11-30",
+    "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
+   }
+  },
   {
    "id": "jobs:2026-11-29-189",
    "kind": "jobs",
@@ -2848,37 +2888,6 @@
    },
    "tab": "accommodation",
    "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
-  },
-  {
-   "id": "news:us-ds-rule-vacated-2026-11",
-   "kind": "news",
-   "date": "2026-11-16",
-   "priority": 2,
-   "title": {
-    "id": "📰 AS: pengadilan membatalkan aturan DHS yang mengakhiri 'Duration of Status' (D/S) pelajar F-1",
-    "en": "📰 US: court vacates DHS rule ending 'Duration of Status' (D/S) for F-1 students",
-    "th": "📰 สหรัฐฯ: ศาลเพิกถอนกฎ DHS ที่ยกเลิก 'Duration of Status' (D/S) ของนักเรียน F-1",
-    "vi": "📰 Mỹ: tòa hủy quy định DHS chấm dứt 'Duration of Status' (D/S) cho sinh viên F-1",
-    "zh": "📰 美国:法院撤销 DHS 取消 F-1 学生“Duration of Status”(D/S)的规定",
-    "ja": "📰 アメリカ:F-1学生の「Duration of Status」(D/S)を廃止する DHS 規則を裁判所が無効化",
-    "ko": "📰 미국: 법원, F-1 학생 'Duration of Status'(D/S) 폐지 DHS 규정 무효화",
-    "km": "📰 សហរដ្ឋអាមេរិក៖ តុលាការលុបចោលច្បាប់ DHS ដែលបញ្ចប់ 'Duration of Status' (D/S) សម្រាប់សិស្ស F-1",
-    "fr": "📰 États-Unis : un tribunal annule la règle du DHS supprimant le « Duration of Status » (D/S) des étudiants F-1",
-    "pt": "📰 EUA: tribunal anula regra do DHS que acabava com o 'Duration of Status' (D/S) para estudantes F-1",
-    "es": "📰 EE. UU.: un tribunal anula la norma del DHS que eliminaba el 'Duration of Status' (D/S) para estudiantes F-1",
-    "de": "📰 USA: Gericht kippt DHS-Regel zur Abschaffung von 'Duration of Status' (D/S) für F-1-Studierende",
-    "it": "📰 USA: tribunale annulla la norma DHS che aboliva il 'Duration of Status' (D/S) per studenti F-1",
-    "nl": "📰 VS: rechter vernietigt DHS-regel die 'Duration of Status' (D/S) voor F-1-studenten afschafte",
-    "ru": "📰 США: суд отменил правило DHS об отмене 'Duration of Status' (D/S) для студентов F-1"
-   },
-   "tab": "news",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "country": "US",
-   "source": "https://www.dhs.gov/news/2026/07/16/trump-administration-issues-final-rule-end-foreign-student-visa-abuse",
-   "category": "visa",
-   "facts": {
-    "summary": "Aturan DHS (Juli 2026) yang mengganti D/S dengan masa tinggal tetap (maks. 4 tahun) dibatalkan Pengadilan Distrik Massachusetts pada 16 Nov 2026, sehingga D/S tetap berlaku. Pemerintah AS diperkirakan akan banding - pantau terus."
-   }
   }
  ]
 }

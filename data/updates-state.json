@@ -73,6 +73,7 @@
 "au-uq-international-excellence|open",
 "au-usyd-vcis|open",
 "au-utas-tasmanian-aurora-excellence",
+"au-utas-tasmanian-aurora-excellence|open",
 "au-utas-tasmanian-international-scholarship|open",
 "au-uts-academic-excellence-international|open",
 "au-uts-southeast-asia-international|open",
@@ -4710,7 +4711,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:in-iccr-scholarship",
 "scholarship:ch-eskas-2027|open",
 "scholarship:ae-murdoch-dubai-academic-merit|open",
 "scholarship:th-rsu-ric-network-scholarship",
@@ -4759,6 +4759,7 @@
 "jobs:2026-11-27-231",
 "jobs:2026-11-28-228",
 "jobs:2026-11-28-183",
-"jobs:2026-11-29-189"
+"jobs:2026-11-29-189",
+"scholarship:au-utas-tasmanian-aurora-excellence|open"
 ]
 }

@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 178,
-   "date": "2026-11-27",
-   "key": "program:2026-11-27:b",
-   "file": "Talented Greenwich College Promo November 2026.png",
-   "provider": "Greenwich College",
-   "layout": "D",
-   "palette": "P1",
-   "format": "Feed 4:5",
-   "layout_name": "Tipografi + foto miring",
-   "photo": "Foto: Greenwich College (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: Greenwich College (brosur resmi)",
-   "font": "poppins",
-   "deco": "blob",
-   "cta": "sticker",
-   "sig": "37e2340b18dd",
-   "rendered_at": "2026-11-27T22:37:13+07:00"
-  },
-  {
    "no": 179,
    "date": "2026-11-27",
    "key": "trust:2026-11-27",
@@ -5688,6 +5669,25 @@
    "cta": "app",
    "sig": "42764169d344",
    "rendered_at": "2026-11-29T04:57:23+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-28",
+   "key": "scholarship:au-utas-tasmanian-aurora-excellence|open",
+   "file": "Talented UTAS Beasiswa November 2026.png",
+   "provider": "UTAS",
+   "layout": "G",
+   "palette": "N3",
+   "format": "Feed 4:5",
+   "layout_name": "Kalender deadline",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "anton",
+   "deco": "rings",
+   "cta": "sticker",
+   "sig": "4969f1897439",
+   "rendered_at": "2026-11-29T06:17:21+07:00"
   }
  ]
 }

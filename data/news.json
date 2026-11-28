@@ -1,6 +1,6 @@
 {
- "version": "2026-11-28",
- "updated_at": "2026-11-28T06:30:00+07:00",
+ "version": "2026-11-29",
+ "updated_at": "2026-11-29T06:45:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -375,6 +375,73 @@
  "rules": "Hanya berita dengan link sumber resmi pemerintah/sekolah (official=true) yang boleh menjadi sumber utama; link media hanya pelengkap. BOLEH memuat usulan, konsultasi publik, rencana pemerintah yang terbukti dari dokumen/halaman resmi (status consultation/proposed) - wajib tampil label status & tanggal tutup (deadline) bila ada; jangan ditulis seolah sudah berlaku. Field: date = tanggal terbit/pengumuman, effective_date = tanggal berlaku (bila ada), deadline = tanggal tutup konsultasi. Urut tanggal terbaru. Arsipkan item > 12 bulan kecuali masih relevan. Semua teks 15 bahasa (id,en,th,vi,zh,ja,ko,km,fr,pt,es,de,it,nl,ru); cadangan en. Jangan memuat nama master agent atau info internal.",
  "items": [
   {
+   "id": "au-onshore-application-charge-2026-11-28",
+   "date": "2026-11-27",
+   "effective": "2026-11-28",
+   "effective_date": "2026-11-28",
+   "deadline": null,
+   "country": "AU",
+   "category": "fees",
+   "status": "in_force",
+   "title": {
+    "id": "Australia: biaya tambahan AUD 1.500 untuk visa yang diajukan di Australia mulai 28 Nov 2026",
+    "en": "Australia: extra AUD 1,500 charge for visas applied for in Australia from 28 Nov 2026",
+    "th": "ออสเตรเลีย: ค่าธรรมเนียมเพิ่ม AUD 1,500 สำหรับวีซ่าที่ยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
+    "vi": "Úc: phụ phí AUD 1.500 cho visa nộp tại Úc từ 28/11/2026",
+    "zh": "澳大利亚：自2026年11月28日起在澳境内申请签证需额外缴纳 AUD 1,500",
+    "ja": "オーストラリア：2026年11月28日から国内申請のビザに AUD 1,500 の追加料金",
+    "ko": "호주: 2026년 11월 28일부터 호주 내 신청 비자에 AUD 1,500 추가 요금",
+    "km": "អូស្ត្រាលី៖ ថ្លៃបន្ថែម AUD 1,500 សម្រាប់ទិដ្ឋាការដែលដាក់ពាក្យនៅក្នុងអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
+    "fr": "Australie : frais supplémentaires de AUD 1 500 pour les visas demandés en Australie dès le 28 nov. 2026",
+    "pt": "Austrália: taxa extra de AUD 1.500 para vistos solicitados na Austrália a partir de 28/11/2026",
+    "es": "Australia: cargo adicional de AUD 1.500 para visados solicitados en Australia desde el 28/11/2026",
+    "de": "Australien: AUD 1.500 Zusatzgebühr für im Inland beantragte Visa ab 28.11.2026",
+    "it": "Australia: supplemento di AUD 1.500 per i visti richiesti in Australia dal 28/11/2026",
+    "nl": "Australië: extra AUD 1.500 voor visa die in Australië worden aangevraagd vanaf 28-11-2026",
+    "ru": "Австралия: доплата AUD 1 500 за визы, поданные внутри страны, с 28.11.2026"
+   },
+   "summary": {
+    "id": "Sejak 28 Nov 2026 (F2026L01607), pemohon yang berada di Australia saat mengajukan visa Student (500) tarif umum AUD 2.500, Temporary Graduate (485) dan beberapa visa partner/keluarga membayar onshore application charge AUD 1.500 per pemohon, di luar biaya visa. Menurut teks instrumen, visa 500 berpaspor Indonesia/ASEAN, kursus ELICOS/non-award dan paspor Pasifik memakai tarif khusus yang tidak dikenai biaya ini, sedangkan pemohon 485 di Australia (termasuk WNI) kini membayar AUD 5.750 + 1.500 = AUD 7.250. Permohonan sebelum 28 Nov 2026 tidak terkena; cek total di Visa Pricing Estimator sebelum membayar.",
+    "en": "From 28 Nov 2026 (F2026L01607), applicants who are in Australia when applying for a Student visa (500) at the general AUD 2,500 rate, a Temporary Graduate visa (485) and some partner/family visas pay an onshore application charge of AUD 1,500 per applicant on top of the visa charge. Under the instrument text, subclass 500 applicants with an Indonesian/ASEAN passport, ELICOS/non-award students and Pacific passport holders are on special rates not subject to this charge, while 485 applicants in Australia (including Indonesians) now pay AUD 5,750 + 1,500 = AUD 7,250. Applications lodged before 28 Nov 2026 are not affected; check the total in the Visa Pricing Estimator before paying.",
+    "th": "ตั้งแต่ 28 พ.ย. 2026 (F2026L01607) ผู้ที่อยู่ในออสเตรเลียขณะยื่นวีซ่านักเรียน (500) อัตราทั่วไป AUD 2,500 วีซ่า Temporary Graduate (485) และวีซ่าคู่ครอง/ครอบครัวบางประเภท ต้องจ่าย onshore application charge AUD 1,500 ต่อผู้สมัคร เพิ่มจากค่าวีซ่า ตามข้อความของกฎหมาย ผู้สมัครวีซ่า 500 ที่ถือหนังสือเดินทางอินโดนีเซีย/อาเซียน นักเรียน ELICOS/non-award และหนังสือเดินทางแปซิฟิกใช้อัตราพิเศษที่ไม่ต้องจ่ายค่านี้ ส่วนผู้สมัคร 485 ในออสเตรเลีย (รวมชาวอินโดนีเซีย) จ่าย AUD 5,750 + 1,500 = AUD 7,250 ใบสมัครที่ยื่นก่อน 28 พ.ย. 2026 ไม่ได้รับผลกระทบ ตรวจยอดรวมใน Visa Pricing Estimator ก่อนชำระเงิน",
+    "vi": "Từ 28/11/2026 (F2026L01607), người đang ở Úc khi nộp visa du học (500) mức chung AUD 2.500, visa Temporary Graduate (485) và một số visa vợ/chồng/gia đình phải trả onshore application charge AUD 1.500 mỗi người, ngoài phí visa. Theo văn bản quy định, người nộp visa 500 mang hộ chiếu Indonesia/ASEAN, khóa ELICOS/non-award và hộ chiếu Thái Bình Dương áp dụng mức riêng không chịu phí này, còn người nộp 485 tại Úc (kể cả người Indonesia) nay trả AUD 5.750 + 1.500 = AUD 7.250. Hồ sơ nộp trước 28/11/2026 không bị ảnh hưởng; hãy kiểm tra tổng phí trên Visa Pricing Estimator trước khi thanh toán.",
+    "zh": "自2026年11月28日起（F2026L01607），在澳境内申请一般费率 AUD 2,500 的学生签证（500）、毕业生临时签证（485）及部分配偶/家庭签证的申请人，每人须在签证费之外缴纳 AUD 1,500 的 onshore application charge。根据法规文本，持印尼/东盟护照的500签证申请人、ELICOS/非学历课程学生及太平洋国家护照持有人适用特别费率，不收此费；而在澳境内申请485的人（包括印尼人）现需支付 AUD 5,750 + 1,500 = AUD 7,250。2026年11月28日前递交的申请不受影响；付款前请在 Visa Pricing Estimator 核对总额。",
+    "ja": "2026年11月28日から（F2026L01607）、豪州国内で一般料金 AUD 2,500 の学生ビザ（500）、Temporary Graduate ビザ（485）、一部のパートナー/家族ビザを申請する人は、ビザ料金に加え1人あたり AUD 1,500 の onshore application charge を支払います。規則の文言上、インドネシア/ASEAN旅券の500申請者、ELICOS/非学位コースの学生、太平洋諸国の旅券保持者は対象外の特別料金ですが、国内で485を申請する人（インドネシア人を含む）は AUD 5,750 + 1,500 = AUD 7,250 になります。2026年11月28日より前の申請は対象外です。支払い前に Visa Pricing Estimator で合計額を確認してください。",
+    "ko": "2026년 11월 28일부터(F2026L01607) 호주 내에서 일반 요금 AUD 2,500의 학생 비자(500), Temporary Graduate 비자(485) 및 일부 배우자/가족 비자를 신청하는 사람은 비자 요금 외에 1인당 AUD 1,500의 onshore application charge를 냅니다. 규정 문언상 인도네시아/아세안 여권의 500 신청자, ELICOS/비학위 과정 학생, 태평양 국가 여권 소지자는 이 요금이 없는 특별 요금이 적용되며, 호주 내 485 신청자(인도네시아인 포함)는 AUD 5,750 + 1,500 = AUD 7,250을 냅니다. 2026년 11월 28일 이전 신청은 해당되지 않으며, 결제 전 Visa Pricing Estimator에서 총액을 확인하세요.",
+    "km": "ចាប់ពី 28 វិច្ឆិកា 2026 (F2026L01607) អ្នកដែលនៅក្នុងអូស្ត្រាលីពេលដាក់ពាក្យទិដ្ឋាការសិស្ស (500) អត្រាទូទៅ AUD 2,500 ទិដ្ឋាការ Temporary Graduate (485) និងទិដ្ឋាការដៃគូ/គ្រួសារមួយចំនួន ត្រូវបង់ onshore application charge AUD 1,500 ក្នុងម្នាក់ បន្ថែមលើថ្លៃទិដ្ឋាការ។ តាមអត្ថបទច្បាប់ អ្នកដាក់ពាក្យ 500 កាន់លិខិតឆ្លងដែនឥណ្ឌូណេស៊ី/អាស៊ាន សិស្ស ELICOS/non-award និងលិខិតឆ្លងដែនប៉ាស៊ីហ្វិក ប្រើអត្រាពិសេសដែលមិនត្រូវបង់ថ្លៃនេះ ចំណែកអ្នកដាក់ពាក្យ 485 នៅអូស្ត្រាលី (រួមទាំងជនជាតិឥណ្ឌូណេស៊ី) ឥឡូវបង់ AUD 5,750 + 1,500 = AUD 7,250។ ពាក្យដែលដាក់មុន 28 វិច្ឆិកា 2026 មិនរងផលប៉ះពាល់ទេ សូមពិនិត្យសរុបនៅ Visa Pricing Estimator មុនបង់ប្រាក់។",
+    "fr": "Depuis le 28 nov. 2026 (F2026L01607), les demandeurs présents en Australie qui sollicitent un visa étudiant (500) au tarif général de AUD 2 500, un visa Temporary Graduate (485) ou certains visas de partenaire/famille paient un onshore application charge de AUD 1 500 par demandeur, en plus des frais de visa. Selon le texte, les demandeurs du 500 avec passeport indonésien/ASEAN, les étudiants ELICOS/non-award et les titulaires de passeports du Pacifique relèvent de tarifs spéciaux non soumis à ces frais, tandis que les demandeurs du 485 en Australie (Indonésiens compris) paient désormais AUD 5 750 + 1 500 = AUD 7 250. Les demandes déposées avant le 28 nov. 2026 ne sont pas concernées ; vérifiez le total dans le Visa Pricing Estimator avant de payer.",
+    "pt": "Desde 28/11/2026 (F2026L01607), quem está na Austrália ao solicitar o visto de estudante (500) na taxa geral de AUD 2.500, o Temporary Graduate (485) e alguns vistos de parceiro/família paga um onshore application charge de AUD 1.500 por requerente, além da taxa do visto. Pelo texto da norma, requerentes do 500 com passaporte da Indonésia/ASEAN, alunos de ELICOS/non-award e portadores de passaporte do Pacífico têm taxas especiais sem essa cobrança, enquanto requerentes do 485 na Austrália (incluindo indonésios) agora pagam AUD 5.750 + 1.500 = AUD 7.250. Pedidos feitos antes de 28/11/2026 não são afetados; confira o total no Visa Pricing Estimator antes de pagar.",
+    "es": "Desde el 28/11/2026 (F2026L01607), quienes están en Australia al solicitar el visado de estudiante (500) con la tarifa general de AUD 2.500, el Temporary Graduate (485) y algunos visados de pareja/familia pagan un onshore application charge de AUD 1.500 por solicitante, además de la tasa del visado. Según el texto de la norma, los solicitantes del 500 con pasaporte de Indonesia/ASEAN, los estudiantes de ELICOS/non-award y los titulares de pasaportes del Pacífico tienen tarifas especiales sin este cargo, mientras que los solicitantes del 485 en Australia (incluidos indonesios) pagan ahora AUD 5.750 + 1.500 = AUD 7.250. Las solicitudes presentadas antes del 28/11/2026 no se ven afectadas; compruebe el total en el Visa Pricing Estimator antes de pagar.",
+    "de": "Seit 28.11.2026 (F2026L01607) zahlen Antragsteller, die sich bei Antragstellung in Australien befinden, für ein Studentenvisum (500) zum allgemeinen Satz von AUD 2.500, ein Temporary Graduate Visum (485) und einige Partner-/Familienvisa zusätzlich eine onshore application charge von AUD 1.500 pro Person. Laut Verordnungstext gelten für 500-Antragsteller mit indonesischem/ASEAN-Pass, ELICOS/non-award-Studierende und Inhaber pazifischer Pässe Sondersätze ohne diese Gebühr, während 485-Antragsteller in Australien (auch Indonesier) nun AUD 5.750 + 1.500 = AUD 7.250 zahlen. Anträge vor dem 28.11.2026 sind nicht betroffen; prüfen Sie den Gesamtbetrag vor der Zahlung im Visa Pricing Estimator.",
+    "it": "Dal 28/11/2026 (F2026L01607), chi si trova in Australia quando richiede il visto studente (500) alla tariffa generale di AUD 2.500, il Temporary Graduate (485) e alcuni visti per partner/familiari paga un onshore application charge di AUD 1.500 per richiedente, oltre al costo del visto. Secondo il testo normativo, i richiedenti del 500 con passaporto indonesiano/ASEAN, gli studenti ELICOS/non-award e i titolari di passaporti del Pacifico hanno tariffe speciali senza questo supplemento, mentre i richiedenti del 485 in Australia (indonesiani inclusi) pagano ora AUD 5.750 + 1.500 = AUD 7.250. Le domande presentate prima del 28/11/2026 non sono interessate; verificate il totale nel Visa Pricing Estimator prima di pagare.",
+    "nl": "Sinds 28-11-2026 (F2026L01607) betalen aanvragers die bij de aanvraag in Australië zijn voor een studentenvisum (500) tegen het algemene tarief van AUD 2.500, een Temporary Graduate visum (485) en sommige partner-/gezinsvisa een onshore application charge van AUD 1.500 per aanvrager bovenop de visumkosten. Volgens de tekst van de regeling vallen 500-aanvragers met een Indonesisch/ASEAN-paspoort, ELICOS/non-award-studenten en houders van een paspoort uit de Pacific onder speciale tarieven zonder deze heffing, terwijl 485-aanvragers in Australië (ook Indonesiërs) nu AUD 5.750 + 1.500 = AUD 7.250 betalen. Aanvragen vóór 28-11-2026 vallen er niet onder; controleer het totaal in de Visa Pricing Estimator voordat u betaalt.",
+    "ru": "С 28.11.2026 (F2026L01607) заявители, находящиеся в Австралии при подаче на студенческую визу (500) по общей ставке AUD 2 500, визу Temporary Graduate (485) и некоторые визы партнёров/семьи, платят onshore application charge AUD 1 500 с каждого заявителя сверх визового сбора. По тексту акта, заявители на визу 500 с паспортом Индонезии/АСЕАН, студенты ELICOS/non-award и владельцы паспортов тихоокеанских стран платят по особым ставкам без этой доплаты, а заявители на 485 в Австралии (включая граждан Индонезии) теперь платят AUD 5 750 + 1 500 = AUD 7 250. Заявления, поданные до 28.11.2026, не затрагиваются; перед оплатой проверьте итог в Visa Pricing Estimator."
+   },
+   "links": [
+    {
+     "label": "Federal Register of Legislation: Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026 (F2026L01607)",
+     "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
+     "official": true
+    },
+    {
+     "label": "Federal Register of Legislation: F2026L00874 (tarif visa 500 per kelompok paspor, 1 Jul 2026)",
+     "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html",
+     "official": true
+    },
+    {
+     "label": "Home Affairs: Visa Pricing Estimator / current visa pricing",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing",
+     "official": true
+    }
+   ],
+   "fee_checked": "2026-11-29",
+   "card": {
+    "headline": "BIAYA ONSHORE VISA AUSTRALIA",
+    "hero": "+AUD 1.500"
+   },
+   "recheck": "Tabel Home Affairs (current visa pricing) belum menampilkan biaya onshore saat dicek 29/11/2026 (halaman terakhir diperbarui 1/07/2026); cek ulang Visa Pricing Estimator. Pengecualian ASEAN/ELICOS/Pasifik untuk visa 500 disimpulkan dari struktur item 1222(2)(a)(ib)/(ic)/(ia) vs (ii)."
+  },
+  {
    "id": "au-visitor-8503-2026",
    "date": "2026-11-24",
    "effective_date": "2026-11-28",
@@ -383,7 +450,7 @@
    "category": "visa",
    "status": "in_force",
    "title": {
-    "id": "Visa visitor AU wajib 8503 mulai 28 Nov 2026",
+    "id": "Australia: visa visitor wajib kondisi 8503 'No Further Stay' mulai 28 Nov 2026",
     "en": "Australia: 'No Further Stay' condition (8503) mandatory for visitor visas from 28 Nov 2026",
     "th": "ออสเตรเลีย: เงื่อนไข 'No Further Stay' (8503) บังคับใช้กับวีซ่าท่องเที่ยวตั้งแต่ 28 พ.ย. 2026",
     "vi": "Úc: điều kiện 'No Further Stay' (8503) bắt buộc với visa du lịch từ 28/11/2026",
@@ -442,40 +509,45 @@
    "category": "visa",
    "status": "in_force",
    "title": {
-    "id": "Visa 485 Australia: AUD 5.750 sejak 1 Jul 2026",
-    "en": "Australia: Temporary Graduate visa (subclass 485) fee is now AUD 5,750 since 1 Jul 2026",
-    "th": "ออสเตรเลีย: ค่าวีซ่า Temporary Graduate (subclass 485) เป็น AUD 5,750 ตั้งแต่ 1 ก.ค. 2026",
-    "vi": "Úc: lệ phí visa Temporary Graduate (subclass 485) nay là AUD 5.750 từ 1/7/2026",
-    "zh": "澳大利亚：Temporary Graduate 签证（subclass 485）自 2026年7月1日起费用为 AUD 5,750",
-    "ja": "オーストラリア：Temporary Graduate ビザ（subclass 485）の申請料は2026年7月1日から AUD 5,750",
-    "ko": "호주: Temporary Graduate 비자(subclass 485) 수수료 2026년 7월 1일부터 AUD 5,750",
-    "km": "អូស្ត្រាលី៖ ថ្លៃទិដ្ឋាការ Temporary Graduate (subclass 485) ឥឡូវ AUD 5,750 ចាប់ពី 1 កក្កដា 2026",
-    "fr": "Australie : le visa Temporary Graduate (subclass 485) coûte désormais AUD 5 750 depuis le 1er juil. 2026",
-    "pt": "Austrália: taxa do visto Temporary Graduate (subclass 485) agora é AUD 5.750 desde 1º jul. 2026",
-    "es": "Australia: la tasa del visado Temporary Graduate (subclass 485) es ahora AUD 5.750 desde el 1 jul. 2026",
-    "de": "Australien: Gebühr für das Temporary Graduate Visum (subclass 485) beträgt seit 1. Juli 2026 AUD 5.750",
-    "it": "Australia: la tassa del visto Temporary Graduate (subclass 485) è ora AUD 5.750 dal 1° lug. 2026",
-    "nl": "Australië: tarief Temporary Graduate visum (subclass 485) is sinds 1 juli 2026 AUD 5.750",
-    "ru": "Австралия: сбор за визу Temporary Graduate (subclass 485) с 1 июля 2026 г. составляет AUD 5 750"
+    "id": "Australia: visa 485 AUD 5.750, ditambah AUD 1.500 bila diajukan di Australia sejak 28 Nov 2026",
+    "en": "Australia: 485 visa AUD 5,750, plus AUD 1,500 if applied for in Australia from 28 Nov 2026",
+    "th": "ออสเตรเลีย: วีซ่า 485 AUD 5,750 และเพิ่ม AUD 1,500 หากยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
+    "vi": "Úc: visa 485 AUD 5.750, cộng AUD 1.500 nếu nộp tại Úc từ 28/11/2026",
+    "zh": "澳大利亚：485签证 AUD 5,750，自2026年11月28日起在澳境内申请另加 AUD 1,500",
+    "ja": "オーストラリア：485ビザ AUD 5,750、2026年11月28日から国内申請は AUD 1,500 加算",
+    "ko": "호주: 485 비자 AUD 5,750, 2026년 11월 28일부터 호주 내 신청 시 AUD 1,500 추가",
+    "km": "អូស្ត្រាលី៖ ទិដ្ឋាការ 485 AUD 5,750 បូក AUD 1,500 ប្រសិនបើដាក់ពាក្យនៅអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
+    "fr": "Australie : visa 485 à AUD 5 750, plus AUD 1 500 si demandé en Australie dès le 28 nov. 2026",
+    "pt": "Austrália: visto 485 AUD 5.750, mais AUD 1.500 se solicitado na Austrália a partir de 28/11/2026",
+    "es": "Australia: visado 485 AUD 5.750, más AUD 1.500 si se solicita en Australia desde el 28/11/2026",
+    "de": "Australien: 485-Visum AUD 5.750, plus AUD 1.500 bei Antrag im Inland ab 28.11.2026",
+    "it": "Australia: visto 485 AUD 5.750, più AUD 1.500 se richiesto in Australia dal 28/11/2026",
+    "nl": "Australië: 485-visum AUD 5.750, plus AUD 1.500 bij aanvraag in Australië vanaf 28-11-2026",
+    "ru": "Австралия: виза 485 стоит AUD 5 750, плюс AUD 1 500 при подаче в стране с 28.11.2026"
    },
    "summary": {
-    "id": "Biaya aplikasi 485 untuk pemohon utama kini AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026, dan AUD 2.300 sebelum itu). Biaya anggota keluarga juga naik; cek angka pastinya di Visa Pricing Estimator Home Affairs sebelum mengajukan, karena tarif bisa berubah tiap 1 Juli. Masukkan biaya ini ke rencana dana setelah lulus. WNI masih boleh mengikutkan keluarga (aturan baru sejak 13 Nov 2026), asalkan diajukan bersamaan.",
-    "en": "The 485 application charge for the primary applicant is now AUD 5,750 from 1 Jul 2026 (previously AUD 4,600 from 1 Mar 2026, and AUD 2,300 before that). Family member charges also rose; check the exact amounts in the Home Affairs Visa Pricing Estimator before applying, as prices can change every 1 July. Include this cost in your post-study budget. Indonesian applicants can still include family (new rules from 13 Nov 2026) if they apply together.",
-    "th": "ค่าธรรมเนียม 485 สำหรับผู้สมัครหลักเป็น AUD 5,750 ตั้งแต่ 1 ก.ค. 2026 (ก่อนหน้า AUD 4,600 ตั้งแต่ 1 มี.ค. 2026 และ AUD 2,300 ก่อนนั้น) ค่าธรรมเนียมสมาชิกครอบครัวก็เพิ่มขึ้น ตรวจสอบจำนวนที่แน่นอนใน Visa Pricing Estimator ของ Home Affairs ก่อนยื่น เพราะราคาอาจเปลี่ยนทุกวันที่ 1 ก.ค. รวมค่าใช้จ่ายนี้ในแผนการเงินหลังเรียนจบ ผู้สมัครชาวอินโดนีเซียยังรวมครอบครัวได้ (กฎใหม่ตั้งแต่ 13 พ.ย. 2026) หากยื่นพร้อมกัน",
-    "vi": "Lệ phí 485 cho người nộp đơn chính nay là AUD 5.750 từ 1/7/2026 (trước đó AUD 4.600 từ 1/3/2026 và AUD 2.300 trước nữa). Lệ phí cho thành viên gia đình cũng tăng; kiểm tra số tiền chính xác trên Visa Pricing Estimator của Home Affairs trước khi nộp vì giá có thể thay đổi mỗi ngày 1/7. Hãy đưa khoản này vào kế hoạch tài chính sau tốt nghiệp. Người Indonesia vẫn có thể kèm gia đình (quy định mới từ 13/11/2026) nếu nộp cùng lúc.",
-    "zh": "485 签证主申请人费用自 2026年7月1日起为 AUD 5,750（此前自2026年3月1日起为 AUD 4,600，更早为 AUD 2,300）。家庭成员费用也已上调；申请前请在 Home Affairs 的 Visa Pricing Estimator 中核实具体金额，因为费用可能每年7月1日调整。请将此费用纳入毕业后的资金计划。印尼申请人如同时申请，仍可携带家人（2026年11月13日起新规）。",
-    "ja": "485 の主申請者の申請料は2026年7月1日から AUD 5,750（それ以前は2026年3月1日から AUD 4,600、さらに前は AUD 2,300）。家族の申請料も上がっています。料金は毎年7月1日に変わることがあるため、申請前に Home Affairs の Visa Pricing Estimator で正確な金額を確認してください。卒業後の資金計画に含めましょう。インドネシア国籍者は同時申請なら家族を含められます（2026年11月13日からの新規則）。",
-    "ko": "485 주신청자 수수료는 2026년 7월 1일부터 AUD 5,750입니다(이전 2026년 3월 1일부터 AUD 4,600, 그 전에는 AUD 2,300). 가족 구성원 수수료도 올랐으니 신청 전 Home Affairs Visa Pricing Estimator에서 정확한 금액을 확인하세요. 요금은 매년 7월 1일 바뀔 수 있습니다. 졸업 후 자금 계획에 포함하세요. 인도네시아 신청자는 함께 신청하면 여전히 가족을 포함할 수 있습니다(2026년 11월 13일 새 규정).",
-    "km": "ថ្លៃពាក្យ 485 សម្រាប់អ្នកដាក់ពាក្យគោល ឥឡូវ AUD 5,750 ចាប់ពី 1 កក្កដា 2026 (មុននេះ AUD 4,600 ចាប់ពី 1 មីនា 2026 និង AUD 2,300 មុនទៀត)។ ថ្លៃសមាជិកគ្រួសារក៏ឡើងដែរ សូមពិនិត្យចំនួនពិតប្រាកដនៅ Visa Pricing Estimator របស់ Home Affairs មុនដាក់ពាក្យ ព្រោះតម្លៃអាចប្តូររៀងរាល់ថ្ងៃទី 1 កក្កដា។ បញ្ចូលថ្លៃនេះក្នុងផែនការថវិកាក្រោយបញ្ចប់ការសិក្សា។ អ្នកដាក់ពាក្យឥណ្ឌូនេស៊ីនៅតែអាចបញ្ចូលគ្រួសារ (ច្បាប់ថ្មីចាប់ពី 13 វិច្ឆិកា 2026) ប្រសិនបើដាក់ពាក្យជាមួយគ្នា។",
-    "fr": "Les frais 485 pour le demandeur principal sont désormais de AUD 5 750 depuis le 1er juil. 2026 (AUD 4 600 depuis le 1er mars 2026, et AUD 2 300 auparavant). Les frais des membres de la famille ont aussi augmenté ; vérifiez les montants exacts dans le Visa Pricing Estimator de Home Affairs avant de postuler, car les tarifs peuvent changer chaque 1er juillet. Prévoyez ce coût dans votre budget après les études. Les demandeurs indonésiens peuvent toujours inclure leur famille (nouvelles règles depuis le 13 nov. 2026) s'ils déposent ensemble.",
-    "pt": "A taxa do 485 para o requerente principal agora é AUD 5.750 desde 1º jul. 2026 (antes AUD 4.600 desde 1º mar. 2026 e AUD 2.300 anteriormente). As taxas de familiares também subiram; confira os valores exatos no Visa Pricing Estimator do Home Affairs antes de aplicar, pois os preços podem mudar todo 1º de julho. Inclua esse custo no orçamento pós-estudos. Indonésios ainda podem incluir a família (novas regras desde 13 nov. 2026) se aplicarem juntos.",
-    "es": "La tasa del 485 para el solicitante principal es ahora AUD 5.750 desde el 1 jul. 2026 (antes AUD 4.600 desde el 1 mar. 2026 y AUD 2.300 antes de eso). Las tasas de familiares también subieron; verifica los importes exactos en el Visa Pricing Estimator de Home Affairs antes de solicitar, ya que los precios pueden cambiar cada 1 de julio. Incluye este costo en tu presupuesto tras graduarte. Los solicitantes indonesios aún pueden incluir familia (nuevas reglas desde el 13 nov. 2026) si solicitan juntos.",
-    "de": "Die 485-Gebühr für Hauptantragsteller beträgt seit 1. Juli 2026 AUD 5.750 (zuvor AUD 4.600 ab 1. März 2026 und davor AUD 2.300). Auch die Gebühren für Familienangehörige sind gestiegen; prüfe die genauen Beträge vor der Antragstellung im Visa Pricing Estimator von Home Affairs, da sich die Preise jeden 1. Juli ändern können. Plane diese Kosten nach dem Studium ein. Indonesische Antragsteller können weiterhin Familie einbeziehen (neue Regeln seit 13. Nov. 2026), wenn sie gemeinsam beantragen.",
-    "it": "La tassa 485 per il richiedente principale è ora AUD 5.750 dal 1° lug. 2026 (prima AUD 4.600 dal 1° mar. 2026 e AUD 2.300 in precedenza). Anche le tasse per i familiari sono aumentate; verifica gli importi esatti nel Visa Pricing Estimator di Home Affairs prima di presentare domanda, perché i prezzi possono cambiare ogni 1° luglio. Includi questo costo nel budget post-laurea. I richiedenti indonesiani possono ancora includere la famiglia (nuove regole dal 13 nov. 2026) se presentano domanda insieme.",
-    "nl": "De 485-aanvraagkosten voor de hoofdaanvrager zijn sinds 1 juli 2026 AUD 5.750 (eerder AUD 4.600 vanaf 1 maart 2026 en daarvoor AUD 2.300). Ook de kosten voor gezinsleden zijn gestegen; controleer de exacte bedragen in de Visa Pricing Estimator van Home Affairs voordat je aanvraagt, want prijzen kunnen elk jaar op 1 juli veranderen. Neem deze kosten op in je budget na je studie. Indonesische aanvragers kunnen nog steeds gezinsleden meenemen (nieuwe regels sinds 13 nov. 2026) als ze samen aanvragen.",
-    "ru": "Сбор за визу 485 для основного заявителя с 1 июля 2026 г. составляет AUD 5 750 (ранее AUD 4 600 с 1 марта 2026 г., до этого AUD 2 300). Сборы для членов семьи тоже выросли; перед подачей проверьте точные суммы в Visa Pricing Estimator Home Affairs, так как тарифы могут меняться каждое 1 июля. Учтите эти расходы в бюджете после учёбы. Граждане Индонезии по-прежнему могут включить семью (новые правила с 13 нояб. 2026 г.), если подают заявление вместе."
+    "id": "Biaya aplikasi 485 untuk pemohon utama AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026). Sejak 28 Nov 2026, pemohon yang berada di Australia saat mengajukan juga membayar onshore application charge AUD 1.500 per pemohon (termasuk anggota keluarga), sehingga pemohon utama membayar AUD 7.250. Cek angka pasti di Visa Pricing Estimator Home Affairs dan masukkan biaya ini ke rencana dana setelah lulus.",
+    "en": "The 485 application charge for the primary applicant is AUD 5,750 from 1 Jul 2026 (previously AUD 4,600 from 1 Mar 2026). From 28 Nov 2026, applicants who are in Australia when applying also pay an onshore application charge of AUD 1,500 per applicant (family members included), so a primary applicant pays AUD 7,250. Check the exact amounts in the Home Affairs Visa Pricing Estimator and include this cost in your post-study budget.",
+    "th": "ค่าธรรมเนียมวีซ่า 485 สำหรับผู้สมัครหลักคือ AUD 5,750 ตั้งแต่ 1 ก.ค. 2026 (ก่อนหน้านั้น AUD 4,600 ตั้งแต่ 1 มี.ค. 2026) ตั้งแต่ 28 พ.ย. 2026 ผู้ที่อยู่ในออสเตรเลียขณะยื่นต้องจ่าย onshore application charge อีก AUD 1,500 ต่อผู้สมัคร (รวมสมาชิกครอบครัว) ผู้สมัครหลักจึงจ่าย AUD 7,250 ตรวจตัวเลขที่แน่นอนใน Visa Pricing Estimator ของ Home Affairs และรวมค่าใช้จ่ายนี้ในแผนการเงินหลังเรียนจบ",
+    "vi": "Phí visa 485 cho người nộp chính là AUD 5.750 từ 1/7/2026 (trước đó AUD 4.600 từ 1/3/2026). Từ 28/11/2026, người đang ở Úc khi nộp còn trả onshore application charge AUD 1.500 mỗi người (kể cả thành viên gia đình), nên người nộp chính trả AUD 7.250. Kiểm tra số chính xác trên Visa Pricing Estimator của Home Affairs và đưa khoản này vào kế hoạch tài chính sau tốt nghiệp.",
+    "zh": "自2026年7月1日起，485签证主申请人费用为 AUD 5,750（此前自2026年3月1日起为 AUD 4,600）。自2026年11月28日起，在澳境内递交申请的人还须每人缴纳 AUD 1,500 的 onshore application charge（包括家属），因此主申请人需付 AUD 7,250。请在 Home Affairs 的 Visa Pricing Estimator 核对准确金额，并将此费用纳入毕业后的资金规划。",
+    "ja": "485ビザの主申請者料金は2026年7月1日から AUD 5,750（それ以前は2026年3月1日から AUD 4,600）。2026年11月28日からは、国内で申請する人は1人あたり AUD 1,500 の onshore application charge（家族を含む）も支払うため、主申請者は AUD 7,250 になります。正確な金額は Home Affairs の Visa Pricing Estimator で確認し、卒業後の資金計画に含めてください。",
+    "ko": "485 비자 주신청자 요금은 2026년 7월 1일부터 AUD 5,750입니다(이전 2026년 3월 1일부터 AUD 4,600). 2026년 11월 28일부터 호주 내에서 신청하는 사람은 1인당 AUD 1,500의 onshore application charge(가족 포함)도 내야 하므로 주신청자는 AUD 7,250을 냅니다. 정확한 금액은 Home Affairs Visa Pricing Estimator에서 확인하고 졸업 후 자금 계획에 포함하세요.",
+    "km": "ថ្លៃទិដ្ឋាការ 485 សម្រាប់អ្នកដាក់ពាក្យចម្បងគឺ AUD 5,750 ចាប់ពី 1 កក្កដា 2026 (មុននោះ AUD 4,600 ចាប់ពី 1 មីនា 2026)។ ចាប់ពី 28 វិច្ឆិកា 2026 អ្នកដែលនៅអូស្ត្រាលីពេលដាក់ពាក្យ ត្រូវបង់ onshore application charge AUD 1,500 ក្នុងម្នាក់ (រួមទាំងសមាជិកគ្រួសារ) ដូច្នេះអ្នកដាក់ពាក្យចម្បងបង់ AUD 7,250។ សូមពិនិត្យចំនួនពិតប្រាកដនៅ Visa Pricing Estimator របស់ Home Affairs ហើយបញ្ចូលថ្លៃនេះក្នុងផែនការហិរញ្ញវត្ថុក្រោយបញ្ចប់ការសិក្សា។",
+    "fr": "Les frais du visa 485 pour le demandeur principal sont de AUD 5 750 depuis le 1er juil. 2026 (AUD 4 600 depuis le 1er mars 2026 auparavant). Depuis le 28 nov. 2026, les demandeurs présents en Australie paient aussi un onshore application charge de AUD 1 500 par demandeur (membres de la famille compris), soit AUD 7 250 pour le demandeur principal. Vérifiez les montants exacts dans le Visa Pricing Estimator de Home Affairs et prévoyez ce coût dans votre budget après les études.",
+    "pt": "A taxa do visto 485 para o requerente principal é AUD 5.750 desde 1/7/2026 (antes AUD 4.600 desde 1/3/2026). Desde 28/11/2026, quem está na Austrália ao solicitar também paga um onshore application charge de AUD 1.500 por requerente (incluindo familiares), então o requerente principal paga AUD 7.250. Confira os valores exatos no Visa Pricing Estimator da Home Affairs e inclua esse custo no orçamento pós-estudo.",
+    "es": "La tasa del visado 485 para el solicitante principal es AUD 5.750 desde el 1/7/2026 (antes AUD 4.600 desde el 1/3/2026). Desde el 28/11/2026, quienes están en Australia al solicitar pagan además un onshore application charge de AUD 1.500 por solicitante (familiares incluidos), por lo que el solicitante principal paga AUD 7.250. Compruebe los importes exactos en el Visa Pricing Estimator de Home Affairs e incluya este coste en su presupuesto tras los estudios.",
+    "de": "Die Gebühr für das 485-Visum beträgt für Hauptantragsteller seit 1.7.2026 AUD 5.750 (zuvor AUD 4.600 seit 1.3.2026). Seit 28.11.2026 zahlen Antragsteller, die sich bei Antragstellung in Australien befinden, zusätzlich eine onshore application charge von AUD 1.500 pro Person (auch Familienmitglieder), also AUD 7.250 für Hauptantragsteller. Prüfen Sie die genauen Beträge im Visa Pricing Estimator von Home Affairs und planen Sie diese Kosten nach dem Studium ein.",
+    "it": "Il costo del visto 485 per il richiedente principale è AUD 5.750 dal 1/7/2026 (prima AUD 4.600 dal 1/3/2026). Dal 28/11/2026 chi si trova in Australia al momento della domanda paga anche un onshore application charge di AUD 1.500 per richiedente (familiari inclusi), quindi il richiedente principale paga AUD 7.250. Verificate gli importi esatti nel Visa Pricing Estimator di Home Affairs e includete questo costo nel budget post-studio.",
+    "nl": "De aanvraagkosten voor het 485-visum zijn voor de hoofdaanvrager AUD 5.750 sinds 1-7-2026 (daarvoor AUD 4.600 sinds 1-3-2026). Sinds 28-11-2026 betalen aanvragers die bij de aanvraag in Australië zijn ook een onshore application charge van AUD 1.500 per aanvrager (ook gezinsleden), dus de hoofdaanvrager betaalt AUD 7.250. Controleer de exacte bedragen in de Visa Pricing Estimator van Home Affairs en neem deze kosten op in uw budget na de studie.",
+    "ru": "Сбор за визу 485 для основного заявителя с 1.07.2026 составляет AUD 5 750 (ранее AUD 4 600 с 1.03.2026). С 28.11.2026 заявители, находящиеся в Австралии при подаче, дополнительно платят onshore application charge AUD 1 500 с каждого (включая членов семьи), то есть основной заявитель платит AUD 7 250. Уточните точные суммы в Visa Pricing Estimator Home Affairs и заложите эти расходы в бюджет после учёбы."
    },
    "links": [
+    {
+     "label": "Federal Register of Legislation: F2026L01607 (onshore application charge AUD 1.500, mulai 28 Nov 2026)",
+     "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
+     "official": true
+    },
     {
      "label": "Study Australia (Pemerintah Australia): Visa Application Charge increase",
      "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase",
@@ -497,11 +569,11 @@
      "official": true
     }
    ],
-   "recheck": "Biaya visa: cek ulang tabel tarif resmi setiap 1 Juli (indeksasi tahunan) dan setiap kali dipakai.",
-   "fee_checked": "2026-11-24",
+   "recheck": "Biaya visa: cek ulang tabel tarif resmi setiap 1 Juli (indeksasi tahunan) dan setiap kali dipakai. 29/11/2026: ditambah onshore application charge AUD 1.500 (F2026L01607).",
+   "fee_checked": "2026-11-29",
    "card": {
-    "headline": "BIAYA VISA 485 AUSTRALIA",
-    "hero": "AUD 5.750"
+    "headline": "BIAYA VISA 485 (DIAJUKAN DI AUSTRALIA)",
+    "hero": "AUD 7.250"
    }
   },
   {
@@ -749,6 +821,63 @@
     {
      "label": "Study Australia (Pemerintah Australia): Bringing your family - panduan diperbarui",
      "url": "https://www.studyaustralia.gov.au/en/plan-your-move/bringing-your-family",
+     "official": true
+    }
+   ]
+  },
+  {
+   "id": "nz-student-visa-suspensions-2026-11",
+   "date": "2026-11-10",
+   "effective": "2026-11-10",
+   "effective_date": "2026-11-10",
+   "deadline": null,
+   "country": "NZ",
+   "category": "school",
+   "status": "in_force",
+   "social": false,
+   "title": {
+    "id": "Selandia Baru: INZ hentikan visa pelajar baru untuk NZTC dan Master of Management ICL Graduate Business School",
+    "en": "New Zealand: INZ stops new student visas for NZTC and ICL Graduate Business School's Master of Management",
+    "th": "นิวซีแลนด์: INZ ระงับวีซ่านักเรียนใหม่สำหรับ NZTC และหลักสูตร Master of Management ของ ICL Graduate Business School",
+    "vi": "New Zealand: INZ ngừng cấp visa du học mới cho NZTC và Master of Management của ICL Graduate Business School",
+    "zh": "新西兰：INZ 暂停 NZTC 及 ICL Graduate Business School 的 Master of Management 新学生签证",
+    "ja": "ニュージーランド：INZ が NZTC と ICL Graduate Business School の Master of Management の新規学生ビザを停止",
+    "ko": "뉴질랜드: INZ, NZTC 및 ICL Graduate Business School의 Master of Management 신규 학생 비자 중단",
+    "km": "នូវែលសេឡង់៖ INZ បញ្ឈប់ទិដ្ឋាការសិស្សថ្មីសម្រាប់ NZTC និង Master of Management នៃ ICL Graduate Business School",
+    "fr": "Nouvelle-Zélande : INZ suspend les nouveaux visas étudiants pour NZTC et le Master of Management d'ICL Graduate Business School",
+    "pt": "Nova Zelândia: INZ suspende novos vistos de estudante para a NZTC e o Master of Management da ICL Graduate Business School",
+    "es": "Nueva Zelanda: INZ suspende nuevos visados de estudiante para NZTC y el Master of Management de ICL Graduate Business School",
+    "de": "Neuseeland: INZ stoppt neue Studentenvisa für NZTC und den Master of Management der ICL Graduate Business School",
+    "it": "Nuova Zelanda: INZ sospende i nuovi visti studente per NZTC e il Master of Management di ICL Graduate Business School",
+    "nl": "Nieuw-Zeeland: INZ stopt nieuwe studentenvisa voor NZTC en de Master of Management van ICL Graduate Business School",
+    "ru": "Новая Зеландия: INZ приостановила новые студенческие визы для NZTC и программы Master of Management в ICL Graduate Business School"
+   },
+   "summary": {
+    "id": "Immigration New Zealand menghentikan pemrosesan visa pelajar baru untuk semua program New Zealand Tertiary College (NZTC) sejak 10 Nov 2026. Untuk ICL Graduate Business School, visa dan pendaftaran baru Master of Management (semua major dan by Thesis) dihentikan mengikuti compliance notice NZQA 21 Okt 2026; program ICL lainnya tetap diproses. Siswa yang sudah memegang visa tidak terdampak, dan penangguhan berlaku sampai ada pemberitahuan lanjut.",
+    "en": "Immigration New Zealand has stopped processing new student visas for all New Zealand Tertiary College (NZTC) programmes since 10 Nov 2026. At ICL Graduate Business School, new visas and enrolments for the Master of Management (all majors and by Thesis) are stopped following an NZQA compliance notice of 21 Oct 2026; other ICL programmes are still processed. Students who already hold a visa are not affected, and the suspensions apply until further notice.",
+    "th": "Immigration New Zealand หยุดพิจารณาวีซ่านักเรียนใหม่สำหรับทุกหลักสูตรของ New Zealand Tertiary College (NZTC) ตั้งแต่ 10 พ.ย. 2026 สำหรับ ICL Graduate Business School วีซ่าและการรับสมัครใหม่ของ Master of Management (ทุกสาขาและแบบวิทยานิพนธ์) ถูกระงับตาม compliance notice ของ NZQA ลงวันที่ 21 ต.ค. 2026 ส่วนหลักสูตรอื่นของ ICL ยังพิจารณาตามปกติ นักเรียนที่มีวีซ่าอยู่แล้วไม่ได้รับผลกระทบ และการระงับมีผลจนกว่าจะแจ้งเปลี่ยนแปลง",
+    "vi": "Immigration New Zealand đã ngừng xử lý visa du học mới cho mọi chương trình của New Zealand Tertiary College (NZTC) từ 10/11/2026. Tại ICL Graduate Business School, visa và tuyển sinh mới cho Master of Management (mọi chuyên ngành và by Thesis) bị dừng theo compliance notice của NZQA ngày 21/10/2026; các chương trình ICL khác vẫn được xử lý. Sinh viên đã có visa không bị ảnh hưởng, và việc tạm dừng kéo dài đến khi có thông báo mới.",
+    "zh": "自2026年11月10日起，Immigration New Zealand 已暂停处理 New Zealand Tertiary College（NZTC）所有课程的新学生签证。ICL Graduate Business School 的 Master of Management（所有方向及研究型）因 NZQA 于2026年10月21日发出的 compliance notice 而停止新签证和新招生，ICL 其他课程照常处理。已持有签证的学生不受影响，暂停措施持续至另行通知。",
+    "ja": "Immigration New Zealand は2026年11月10日から、New Zealand Tertiary College（NZTC）の全プログラムについて新規学生ビザの処理を停止しています。ICL Graduate Business School では、NZQA の2026年10月21日付 compliance notice により Master of Management（全専攻・by Thesis）の新規ビザと入学が停止され、ICL の他のプログラムは引き続き処理されます。既にビザを持つ学生は影響を受けず、停止は追って通知があるまで続きます。",
+    "ko": "Immigration New Zealand는 2026년 11월 10일부터 New Zealand Tertiary College(NZTC) 전 과정의 신규 학생 비자 처리를 중단했습니다. ICL Graduate Business School의 Master of Management(전 전공 및 by Thesis)는 2026년 10월 21일 NZQA compliance notice에 따라 신규 비자와 입학이 중단되었으며, ICL의 다른 과정은 계속 처리됩니다. 이미 비자를 소지한 학생은 영향이 없으며, 중단은 추후 공지 시까지 유지됩니다.",
+    "km": "Immigration New Zealand បានបញ្ឈប់ការដំណើរការទិដ្ឋាការសិស្សថ្មីសម្រាប់កម្មវិធីទាំងអស់របស់ New Zealand Tertiary College (NZTC) ចាប់ពី 10 វិច្ឆិកា 2026។ នៅ ICL Graduate Business School ទិដ្ឋាការ និងការចុះឈ្មោះថ្មីសម្រាប់ Master of Management (គ្រប់ជំនាញ និង by Thesis) ត្រូវបានបញ្ឈប់ តាម compliance notice របស់ NZQA ចុះថ្ងៃ 21 តុលា 2026 ខណៈកម្មវិធី ICL ផ្សេងទៀតនៅតែដំណើរការ។ សិស្សដែលមានទិដ្ឋាការរួចហើយមិនរងផលប៉ះពាល់ទេ ហើយការផ្អាកនេះមានសុពលភាពរហូតដល់មានការជូនដំណឹងបន្ថែម។",
+    "fr": "Immigration New Zealand a cessé de traiter les nouveaux visas étudiants pour tous les programmes du New Zealand Tertiary College (NZTC) depuis le 10 nov. 2026. À l'ICL Graduate Business School, les nouveaux visas et inscriptions au Master of Management (toutes spécialités et by Thesis) sont suspendus à la suite d'un compliance notice de la NZQA du 21 oct. 2026 ; les autres programmes d'ICL restent traités. Les étudiants déjà titulaires d'un visa ne sont pas concernés, et les suspensions s'appliquent jusqu'à nouvel ordre.",
+    "pt": "A Immigration New Zealand parou de processar novos vistos de estudante para todos os programas do New Zealand Tertiary College (NZTC) desde 10/11/2026. Na ICL Graduate Business School, novos vistos e matrículas no Master of Management (todas as ênfases e by Thesis) estão suspensos após um compliance notice da NZQA de 21/10/2026; outros programas da ICL seguem sendo processados. Alunos que já têm visto não são afetados, e as suspensões valem até novo aviso.",
+    "es": "Immigration New Zealand dejó de tramitar nuevos visados de estudiante para todos los programas del New Zealand Tertiary College (NZTC) desde el 10/11/2026. En ICL Graduate Business School, los nuevos visados y matrículas del Master of Management (todas las especialidades y by Thesis) están suspendidos tras un compliance notice de la NZQA del 21/10/2026; los demás programas de ICL se siguen tramitando. Los estudiantes que ya tienen visado no se ven afectados, y las suspensiones siguen vigentes hasta nuevo aviso.",
+    "de": "Immigration New Zealand bearbeitet seit 10.11.2026 keine neuen Studentenvisa für alle Programme des New Zealand Tertiary College (NZTC). An der ICL Graduate Business School sind neue Visa und Einschreibungen für den Master of Management (alle Schwerpunkte und by Thesis) nach einem compliance notice der NZQA vom 21.10.2026 gestoppt; andere ICL-Programme werden weiter bearbeitet. Studierende mit bestehendem Visum sind nicht betroffen; die Aussetzungen gelten bis auf Weiteres.",
+    "it": "Immigration New Zealand ha sospeso dal 10/11/2026 l'esame dei nuovi visti studente per tutti i programmi del New Zealand Tertiary College (NZTC). All'ICL Graduate Business School nuovi visti e iscrizioni al Master of Management (tutti gli indirizzi e by Thesis) sono bloccati dopo un compliance notice della NZQA del 21/10/2026; gli altri programmi ICL continuano a essere esaminati. Gli studenti già titolari di visto non sono interessati e le sospensioni valgono fino a nuovo avviso.",
+    "nl": "Immigration New Zealand behandelt sinds 10-11-2026 geen nieuwe studentenvisa meer voor alle programma's van New Zealand Tertiary College (NZTC). Bij ICL Graduate Business School zijn nieuwe visa en inschrijvingen voor de Master of Management (alle richtingen en by Thesis) gestopt na een compliance notice van NZQA van 21-10-2026; andere ICL-programma's worden nog behandeld. Studenten die al een visum hebben, worden niet getroffen; de opschortingen gelden tot nader bericht.",
+    "ru": "С 10.11.2026 Immigration New Zealand прекратила рассмотрение новых студенческих виз для всех программ New Zealand Tertiary College (NZTC). В ICL Graduate Business School новые визы и зачисление на Master of Management (все специализации и by Thesis) остановлены после compliance notice NZQA от 21.10.2026; другие программы ICL рассматриваются как обычно. Студентов с действующей визой это не затрагивает; приостановка действует до дальнейшего уведомления."
+   },
+   "links": [
+    {
+     "label": "Immigration New Zealand: Current student visa processing suspensions",
+     "url": "https://www.immigration.govt.nz/study/study-visas/current-student-visa-processing-suspensions/",
+     "official": true
+    },
+    {
+     "label": "NZQA: Statutory actions (ICL Graduate Business School compliance notice 21 Oct 2026)",
+     "url": "https://www2.nzqa.govt.nz/tertiary/quality-assurance/statutory-actions/",
      "official": true
     }
    ]
@@ -1179,26 +1308,31 @@
     "ru": "Австралия: сбор за студенческую визу (subclass 500) для паспортов Индонезии/АСЕАН"
    },
    "summary": {
-    "id": "Tarif paspor Indonesia/ASEAN: pemohon utama AUD 2.050, anggota keluarga dewasa AUD 1.255, anak < 18 tahun AUD 410 (lebih rendah dari tarif umum AUD 2.500).",
-    "en": "Indonesian/ASEAN passport rate: main applicant AUD 2,050, adult family member AUD 1,255, child under 18 AUD 410 (lower than the general AUD 2,500).",
-    "th": "อัตราหนังสือเดินทางอินโดนีเซีย/อาเซียน: ผู้สมัครหลัก AUD 2,050 สมาชิกครอบครัวผู้ใหญ่ AUD 1,255 เด็กต่ำกว่า 18 ปี AUD 410 (ต่ำกว่าอัตราทั่วไป AUD 2,500)",
-    "vi": "Mức cho hộ chiếu Indonesia/ASEAN: người nộp chính AUD 2.050, người lớn đi kèm AUD 1.255, trẻ dưới 18 AUD 410 (thấp hơn mức chung AUD 2.500).",
-    "zh": "印尼/东盟护照费率:主申请人 AUD 2,050,成年家属 AUD 1,255,18岁以下儿童 AUD 410(低于一般费率 AUD 2,500)。",
-    "ja": "インドネシア/ASEAN旅券:主申請者 AUD 2,050、成人家族 AUD 1,255、18歳未満 AUD 410(一般料金 AUD 2,500 より低い)。",
-    "ko": "인도네시아/아세안 여권: 주신청자 AUD 2,050, 성인 가족 AUD 1,255, 18세 미만 AUD 410(일반 요금 AUD 2,500보다 낮음).",
-    "km": "អត្រាលិខិតឆ្លងដែនឥណ្ឌូណេស៊ី/អាស៊ាន៖ អ្នកដាក់ពាក្យចម្បង AUD 2,050 សមាជិកគ្រួសារពេញវ័យ AUD 1,255 កុមារក្រោម 18 ឆ្នាំ AUD 410 (ទាបជាងអត្រាទូទៅ AUD 2,500)។",
-    "fr": "Tarif passeports indonésiens/ASEAN : demandeur principal AUD 2 050, adulte de la famille AUD 1 255, enfant de moins de 18 ans AUD 410 (moins que le tarif général AUD 2 500).",
-    "pt": "Taxa para passaportes da Indonésia/ASEAN: requerente principal AUD 2.050, familiar adulto AUD 1.255, menor de 18 AUD 410 (abaixo da taxa geral de AUD 2.500).",
-    "es": "Tarifa para pasaportes de Indonesia/ASEAN: solicitante principal AUD 2.050, familiar adulto AUD 1.255, menor de 18 AUD 410 (menos que la tarifa general de AUD 2.500).",
-    "de": "Satz für indonesische/ASEAN-Pässe: Hauptantragsteller AUD 2.050, erwachsenes Familienmitglied AUD 1.255, Kind unter 18 AUD 410 (unter dem allgemeinen Satz von AUD 2.500).",
-    "it": "Tariffa per passaporti indonesiani/ASEAN: richiedente principale AUD 2.050, familiare adulto AUD 1.255, minore di 18 anni AUD 410 (inferiore alla tariffa generale di AUD 2.500).",
-    "nl": "Tarief voor Indonesische/ASEAN-paspoorten: hoofdaanvrager AUD 2.050, volwassen gezinslid AUD 1.255, kind onder 18 AUD 410 (lager dan het algemene tarief van AUD 2.500).",
-    "ru": "Ставка для паспортов Индонезии/АСЕАН: основной заявитель AUD 2 050, взрослый член семьи AUD 1 255, ребёнок до 18 лет AUD 410 (ниже общей ставки AUD 2 500)."
+    "id": "Tarif paspor Indonesia/ASEAN: pemohon utama AUD 2.050, anggota keluarga dewasa AUD 1.255, anak < 18 tahun AUD 410 (lebih rendah dari tarif umum AUD 2.500). Sejak 28 Nov 2026 tarif ini tidak dikenai onshore application charge AUD 1.500 (yang berlaku untuk tarif umum bila diajukan di Australia).",
+    "en": "Indonesian/ASEAN passport rate: main applicant AUD 2,050, adult family member AUD 1,255, child under 18 AUD 410 (lower than the general AUD 2,500). From 28 Nov 2026 this rate is not subject to the AUD 1,500 onshore application charge (which applies to the general rate when applying in Australia).",
+    "th": "อัตราหนังสือเดินทางอินโดนีเซีย/อาเซียน: ผู้สมัครหลัก AUD 2,050 สมาชิกครอบครัวผู้ใหญ่ AUD 1,255 เด็กต่ำกว่า 18 ปี AUD 410 (ต่ำกว่าอัตราทั่วไป AUD 2,500) ตั้งแต่ 28 พ.ย. 2026 อัตรานี้ไม่ต้องจ่าย onshore application charge AUD 1,500 (ซึ่งใช้กับอัตราทั่วไปเมื่อยื่นในออสเตรเลีย)",
+    "vi": "Mức cho hộ chiếu Indonesia/ASEAN: người nộp chính AUD 2.050, người lớn đi kèm AUD 1.255, trẻ dưới 18 AUD 410 (thấp hơn mức chung AUD 2.500). Từ 28/11/2026 mức này không chịu onshore application charge AUD 1.500 (áp dụng cho mức chung khi nộp tại Úc).",
+    "zh": "印尼/东盟护照费率:主申请人 AUD 2,050,成年家属 AUD 1,255,18岁以下儿童 AUD 410(低于一般费率 AUD 2,500)。自2026年11月28日起，此费率不收取 AUD 1,500 的 onshore application charge（该费用适用于在澳境内申请的一般费率）。",
+    "ja": "インドネシア/ASEAN旅券:主申請者 AUD 2,050、成人家族 AUD 1,255、18歳未満 AUD 410(一般料金 AUD 2,500 より低い)。2026年11月28日以降、この料金には AUD 1,500 の onshore application charge はかかりません（国内申請の一般料金に適用）。",
+    "ko": "인도네시아/아세안 여권: 주신청자 AUD 2,050, 성인 가족 AUD 1,255, 18세 미만 AUD 410(일반 요금 AUD 2,500보다 낮음). 2026년 11월 28일부터 이 요금에는 AUD 1,500 onshore application charge가 부과되지 않습니다(호주 내 신청 일반 요금에 적용).",
+    "km": "អត្រាលិខិតឆ្លងដែនឥណ្ឌូណេស៊ី/អាស៊ាន៖ អ្នកដាក់ពាក្យចម្បង AUD 2,050 សមាជិកគ្រួសារពេញវ័យ AUD 1,255 កុមារក្រោម 18 ឆ្នាំ AUD 410 (ទាបជាងអត្រាទូទៅ AUD 2,500)។ ចាប់ពី 28 វិច្ឆិកា 2026 អត្រានេះមិនត្រូវបង់ onshore application charge AUD 1,500 ទេ (ដែលអនុវត្តលើអត្រាទូទៅពេលដាក់ពាក្យនៅអូស្ត្រាលី)។",
+    "fr": "Tarif passeports indonésiens/ASEAN : demandeur principal AUD 2 050, adulte de la famille AUD 1 255, enfant de moins de 18 ans AUD 410 (moins que le tarif général AUD 2 500). Depuis le 28 nov. 2026, ce tarif n'est pas soumis à l'onshore application charge de AUD 1 500 (applicable au tarif général pour une demande en Australie).",
+    "pt": "Taxa para passaportes da Indonésia/ASEAN: requerente principal AUD 2.050, familiar adulto AUD 1.255, menor de 18 AUD 410 (abaixo da taxa geral de AUD 2.500). Desde 28/11/2026 esta taxa não tem o onshore application charge de AUD 1.500 (aplicado à taxa geral quando o pedido é feito na Austrália).",
+    "es": "Tarifa para pasaportes de Indonesia/ASEAN: solicitante principal AUD 2.050, familiar adulto AUD 1.255, menor de 18 AUD 410 (menos que la tarifa general de AUD 2.500). Desde el 28/11/2026 esta tarifa no paga el onshore application charge de AUD 1.500 (aplicable a la tarifa general al solicitar en Australia).",
+    "de": "Satz für indonesische/ASEAN-Pässe: Hauptantragsteller AUD 2.050, erwachsenes Familienmitglied AUD 1.255, Kind unter 18 AUD 410 (unter dem allgemeinen Satz von AUD 2.500). Seit 28.11.2026 fällt für diesen Satz keine onshore application charge von AUD 1.500 an (gilt für den allgemeinen Satz bei Antrag im Inland).",
+    "it": "Tariffa per passaporti indonesiani/ASEAN: richiedente principale AUD 2.050, familiare adulto AUD 1.255, minore di 18 anni AUD 410 (inferiore alla tariffa generale di AUD 2.500). Dal 28/11/2026 questa tariffa non è soggetta all'onshore application charge di AUD 1.500 (applicato alla tariffa generale per domande in Australia).",
+    "nl": "Tarief voor Indonesische/ASEAN-paspoorten: hoofdaanvrager AUD 2.050, volwassen gezinslid AUD 1.255, kind onder 18 AUD 410 (lager dan het algemene tarief van AUD 2.500). Sinds 28-11-2026 geldt voor dit tarief geen onshore application charge van AUD 1.500 (die geldt voor het algemene tarief bij aanvraag in Australië).",
+    "ru": "Ставка для паспортов Индонезии/АСЕАН: основной заявитель AUD 2 050, взрослый член семьи AUD 1 255, ребёнок до 18 лет AUD 410 (ниже общей ставки AUD 2 500). С 28.11.2026 по этой ставке не взимается onshore application charge AUD 1 500 (она применяется к общей ставке при подаче в Австралии)."
    },
    "links": [
     {
      "label": "Legislation F2026L00874",
      "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html",
+     "official": true
+    },
+    {
+     "label": "Federal Register of Legislation: F2026L01607 (onshore application charge)",
+     "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
      "official": true
     },
     {
@@ -1210,7 +1344,7 @@
    "effective_date": "2026-07-01",
    "deadline": null,
    "effective": "2026-07-01",
-   "fee_checked": "2026-11-25",
+   "fee_checked": "2026-11-29",
    "card": {
     "headline": "BIAYA VISA PELAJAR AUSTRALIA (WNI)",
     "hero": "AUD 2.050"
@@ -1290,7 +1424,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

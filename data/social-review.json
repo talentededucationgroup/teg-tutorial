@@ -1076,17 +1076,17 @@
    "source": "data/site-promo.json; data/jobs.json"
   },
   "program:2026-11-27:a": {
-   "verdict": "REVISI",
-   "score": 2,
+   "verdict": "TOLAK",
+   "score": 1,
    "reasons": [
-    "Cek ulang 27/11/2026 23.25 WIB (poster/caption dirender ulang 23.00 WIB setelah commit c3c82e8/cb56ad6): slot kini Kaplan Business School Brisbane, Master of Business Analytics (Extension); poster dibuka: logo Talented jelas, teks rapi, foto stok mahasiswi (umum), nama sekolah poster = caption.",
-    "A: halaman resmi kbs.edu.au/admissions/fees/international-fees (cek 27/11/2026): Master of Business Analytics (Extension) course fee 2026 AUD 54.020 (2027 AUD 56.560), AUD 3.400/subject (2027 AUD 3.560); register CRICOS 0100426: AUD 54.020 / 104 minggu. Estimasi per tahun yang benar ±AUD 27.000, BUKAN ±AUD 40.800 (40.800 = total course fee Master of Business Analytics non-Extension). Postingan 'AUD 13.600/trimester' x3 = 40.800 -> 2 tahun = 81.600, ±51% di atas sumber resmi; menyesatkan (terlalu mahal).",
-    "E: baris bahasa Inggris lengkap (tidak terpotong); klaim beasiswa kampus wajar (Kaplan punya beasiswa internasional)."
+    "Poster dirender ulang 29/11 06:13 WIB: kini AIAT Master of Business Administration (Leadership and Innovation), Melbourne, 'AUD 3.750/term · ±AUD 15.000/tahun'.",
+    "A: halaman resmi aiat.edu.au/fees-and-payments (dibuka 29/11/2026): AUD 3.000/subject, total AUD 48.000 untuk 16 subject / 2 tahun = ±AUD 24.000/tahun (register CRICOS 114040M juga AUD 48.000/104 minggu). Postingan 37,5% lebih rendah - salah fakta/menyesatkan (>30%). Studi 4 periode dalam 2 tahun (bukan 4 term/tahun).",
+    "OK: IELTS 6.5 (no band <6.0)/PTE 55 (no skill <45) cocok; kampus Melbourne 341 Queen St; poster logo jelas, nama sekolah = caption."
    ],
-   "fix": "Butuh sesi utama/pemilik: perbaiki baris Kaplan Master of Business Analytics (Extension) di pricelist (estimasi per tahun = 54.020/2 = 27.010; tuition per trimester sesuai beban resmi, mis. 4 subject x 3.400) atau tambahkan filter program_posts.py: annual x durasi tahun harus ≈ total resmi; render ulang. Alternatif: pakai Master of Business Analytics (12 subject, AUD 40.800 total).",
-   "checked_at": "2026-11-27T23:25:00+07:00",
+   "fix": "Butuh pemilik/sesi utama: perbaiki baris AIAT MBA di pricelist (AUD 12.000 per study period / ±24.000 per tahun) atau tambahkan AIAT ke HOLD_SCHOOLS di program_posts.py sampai terverifikasi.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://www.kbs.edu.au/admissions/fees/international-fees"
+   "source": "https://aiat.edu.au/fees-and-payments/"
   },
   "program:2026-11-27:b": {
    "verdict": "REVISI",
@@ -1173,31 +1173,30 @@
   },
   "program:2026-11-28:n": {
    "verdict": "REVISI",
-   "score": 2,
+   "score": 3,
    "reasons": [
-    "Halaman resmi wintec.ac.nz Certificate in Exercise (Level 4) (dibuka 28/11/2026): durasi 'One semester', kampus Hamilton Rotokauri, intake Feb & Jul 2027, IELTS Academic 5.5 no band <5.0 (cocok). Biaya yang tercantum hanya '$4,372*' (fee domestik/tanpa label); fee internasional di 'International Fee Guideline' PDF tidak bisa dibuka; Table of Fees hanya biaya admin/refund. NZD 13.800 tidak terverifikasi.",
-    "Menyesatkan: program 1 semester (6 bulan) disebut 'NZD 13.800/term' dan '± NZD 27.600/tahun' - estimasi per tahun menggandakan biaya padahal kursus selesai dalam 6 bulan; kemungkinan NZD 13.800 adalah biaya seluruh program.",
-    "Bidang 'Kesehatan & Keperawatan' tidak cocok: Certificate in Exercise adalah program sport/exercise, bukan keperawatan - judul & poster bisa menyesatkan.",
-    "Poster: logo Talented jelas, teks tidak terpotong, nama sekolah = caption; foto acara Talented (umum)."
+    "Poster dirender ulang 29/11 06:02 WIB: kini Wintec New Zealand Diploma in Enrolled Nursing (Level 5), Hamilton - bidang keperawatan cocok (masalah lama Certificate in Exercise selesai).",
+    "OK (halaman resmi wintec.ac.nz dibuka 29/11/2026): durasi 18 bulan, Hamilton City Campus, intake Feb & Jul 2027, terbuka untuk internasional, IELTS Academic 6.5 semua band (PTE tidak diterima).",
+    "SUMBER_TIDAK_TERBUKA: fee internasional hanya di 'International Fee Guideline' PDF (tidak terbuka); halaman kursus hanya '$9,561*' (tanpa label internasional). NZD 27.600/tahun belum terverifikasi.",
+    "D: poster 'per tahun · ± NZD 27.600/tahun' mengulang; foto banner 'Study in Australia' (konten NZ - diizinkan A4)."
    ],
-   "fix": "Butuh pemilik/pricelist: pastikan fee internasional resmi Wintec (fee guideline 2027), ubah periode menjadi 'per semester/seluruh program' tanpa estimasi per tahun untuk kursus 6 bulan, dan petakan bidang ke Sport/Exercise (bukan Health & Nursing). Data berasal dari pricelist-data.json (bukan file sumber yang boleh diubah QA).",
-   "checked_at": "2026-11-28T06:45:00+07:00",
+   "fix": "Cek ulang run berikutnya; butuh pemilik: kirim International Fee Guideline Wintec 2027 bila ada.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://www.wintec.ac.nz/study-at-wintec/courses/sport-science-and-human-performance/certificate-in-exercise-(level-4)"
+   "source": "https://www.wintec.ac.nz/study-at-wintec/courses/health-and-wellbeing/nursing/new-zealand-diploma-in-enrolled-nursing"
   },
   "mix:2026-11-28:info": {
-   "verdict": "LOLOS",
-   "score": 4,
+   "verdict": "REVISI",
+   "score": 2,
    "reasons": [
-    "Diperbaiki otomatis run ini: poster awal memotong kedua judul berita ('...(8503) wa', '...(subc'); judul ID di data/news.json dipendekkan (commit 3989f4b), poster dirender ulang 2106bf9 - kini kedua baris utuh: 'Visa visitor AU wajib 8503 mulai 28 Nov 2026' & 'Visa 485 Australia: AUD 5.750 sejak 1 Jul 2026'.",
-    "A: 8503 - Migration Amendment (Preventing Further Stay for Visitor Visas) Regulations 2026 (F2026L01503) ada di legislation.gov.au (WebSearch domain resmi 28/11/2026; halaman teks tidak terbuka); detail berlaku 28/11/2026 untuk subclass 600/601/651 terverifikasi audit 26/11 (news.json recheck). Berlaku hari ini - relevan & baru.",
-    "A3: biaya 485 AUD 5.750 sejak 1 Jul 2026 = tarif tahun berjalan (terverifikasi studyaustralia.gov.au di QA 25/11); kalimat 'sejak', bukan 'diumumkan'.",
-    "Poster: logo Talented jelas, teks tidak terpotong/bertabrakan; foto acara Talented dengan banner Study in Australia - konten AU (A4 ok). Caption: link resmi Home Affairs, penutup Talented, 3 hashtag, tanpa nomor telepon/rahasia bisnis."
+    "Poster dirender ulang 29/11 06:22 WIB setelah judul news.json diperbarui (commit 45cc9d6): kedua baris info kini terpotong di 46 karakter - 'Australia: biaya tambahan AUD 1.500 untuk visa' (bagian 'yang diajukan di Australia' hilang, bisa disalahpahami berlaku untuk semua visa termasuk visa pelajar dari luar Australia) dan \"...kondisi 8503 'No\".",
+    "A: isi caption benar (F2026L01607; biaya onshore AUD 1.500 mulai 28/11/2026; 485 AUD 5.750 + 1.500 = 7.250 bila diajukan di Australia; audit pagi ini).",
+    "Skor 2: versi sebelumnya sudah tayang 28/11 13.20 WIB di IG/FB feed - kirim ulang = duplikat."
    ],
-   "fix": "",
-   "checked_at": "2026-11-28T06:40:54+07:00",
+   "fix": "Tidak perlu tayang ulang. Bila ingin, judul ID news.json dipendekkan <=46 karakter (mis. 'AU: +AUD 1.500 bila visa diajukan di Australia') - tidak diubah QA karena judul berita situs baru diperbarui pagi ini.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://immi.homeaffairs.gov.au/australian-government-migration-policy-changes"
+   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf"
   },
   "jobs:2026-11-28-183": {
    "verdict": "LOLOS",
@@ -1212,6 +1211,82 @@
    "checked_at": "2026-11-28T18:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "data/jobs.json"
+  },
+  "scholarship:au-utas-tasmanian-aurora-excellence|open": {
+   "verdict": "LOLOS",
+   "score": 5,
+   "reasons": [
+    "A: halaman resmi utas.edu.au (dibuka 29/11/2026): potongan 50% tuition selama durasi standar maks. 5 tahun FTE; SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6; mulai 2027 penuh waktu; ronde Semester 1 2027 dibuka 14 Sep 2026, tutup 30 Nov 2026; Semester 2 2027 buka TBC, tutup 30 Apr 2027; tidak mencakup SSAF/akomodasi/asuransi/buku - semua cocok.",
+    "Deadline besok (30/11/2026) - mendesak & relevan; poster: logo Talented & UTAS jelas, angka 30 = tenggat, teks tidak terpotong; foto lorong kampus tanpa banner negara lain.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi ada, penutup Talented, 3 hashtag, tanpa nomor telepon. Catatan kecil: frasa '(sebelumnya 15 Nov)' tidak tercantum lagi di halaman resmi (tidak menyesatkan)."
+   ],
+   "fix": "",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship"
+  },
+  "program:2026-11-29:a": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: fee internasional MBA ACU tidak tercantum di halaman kursus (versi ?type=International gagal dibuka 2x; halaman International student fees hanya menautkan jadwal PDF 2024/2025; WebSearch domain acu.edu.au tanpa angka).",
+    "Pembanding resmi pemerintah: register CRICOS 084682G Master of Business Administration AUD 78.480 / 104 minggu = ±AUD 39.240/tahun; postingan ±AUD 38.096/tahun (AUD 9.524/term x4) = -2,9% - kemungkinan harga tahun lalu, belum bisa dipastikan.",
+    "Lainnya OK: durasi 2 tahun & kampus North Sydney cocok halaman ACU; poster nama sekolah = caption, logo Talented jelas, teks rapi; foto sesi info Talented (umum). 'per term' = konvensi pricelist (ACU bayar per semester)."
+   ],
+   "fix": "Cek ulang run berikutnya; bila fee internasional ACU 2027 terbuka & cocok -> LOLOS. Bila berbeda, perbarui baris ACU MBA di pricelist.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.acu.edu.au/course/master-of-business-administration"
+  },
+  "program:2026-11-29:b": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: halaman resmi chs.edu.au/fees-and-scholarship (dibuka 29/11/2026): Master of Health Management 2026 & 2027 AUD 4.100/unit, total AUD 49.200 (+ enrolment AUD 200) = ±AUD 24.600/tahun, ±AUD 8.200/trimester (2 unit). Postingan 'AUD 7.800/trimester · ±AUD 23.400/tahun' lebih rendah ±5% dari harga resmi 2026/2027 - tidak ada bukti promo.",
+    "D: poster hanya 'AUD 7.800' tanpa keterangan periode (per trimester) maupun estimasi per tahun - bisa dibaca sebagai total biaya; area info kosong.",
+    "Bidang: Health Management dipetakan 'Kesehatan & Keperawatan' (bukan program keperawatan) - kurang tepat. Foto perawat dengan badge kampus AS (Clovis Community College).",
+    "OK: durasi 2 tahun, kampus Brisbane (Fortitude Valley), IELTS 6.5 (writing & speaking min 6.0) cocok halaman kursus resmi."
+   ],
+   "fix": "Butuh pemilik/sesi utama: perbarui harga CHS Master of Health Management di pricelist ke AUD 8.200/trimester (resmi 2027) atau lampirkan bukti promo; perbaiki template poster program agar menampilkan periode bila info kosong.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://chs.edu.au/fees-and-scholarship/"
+  },
+  "mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: isi blog cocok halaman resmi Home Affairs (dibuka 29/11/2026): MD115 untuk pengajuan sejak 14 Nov 2025, Prioritas 1/2/3 = 1-4 / 5-8 / 9-12 minggu, ambang 80% & 115%, pengajuan 15 Nov-31 Des dihitung ke alokasi tahun berikutnya. Topik tepat waktu (jendela Nov-Des).",
+    "D: teks poster terpotong 'Kapan waktu terbaik mengajukan visa pelajar Au' (dipotong 46 karakter oleh content_mix.py) dan URL 'info.talentededucationgroup.com/blog' menabrak tepi foto."
+   ],
+   "fix": "Butuh sesi utama: perpendek baris info blog di scripts/content_mix.py (mis. pakai judul pendek 'Waktu terbaik ajukan visa pelajar AU 2027') atau naikkan batas, render ulang. QA tidak boleh mengubah scripts/blog.json.",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa"
+  },
+  "site:2026-11-29:site-04": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "Fakta fitur Talented sendiri (free mock test IELTS/PTE/HSK/TOPIK/JLPT, Victory Scholars Academy bagian dari Talented) - tidak ada klaim jaminan skor; poster rapi, logo jelas.",
+    "Skor 2: topik sama dengan post:2026-11-25-mock-unlimited (tayang 4 hari lalu) - berulang dalam 7 hari."
+   ],
+   "fix": "",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/"
+  },
+  "site:2026-11-27:site-09": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "Fitur Talented (pasang pricelist jadi app, 15 bahasa) - benar; poster logo jelas, teks tidak terpotong; caption tanpa nomor telepon, 3 hashtag.",
+    "Skor 2: promo fitur generik; hero 'APP' mengulang headline."
+   ],
+   "fix": "",
+   "checked_at": "2026-11-29T06:34:36+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/"
   }
  }
 }

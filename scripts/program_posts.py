@@ -2,7 +2,7 @@
 Bachelor & Master Australia, kadang VET, dan jurusan yang dibutuhkan di Australia.
 Data: pricelist publik https://pricelist.talentededucationgroup.com/pricelist-data.json.gz (harga siswa, tanpa data internal).
 Rotasi deterministik per tanggal (tidak mengulang sekolah dalam 14 hari)."""
-import datetime, gzip, json, urllib.request
+import datetime, gzip, json, re as _re, urllib.request
 
 SRC = 'https://pricelist.talentededucationgroup.com/pricelist-data.json.gz'
 SITE = 'https://pricelist.talentededucationgroup.com'
@@ -17,8 +17,9 @@ FID = {'Business & Management': 'Bisnis & Manajemen', 'IT, Data & Cyber Security
        'Education & Training': 'Pendidikan & Mengajar', 'Design, Media & Arts': 'Desain, Media & Seni',
        'Community Services & Early Childhood': 'Early Childhood & Community Services', 'Science & Environment': 'Sains & Lingkungan',
        'Law & Criminology': 'Hukum & Kriminologi'}
+HOLD_PROGRAMS = [('Keystone College of Business and Technology', 'Dip Of Business', 'Offshore')]  # (sekolah, program, sisi)
 VET = ('Certificate III', 'Certificate IV', 'Diploma', 'Advanced Diploma')
-PER = {'Term': 'term', 'Trimester': 'trimester', 'Semester': 'semester', 'Unit': 'unit', 'Tahun': 'tahun', 'Year': 'tahun'}
+PER = {'Kursus': 'program', 'Course': 'program', 'Term': 'term', 'Trimester': 'trimester', 'Semester': 'semester', 'Unit': 'unit', 'Tahun': 'tahun', 'Year': 'tahun'}
 # foto topik per bidang (social/library/topic-<x>); bila library belum ada -> topik kampus 'school'
 TOPIC = {'Health & Nursing': 'health', 'Hospitality, Cookery & Tourism': 'cookery', 'IT, Data & Cyber Security': 'it',
          'Construction, Engineering & Trades': 'construction', 'Business & Management': 'business', 'Accounting & Finance': 'business',
@@ -71,6 +72,15 @@ def load():
             continue
         if '+' in p or len(p) > 80 or '(' in p and '$' in p:
             continue  # paket / nama panjang: kurang jelas untuk postingan
+        # QA 28/11/2026 (Wintec Certificate in Exercise): program sport/exercise jangan dipromosikan sebagai 'Kesehatan & Keperawatan'
+        if r.get('field') == 'Health & Nursing' and _re.search(r'\bsport|exercise|fitness|recreation', p, _re.I) and not _re.search(r'physio|clinical', p, _re.I):
+            continue
+        # QA 28/11/2026 (KCBT Dip of Business offshore): harga di bawah price list resmi sekolah - jangan dipromosikan sampai pemilik konfirmasi
+        if any(h[0] in str(r.get('school')) and h[1] == p and h[2] == r.get('side') for h in HOLD_PROGRAMS):
+            continue
+        # kursus dibayar sekali (period 'Kursus') & < 12 bulan: estimasi per tahun menyesatkan -> pakai biaya seluruh program
+        if per0 in ('Kursus', 'Course') and (r.get('durationMonths') or 12) < 12:
+            r = dict(r, annual=r.get('totalTuition') or r['tuition'], programTotal=r.get('totalTuition') or r['tuition'])
         out.append(r)
     return out
 
@@ -166,7 +176,7 @@ def posts(now, closing, back_days=3):
                 lines.append(f"🇦🇺 Jurusan yang dibutuhkan di Australia: {fid}.\nMenurut Jobs and Skills Australia (Occupation Shortage List 2025), bidang kesehatan, pendidikan, konstruksi & trades termasuk yang masih kekurangan tenaga kerja. Info: {closing['lt']}")
             else:
                 lines.append(f"🔥 {head} mulai {hero}/{per}! Info: {closing['lt']}")
-            det = [f"🏫 {r['school']}", f"📚 {r['program']}", f"⏱ {dur_id(r['duration'])} · estimasi ± {cur} {money(r['annual'])}/tahun"]
+            det = [f"🏫 {r['school']}", f"📚 {r['program']}", f"⏱ {dur_id(r['duration'])} · " + (f"biaya seluruh program ± {cur} {money(r['programTotal'])}" if r.get('programTotal') else f"estimasi ± {cur} {money(r['annual'])}/tahun")]
             if promo:
                 det.append(f"🎁 {promo}")
             elif sch == 'Seleksi':
@@ -181,7 +191,7 @@ def posts(now, closing, back_days=3):
             lines.append("Scan QR di gambar atau klik link di bio untuk konsultasi gratis.")
             tags = '#KuliahDiNewZealand #StudyInNewZealand #TalentedEducation' if r['country'] == 'NZ' else '#KuliahDiAustralia #StudyInAustralia #TalentedEducation'
             cap = '\n\n'.join(lines) + '\n\n' + closing['text'] + '\n\n' + tags
-            info = [r['school'], f"per {per} · ± {cur} {money(r['annual'])}/tahun"]  # QA 27/11/2026: nama sekolah jangan terpotong
+            info = [r['school'], f"seluruh program · {dur_id(r['duration'])}" if r.get('programTotal') else f"per {per} · ± {cur} {money(r['annual'])}/tahun"]  # QA 27/11/2026: nama sekolah jangan terpotong
             if slot == 'b':
                 info.insert(0, 'Jurusan dibutuhkan di Australia')
             out.append({"id": f"program:{day.isoformat()}:{slot}", "kind": "promo", "date": day.isoformat(),

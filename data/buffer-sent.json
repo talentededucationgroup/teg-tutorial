@@ -177,7 +177,7 @@
 "video:testimoni-asin:2026-11-26|story|6aff3157ece6dfde5f2203ab",
 "video:testimoni-asin:2026-11-26|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-11-29T06:16:47.910667+00:00",
+"last_run": "2026-11-29T07:03:11.068656+00:00",
 "last_errors": [],
 "daily": {
 "2026-11-22": {
@@ -325,12 +325,7 @@
 "6aff3157ece6dfde5f2203ab|feed": 2
 }
 },
-"waiting_review": [
-"mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
-"program:2026-11-27:b",
-"program:2026-11-28:n",
-"program:2026-11-29:a"
-],
+"waiting_review": [],
 "daily_other": {
 "2026-11-22": [],
 "2026-11-23": [

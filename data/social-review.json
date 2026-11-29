@@ -1076,32 +1076,29 @@
    "source": "data/site-promo.json; data/jobs.json"
   },
   "program:2026-11-27:a": {
-   "verdict": "TOLAK",
-   "score": 1,
+   "verdict": "LOLOS",
+   "score": 4,
    "reasons": [
-    "Autofix 29/11/2026 (pemilik: 'autofix semua'): AIAT masuk HOLD_SCHOOLS (program_posts.py) sampai harga resmi diterapkan; slot ini berganti sekolah lain & dirender ulang - perlu cek ulang QA.",
-    "Poster dirender ulang 29/11 06:13 WIB: kini AIAT Master of Business Administration (Leadership and Innovation), Melbourne, 'AUD 3.750/term · ±AUD 15.000/tahun'.",
-    "A: halaman resmi aiat.edu.au/fees-and-payments (dibuka 29/11/2026): AUD 3.000/subject, total AUD 48.000 untuk 16 subject / 2 tahun = ±AUD 24.000/tahun (register CRICOS 114040M juga AUD 48.000/104 minggu). Postingan 37,5% lebih rendah - salah fakta/menyesatkan (>30%). Studi 4 periode dalam 2 tahun (bukan 4 term/tahun).",
-    "OK: IELTS 6.5 (no band <6.0)/PTE 55 (no skill <45) cocok; kampus Melbourne 341 Queen St; poster logo jelas, nama sekolah = caption."
+    "Cek ulang setelah render ulang 29/11 07:23: kini ECA College of Health Sciences (CHS) Master of Health Management, Brisbane, AUD 8.200/trimester, ±AUD 24.600/tahun.",
+    "A: cocok halaman resmi chs.edu.au/fees-and-scholarship (dibuka QA pagi 29/11/2026): AUD 4.100/unit 2026 & 2027, total AUD 49.200 / 2 tahun; 2 unit/trimester = AUD 8.200. IELTS 6.5 (writing & speaking 6.0) cocok.",
+    "A2/D: poster nama sekolah, kota & angka = caption; periode 'per trimester' tampil; logo Talented jelas; foto perpustakaan umum. B/C/E OK."
    ],
-   "fix": "Butuh pemilik/sesi utama: perbaiki baris AIAT MBA di pricelist (AUD 12.000 per study period / ±24.000 per tahun) atau tambahkan AIAT ke HOLD_SCHOOLS di program_posts.py sampai terverifikasi.",
-   "checked_at": "2026-11-29T06:34:36+07:00",
+   "fix": "",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://aiat.edu.au/fees-and-payments/"
+   "source": "https://www.chs.edu.au/fees-and-scholarship"
   },
   "program:2026-11-27:b": {
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "Cek ulang 27/11/2026 22.58 WIB (caption berubah di commit 2311b2d/903fb94 dan/atau poster dirender ulang 22.37 WIB): poster baru dibuka: 'Certificate III Early Childhood di Melbourne', AUD 1.600, logo Greenwich & Talented jelas, teks tidak terpotong; foto stok mahasiswa (umum).",
-    "Cocok dengan halaman resmi greenwichcollege.edu.au (cek 27/11/2026): 48 minggu, kampus Melbourne (120 Spencer St), IELTS 5.5 atau setara, CRICOS 119586C.",
-    "Harga AUD 1.600/term (±10.400/tahun) TIDAK tercantum di sumber publik Greenwich (halaman kursus tanpa biaya; brosur PDF ECEC tidak bisa dibuka - izin URL tidak dijawab). Register CRICOS 119586C: tuition AUD 23.000/48 minggu - postingan ±55% lebih rendah. Pola Greenwich memang di bawah register (offer letter Adv Dip IT 15.880 vs register 24.000, -34%), tetapi selisih ini lebih besar, jadi ragu = REVISI.",
-    "Klaim 'jurusan dibutuhkan' (JSA Occupation Shortage List 2025, early childhood) wajar."
+    "Cek ulang setelah render ulang 29/11 07:23: poster tidak berubah isi (Greenwich Cert III ECEC Melbourne AUD 1.600/term, ±AUD 10.400/tahun), logo jelas, teks rapi.",
+    "Harga masih belum ada sumber publik; register CRICOS 119586C AUD 23.000/48 minggu (postingan ±55% lebih rendah). Pola Greenwich di bawah register, tetapi selisih besar - ragu = REVISI."
    ],
-   "fix": "Butuh pemilik: konfirmasi 1.600/term berasal dari price list/offer letter resmi Greenwich untuk siswa (bukan harga agen); bila ya, beri putusan LOLOS di run berikut atau sebut sumbernya.",
-   "checked_at": "2026-11-27T22:58:00+07:00",
+   "fix": "Butuh pemilik: konfirmasi AUD 1.600/term dari price list/offer letter resmi Greenwich untuk siswa.",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://www.greenwichcollege.edu.au/health-and-care/certificate-iii-in-early-childhood-education-and-care"
+   "source": "CRICOS 119586C"
   },
   "trust:2026-11-27": {
    "verdict": "LOLOS",
@@ -1165,24 +1162,25 @@
    "verdict": "TOLAK",
    "score": 1,
    "reasons": [
-    "Harga di poster/caption (AUD 1.375/term) sudah diganti: keputusan pemilik 29/11/2026 memakai harga resmi register CRICOS (105303A, AUD 10.000/52 minggu = AUD 2.500/term). Poster lama tidak boleh tayang."
+    "Cek ulang setelah render ulang 29/11 07:23: kini KCBT Diploma of Social Media Marketing, Perth, AUD 1.625/term, ±AUD 6.500/tahun.",
+    "A: register resmi CRICOS 105441B: AUD 10.000 / 52 minggu (= AUD 2.500/term). Postingan 35% lebih rendah (>30%) - selaras keputusan pemilik 29/11 memakai harga register CRICOS untuk KCBT.",
+    "Bidang 'Bisnis & Manajemen' untuk Social Media Marketing (CRICOS: Creative Arts/Communication) kurang tepat. Item sudah lewat tanggal (28/11)."
    ],
-   "fix": "Postingan program KCBT berikutnya otomatis memakai harga baru dari pricelist-data.json.gz.",
-   "checked_at": "2026-11-29T07:00:00+07:00",
-   "model": "claude (QA, keputusan pemilik)",
-   "source": "data/cricos/03425F.json"
+   "fix": "Butuh sesi utama: harga KCBT Dip Social Media Marketing di pricelist ke AUD 2.500/term sesuai keputusan pemilik.",
+   "checked_at": "2026-11-29T14:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "CRICOS 105441B (data/cricos/03425F.json)"
   },
   "program:2026-11-28:n": {
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "Poster dirender ulang 29/11 06:02 WIB: kini Wintec New Zealand Diploma in Enrolled Nursing (Level 5), Hamilton - bidang keperawatan cocok (masalah lama Certificate in Exercise selesai).",
-    "OK (halaman resmi wintec.ac.nz dibuka 29/11/2026): durasi 18 bulan, Hamilton City Campus, intake Feb & Jul 2027, terbuka untuk internasional, IELTS Academic 6.5 semua band (PTE tidak diterima).",
-    "SUMBER_TIDAK_TERBUKA: fee internasional hanya di 'International Fee Guideline' PDF (tidak terbuka); halaman kursus hanya '$9,561*' (tanpa label internasional). NZD 27.600/tahun belum terverifikasi.",
-    "D: poster 'per tahun · ± NZD 27.600/tahun' mengulang; foto banner 'Study in Australia' (konten NZ - diizinkan A4)."
+    "Cek ulang setelah render ulang 29/11 07:23: Wintec NZ Diploma in Enrolled Nursing (L5), Hamilton, NZD 27.600/tahun, 18 bulan; poster kini 'per tahun · 18 bulan' (tidak mengulang).",
+    "SUMBER_TIDAK_TERBUKA: halaman kursus wintec.ac.nz (dibuka 29/11/2026 14.10 WIB) hanya '$9,561* first year' tanpa label internasional; table-of-fees tanpa baris program; PDF International Fee Guideline (redirect ke blob.core.windows.net) gagal dibuka. NZD 27.600 belum terverifikasi.",
+    "OK: 18 bulan, Hamilton City Campus, intake Feb & Jul 2027, IELTS 6.5 semua band (PTE tidak diterima) cocok."
    ],
-   "fix": "Cek ulang run berikutnya; butuh pemilik: kirim International Fee Guideline Wintec 2027 bila ada.",
-   "checked_at": "2026-11-29T06:34:36+07:00",
+   "fix": "Cek ulang run berikutnya; butuh pemilik: kirim International Fee Guideline Wintec 2027.",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.wintec.ac.nz/study-at-wintec/courses/health-and-wellbeing/nursing/new-zealand-diploma-in-enrolled-nursing"
   },
@@ -1228,46 +1226,42 @@
    "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship"
   },
   "program:2026-11-29:a": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 3,
    "reasons": [
-    "Autofix 29/11/2026 (pemilik: 'autofix semua'): slot ini ikut bergeser karena AIAT/CHS ditahan (rotasi deterministik) dan dirender ulang - perlu cek ulang QA.",
-    "SUMBER_TIDAK_TERBUKA: fee internasional MBA ACU tidak tercantum di halaman kursus (versi ?type=International gagal dibuka 2x; halaman International student fees hanya menautkan jadwal PDF 2024/2025; WebSearch domain acu.edu.au tanpa angka).",
-    "Pembanding resmi pemerintah: register CRICOS 084682G Master of Business Administration AUD 78.480 / 104 minggu = ±AUD 39.240/tahun; postingan ±AUD 38.096/tahun (AUD 9.524/term x4) = -2,9% - kemungkinan harga tahun lalu, belum bisa dipastikan.",
-    "Lainnya OK: durasi 2 tahun & kampus North Sydney cocok halaman ACU; poster nama sekolah = caption, logo Talented jelas, teks rapi; foto sesi info Talented (umum). 'per term' = konvensi pricelist (ACU bayar per semester)."
+    "Cek ulang setelah render ulang 29/11 07:22: slot kini Torrens University Australia Master of Business Administration, Adelaide, AUD 9.000/term, ±AUD 36.000/tahun, 1,5 tahun.",
+    "A: register resmi CRICOS 095353M (snapshot 2 Nov 2026): MBA Torrens Adelaide AUD 54.000 / 87 minggu = ±AUD 36.000/tahun - cocok. 'per term' = konvensi pricelist (tahunan/4); Torrens menagih per trimester.",
+    "A2/D: poster sekolah, kota & angka = caption; foto tim Talented di sesi info; logo jelas. IELTS 6.5/PTE 58 wajar. B/C/E OK."
    ],
-   "fix": "Cek ulang run berikutnya; bila fee internasional ACU 2027 terbuka & cocok -> LOLOS. Bila berbeda, perbarui baris ACU MBA di pricelist.",
-   "checked_at": "2026-11-29T06:34:36+07:00",
+   "fix": "Opsional: label periode 'per trimester' (AUD 12.000) lebih tepat untuk Torrens.",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://www.acu.edu.au/course/master-of-business-administration"
+   "source": "CRICOS 095353M (data/cricos/03389E.json)"
   },
   "program:2026-11-29:b": {
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "Autofix 29/11/2026 (pemilik: 'autofix semua'): ECA CHS Health Management ditahan otomatis selama tuition pricelist < AUD 8.200/trimester (HOLD_UNTIL_PRICE); Health Management kini 'Manajemen Kesehatan' (bukan Kesehatan & Keperawatan); baris periode bayar selalu tampil; foto Clovis Community College diblokir. Slot ini berganti sekolah & dirender ulang - perlu cek ulang QA.",
-    "A: halaman resmi chs.edu.au/fees-and-scholarship (dibuka 29/11/2026): Master of Health Management 2026 & 2027 AUD 4.100/unit, total AUD 49.200 (+ enrolment AUD 200) = ±AUD 24.600/tahun, ±AUD 8.200/trimester (2 unit). Postingan 'AUD 7.800/trimester · ±AUD 23.400/tahun' lebih rendah ±5% dari harga resmi 2026/2027 - tidak ada bukti promo.",
-    "D: poster hanya 'AUD 7.800' tanpa keterangan periode (per trimester) maupun estimasi per tahun - bisa dibaca sebagai total biaya; area info kosong.",
-    "Bidang: Health Management dipetakan 'Kesehatan & Keperawatan' (bukan program keperawatan) - kurang tepat. Foto perawat dengan badge kampus AS (Clovis Community College).",
-    "OK: durasi 2 tahun, kampus Brisbane (Fortitude Valley), IELTS 6.5 (writing & speaking min 6.0) cocok halaman kursus resmi."
+    "Cek ulang setelah render ulang 29/11 07:22: slot kini ACU Bachelor of Arts/Master of Teaching (Secondary), Brisbane, AUD 8.906/term, ±AUD 35.624/tahun, 4 tahun.",
+    "A: register resmi CRICOS 109294J: AUD 164.808 / 208 minggu = ±AUD 41.202/tahun; postingan ±13,5% lebih rendah (kemungkinan harga tahun lalu). Halaman kursus ACU (?type=International) gagal dibuka (client_error), WebSearch acu.edu.au tanpa angka.",
+    "C/A2: judul 'S2 Pendidikan & Mengajar' menyesatkan - ini program gabungan S1+S2 4 tahun dari lulusan SMA, bukan S2 murni."
    ],
-   "fix": "Butuh pemilik/sesi utama: perbarui harga CHS Master of Health Management di pricelist ke AUD 8.200/trimester (resmi 2027) atau lampirkan bukti promo; perbaiki template poster program agar menampilkan periode bila info kosong.",
-   "checked_at": "2026-11-29T06:34:36+07:00",
+   "fix": "Butuh pemilik/sesi utama: perbarui harga ACU BA/MTeach (Secondary) di pricelist ke fee 2027 resmi; template program_posts sebaiknya tidak memberi label 'S2' untuk double degree Bachelor/Master.",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://chs.edu.au/fees-and-scholarship/"
+   "source": "CRICOS 109294J (data/cricos/00004G.json)"
   },
   "mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 3,
    "reasons": [
-    "Autofix 29/11/2026 (pemilik: 'autofix semua'): content_mix.py tidak lagi memotong judul di 46 karakter; make_social_cards.py membungkus teks & memperkecil font sampai muat (tanpa '…') dengan margin aman URL. Poster akan dirender ulang - perlu cek ulang QA (bukan LOLOS otomatis).",
-    "A: isi blog cocok halaman resmi Home Affairs (dibuka 29/11/2026): MD115 untuk pengajuan sejak 14 Nov 2025, Prioritas 1/2/3 = 1-4 / 5-8 / 9-12 minggu, ambang 80% & 115%, pengajuan 15 Nov-31 Des dihitung ke alokasi tahun berikutnya. Topik tepat waktu (jendela Nov-Des).",
-    "D: teks poster terpotong 'Kapan waktu terbaik mengajukan visa pelajar Au' (dipotong 46 karakter oleh content_mix.py) dan URL 'info.talentededucationgroup.com/blog' menabrak tepi foto."
+    "Cek ulang setelah render ulang 29/11 07:22: judul poster kini utuh (tidak terpotong), URL blog tidak menabrak foto.",
+    "A: isi sudah dicocokkan QA pagi 29/11/2026 dengan Home Affairs (MD115, prioritas & jendela Nov-Des). Foto banner 'Study in Australia' sesuai konten AU (A4). B/C/E OK."
    ],
-   "fix": "Butuh sesi utama: perpendek baris info blog di scripts/content_mix.py (mis. pakai judul pendek 'Waktu terbaik ajukan visa pelajar AU 2027') atau naikkan batas, render ulang. QA tidak boleh mengubah scripts/blog.json.",
-   "checked_at": "2026-11-29T06:34:36+07:00",
+   "fix": "",
+   "checked_at": "2026-11-29T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa"
+   "source": "https://immi.homeaffairs.gov.au"
   },
   "site:2026-11-29:site-04": {
    "verdict": "LOLOS",

@@ -1286,6 +1286,59 @@
    "checked_at": "2026-11-29T06:34:36+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://pricelist.talentededucationgroup.com/"
+  },
+  "program:2026-11-30:a": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: harga di caption & poster AUD 5.513/trimester (± AUD 16.539/tahun, total 9 trimester AUD 49.617) berasal dari pricelist dengan status 'Sebelum beasiswa', tetapi halaman resmi SIHE Bachelor of Information Technology (sydneyinstitute.edu.au/courses/bachelor-of-information-technology, dicek 30/11/2026) menulis 'Tuition Fee (Without Scholarship)' AUD 58.800 untuk 3 tahun; PDF resmi SIHE Tuition Fees 2025: AUD 19.600/tahun (± AUD 6.533/trimester). Register CRICOS 110405H juga AUD 58.800. Harga postingan ±16% di bawah harga resmi tanpa bukti promo publik - bisa harga khusus agen; jangan dipromosikan di sosmed sebelum dikonfirmasi.",
+    "E: baris bahasa Inggris di caption terpotong ('... for tests on/after 7 Aug 2025; 50 (min…').",
+    "A2/D: poster cocok dengan caption (SIHE, Sydney, AUD 5.513), logo Talented terlihat, teks tidak terpotong. B/C: tidak ada nama master agent/komisi/klaim jaminan. Beasiswa SIHE 25% Offshore (seleksi) tercatat di data/scholarships.json (sumber Study Australia); halaman beasiswa SIHE tidak bisa dibuka (izin akses tidak dijawab)."
+   ],
+   "fix": "Butuh pemilik: konfirmasi apakah AUD 5.513/trimester harga resmi/promo SIHE yang boleh dipublikasikan (sertakan brosur/email SIHE). Bila tidak, perbaiki harga di Excel ke harga resmi (AUD 19.600/tahun) atau tahan SIHE dari promo sosmed.",
+   "checked_at": "2026-11-30T07:08:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://sydneyinstitute.edu.au/courses/bachelor-of-information-technology/"
+  },
+  "program:2026-11-30:n": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: PDF resmi AUT International Student Fees 2027: Bachelor of International Hospitality Management NZD 40.200 tuition per tahun (120 poin) + student services levy NZD 1.259,67 = NZD 41.459,67; 3 tahun, intake Feb/Jul - cocok dengan 'mulai NZD 40.200/tahun' (harga 2027, tahun intake berikutnya).",
+    "Bahasa Inggris IELTS 6.0 (semua band 5.5) cocok dengan halaman program AUT; PTE 50 (min 42) dari english.json.",
+    "A2/D: poster AUT Auckland, NZD 40.200, per tahun · 3 tahun = caption; logo Talented jelas; foto expo Talented (banner Australia) boleh untuk konten NZ. B/C/E OK: tanpa rahasia bisnis, tanpa klaim jaminan, 3 hashtag NZ, tanpa nomor telepon, istilah 'New Zealand' benar.",
+    "Skor 4: universitas besar NZ, harga 2027 resmi & spesifik."
+   ],
+   "fix": "Opsional: judul 'Hospitality, Cookery & Pariwisata' adalah label bidang; programnya Hospitality Management (tanpa cookery).",
+   "checked_at": "2026-11-30T07:08:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.aut.ac.nz/__data/assets/pdf_file/0004/708925/International-Student-Fees-2027-Digital.pdf"
+  },
+  "trust:2026-11-30": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A: kredensial 'Agent Academy - Completed ESOS Act & National Code' cocok dengan data/badges.json; penjelasan ESOS (hak refund, informasi kursus jujur, perlindungan bila sekolah tutup) sesuai kerangka ESOS/TPS dan tidak berlebihan.",
+    "D/E: logo Talented & badge jelas, teks tidak terpotong; caption wajar, 3 hashtag, tanpa nomor telepon. B/C OK.",
+    "Skor 2: postingan kredensial umum (badge sudah ada di footer setiap poster; trust PIER tayang 27/11), foto taman Wikimedia generik."
+   ],
+   "fix": "Opsional: tambahkan link resmi ESOS (education.gov.au) & foto kegiatan Talented agar lebih menarik.",
+   "checked_at": "2026-11-30T07:08:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "data/badges.json"
+  },
+  "mix:2026-11-30:info": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A: F2026L01607 (teks instrumen di legislation.gov.au, versi epub): onshore application charge AUD 1.500, mulai 28 Nov 2026, berlaku antara lain kelas TU (Student) & VC (Temporary Graduate 485). F2026L01503: kondisi 8503 wajib untuk visa 600/601/651 mulai 28 Nov 2026. F2026L00874 item 1229(2)(a)(iv): AUD 5.750 (berlaku 1 Jul 2026) - cocok dengan news.json yang diaudit. PDF resmi di caption tidak terbuka untuk QA (izin akses tidak dijawab) - dipakai versi epub/teks di domain yang sama.",
+    "A2/D: poster '3 UPDATE' menampilkan 2 judul pertama secara utuh; logo jelas; foto expo Talented 'Study in Australia' cocok untuk konten AU. B/C/E OK.",
+    "Skor 2: dua dari tiga update (AUD 1.500 & 8503) sudah tayang di mix:2026-11-28:info dan berita 28/11 - berulang dalam 7 hari."
+   ],
+   "fix": "Opsional: rangkuman minggu depan fokus pada berita baru (mis. WHV 462 Indonesia wajib ballot mulai 1/12/2026).",
+   "checked_at": "2026-11-30T07:08:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html"
   }
  }
 }

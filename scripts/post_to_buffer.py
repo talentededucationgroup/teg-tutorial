@@ -233,6 +233,23 @@ def main():
             print('Buffer channel lookup failed:', str(e2)[:300])
             return 0
     allow = set(cfg.get('services') or [])
+    # ATURAN CHANNEL pemilik 29/11/2026: akun Buffer juga berisi channel bisnis lain (Toko Shin Jun, Bengkel Las).
+    # Konten TEG HANYA ke channel di daftar izin ini; channel lain/baru dibuang (tidak pernah dari list_channels mentah).
+    TEG_ALLOWED = {
+        '6aff3375ece6dfde5f221ba1', '6aff3375ece6dfde5f221ba2', '6aff3375ece6dfde5f221ba3', '6aff3375ece6dfde5f221ba4',  # Google Business TEG
+        '6aff319cece6dfde5f2206b4',  # Facebook
+        '6aff3157ece6dfde5f2203ab',  # Instagram
+        '6aff32d7ece6dfde5f22151d',  # LinkedIn
+        '6aff31ffece6dfde5f220b47',  # YouTube
+        '6aff3328ece6dfde5f221865',  # X
+        '6aff3a05ece6dfde5f22802a',  # TikTok
+    }
+    TEG_FORBIDDEN = {'6b09def98541f09ecbc6f2a0', '6b09def98541f09ecbc6f2a1'}  # Toko SHINJUN Elektronik, Bengkel Las Bintang Samudra
+    dropped = [(c['id'], c.get('displayName') or c.get('name')) for c in chans
+               if c['id'] not in TEG_ALLOWED or c['id'] in TEG_FORBIDDEN]
+    if dropped:
+        print('channels dropped (not in TEG allowlist):', dropped)
+    chans = [c for c in chans if c['id'] in TEG_ALLOWED and c['id'] not in TEG_FORBIDDEN]
     chans = [c for c in chans if not c.get('isQueuePaused') and (not allow or svc(c['service']) in allow)]
     print('channels:', [(svc(c['service']), c.get('displayName') or c.get('name')) for c in chans])
     # wait until freshly built posters are live on GitHub Pages (Buffer must be able to download them)

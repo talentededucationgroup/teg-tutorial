@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-29T00:27:55+00:00",
+ "checked_at": "2026-11-29T00:40:32+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-11-29T00:24:20.785Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-11-29T00:37:21.174Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1749146707221493",
+   "text": "📲 Semua info Talented di satu tempat: cek biaya ku"
   },
   "facebook|reel": {
    "sentAt": "2026-11-29T00:24:01.342Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-11-29T00:24:54.493Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDo2UkhfdDJqV1RfcWE0dVV1R0hJRkdn",
-   "text": "Mau tes PTE Academic? Sekarang ada promo resmi Pea"
+   "sentAt": "2026-11-29T00:30:37.242Z",
+   "link": "https://local.google.com/place?id=7461406532257566671&use=posts&lpsid=CAIQACoeChxtc3BfaDpTckJOTXQxY0wxbkI5QkdGRmt6T3pn",
+   "text": "Musim hujan, nyamuk makin banyak! Raket nyamuk lis"
   },
   "instagram|feed": {
-   "sentAt": "2026-11-28T06:20:17.494Z",
-   "link": "https://www.instagram.com/p/DgRmMauHGXV/",
-   "text": "📌 Rangkuman info visa & studi terbaru minggu ini, "
+   "sentAt": "2026-11-29T00:37:31.939Z",
+   "link": "https://www.instagram.com/p/DgTjw22kbaB/",
+   "text": "📲 Semua info Talented di satu tempat: cek biaya ku"
   },
   "instagram|reel": {
    "sentAt": "2026-11-29T00:25:01.199Z",
@@ -39,9 +39,9 @@
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-11-28T02:28:31.868Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7532269163973652480",
-   "text": "Info beasiswa: VUW Undergraduate International Sch"
+   "sentAt": "2026-11-29T00:37:25.774Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7532603591203921921",
+   "text": "Mau tes PTE Academic? Sekarang ada promo resmi Pea"
   },
   "tiktok|reel": {
    "sentAt": "2026-11-29T00:25:24.466Z",
@@ -49,9 +49,9 @@
    "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
   },
   "twitter|feed": {
-   "sentAt": "2026-11-28T02:52:25.094Z",
-   "link": "https://x.com/1511766381762531332/status/2126509486235845106",
-   "text": "Info penting minggu ini https://pricelist.talented"
+   "sentAt": "2026-11-29T00:37:15.577Z",
+   "link": "https://x.com/1511766381762531332/status/2126837859797590038",
+   "text": "Semua info Talented di satu tempat https://priceli"
   },
   "youtube|reel": {
    "sentAt": "2026-11-29T00:23:53.700Z",

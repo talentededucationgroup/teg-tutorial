@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29T21:21:16+07:00",
+ "version": "2026-11-30T06:10:32+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-11-30-150",
+   "kind": "jobs",
+   "date": "2026-11-30",
+   "priority": 1,
+   "title": {
+    "id": "💼 150 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "en": "💼 150 new overseas job listings (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 150 ตำแหน่ง (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "vi": "💼 150 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "zh": "💼 150 个新的海外职位 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "ja": "💼 海外の新着求人 150 件 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "ko": "💼 새 해외 채용 공고 150건 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 150 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "fr": "💼 150 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "pt": "💼 150 novas vagas no exterior (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "es": "💼 150 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "de": "💼 150 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "it": "💼 150 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "nl": "💼 150 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
+    "ru": "💼 150 новых вакансий за рубежом (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:au-utas-tasmanian-aurora-excellence|open",
    "kind": "scholarship",
@@ -2875,31 +2900,6 @@
    },
    "tab": "accommodation",
    "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
-  },
-  {
-   "id": "sponsored:house-batch-2026-11-18",
-   "kind": "sponsored",
-   "date": "2026-11-18",
-   "priority": 1,
-   "title": {
-    "id": "⭐ 20 sekolah, kampus & beasiswa baru di Sponsored: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia, dll.",
-    "en": "⭐ 20 new featured schools, universities & scholarships: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia and more",
-    "th": "⭐ สถาบัน มหาวิทยาลัย และทุนการศึกษาใหม่ 20 รายการ: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia และอื่น ๆ",
-    "vi": "⭐ 20 trường, đại học & học bổng nổi bật mới: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia và nhiều hơn",
-    "zh": "⭐ 新增 20 所精选院校与奖学金：LPDP、Garuda、Humber、AUT、Oxford Brookes、WSU、Monash Indonesia 等",
-    "ja": "⭐ 注目の学校・大学・奨学金 20 件を追加：LPDP、Garuda、Humber、AUT、Oxford Brookes、WSU、Monash Indonesia など",
-    "ko": "⭐ 추천 학교·대학·장학금 20곳 추가: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia 등",
-    "km": "⭐ សាលា សាកលវិទ្យាល័យ និងអាហារូបករណ៍ពិសេសថ្មី 20៖ LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia និងផ្សេងទៀត",
-    "fr": "⭐ 20 nouvelles écoles, universités et bourses à la une : LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia et plus",
-    "pt": "⭐ 20 novas escolas, universidades e bolsas em destaque: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia e mais",
-    "es": "⭐ 20 nuevas escuelas, universidades y becas destacadas: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia y más",
-    "de": "⭐ 20 neue empfohlene Schulen, Hochschulen & Stipendien: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia und mehr",
-    "it": "⭐ 20 nuove scuole, università e borse in evidenza: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia e altre",
-    "nl": "⭐ 20 nieuwe uitgelichte scholen, universiteiten & beurzen: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia en meer",
-    "ru": "⭐ 20 новых рекомендуемых школ, вузов и стипендий: LPDP, Garuda, Humber, AUT, Oxford Brookes, WSU, Monash Indonesia и другие"
-   },
-   "tab": "programs",
-   "url": "https://pricelist.talentededucationgroup.com/"
   }
  ]
 }

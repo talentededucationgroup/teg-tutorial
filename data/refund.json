@@ -176,8 +176,8 @@
    "summary_ru": "В политике AIT нет специального правила о возврате средств при отказе в визе. Если вы отказываетесь от обучения, подав письменное уведомление до census date, плата за обучение за этот период может быть возвращена; после census date возврат не производится. Регистрационный сбор не возвращается. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "ADELAIDE UNIVERSITY YY",
-   "pricelist_name": "Adelaide University - YY",
+   "key": "ADELAIDE UNIVERSITY",
+   "pricelist_name": "Adelaide University",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -294,8 +294,8 @@
    "auto_updated": false
   },
   {
-   "key": "ALIANCE COLLEGE AIG",
-   "pricelist_name": "Aliance College - AIG",
+   "key": "ALLIANCE COLLEGE",
+   "pricelist_name": "Alliance College",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -508,8 +508,8 @@
    "auto_updated": false
   },
   {
-   "key": "APIC YY",
-   "pricelist_name": "APIC (Asian Pacific International College) - YY",
+   "key": "APIC",
+   "pricelist_name": "Asia Pacific International College (APIC)",
    "official_name": "Asia Pacific International College Pty Ltd (APIC)",
    "cricos_code": "03048D",
    "country": "Australia",
@@ -982,8 +982,8 @@
    "summary_ru": "Если в визе отказано (до начала обучения), уплаченная плата за обучение возвращается за вычетом административного сбора AUD 500. Отказ от обучения после выдачи CoE: ≥28 дней до начала — удерживается 50% платы за обучение за первые 4 модуля; <28 дней — удерживается 75%; после начала возврат не производится (если только не пройдено не менее 4 модулей). Регистрационный сбор, OSHC, плата за проживание и трансфер из аэропорта могут не возвращаться. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "AUSTRALIAN INSTITUTE OF HIGHER EDUCATION AIG",
-   "pricelist_name": "Australian Institute Of Higher Education - AIG (ACHIEVA)",
+   "key": "AUSTRALIAN INSTITUTE OF HIGHER EDUCATION 2",
+   "pricelist_name": "AIH Higher Education (Australian Institute of Higher Education)",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -1210,8 +1210,8 @@
    "summary_ru": "Отказ в визе: возврат неиспользованной платы за обучение за вычетом административного сбора (AUD 500) при наличии письменного подтверждения отказа. Отказ от обучения ≥20 дней до начала: возврат 85% платы за обучение; <20 дней или после начала: возврат не производится; административный сбор/сбор за подачу заявления не возвращается. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "CANTERBURY INSTITUTE OF MANAGEMENT AIG",
-   "pricelist_name": "Canterbury Institute Of Management - AIG (ACHIEVA)",
+   "key": "CANTERBURY INSTITUTE OF MANAGEMENT",
+   "pricelist_name": "Canterbury Institute of Management (CIM)",
    "official_name": "Australian Campus Management Pty Ltd (trading as Canterbury Institute of Management)",
    "cricos_code": "03809A",
    "country": "Australia",
@@ -1310,8 +1310,8 @@
    "summary_ru": "Если в визе отказано (при наличии подтверждения), плата за обучение возвращается за вычетом административного сбора AUD 500 или 5% (в зависимости от того, что меньше). Отказ от обучения не менее чем за 4 недели до начала: удерживается 20% оставшейся платы за обучение; менее чем за 4 недели: удерживается 30%; для VET в течение первых 4 недель после начала: удерживается 50%; после census date возврат не производится. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "CHS YY",
-   "pricelist_name": "CHS (College of Health Sciences) - YY",
+   "key": "CHS",
+   "pricelist_name": "ECA College of Health Sciences (CHS)",
    "official_name": "ECA Higher Education Institute Pty Ltd t/as ECA College of Health Sciences (CHS)",
    "cricos_code": "03932J",
    "country": "Australia",
@@ -1438,8 +1438,8 @@
    "summary_ru": "Если в визе отказано до начала обучения, Collins International College удерживает 5% платы за обучение или $500 (в зависимости от того, что меньше) и возвращает остаток; регистрационный/административный сбор не возвращается. Отказ от обучения за 60 дней или более до начала: аналогичный возврат; за 28-60 дней: 50%; менее чем за 28 дней или после начала: возврат не производится. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "CONCORD INSTITUTE AIG",
-   "pricelist_name": "Concord Institute - AIG",
+   "key": "CONCORD INSTITUTE",
+   "pricelist_name": "Concord Institute",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -1520,8 +1520,8 @@
    "summary_ru": "Если в визе отказано до начала обучения, средства возвращаются полностью за вычетом административного сбора (в документе указано $300) при наличии подтверждения отказа в визе. Отказ от обучения >60 дней до начала: возврат за вычетом $300; 28–60 дней: возвращается 70% платы за обучение за вычетом $300; <28 дней: плата за обучение не возвращается; после начала, как правило, возврат не производится. Сборы, не относящиеся к обучению, после начала и сборы за RPL не возвращаются. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "ECA COLLEGE AIG",
-   "pricelist_name": "ECA College - AIG (ACHIEVA)",
+   "key": "ECA COLLEGE",
+   "pricelist_name": "ECA College",
    "official_name": "Education Centre of Australia (ECA College), RTO 45012",
    "cricos_code": "02644C",
    "country": "Australia",
@@ -1863,8 +1863,8 @@
    "summary_ru": "Отказ в визе до начала обучения: полный возврат платы за обучение (за вычетом сбора за обработку возврата AUD 200); после начала возврат не производится. Отказ от обучения до начала: 50% (>28 дней) или 30% (<28 дней); после начала возврат не производится; регистрационный сбор/сбор за подачу заявления и материалы не возвращаются; заявление на возврат — не позднее 14 дней. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "HELI YY",
-   "pricelist_name": "HELI (Higher Education Leadership Institute) - YY",
+   "key": "HELI",
+   "pricelist_name": "Higher Education Leadership Institute (HELI)",
    "official_name": "",
    "cricos_code": "03845H",
    "country": "Australia",
@@ -2825,8 +2825,8 @@
    "auto_updated": false
   },
   {
-   "key": "OZFORD AIG",
-   "pricelist_name": "OZFORD - AIG (ACHIEVA)",
+   "key": "OZFORD",
+   "pricelist_name": "Ozford Institute of Higher Education",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -3153,8 +3153,8 @@
    "auto_updated": false
   },
   {
-   "key": "SYDNEY CITY COLLEGE OF MANAGEMENT AIG",
-   "pricelist_name": "Sydney City College Of Management - AIG (ACHIEVA)",
+   "key": "SYDNEY CITY COLLEGE OF MANAGEMENT",
+   "pricelist_name": "Sydney City College of Management",
    "official_name": "",
    "cricos_code": "03620C",
    "country": "Australia",
@@ -3395,8 +3395,8 @@
    "summary_ru": "Если в визе отказано до начала обучения, средства возвращаются за вычетом AUD 500 или 5% (в зависимости от того, что меньше); курсы английского языка возвращаются полностью. Отказ от обучения до начала: ≥12 недель — 80%, 4–12 недель — 60%, <4 недель — 40% платы за обучение за первый период; после начала плата за обучение за текущий период не возвращается. Сборы за подачу заявления/регистрацию/обработку не возвращаются. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "TAFE SA INTERNATIONAL YY",
-   "pricelist_name": "TAFE SA International - YY",
+   "key": "TAFE SA INTERNATIONAL",
+   "pricelist_name": "TAFE SA International",
    "official_name": "",
    "cricos_code": "",
    "country": "Australia",
@@ -3595,8 +3595,8 @@
    "summary_ru": "Отказ в визе: плата за обучение возвращается за вычетом AUD 500 или 5% (в зависимости от того, что меньше); требуется подтверждение от Home Affairs. Отказ от обучения до начала (программы на получение степени): удерживается AUD 5,000 (≥28 дней до начала) или AUD 10,000 (≤27 дней до census); после census возврат не производится; сбор за подачу заявления на английский курс, книги/материалы и OSHC не возвращаются. Применяются условия written agreement/Offer Letter школы."
   },
   {
-   "key": "UNISC ADELAIDE YY",
-   "pricelist_name": "UniSC Adelaide - YY",
+   "key": "UNISC ADELAIDE 2",
+   "pricelist_name": "UniSC (University of the Sunshine Coast) - Adelaide",
    "official_name": "",
    "cricos_code": "01595D",
    "country": "Australia",

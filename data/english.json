@@ -323,8 +323,8 @@
    "auto_updated": false
   },
   {
-   "key": "ADELAIDE UNIVERSITY YY",
-   "pricelist_name": "Adelaide University - YY",
+   "key": "ADELAIDE UNIVERSITY",
+   "pricelist_name": "Adelaide University",
    "official_name": "Adelaide University",
    "cricos_code": "04249J",
    "country": "Australia",
@@ -475,8 +475,8 @@
    "auto_updated": false
   },
   {
-   "key": "ALIANCE COLLEGE AIG",
-   "pricelist_name": "Aliance College - AIG",
+   "key": "ALLIANCE COLLEGE",
+   "pricelist_name": "Alliance College",
    "official_name": "Alliance College",
    "cricos_code": "01774A",
    "country": "Australia",
@@ -685,8 +685,8 @@
    "auto_updated": false
   },
   {
-   "key": "APIC YY",
-   "pricelist_name": "APIC (Asian Pacific International College) - YY",
+   "key": "APIC",
+   "pricelist_name": "Asia Pacific International College (APIC)",
    "official_name": "Asia Pacific International College Pty Ltd (APIC)",
    "cricos_code": "03048D",
    "country": "Australia",
@@ -1209,8 +1209,8 @@
    "auto_updated": false
   },
   {
-   "key": "AUSTRALIAN INSTITUTE OF HIGHER EDUCATION AIG",
-   "pricelist_name": "Australian Institute Of Higher Education - AIG (ACHIEVA)",
+   "key": "AUSTRALIAN INSTITUTE OF HIGHER EDUCATION 2",
+   "pricelist_name": "AIH Higher Education (Australian Institute of Higher Education)",
    "official_name": "Australian Institute of Higher Education Pty Ltd",
    "cricos_code": "03147A",
    "country": "Australia",
@@ -1451,8 +1451,8 @@
    "auto_updated": false
   },
   {
-   "key": "CANTERBURY INSTITUTE OF MANAGEMENT AIG",
-   "pricelist_name": "Canterbury Institute Of Management - AIG (ACHIEVA)",
+   "key": "CANTERBURY INSTITUTE OF MANAGEMENT",
+   "pricelist_name": "Canterbury Institute of Management (CIM)",
    "official_name": "Australian Campus Management Pty Ltd trading as Canterbury Institute of Management (CIM)",
    "cricos_code": "03809A",
    "country": "Australia",
@@ -1600,8 +1600,8 @@
    "auto_updated": false
   },
   {
-   "key": "CHS YY",
-   "pricelist_name": "CHS (College of Health Sciences) - YY",
+   "key": "CHS",
+   "pricelist_name": "ECA College of Health Sciences (CHS)",
    "official_name": "ECA Higher Education Institute Pty Limited t/a ECA College of Health Sciences (PRV14334)",
    "cricos_code": "03932J",
    "country": "Australia",
@@ -1706,8 +1706,8 @@
    "auto_updated": false
   },
   {
-   "key": "CONCORD INSTITUTE AIG",
-   "pricelist_name": "Concord Institute - AIG",
+   "key": "CONCORD INSTITUTE",
+   "pricelist_name": "Concord Institute",
    "official_name": "Concord Institute",
    "cricos_code": "03970C",
    "country": "Australia",
@@ -1821,8 +1821,8 @@
    "auto_updated": false
   },
   {
-   "key": "ECA COLLEGE AIG",
-   "pricelist_name": "ECA College - AIG (ACHIEVA)",
+   "key": "ECA COLLEGE",
+   "pricelist_name": "ECA College",
    "official_name": "Education Centre of Australia (ECA) t/a ECA College",
    "cricos_code": "02644C",
    "country": "Australia",
@@ -2120,8 +2120,8 @@
    "auto_updated": false
   },
   {
-   "key": "HELI YY",
-   "pricelist_name": "HELI (Higher Education Leadership Institute) - YY",
+   "key": "HELI",
+   "pricelist_name": "Higher Education Leadership Institute (HELI)",
    "official_name": "Higher Education Leadership Institute (HELI)",
    "cricos_code": "03845H",
    "country": "Australia",
@@ -3108,8 +3108,8 @@
    "auto_updated": false
   },
   {
-   "key": "OZFORD AIG",
-   "pricelist_name": "OZFORD - AIG (ACHIEVA)",
+   "key": "OZFORD",
+   "pricelist_name": "Ozford Institute of Higher Education",
    "official_name": "Ozford Institute of Higher Education Pty Ltd (ACN 165 694 351)",
    "cricos_code": "03429B",
    "country": "Australia",
@@ -3455,8 +3455,8 @@
    "auto_updated": false
   },
   {
-   "key": "SYDNEY CITY COLLEGE OF MANAGEMENT AIG",
-   "pricelist_name": "Sydney City College Of Management - AIG (ACHIEVA)",
+   "key": "SYDNEY CITY COLLEGE OF MANAGEMENT",
+   "pricelist_name": "Sydney City College of Management",
    "official_name": "Sydney City College of Management Pty Ltd (SCCM)",
    "cricos_code": "03620C",
    "country": "Australia",
@@ -3698,8 +3698,8 @@
    "auto_updated": false
   },
   {
-   "key": "TAFE SA INTERNATIONAL YY",
-   "pricelist_name": "TAFE SA International - YY",
+   "key": "TAFE SA INTERNATIONAL",
+   "pricelist_name": "TAFE SA International",
    "official_name": "TAFE SA (RTO 41026, PRV14002)",
    "cricos_code": "00092B",
    "country": "Australia",
@@ -3952,8 +3952,8 @@
    "auto_updated": false
   },
   {
-   "key": "UNISC ADELAIDE YY",
-   "pricelist_name": "UniSC Adelaide - YY",
+   "key": "UNISC ADELAIDE 2",
+   "pricelist_name": "UniSC (University of the Sunshine Coast) - Adelaide",
    "official_name": "University of the Sunshine Coast (UniSC Adelaide, operated by Education Centre of Australia)",
    "cricos_code": "01595D",
    "country": "Australia",

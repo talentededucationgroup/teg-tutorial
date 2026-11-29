@@ -101,7 +101,10 @@ def build(day, closing):
                    f"\n\nDetail lengkap & link resmi ada di tab Berita Imigrasi: {SITE}/?tab=news")
             return dict(base, id=f"mix:{day}:info", title={"id": "Info penting minggu ini"}, caption=cap, url=SITE + '/?tab=news', source=off,
                         country=top[0].get('country') or 'ANY',
-                        spec={"headline": "INFO PENTING MINGGU INI", "hero": f"{len(top)} UPDATE", "info": [n['title']['id'][:46] for n in top[:2]],
+                        spec={"headline": "INFO PENTING MINGGU INI", "hero": f"{len(top)} UPDATE",
+                              # QA 29/11/2026: judul utuh (dulu [:46] -> 'AUD 1.500 untuk visa' tanpa 'yang diajukan di Australia');
+                              # make_social_cards membungkus & memperkecil font sampai muat
+                              "info": [n['title']['id'] for n in top[:2]],
                               "topic": top[0].get('category') or 'visa', "footnote": "Sumber resmi pemerintah · tab Berita Imigrasi"})
     if p == 'testimoni':
         t = TESTI[wk % len(TESTI)]
@@ -127,7 +130,7 @@ def build(day, closing):
                        "Foto dari brosur resmi sekolah.\n\n" f"Lihat programnya: {SITE}/?tab=programs&q=" + urllib.request.quote(names[0]))
                 return dict(base, id=f"mix:{day}:school:{key}", title={"id": f"Kenalan dengan {f['school']}"}, caption=cap,
                             provider=names[0], country=f['country'], url=SITE + '/?tab=programs&q=' + urllib.request.quote(names[0]),
-                            spec={"headline": "KENALAN DENGAN SEKOLAH INI", "hero": f"{f['n']} PROGRAM", "info": [f['school'][:44], city[:44]],
+                            spec={"headline": "KENALAN DENGAN SEKOLAH INI", "hero": f"{f['n']} PROGRAM", "info": [f['school'], city],
                                   "footnote": "Harga perkiraan; final mengikuti offer letter resmi sekolah"})
         p = 'tips'
     if p == 'blog':
@@ -136,8 +139,10 @@ def build(day, closing):
             b = posts[wk % len(posts)]
             url = f"{INFO}/blog/{b['slug']}/"
             cap = f"📝 Dari blog Talented: {b['title']['id']}\n\n{b.get('description', {}).get('id', '')}\n\nBaca lengkap: {url}"
-            return dict(base, id=f"mix:{day}:blog:{b['slug'][:40]}", title={"id": b['title']['id'][:90]}, caption=cap, url=url,
-                        spec={"headline": "BACA DI BLOG TALENTED", "hero": "ARTIKEL", "info": [b['title']['id'][:46], "info.talentededucationgroup.com/blog"],
+            return dict(base, id=f"mix:{day}:blog:{b['slug'][:40]}", title={"id": b['title']['id'] if len(b['title']['id']) <= 90 else b['title']['id'][:90].rsplit(' ', 1)[0]}, caption=cap, url=url,
+                        spec={"headline": "BACA DI BLOG TALENTED", "hero": "ARTIKEL",
+                              # QA 29/11/2026: judul blog utuh (dulu [:46] -> 'visa pelajar Au'); URL dibungkus dengan margin aman
+                              "info": [b['title']['id'], "info.talentededucationgroup.com/blog"],
                               "topic": "visa", "footnote": "Ditulis dari sumber resmi"})
         p = 'tips'
     if p == 'kami':
@@ -157,7 +162,7 @@ def build(day, closing):
                    f"Jawaban: B) {opts[1]}. {tip['cap']}")
             return dict(base, id=f"mix:{day}:kuis", title={"id": "Kuis: " + q}, caption=cap, source=tip['src'],
                         country='NZ' if 'NZD' in tip['hero'] else 'AU',
-                        spec={"headline": "KUIS: " + tip['head'][:34], "hero": "A · B · C?", "info": [f"A) {opts[0]}", f"B) {opts[1]}   C) {opts[2]}"],
+                        spec={"headline": "KUIS: " + tip['head'], "hero": "A · B · C?", "info": [f"A) {opts[0]}", f"B) {opts[1]}   C) {opts[2]}"],
                               "topic": tip['topic'], "footnote": "Jawaban ada di caption"})
     cap = f"💡 {tip['cap']}"
     return dict(base, id=f"mix:{day}:tips", title={"id": tip['head'].title()}, caption=cap, source=tip['src'],

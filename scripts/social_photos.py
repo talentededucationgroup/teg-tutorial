@@ -126,6 +126,17 @@ def resolve_provider(provider):
     return None
 
 
+def library_files(sl):
+    """foto library yang boleh dipakai: credits.json {"<file>": {"blocked": true}} = jangan dipakai
+    (QA 29/11/2026: foto perawat berbadge Clovis Community College/AS dipakai untuk poster sekolah Australia)"""
+    d = os.path.join(ROOT, 'social', 'library', sl)
+    try:
+        cj = json.load(open(os.path.join(d, 'credits.json'), encoding='utf-8'))
+    except Exception:
+        cj = {}
+    return [f for f in sorted(glob.glob(os.path.join(d, '*.[jp][pn]g'))) if not (cj.get(os.path.basename(f)) or {}).get('blocked')]
+
+
 RECENT = os.path.join(ROOT, 'social', 'library', 'recent.json')
 
 
@@ -165,7 +176,7 @@ def get_photo(country, seed, provider=None):
         from PIL import Image
         if provider:
             sl = resolve_provider(provider) or (('topic-' + slug(provider[6:])) if provider.startswith('Topik ') else slug(provider))
-            lib = sorted(glob.glob(os.path.join(ROOT, 'social', 'library', sl, '*.[jp][pn]g')))
+            lib = library_files(sl)
             if lib:
                 pick = _pick_fresh(lib, seed)
                 cr = f"Foto: {provider}"

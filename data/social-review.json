@@ -1079,6 +1079,7 @@
    "verdict": "TOLAK",
    "score": 1,
    "reasons": [
+    "Autofix 29/11/2026 (pemilik: 'autofix semua'): AIAT masuk HOLD_SCHOOLS (program_posts.py) sampai harga resmi diterapkan; slot ini berganti sekolah lain & dirender ulang - perlu cek ulang QA.",
     "Poster dirender ulang 29/11 06:13 WIB: kini AIAT Master of Business Administration (Leadership and Innovation), Melbourne, 'AUD 3.750/term · ±AUD 15.000/tahun'.",
     "A: halaman resmi aiat.edu.au/fees-and-payments (dibuka 29/11/2026): AUD 3.000/subject, total AUD 48.000 untuk 16 subject / 2 tahun = ±AUD 24.000/tahun (register CRICOS 114040M juga AUD 48.000/104 minggu). Postingan 37,5% lebih rendah - salah fakta/menyesatkan (>30%). Studi 4 periode dalam 2 tahun (bukan 4 term/tahun).",
     "OK: IELTS 6.5 (no band <6.0)/PTE 55 (no skill <45) cocok; kampus Melbourne 341 Queen St; poster logo jelas, nama sekolah = caption."
@@ -1189,11 +1190,12 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
+    "Autofix 29/11/2026 (pemilik: 'autofix semua'): judul berita tidak lagi dipotong 46 karakter (poster dirender ulang hanya untuk perbaikan). JANGAN tayang ulang: sudah tayang 28/11 - GUID ini masuk data/social-autopost.json 'do_not_post'.",
     "Poster dirender ulang 29/11 06:22 WIB setelah judul news.json diperbarui (commit 45cc9d6): kedua baris info kini terpotong di 46 karakter - 'Australia: biaya tambahan AUD 1.500 untuk visa' (bagian 'yang diajukan di Australia' hilang, bisa disalahpahami berlaku untuk semua visa termasuk visa pelajar dari luar Australia) dan \"...kondisi 8503 'No\".",
     "A: isi caption benar (F2026L01607; biaya onshore AUD 1.500 mulai 28/11/2026; 485 AUD 5.750 + 1.500 = 7.250 bila diajukan di Australia; audit pagi ini).",
     "Skor 2: versi sebelumnya sudah tayang 28/11 13.20 WIB di IG/FB feed - kirim ulang = duplikat."
    ],
-   "fix": "Tidak perlu tayang ulang. Bila ingin, judul ID news.json dipendekkan <=46 karakter (mis. 'AU: +AUD 1.500 bila visa diajukan di Australia') - tidak diubah QA karena judul berita situs baru diperbarui pagi ini.",
+   "fix": "Tidak perlu tayang ulang (do_not_post). Tidak perlu tayang ulang. Bila ingin, judul ID news.json dipendekkan <=46 karakter (mis. 'AU: +AUD 1.500 bila visa diajukan di Australia') - tidak diubah QA karena judul berita situs baru diperbarui pagi ini.",
    "checked_at": "2026-11-29T06:34:36+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf"
@@ -1229,6 +1231,7 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
+    "Autofix 29/11/2026 (pemilik: 'autofix semua'): slot ini ikut bergeser karena AIAT/CHS ditahan (rotasi deterministik) dan dirender ulang - perlu cek ulang QA.",
     "SUMBER_TIDAK_TERBUKA: fee internasional MBA ACU tidak tercantum di halaman kursus (versi ?type=International gagal dibuka 2x; halaman International student fees hanya menautkan jadwal PDF 2024/2025; WebSearch domain acu.edu.au tanpa angka).",
     "Pembanding resmi pemerintah: register CRICOS 084682G Master of Business Administration AUD 78.480 / 104 minggu = ±AUD 39.240/tahun; postingan ±AUD 38.096/tahun (AUD 9.524/term x4) = -2,9% - kemungkinan harga tahun lalu, belum bisa dipastikan.",
     "Lainnya OK: durasi 2 tahun & kampus North Sydney cocok halaman ACU; poster nama sekolah = caption, logo Talented jelas, teks rapi; foto sesi info Talented (umum). 'per term' = konvensi pricelist (ACU bayar per semester)."
@@ -1242,6 +1245,7 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
+    "Autofix 29/11/2026 (pemilik: 'autofix semua'): ECA CHS Health Management ditahan otomatis selama tuition pricelist < AUD 8.200/trimester (HOLD_UNTIL_PRICE); Health Management kini 'Manajemen Kesehatan' (bukan Kesehatan & Keperawatan); baris periode bayar selalu tampil; foto Clovis Community College diblokir. Slot ini berganti sekolah & dirender ulang - perlu cek ulang QA.",
     "A: halaman resmi chs.edu.au/fees-and-scholarship (dibuka 29/11/2026): Master of Health Management 2026 & 2027 AUD 4.100/unit, total AUD 49.200 (+ enrolment AUD 200) = ±AUD 24.600/tahun, ±AUD 8.200/trimester (2 unit). Postingan 'AUD 7.800/trimester · ±AUD 23.400/tahun' lebih rendah ±5% dari harga resmi 2026/2027 - tidak ada bukti promo.",
     "D: poster hanya 'AUD 7.800' tanpa keterangan periode (per trimester) maupun estimasi per tahun - bisa dibaca sebagai total biaya; area info kosong.",
     "Bidang: Health Management dipetakan 'Kesehatan & Keperawatan' (bukan program keperawatan) - kurang tepat. Foto perawat dengan badge kampus AS (Clovis Community College).",
@@ -1256,6 +1260,7 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
+    "Autofix 29/11/2026 (pemilik: 'autofix semua'): content_mix.py tidak lagi memotong judul di 46 karakter; make_social_cards.py membungkus teks & memperkecil font sampai muat (tanpa '…') dengan margin aman URL. Poster akan dirender ulang - perlu cek ulang QA (bukan LOLOS otomatis).",
     "A: isi blog cocok halaman resmi Home Affairs (dibuka 29/11/2026): MD115 untuk pengajuan sejak 14 Nov 2025, Prioritas 1/2/3 = 1-4 / 5-8 / 9-12 minggu, ambang 80% & 115%, pengajuan 15 Nov-31 Des dihitung ke alokasi tahun berikutnya. Topik tepat waktu (jendela Nov-Des).",
     "D: teks poster terpotong 'Kapan waktu terbaik mengajukan visa pelajar Au' (dipotong 46 karakter oleh content_mix.py) dan URL 'info.talentededucationgroup.com/blog' menabrak tepi foto."
    ],

@@ -114,8 +114,9 @@ def base_canvas(bg):
             d.line([(0, yy), (W, yy)], fill=soft[:3] + (140,), width=2)
     elif k == 'plus':
         r = random.Random(str(bg))
-        for _ in range(16):
-            x, y = r.randint(40, W - 40), r.randint(30, 700)
+        for _ in range(12):
+            # QA 29/11/2026: tanda '+' dulu acak sampai y=700 dan menimpa angka ('35.624' terbaca '35,624') -> hanya pita atas
+            x, y = r.randint(300, W - 40), r.randint(30, 200)
             d.rectangle([x - 14, y - 3, x + 14, y + 3], fill=acc); d.rectangle([x - 3, y - 14, x + 3, y + 14], fill=acc)
     elif k == 'arc':
         d.pieslice([W - 420, -420, W + 420, 420], 90, 180, fill=soft)
@@ -288,6 +289,68 @@ def wrap(d, text, f, maxw, maxlines=2):
             lines[-1] = lines[-1].rsplit(' ', 1)[0]
         lines[-1] += '…'
     return lines
+
+
+SAFE = 12  # QA 29/11/2026: margin aman kanan supaya URL/teks tidak menempel tepi foto
+
+
+def fit_wrap(d, text, maker, size, maxw, maxlines, minsize=16):
+    """QA 29/11/2026 (blog 'visa pelajar Au', info '1.500 untuk visa'): teks DIBUNGKUS & font diperkecil sampai muat,
+    tidak dipotong di tengah kata/kalimat. Kembalikan (font, lines). Bila di ukuran minimum tetap tidak muat dalam
+    maxlines, baris ditambah (bukan dipotong)."""
+    maxw = maxw - SAFE
+    s = size
+    while True:
+        f = maker(s)
+        ls = wrap(d, text, f, maxw, 99)
+        if len(ls) <= maxlines and all(tw(d, l_, f) <= maxw for l_ in ls):
+            return f, ls
+        if s <= minsize:
+            break
+        s -= 2
+    f = maker(minsize)
+    out = []
+    for l_ in wrap(d, text, f, maxw, 99):
+        if tw(d, l_, f) <= maxw:
+            out.append(l_); continue
+        cur = ''  # satu kata/URL yang lebih lebar dari kolom: pecah per karakter (tanpa '…')
+        for ch in l_:
+            if cur and tw(d, cur + ch, f) > maxw:
+                out.append(cur); cur = ch
+            else:
+                cur += ch
+        if cur:
+            out.append(cur)
+    return f, out
+
+
+def draw_info(d, info, x, y, maxw, limit, size, cols, gap=8, lines0=4, lines1=2, minsize=14):
+    """Gambar baris info (maks. 2) tanpa memotong: ukuran font diturunkan bersama sampai semua baris muat
+    secara vertikal di atas 'limit'. Baris pertama (mis. periode bayar 'per trimester') selalu tampil."""
+    info = [i for i in info if i][:2]
+    if not info:
+        return y
+    s = size
+    while True:
+        plan = [fit_wrap(d, ln, lambda z: mont(z, 'Bold'), s, maxw, lines0 if i == 0 else lines1, min(s, minsize)) for i, ln in enumerate(info)]
+        need = sum(sum(th(d, l_, f) + gap for l_ in ls) for f, ls in plan)
+        if y + need <= limit or s <= minsize:
+            break
+        s -= 2
+    if y + need > limit and len(plan) > 1:
+        plan = plan[:1]  # tetap tidak muat: baris kedua dilepas, baris pertama utuh
+    for i, (f, ls) in enumerate(plan):
+        for l_ in ls:
+            _, h_ = draw_t(d, (x, y), l_, f, cols[min(i, len(cols) - 1)]); y += h_ + gap
+    return y
+
+
+def draw_head(d, text, x, y, maxw, start, low, col, maxlines=2, gap=10):
+    """judul: dibungkus & diperkecil sampai muat (tanpa '…')"""
+    f, ls = fit_wrap(d, text, anton, start, maxw, maxlines, low)
+    for ln in ls:
+        _, h_ = draw_t(d, (x, y), ln, f, col); y += h_ + gap
+    return y
 
 
 def fit_person(im, Wb, Hb):
@@ -517,6 +580,8 @@ def derive(kind, title, sub, country, provider, spec):
         tt = re.sub(r'^(Selandia Baru|New Zealand)\s*:', 'NZ:', t)
         tt = re.sub(r'^(Amerika Serikat|United States)\s*:', 'AS:', tt)
         head = ' '.join(tt.upper().split()[:12])
+    elif spec.get('headline'):
+        head = ' '.join(head.upper().split()[:12])  # QA 29/11/2026: judul dari generator tidak dipotong di 6 kata (dibungkus saat render)
     else:
         head = ' '.join(head.upper().split()[:6])
     info = list(spec.get('info') or [])
@@ -564,9 +629,10 @@ LAYOUT_NAMES = {'T': 'Tipografi berita resmi', 'A': 'Foto kanan diagonal', 'B': 
 def foot_t(d, x, y, text, col, maxw):
     """catatan kaki (*Syarat & ketentuan / Data: Adzuna): dibungkus sesuai lebar kolom teks supaya tidak menimpa foto"""
     f = mont(18, 'Medium')
-    lines = wrap(d, text, f, max(200, maxw), 2)
-    if len(lines) > 1:  # QA 27/11/2026 (NZMA): 2 baris -> font lebih kecil
-        f = mont(16, 'Medium'); lines = wrap(d, text, f, max(200, maxw), 2)
+    lines = wrap(d, text, f, max(200, maxw) - SAFE, 99)
+    if len(lines) > 1 or any(tw(d, l_, f) > max(200, maxw) - SAFE for l_ in lines):
+        # QA 27/11/2026 (NZMA): 2 baris -> font lebih kecil; QA 29/11/2026: tanpa '…' & URL tidak melewati kolom
+        f, lines = fit_wrap(d, text, lambda z: mont(z, 'Medium'), 16, max(200, maxw), 3, 12)
     hs = [th(d, ln, f) + 4 for ln in lines]
     ymax = FOOT_Y - 32  # jangan sampai menimpa baris hak cipta (FOOT_Y - 24)
     if y + sum(hs) > ymax:
@@ -655,20 +721,14 @@ def render(c, lay, pal, photo, logo_path):
 
     if lay == 'A':
         x, y, maxw = M, 236, 500
-        fh = fit_font(d, c['head'], anton, maxw, 70, 40)
-        for ln in wrap(d, c['head'], fh, maxw, 2):
-            _, h_ = draw_t(d, (x, y), ln, fh, tx); y += h_ + 12
+        y = draw_head(d, c['head'], x, y, maxw, 70, 40, tx, 2, 12)
         y += 10
         if c['hero']:
             fhero = fit_font(d, c['hero'], anton, 440, 250, 90)
             _, h_ = draw_t(d, (x, y), c['hero'], fhero, tx); y += h_ + 18
             d.rectangle([x, y, x + min(440, tw(d, c['hero'], fhero)), y + 10], fill=ac); y += 30
         y += price_line(d, x, y, c['price'], c['unit'], ac, 42, 470)
-        fi = mont(30, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, 450, 3 if i == 0 else 2):
-                if y + 32 > limit - 30: break
-                _, h_ = draw_t(d, (x, y), l2, fi, tx if i else ac); y += h_ + 10
+        y = draw_info(d, c['info'], x, y, 450, limit - 30, 30, (ac, tx), 10)
         foot_t(d, x, min(y + 6, limit - 20), c['foot'], tx, locals().get('maxw', W - M - x))
     elif lay == 'B':
         if c['hero']:
@@ -678,16 +738,10 @@ def render(c, lay, pal, photo, logo_path):
             d.rectangle([bx0, by0, bx0 + hw + 50, by0 + hh + 50], fill=ACC)
             draw_t(d, (bx0 + 25, by0 + 25), c['hero'], fhero, GREEN)
         x, y, maxw = M, 470, 660
-        fh = fit_font(d, c['head'], anton, maxw, 66, 40)
-        for ln in wrap(d, c['head'], fh, maxw, 2):
-            _, h_ = draw_t(d, (x, y), ln, fh, tx); y += h_ + 10
+        y = draw_head(d, c['head'], x, y, maxw, 66, 40, tx, 2, 10)
         y += 14
         y += price_line(d, x, y, c['price'], c['unit'], ac, 40, 640) + (8 if c['price'] else 0)
-        fi = mont(28, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, 650, 3 if i == 0 else 2):
-                if y + 28 > limit - 26: break
-                _, h_ = draw_t(d, (x, y), l2, fi, ac if i == 0 else tx); y += h_ + 10
+        y = draw_info(d, c['info'], x, y, 650, limit - 26, 28, (ac, tx), 10)
         foot_t(d, x, min(y + 4, limit - 18), c['foot'], tx, locals().get('maxw', W - M - x))
     elif lay == 'C':
         y0 = 500
@@ -700,23 +754,15 @@ def render(c, lay, pal, photo, logo_path):
             x2 = x
         maxw = W - M - x2
         y = y0
-        fh = fit_font(d, c['head'], anton, maxw, 72 if not c['hero'] else 60, 34)
-        for ln in wrap(d, c['head'], fh, maxw, 2):
-            _, h_ = draw_t(d, (x2, y), ln, fh, tx); y += h_ + 8
+        y = draw_head(d, c['head'], x2, y, maxw, 72 if not c['hero'] else 60, 34, tx, 2, 8)
         y += 10
         y += price_line(d, x2, y, c['price'], c['unit'], ac, 32, maxw) + (6 if c['price'] else 0)
-        fi = mont(24 if not c['hero'] else 21, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, maxw, 3 if i == 0 else 2):
-                if y + 26 > limit - 22: break
-                _, h_ = draw_t(d, (x2, y), l2, fi, ac if i == 0 else tx); y += h_ + 8
+        y = draw_info(d, c['info'], x2, y, maxw, limit - 46, 24 if not c['hero'] else 21, (ac, tx), 8)
         foot_t(d, M, limit - 18, c['foot'], tx, locals().get('maxw', W - M - M))
     elif lay == 'D':
         x, y = M, 236
         maxw = 580
-        fh = fit_font(d, c['head'], anton, maxw, 64, 36)
-        for ln in wrap(d, c['head'], fh, maxw, 2):
-            _, h_ = draw_t(d, (x, y), ln, fh, tx); y += h_ + 10
+        y = draw_head(d, c['head'], x, y, maxw, 64, 36, tx, 2, 10)
         y += 16
         hero = c['hero']
         num, pct = (hero[:-1], '%') if hero.endswith('%') else (hero, '')
@@ -731,11 +777,7 @@ def render(c, lay, pal, photo, logo_path):
             d.rectangle([x, y, x + bw_, y + 58], fill=ac)
             price_line(d, x + 18, y + 9, c['price'], c['unit'], GREEN if dark else (255, 255, 255), 34, bw_ - 36)
             y += 74
-        fi = mont(27, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, 550, 3 if i == 0 else 2):  # jangan menimpa foto kanan
-                if y + 28 > limit - 24: break
-                _, h_ = draw_t(d, (x, y), l2, fi, ac if i == 0 else tx); y += h_ + 8
+        y = draw_info(d, c['info'], x, y, 550, limit - 24, 27, (ac, tx), 8)  # jangan menimpa foto kanan
         foot_t(d, x, min(y + 4, limit - 18), c['foot'], tx, locals().get('maxw', W - M - x))
     return im.convert('RGB')
 
@@ -771,12 +813,7 @@ def render_news(c, pal):
         _, h_ = draw_t(d, (x, y), ln, f, tx); y += int(size * 1.12)
     y += 14
     d.rectangle([x, y, x + 140, y + 8], fill=ac); y += 28
-    fi = mont(28, 'Bold')
-    for i, ln in enumerate(c['info'][:2]):
-        for l2 in wrap(d, ln, fi, maxw, 3 if i == 0 else 2):
-            if y + 34 > limit:
-                break
-            _, h_ = draw_t(d, (x, y), l2, fi, ac if i == 0 else tx); y += h_ + 12
+    y = draw_info(d, c['info'], x, y, maxw, limit, 28, (ac, tx), 12)
     logo_talented(im, True, 150)
     footer_and_banner(im, True, ac)
     return im.convert('RGB')
@@ -815,10 +852,7 @@ def render_extra(c, lay, pal, photo, logo_path):
             im.paste(fit_person(photo, 400, 470), (604, 214))
         x, y = M, 250
         words = c['head'].split()
-        fh = anton(84)
-        lines = wrap(d, c['head'], fh, 500, 3)
-        while len(lines) > 3 or max(tw(d, l_, fh) for l_ in lines) > 500:
-            fh = anton(fh.size - 4); lines = wrap(d, c['head'], fh, 500, 3)
+        fh, lines = fit_wrap(d, c['head'], anton, 84, 500 + SAFE, 3, 36)  # QA 29/11/2026: tanpa '…'
         for i, ln in enumerate(lines):
             if i == len(lines) - 1:
                 lw_ = tw(d, ln, fh); lh_ = th(d, ln, fh)
@@ -832,11 +866,7 @@ def render_extra(c, lay, pal, photo, logo_path):
             fhero = fit_font(d, c['hero'], anton, 500, 150, 70)
             _, h_ = draw_t(d, (x, y), c['hero'], fhero, ac if dark else tx); y += h_ + 16
         y += price_line(d, x, y, c['price'], c['unit'], ac, 36, 500)
-        fi = mont(27, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, 520, 3 if i == 0 else 2):
-                if y + 28 > limit - 22: break
-                _, h_ = draw_t(d, (x, y), l2, fi, tx); y += h_ + 8
+        y = draw_info(d, c['info'], x, y, 520, limit - 40, 27, (tx, tx), 8)
         foot_t(d, x, min(y + 6, limit - 18), c['foot'], tx, 480)  # E: foto di kanan
     elif lay == 'F':  # boarding pass
         tk = (0xF6, 0xF1, 0xE6)
@@ -858,19 +888,13 @@ def render_extra(c, lay, pal, photo, logo_path):
         draw_t(d, (x0 + 34, y0 + 70), 'INDONESIA' + arrow + dest, fr, ink)
         y = y0 + 70 + th(d, 'INDONESIA', fr) + 26
         d.line([(x0 + 34, y), (cut - 34, y)], fill=(0xC8, 0x90, 0x1A), width=4); y += 22
-        fh = fit_font(d, c['head'], anton, cut - x0 - 70, 44, 28)
-        for ln in wrap(d, c['head'], fh, cut - x0 - 70, 2):
-            _, h_ = draw_t(d, (x0 + 34, y), ln, fh, ink); y += h_ + 8
+        y = draw_head(d, c['head'], x0 + 34, y, cut - x0 - 70, 44, 28, ink, 2, 8)
         y += 10
         if c['hero']:
             fhero = fit_font(d, c['hero'], anton, cut - x0 - 70, 120, 60)
             _, h_ = draw_t(d, (x0 + 34, y), c['hero'], fhero, (0xC8, 0x90, 0x1A)); y += h_ + 14
         y += price_line(d, x0 + 34, y, c['price'], c['unit'], ink, 30, cut - x0 - 70)
-        fi = mont(24, 'Bold')
-        for ln in c['info'][:2]:
-            for l2 in wrap(d, ln, fi, cut - x0 - 70, 2):
-                if y + 24 > y1 - 26: break
-                _, h_ = draw_t(d, (x0 + 34, y), l2, fi, ink); y += h_ + 6
+        y = draw_info(d, c['info'], x0 + 34, y, cut - x0 - 70, y1 - 20, 24, (ink, ink), 6, 3, 3)
         foot_t(d, M, limit - 18, c['foot'], tx, locals().get('maxw', W - M - M))
     elif lay == 'G':  # calendar deadline
         m = re.match(r'(\d{4})-(\d{2})-(\d{2})', c['dl'] or '')
@@ -888,14 +912,8 @@ def render_extra(c, lay, pal, photo, logo_path):
         draw_t(d, (cx0 + (cw - tw(d, 'DEADLINE', fdl)) // 2, cy0 + ch - 50), 'DEADLINE', fdl, (0xC8, 0x90, 0x1A))
         x, y = M, cy0 + ch + 26
         maxw = 640
-        fh = fit_font(d, c['head'], anton, maxw, 54, 30)
-        for ln in wrap(d, c['head'], fh, maxw, 1):
-            _, h_ = draw_t(d, (x, y), ln, fh, tx); y += h_ + 8
-        fi = mont(26, 'Bold')
-        for i, ln in enumerate(c['info'][:1]):
-            for l2 in wrap(d, ln, fi, 640, 3 if i == 0 else 2):
-                if y + 26 > limit - 20: break
-                _, h_ = draw_t(d, (x, y), l2, fi, ac); y += h_ + 6
+        y = draw_head(d, c['head'], x, y, maxw, 54, 30, tx, 2, 8)
+        y = draw_info(d, c['info'][:1], x, y, 640, limit - 20, 26, (ac,), 6)
         if c['hero']:
             st = stamp(c['hero'], None, ac, GREEN, angle=8, size=96)
             im.alpha_composite(st, (cx0 + cw - 40, cy0 + 60))
@@ -914,9 +932,12 @@ def render_extra(c, lay, pal, photo, logo_path):
             else:
                 cur = n
         lines.append(cur)
-        lines = lines[:4]
-        size = 120
-        while size > 50 and (max(tw(d, l_, anton(size)) for l_ in lines) > maxw or len(lines) * size * 1.08 > 330):
+        if len(lines) > 4:  # QA 29/11/2026: judul panjang tidak dipotong - dibungkus ulang maks. 4 baris
+            fh, lines = fit_wrap(d, c['head'], anton, 92, maxw, 4, 40)
+            size = fh.size
+        else:
+            size = 120
+        while size > 40 and (max(tw(d, l_, anton(size)) for l_ in lines) > maxw or len(lines) * size * 1.08 > 330):
             size -= 4
         fh = anton(size)
         hi = max(range(len(lines)), key=lambda i: len(lines[i])) if len(lines) > 1 else 0
@@ -930,11 +951,7 @@ def render_extra(c, lay, pal, photo, logo_path):
             y += lh_ + 20
         y += 6
         y += price_line(d, x, y, c['price'], c['unit'], ac, 34, maxw)
-        fi = mont(26, 'Bold')
-        for i, ln in enumerate(c['info'][:2]):
-            for l2 in wrap(d, ln, fi, maxw, 3 if i == 0 else 2):
-                if y + 26 > limit - 20: break
-                _, h_ = draw_t(d, (x, y), l2, fi, ac if i == 0 else tx); y += h_ + 6
+        y = draw_info(d, c['info'], x, y, maxw, limit - 40, 26, (ac, tx), 6)
         foot_t(d, x, min(y + 6, limit - 18), c['foot'], tx, locals().get('maxw', W - M - x))
         if c['hero']:
             sz = 110
@@ -960,14 +977,8 @@ def _polaroid(photo, w, h, angle, ink):
 
 
 def _stack_head(d, text, x, y, maxw, col, lines=3, start=78, low=40):
-    size = start
-    while size > low:
-        ls = wrap(d, text, anton(size), maxw, 9)
-        if len(ls) <= lines and max(tw(d, l_, anton(size)) for l_ in ls) <= maxw:
-            break
-        size -= 4
-    f = anton(size)
-    for ln in wrap(d, text, f, maxw, lines):
+    f, ls = fit_wrap(d, text, anton, start, maxw, lines, low)  # QA 29/11/2026: tanpa '…'
+    for ln in ls:
         _, h_ = draw_t(d, (x, y), ln, f, col); y += h_ + 10
     return y
 
@@ -1015,9 +1026,7 @@ def render_new(c, lay, pal, photo, logo_path):
         d.polygon([(0, top - 8), (W, top - 78), (W, top - 64), (0, top + 6)], fill=ac)
         plate = bool(photos)
         x, y, maxw = M, top + 6, W - 2 * M
-        fh = fit_font(d, c['head'], anton, maxw, 66, 46)
-        for ln in wrap(d, c['head'], fh, maxw, 2):
-            _, h_ = draw_t(d, (x, y), ln, fh, tx); y += h_ + 8
+        y = draw_head(d, c['head'], x, y, maxw, 66, 40, tx, 2, 8)
         y += 4
     maxw = W - M - x if lay == 'K' else 400  # I/J: jangan menimpa foto di kanan
     if c['hero']:
@@ -1027,12 +1036,7 @@ def render_new(c, lay, pal, photo, logo_path):
             d.rectangle([x - 12, y - 6, x + hw + 14, y + hh + 16], fill=ac)
             draw_t(d, (x, y), c['hero'], fhero, GREEN); y += hh + 30
     y += price_line(d, x, y, c['price'], c['unit'], ac, 34, 560)
-    fi = mont(26, 'Bold')
-    for i, ln in enumerate(c['info'][:2]):
-        for l2 in wrap(d, ln, fi, maxw, 3 if i == 0 else 2):
-            if y + 28 > limit - 22: break
-            f2 = fi if tw(d, l2, fi) <= maxw else fit_font(d, l2, lambda s_: mont(s_, 'Bold'), maxw, 26, 14)  # QA 27/11/2026: URL panjang jangan menimpa foto
-            _, h_ = draw_t(d, (x, y), l2, f2, tx); y += h_ + 6
+    y = draw_info(d, c['info'], x, y, maxw, limit - 40, 26, (tx, tx), 6)  # QA 27/11 & 29/11/2026: URL/teks panjang dibungkus, tidak menimpa foto
     foot_t(d, x, min(y + 6, limit - 18), c['foot'], tx, locals().get('maxw', W - M - x))
     logo_talented(im, dark, 140 if plate else 150, plate=plate)
     logo_provider(im, logo_path)

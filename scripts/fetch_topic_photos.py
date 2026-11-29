@@ -25,6 +25,9 @@ TOPICS = {
 }
 LIC = {'CC0', 'PUBLIC DOMAIN', 'CC BY 4.0', 'CC BY 3.0', 'CC BY 2.5', 'CC BY 2.0'}
 BAD = re.compile(r'map|logo|coin of|stamp|flag|seal|crest|diagram|chart|poster|sign|1[89]\d\d|protest|police|military|army|navy|crash|accident|fire|grave|nude|drawing|illustration|painting|engraving|vector|screenshot', re.I)
+# QA 29/11/2026: foto institusi/kampus lain (badge, seragam, nama kampus) atau foto militer AS (kode VIRIN '130607-F-CV765-005')
+# tidak dipakai untuk poster sekolah Talented - kandidat seperti ini dilewati, sisanya tetap direview manual
+BRANDED = re.compile(r'college|university|universit|school|academy|institute|hospital|clinic|air force|airman|USAF|USACE|FEMA|White House|\b\d{6}-[A-Z]-[A-Z0-9]{5}-\d{3}\b', re.I)
 
 
 def api(**q):
@@ -51,7 +54,7 @@ def main():
             for p in sorted((d.get('query') or {}).get('pages', {}).values(), key=lambda p: p.get('index', 99)):
                 ii = (p.get('imageinfo') or [{}])[0]
                 t = p['title']
-                if BAD.search(t) or ii.get('mime') != 'image/jpeg' or ii.get('width', 0) < 1600:
+                if BAD.search(t) or BRANDED.search(t) or ii.get('mime') != 'image/jpeg' or ii.get('width', 0) < 1600:
                     continue
                 if not (1.1 <= ii['width'] / max(1, ii['height']) <= 1.9):
                     continue
@@ -65,6 +68,8 @@ def main():
                     continue
                 artist = html.unescape(re.sub('<[^>]+>', ' ', (md.get('Artist') or {}).get('value', ''))).strip()
                 artist = re.sub(r'\s+', ' ', artist)[:60] or 'Unknown author'
+                if re.search(r'airman|sergeant|air force|army|navy|marine corps|USACE|FEMA', artist, re.I):
+                    continue  # QA 29/11/2026: foto dinas militer AS (sering berbadge/seragam institusi)
                 try:
                     with urllib.request.urlopen(urllib.request.Request(ii['thumburl'], headers=UA), timeout=40) as r:
                         im = Image.open(io.BytesIO(r.read())).convert('RGB')

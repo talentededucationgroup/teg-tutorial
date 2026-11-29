@@ -332,6 +332,8 @@ def main():
         if True:
             if not i['media'] or i['media'] not in ready or i['pub'] > NOW or (NOW - i['pub']).days > max_age:
                 continue
+            if i['guid'] in set(cfg.get('do_not_post') or []):
+                continue  # QA 29/11/2026: sudah tayang / tidak boleh dikirim ulang meski poster dirender ulang
             # immigration news: only post while fresh (announced today or yesterday) - owner 20/11/2026
             if i['guid'].startswith('news:') and (NOW - i['pub']).days > int(cfg.get('news_max_age_days', 1)):
                 continue

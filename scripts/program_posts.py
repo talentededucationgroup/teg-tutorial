@@ -29,7 +29,8 @@ TOPIC = {'Health & Nursing': 'health', 'Hospitality, Cookery & Tourism': 'cooker
 def topic_for(field, day, slot, country='AU'):
     import os
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    have = lambda t: any(f.endswith(('.jpg', '.png')) for f in os.listdir(os.path.join(root, 'social', 'library', 'topic-' + t))) if os.path.isdir(os.path.join(root, 'social', 'library', 'topic-' + t)) else False
+    from social_photos import library_files
+    have = lambda t: bool(library_files('topic-' + t))  # QA 29/11/2026: foto 'blocked' di credits.json tidak dihitung
     opts = [t for t in (TOPIC.get(field), 'school') if t and have(t)]  # QA 27/11/2026: foto kota umum bisa beda kota (Perth untuk Melbourne)
     if not opts:
         return 'school'
@@ -41,7 +42,17 @@ NZ_VET = ('Diploma', 'Certificate (NZ/negara lain)', 'Certificate IV', 'Graduate
 # QA 27/11/2026: harga di pricelist belum cocok dengan harga resmi / belum ada bukti promo -> jangan dipromosikan
 # di sosmed sampai pemilik mengonfirmasi (pricelist sendiri tidak diubah). Hapus nama dari daftar setelah terverifikasi.
 HOLD_SCHOOLS = ('Australian Agribusiness Institute', 'Australian Business Institute', 'Leaders Institute',
-                'Asia Pacific International College', 'Albright Institute of Business and Language')
+                'Asia Pacific International College', 'Albright Institute of Business and Language',
+                # QA 29/11/2026 (program:2026-11-27:a TOLAK): MBA AIAT di pricelist AUD 3.750/term (±15.000/tahun) vs resmi
+                # AUD 48.000/2 tahun (±24.000/tahun) - hold sampai harga resmi diterapkan 29/11/2026
+                'Australian Institute of Advanced Technologies')
+# QA 29/11/2026 (program:2026-11-29:b): ECA CHS Health Management di pricelist AUD 7.800/trimester vs resmi 2026/2027
+# AUD 8.200/trimester (AUD 4.100/unit). Generator membaca pricelist-data.json.gz terbaru, jadi program ini otomatis
+# tampil lagi begitu harga >= batas di bawah diterapkan; sampai itu ditahan. (sekolah, kata di program, tuition minimum)
+HOLD_UNTIL_PRICE = [('ECA College of Health Sciences', 'Health Management', 8200)]
+# QA 29/11/2026: Health (Services) Management / Health Administration bukan program keperawatan -> masuk
+# 'Business & Management' dengan judul 'Manajemen Kesehatan' dan foto umum kampus (bukan foto perawat)
+HEALTH_MGMT = _re.compile(r'\bhealth\s+(services?\s+)?(management|administration|leadership)\b|\bhealthcare\s+management\b', _re.I)
 CITIES = ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide', 'Canberra', 'Gold Coast', 'Hobart', 'Darwin']
 
 
@@ -62,6 +73,11 @@ def load():
         p = str(r.get('program') or '')
         if any(h.lower() in str(r.get('school') or '').lower() for h in HOLD_SCHOOLS):
             continue
+        if any(h[0].lower() in str(r.get('school') or '').lower() and h[1].lower() in p.lower() and (r.get('tuition') or 0) < h[2]
+               for h in HOLD_UNTIL_PRICE):
+            continue
+        if r.get('field') == 'Health & Nursing' and HEALTH_MGMT.search(p) and not _re.search(r'nurs|midwi', p, _re.I):
+            r = dict(r, field='Business & Management', subfield='Health Management')
         # QA 27/11/2026 (AIH Master of Research): harga per unit -> estimasi per tahun tidak andal; program riset bukan target promo
         if str(r.get('period') or '').split(' ')[0] == 'Unit' or 'research' in p.lower():
             continue
@@ -159,6 +175,8 @@ def posts(now, closing, back_days=3):
                       'Graduate Diploma (NZ, Level 7)': 'Graduate Diploma', 'Graduate Certificate/Diploma (AU, AQF 8)': 'Graduate Diploma',
                       'Postgraduate Certificate/Diploma (NZ & negara lain)': 'Postgraduate Diploma'}.get(r['level'], r['level'])
             fid = FID.get(field, field)
+            if r.get('subfield') == 'Health Management':  # QA 29/11/2026: bukan 'Kesehatan & Keperawatan'
+                fid = 'Manajemen Kesehatan'
             if field == 'Community Services & Early Childhood':  # QA 27/11/2026: judul sesuai program
                 pl_ = str(r['program']).lower()
                 fid = 'Early Childhood' if 'early childhood' in pl_ else 'Community Services' if 'community' in pl_ else fid
@@ -191,12 +209,15 @@ def posts(now, closing, back_days=3):
             lines.append("Scan QR di gambar atau klik link di bio untuk konsultasi gratis.")
             tags = '#KuliahDiNewZealand #StudyInNewZealand #TalentedEducation' if r['country'] == 'NZ' else '#KuliahDiAustralia #StudyInAustralia #TalentedEducation'
             cap = '\n\n'.join(lines) + '\n\n' + closing['text'] + '\n\n' + tags
-            info = [r['school'], f"seluruh program · {dur_id(r['duration'])}" if r.get('programTotal') else f"per {per} · ± {cur} {money(r['annual'])}/tahun"]  # QA 27/11/2026: nama sekolah jangan terpotong
-            if slot == 'b':
-                info.insert(0, 'Jurusan dibutuhkan di Australia')
+            # QA 29/11/2026 (CHS 'AUD 7.800' tanpa periode): baris periode bayar SELALU baris info pertama (layout hanya
+            # menggambar 2 baris info; dulu slot b menggeser baris periode ke posisi ke-3 sehingga hilang dari poster)
+            per_line = (f"seluruh program · {dur_id(r['duration'])}" if r.get('programTotal')
+                        else f"per {per} · ± {cur} {money(r['annual'])}/tahun" if per != 'tahun' else f"per tahun · {dur_id(r['duration'])}")
+            info = [per_line, r['school']]  # QA 27/11/2026: nama sekolah jangan terpotong
             out.append({"id": f"program:{day.isoformat()}:{slot}", "kind": "promo", "date": day.isoformat(),
                         "title": {"id": head + ' mulai ' + hero + '/' + per}, "caption": cap, "country": r['country'], "provider": r['school'],
-                        "spec": {"headline": head.upper(), "hero": hero, "info": info[:3],
-                                 "footnote": "*Perkiraan. pricelist.talentededucationgroup.com", "topic": topic_for(field, day, slot, r['country'])},
+                        "spec": {"headline": head.upper(), "hero": hero, "info": info[:2],
+                                 "footnote": ("Jurusan dibutuhkan di Australia (JSA 2025) · " if slot == 'b' else '') + "*Perkiraan. pricelist.talentededucationgroup.com",
+                                 "topic": topic_for('Health Management' if r.get('subfield') == 'Health Management' else field, day, slot, r['country'])},
                         "url": url, "source": None})
     return out

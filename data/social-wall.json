@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29T13:16:44+07:00",
+ "version": "2026-11-29T14:03:08+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -186,6 +186,32 @@
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Beasiswa%20November%202026%20Reel.mp4"
   },
   {
+   "id": "program:2026-11-29:a",
+   "kind": "promo",
+   "date": "2026-11-29",
+   "title": "S2 Bisnis & Manajemen di Adelaide mulai AUD 9.000/term",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Torrens%20University%20Australia",
+   "source": null,
+   "caption": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.000/term! Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
+   "kind": "marketing",
+   "date": "2026-11-29",
+   "title": "Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202.png",
+   "link": "https://info.talentededucationgroup.com/blog/waktu-terbaik-ajukan-visa-pelajar-australia-2027/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Reel.mp4"
+  },
+  {
    "id": "mix:2026-11-28:info",
    "kind": "marketing",
    "date": "2026-11-28",
@@ -236,6 +262,19 @@
    "country": "Korea Selatan",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KAIST%20Beasiswa%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KAIST%20Beasiswa%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "program:2026-11-27:a",
+   "kind": "promo",
+   "date": "2026-11-27",
+   "title": "S2 Manajemen Kesehatan di Brisbane mulai AUD 8.200/trimester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=ECA%20College%20of%20Health%20Sciences%20%28CHS%29",
+   "source": null,
+   "caption": "🔥 S2 Manajemen Kesehatan di Brisbane mulai AUD 8.200/trimester! Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026%20Reel.mp4"
   },
   {
    "id": "post:2026-11-27-pte-promo-indowhv26",
@@ -431,45 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/kuliah-psikologi%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/kuliah-psikologi%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-11-25-pathway-2-negara",
-   "kind": "marketing",
-   "date": "2026-11-25",
-   "title": "Pathway 2 Negara: kampus universitas Australia di Malaysia & Singapura, opsi pindah ke Australia",
-   "image": "https://info.talentededucationgroup.com/social/cards/pathway-2-negara.png",
-   "link": "https://pricelist.talentededucationgroup.com/sekolah-lain/",
-   "source": null,
-   "caption": "Pathway 2 Negara: mulai kuliah di kampus resmi universitas Australia di Malaysia atau Singapura, lalu ada opsi pindah ke kampus di Australia. Cek pilihannya: https://pricelist.talentededucationgroup.com/sekolah-lain/",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/pathway-2-negara%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/pathway-2-negara%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-11-25-mock-unlimited",
-   "kind": "marketing",
-   "date": "2026-11-25",
-   "title": "Free Mock Test unlimited: IELTS, PTE, JLPT, TOPIK & HSK - gratis, ulangi sepuasnya",
-   "image": "https://info.talentededucationgroup.com/social/cards/free-mock-test-unlimited.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=mock",
-   "source": null,
-   "caption": "Free Mock Test UNLIMITED: latihan IELTS, PTE, JLPT, TOPIK & HSK gratis, dan bisa diulang sepuasnya, tanpa batas. Mulai di sini: https://pricelist.talentededucationgroup.com/?tab=mock",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/free-mock-test-unlimited%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/free-mock-test-unlimited%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:sg-ntu-asean-undergraduate-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "title": "Beasiswa dibuka: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=NTU%20ASEAN%20Undergraduate%20Scholarship",
-   "source": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship/asean-scholarship",
-   "caption": "NTU ASEAN Undergraduate Scholarship sedang dibuka, pendaftaran ditutup 20 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Singapura",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20NTU%20Beasiswa%20November%202026%20Reel.mp4"
   }
  ]
 }

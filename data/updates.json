@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29T17:14:06+07:00",
+ "version": "2026-11-29T18:09:43+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -162,6 +162,31 @@
     "deadline": "2026-11-30",
     "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-11-29-153",
+   "kind": "jobs",
+   "date": "2026-11-29",
+   "priority": 1,
+   "title": {
+    "id": "💼 153 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "en": "💼 153 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 153 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "vi": "💼 153 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "zh": "💼 153 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ja": "💼 海外の新着求人 153 件 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 153건 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 153 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "fr": "💼 153 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "pt": "💼 153 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "es": "💼 153 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "de": "💼 153 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "it": "💼 153 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "nl": "💼 153 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ru": "💼 153 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-11-29-189",
@@ -2875,31 +2900,6 @@
    },
    "tab": "programs",
    "url": "https://pricelist.talentededucationgroup.com/"
-  },
-  {
-   "id": "jobs:snapshot-2026-11-18",
-   "kind": "jobs",
-   "date": "2026-11-18",
-   "priority": 1,
-   "title": {
-    "id": "💼 292 lowongan kerja part-time/pelajar aktif (Australia, Canada, Germany, New Zealand)",
-    "en": "💼 292 active part-time/student jobs (Australia, Canada, Germany, New Zealand)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนที่เปิดอยู่ 292 ตำแหน่ง (Australia, Canada, Germany, New Zealand)",
-    "vi": "💼 292 việc làm bán thời gian/sinh viên đang tuyển (Australia, Canada, Germany, New Zealand)",
-    "zh": "💼 292 个在招兼职/学生工作 (Australia, Canada, Germany, New Zealand)",
-    "ja": "💼 募集中のアルバイト・学生向け求人 292 件 (Australia, Canada, Germany, New Zealand)",
-    "ko": "💼 모집 중인 파트타임/학생 일자리 292개 (Australia, Canada, Germany, New Zealand)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សកំពុងជ្រើសរើស 292 (Australia, Canada, Germany, New Zealand)",
-    "fr": "💼 292 jobs étudiants/temps partiel actifs (Australia, Canada, Germany, New Zealand)",
-    "pt": "💼 292 vagas ativas meio período/estudante (Australia, Canada, Germany, New Zealand)",
-    "es": "💼 292 empleos activos de medio tiempo/estudiante (Australia, Canada, Germany, New Zealand)",
-    "de": "💼 292 aktive Teilzeit-/Studentenjobs (Australia, Canada, Germany, New Zealand)",
-    "it": "💼 292 lavori part-time/studenti attivi (Australia, Canada, Germany, New Zealand)",
-    "nl": "💼 292 actuele bijbaantjes/studentenbanen (Australia, Canada, Germany, New Zealand)",
-    "ru": "💼 292 актуальных вакансий с частичной занятостью (Australia, Canada, Germany, New Zealand)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

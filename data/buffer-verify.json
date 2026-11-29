@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-29T00:40:32+00:00",
+ "checked_at": "2026-11-29T02:28:25+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-11-29T00:37:21.174Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1749146707221493",
-   "text": "📲 Semua info Talented di satu tempat: cek biaya ku"
+   "sentAt": "2026-11-29T02:25:13.782Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1749226890546808",
+   "text": "Kampus Australia masuk jajaran dunia di QS World U"
   },
   "facebook|reel": {
    "sentAt": "2026-11-29T00:24:01.342Z",
@@ -24,9 +24,9 @@
    "text": "Musim hujan, nyamuk makin banyak! Raket nyamuk lis"
   },
   "instagram|feed": {
-   "sentAt": "2026-11-29T00:37:31.939Z",
-   "link": "https://www.instagram.com/p/DgTjw22kbaB/",
-   "text": "📲 Semua info Talented di satu tempat: cek biaya ku"
+   "sentAt": "2026-11-29T02:25:25.409Z",
+   "link": "https://www.instagram.com/p/DgTwG_YDQqU/",
+   "text": "Kampus Australia masuk jajaran dunia di QS World U"
   },
   "instagram|reel": {
    "sentAt": "2026-11-29T00:25:01.199Z",
@@ -49,9 +49,9 @@
    "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
   },
   "twitter|feed": {
-   "sentAt": "2026-11-29T00:37:15.577Z",
-   "link": "https://x.com/1511766381762531332/status/2126837859797590038",
-   "text": "Semua info Talented di satu tempat https://priceli"
+   "sentAt": "2026-11-29T02:25:08.096Z",
+   "link": "https://x.com/1511766381762531332/status/2126865007937753342",
+   "text": "Kampus Australia di QS Sustainability Rankings 202"
   },
   "youtube|reel": {
    "sentAt": "2026-11-29T00:23:53.700Z",

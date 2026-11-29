@@ -1,12 +1,12 @@
 {
- "version": "2026-11-29",
- "updated_at": "2026-11-29T06:30:00+07:00",
+ "version": "2026-11-30",
+ "updated_at": "2026-11-30T06:45:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 125,
  "counts": {
   "Buka": 75,
-  "Tahunan - jadwal berikutnya belum diumumkan": 48,
-  "Segera dibuka": 2
+  "Tahunan - jadwal berikutnya belum diumumkan": 47,
+  "Segera dibuka": 3
  },
  "ui": {
   "title": {
@@ -1219,7 +1219,7 @@
    "deadline": "2027-01-31",
    "intake": "Semester 1 2027 (Semester 2 2027 tutup 4 Juli 2027)",
    "url": "https://www.cdu.edu.au/international/how-apply/scholarships",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Perlu aplikasi VCIHAS terpisah setelah mendaftar kuliah. Wajib GPA min. 5.3 tiap semester tanpa nilai gagal. Hasil diumumkan saat Orientation Week. Tenggat Semester 2 2027: 4 Juli 2027.",
    "i18n": {
@@ -1259,7 +1259,7 @@
    "deadline": "",
    "intake": "2027",
    "url": "https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf",
-   "source_checked": "2026-11-15",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Diberikan otomatis bila memenuhi syarat (tanpa aplikasi terpisah) untuk seluruh durasi kursus. Cek daftar program yang dikecualikan di Terms & Conditions 2027.",
    "i18n": {
@@ -1296,7 +1296,7 @@
    "deadline": "",
    "intake": "2027",
    "url": "https://www.cdu.edu.au/international/how-apply/scholarships",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Otomatis dinilai saat mendaftar.",
    "i18n": {
@@ -1334,7 +1334,7 @@
    "deadline": "",
    "intake": "2027",
    "url": "https://www.cdu.edu.au/international/how-apply/scholarships",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Indonesia disebut eksplisit. Potongan diberikan saat enrolment, tidak untuk deposit.",
    "i18n": {
@@ -1605,7 +1605,7 @@
    "deadline": "",
    "intake": "Rolling per intake",
    "url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships/motivational-scholarship",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Isi International Student Scholarship Form. Halaman masih menyebut mulai studi 2026, belum ada keterangan intake 2027 - konfirmasi ke Torrens. Kuota terbatas; hanya untuk mata kuliah percobaan pertama.",
    "i18n": {
@@ -1643,7 +1643,7 @@
    "deadline": "",
    "intake": "Rolling per intake",
    "url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships/three-pillars-bmihms-hospitality-scholarship",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Kuota terbatas, nilai 10%-50% tuition. Daftar dengan International Student Scholarship Form + dokumen pendukung. Halaman resmi saat ini masih menyebut pendaftaran untuk 2026; belum ada keterangan khusus intake 2027.",
    "i18n": {
@@ -1681,7 +1681,7 @@
    "deadline": "",
    "intake": "Semua intake semester",
    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-scholarship",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Otomatis dinilai saat mendaftar; hasil tercantum di offer letter. Sebagian besar program tanpa tanggal tutup. Tidak dapat digabung dengan beasiswa tuition UTAS lain.",
    "i18n": {
@@ -1718,7 +1718,7 @@
    "deadline": "",
    "intake": "2027",
    "url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-undergraduate",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Tanpa aplikasi; otomatis dinilai. First-come-first-served sampai kuota habis; tidak bisa ditunda. Dokumen syarat & ketentuan yang ditautkan masih berjudul 2024-2026 - konfirmasi ketentuan 2027.",
    "i18n": {
@@ -1794,7 +1794,7 @@
    "deadline": "",
    "intake": "Teaching period 2027",
    "url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Otomatis tercantum di offer. Hanya dapat digabung dengan International Welcome Grant. Daftar negara dapat berubah - konfirmasi ke UniSC International.",
    "i18n": {
@@ -1832,7 +1832,7 @@
    "deadline": "",
    "intake": "Teaching period 2027",
    "url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Otomatis tercantum di offer; hanya bisa digabung dengan Welcome Grant.",
    "i18n": {
@@ -1871,7 +1871,7 @@
    "deadline": "",
    "intake": "Teaching period 2027",
    "url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Dikreditkan setelah census date periode pertama; dapat digabung dengan beasiswa UniSC lain.",
    "i18n": {
@@ -1986,7 +1986,7 @@
    "deadline": "",
    "intake": "Semester 2 2026 & Semester 1 2027",
    "url": "https://www.tafensw.edu.au/international/apply/scholarships",
-   "source_checked": "2026-11-16",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Gunakan TAFE NSW International Scholarship Application Form; tutup pukul 17.00 AEST pada tanggal mulai kursus di offer letter.",
    "i18n": {
@@ -2023,7 +2023,7 @@
    "deadline": "",
    "intake": "Semester 1 2027",
    "url": "https://www.tafensw.edu.au/international/apply/scholarships",
-   "source_checked": "2026-11-23",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Formulir sama dengan beasiswa 15%; tutup pada tanggal mulai kursus.",
    "i18n": {
@@ -3118,7 +3118,7 @@
    "deadline": "",
    "intake": "April tahun berikutnya",
    "url": "https://www.id.emb-japan.go.jp/sch_gakubu.html",
-   "source_checked": "2026-11-24",
+   "source_checked": "2026-11-30",
    "partner": false,
    "notes": "Buku JASSO 2026-2027: rekrutmen jalur Kedubes dibuka sekitar April, tiba April tahun berikutnya; tes tertulis Bahasa Jepang, Inggris, Matematika (+ Kimia dan Fisika/Biologi untuk IPA). Durasi 5 tahun (7 tahun untuk kedokteran dll.) termasuk persiapan. Perkuliahan dalam bahasa Jepang. Halaman Kedubes (dicek 24/11/2026) baru memuat siklus 2025 (registrasi 17 April - 8 Mei 2024); jadwal keberangkatan 2028 belum diumumkan. Tidak boleh mendaftar lebih dari satu program MEXT sekaligus.",
    "i18n": {
@@ -3350,7 +3350,7 @@
    "deadline": "",
    "intake": "",
    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
-   "source_checked": "2026-11-24",
+   "source_checked": "2026-11-30",
    "partner": false,
    "notes": "Diajukan melalui kampus di Jepang (kuota rekomendasi terbatas) atau Reservation Program EJU. Dibayar 12 bulan (April-Maret) atau 6 bulan (Oktober-Maret). Buku JASSO 2026-2027: pendaftaran lewat sekolah umumnya akhir Maret-awal Mei atau akhir Agustus-awal Oktober (berbeda per sekolah).",
    "i18n": {
@@ -5182,27 +5182,186 @@
    ],
    "fields": "Pendidikan menengah (Secondary 1 / Secondary 3)",
    "funding": "Penuh",
-   "coverage": "Biaya sekolah dan tunjangan di sekolah menengah pilihan di Singapura",
+   "coverage": "Tunjangan tahunan + asrama, settling-in allowance, tiket pesawat ekonomi PP, biaya sekolah, biaya ujian (sekali bila ada), subsidi kesehatan & asuransi kecelakaan",
    "amount": "",
-   "eligibility": "Siswa WNI untuk masuk Secondary 1 atau Secondary 3 di sekolah tertentu di Singapura (JC1 tidak dibuka untuk Indonesia).",
+   "eligibility": "Siswa WNI yang mahir bahasa Inggris, nilai ujian sekolah konsisten baik, dan aktif ko-kurikuler. Sec 1: lahir 2 Jan 2013-1 Jan 2016, saat ini SD kelas 6 atau SMP kelas 1 (masa beasiswa 6 tahun). Sec 3: lahir 2 Jan 2011-1 Jan 2014, saat ini SMP kelas 2 atau 3 (masa beasiswa 4 tahun). JC1 tidak dibuka untuk Indonesia.",
    "english_test": "",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
+   "status": "Segera dibuka",
+   "open_date": "2027-01-04",
+   "deadline": "2027-02-22",
    "intake": "",
-   "url": "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarships",
-   "source_checked": "2026-11-23",
+   "url": "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship/indonesia",
+   "source_checked": "2026-11-30",
    "partner": false,
-   "notes": "Periode aplikasi biasanya Januari-Februari; saat ini ditutup untuk semua negara.",
+   "notes": "Halaman resmi MOE (diperbarui 18 Nov 2026): jendela aplikasi 2027 untuk Indonesia Senin 4 Jan - Senin 22 Feb 2027 (TENTATIF), dibuka Januari 2027. Tanggal bisa berubah - cek halaman resmi sebelum mendaftar. Bisa daftar mailing list MOE untuk notifikasi.",
    "i18n": {
     "en": {
      "name": "ASEAN Scholarship (Indonesia)",
      "provider": "Singapore Ministry of Education (MOE)",
      "country": "Singapore",
      "fields": "Secondary education (Secondary 1 / Secondary 3)",
-     "coverage": "School fees and allowances at selected secondary schools in Singapore",
-     "eligibility": "Indonesian students entering Secondary 1 or Secondary 3 at selected schools in Singapore (JC1 is not open to Indonesia).",
-     "notes": "The application period is usually January-February; currently closed for all countries."
+     "coverage": "Annual allowance with hostel accommodation, settling-in allowance, return economy airfare, school fees, examination fees (once, if applicable), subsidised medical benefits and accident insurance",
+     "eligibility": "Indonesian students proficient in English with consistently good school results and co-curricular record. Sec 1: born 2 Jan 2013-1 Jan 2016, currently SD 6 or SMP 1 (6-year tenure). Sec 3: born 2 Jan 2011-1 Jan 2014, currently SMP 2 or 3 (4-year tenure). JC1 is not open to Indonesia.",
+     "notes": "Official MOE page (updated 18 Nov 2026): the 2027 application window for Indonesia is Monday 4 Jan - Monday 22 Feb 2027 (TENTATIVE), opening in January 2027. Dates may change - check the official page before applying. You can join the MOE mailing list for notifications.",
+     "intake": "",
+     "english_test": "",
+     "amount": ""
+    },
+    "th": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "กระทรวงศึกษาธิการสิงคโปร์ (MOE)",
+     "country": "สิงคโปร์",
+     "fields": "การศึกษาระดับมัธยม (Secondary 1 / Secondary 3)",
+     "coverage": "เบี้ยเลี้ยงรายปีพร้อมหอพัก เงินตั้งตัว ตั๋วเครื่องบินชั้นประหยัดไป-กลับ ค่าธรรมเนียมโรงเรียน ค่าสอบ (ครั้งเดียว หากมี) สวัสดิการการแพทย์และประกันอุบัติเหตุแบบอุดหนุน",
+     "amount": "",
+     "eligibility": "นักเรียนอินโดนีเซียที่ใช้ภาษาอังกฤษได้ดี ผลการเรียนดีสม่ำเสมอ และมีกิจกรรมนอกหลักสูตร Sec 1: เกิด 2 ม.ค. 2013-1 ม.ค. 2016 ปัจจุบันเรียน SD 6 หรือ SMP 1 (ทุน 6 ปี) Sec 3: เกิด 2 ม.ค. 2011-1 ม.ค. 2014 ปัจจุบันเรียน SMP 2 หรือ 3 (ทุน 4 ปี) ไม่เปิด JC1 สำหรับอินโดนีเซีย",
+     "english_test": "",
+     "intake": "",
+     "notes": "หน้าทางการของ MOE (อัปเดต 18 พ.ย. 2026): ช่วงรับสมัครปี 2027 สำหรับอินโดนีเซีย จันทร์ 4 ม.ค. - จันทร์ 22 ก.พ. 2027 (ชั่วคราว) เปิดเดือนมกราคม 2027 วันที่อาจเปลี่ยนแปลง โปรดตรวจสอบหน้าทางการก่อนสมัคร (ฉบับภาษาอังกฤษเป็นฉบับที่ใช้บังคับ)"
+    },
+    "vi": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Bộ Giáo dục Singapore (MOE)",
+     "country": "Singapore",
+     "fields": "Giáo dục trung học (Secondary 1 / Secondary 3)",
+     "coverage": "Trợ cấp hằng năm kèm ký túc xá, trợ cấp ổn định, vé máy bay phổ thông khứ hồi, học phí, lệ phí thi (một lần, nếu có), trợ cấp y tế và bảo hiểm tai nạn",
+     "amount": "",
+     "eligibility": "Học sinh Indonesia thông thạo tiếng Anh, kết quả học tập tốt ổn định và có hoạt động ngoại khóa. Sec 1: sinh 2/1/2013-1/1/2016, hiện học SD 6 hoặc SMP 1 (6 năm). Sec 3: sinh 2/1/2011-1/1/2014, hiện học SMP 2 hoặc 3 (4 năm). JC1 không mở cho Indonesia.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Trang chính thức MOE (cập nhật 18/11/2026): đợt nộp hồ sơ 2027 cho Indonesia từ thứ Hai 4/1 đến thứ Hai 22/2/2027 (DỰ KIẾN), mở vào tháng 1/2027. Ngày có thể thay đổi - kiểm tra trang chính thức trước khi nộp (bản tiếng Anh là bản có hiệu lực)."
+    },
+    "zh": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "新加坡教育部（MOE）",
+     "country": "新加坡",
+     "fields": "中学教育（Secondary 1 / Secondary 3）",
+     "coverage": "每年津贴及宿舍、安家费、往返经济舱机票、学费、考试费（一次，如适用）、医疗补贴及意外保险",
+     "amount": "",
+     "eligibility": "英语流利、学校成绩持续优秀并积极参与课外活动的印尼学生。Sec 1：2013年1月2日至2016年1月1日出生，目前就读 SD 6 或 SMP 1（6年）。Sec 3：2011年1月2日至2014年1月1日出生，目前就读 SMP 2 或 3（4年）。JC1 不对印尼开放。",
+     "english_test": "",
+     "intake": "",
+     "notes": "MOE 官方页面（2026年11月18日更新）：印尼 2027 年申请期为 2027年1月4日（周一）至2月22日（周一）（暂定），2027年1月开放。日期可能变更，申请前请查看官方页面（以英文版为准）。"
+    },
+    "ja": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "シンガポール教育省（MOE）",
+     "country": "シンガポール",
+     "fields": "中等教育（Secondary 1 / Secondary 3）",
+     "coverage": "年間手当と寮、渡航準備手当、往復エコノミー航空券、学費、試験料（該当時1回）、医療補助と傷害保険",
+     "amount": "",
+     "eligibility": "英語が堪能で学業成績が安定して優秀、課外活動実績のあるインドネシアの生徒。Sec 1：2013年1月2日～2016年1月1日生まれ、現在SD 6またはSMP 1（6年間）。Sec 3：2011年1月2日～2014年1月1日生まれ、現在SMP 2または3（4年間）。JC1はインドネシア対象外。",
+     "english_test": "",
+     "intake": "",
+     "notes": "MOE公式ページ（2026年11月18日更新）：インドネシア向け2027年応募期間は2027年1月4日（月）～2月22日（月）（暫定）、2027年1月開始。日程は変更の可能性あり。応募前に公式ページを確認してください（英語版が正式）。"
+    },
+    "ko": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "싱가포르 교육부(MOE)",
+     "country": "싱가포르",
+     "fields": "중등 교육 (Secondary 1 / Secondary 3)",
+     "coverage": "연간 수당 및 기숙사, 정착 수당, 왕복 이코노미 항공권, 학비, 시험료(해당 시 1회), 의료 지원 및 상해보험",
+     "amount": "",
+     "eligibility": "영어에 능숙하고 학교 성적이 꾸준히 우수하며 과외활동 실적이 있는 인도네시아 학생. Sec 1: 2013년 1월 2일~2016년 1월 1일 출생, 현재 SD 6 또는 SMP 1(6년). Sec 3: 2011년 1월 2일~2014년 1월 1일 출생, 현재 SMP 2 또는 3(4년). JC1은 인도네시아에 개방되지 않음.",
+     "english_test": "",
+     "intake": "",
+     "notes": "MOE 공식 페이지(2026년 11월 18일 업데이트): 인도네시아 2027년 지원 기간은 2027년 1월 4일(월)~2월 22일(월)(잠정), 2027년 1월 개시. 일정은 변경될 수 있으니 지원 전 공식 페이지를 확인하세요(영어판이 우선)."
+    },
+    "km": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "ក្រសួងអប់រំសិង្ហបុរី (MOE)",
+     "country": "សិង្ហបុរី",
+     "fields": "ការអប់រំមធ្យមសិក្សា (Secondary 1 / Secondary 3)",
+     "coverage": "ប្រាក់ឧបត្ថម្ភប្រចាំឆ្នាំ និងអន្តេវាសិកដ្ឋាន ប្រាក់តាំងលំនៅ សំបុត្រយន្តហោះថ្នាក់សេដ្ឋកិច្ចទៅមក ថ្លៃសាលា ថ្លៃប្រឡង (ម្តង ប្រសិនបើមាន) អត្ថប្រយោជន៍វេជ្ជសាស្ត្រ និងធានារ៉ាប់រងគ្រោះថ្នាក់",
+     "amount": "",
+     "eligibility": "សិស្សឥណ្ឌូនេស៊ីដែលពូកែភាសាអង់គ្លេស លទ្ធផលសិក្សាល្អជាប់លាប់ និងសកម្មភាពក្រៅកម្មវិធី។ Sec 1: កើត 2 មករា 2013-1 មករា 2016 កំពុងរៀន SD 6 ឬ SMP 1 (6 ឆ្នាំ)។ Sec 3: កើត 2 មករា 2011-1 មករា 2014 កំពុងរៀន SMP 2 ឬ 3 (4 ឆ្នាំ)។ JC1 មិនបើកសម្រាប់ឥណ្ឌូនេស៊ី។",
+     "english_test": "",
+     "intake": "",
+     "notes": "ទំព័រផ្លូវការ MOE (ធ្វើបច្ចុប្បន្នភាព 18 វិច្ឆិកា 2026)៖ រយៈពេលដាក់ពាក្យឆ្នាំ 2027 សម្រាប់ឥណ្ឌូនេស៊ី ច័ន្ទ 4 មករា - ច័ន្ទ 22 កុម្ភៈ 2027 (បណ្តោះអាសន្ន) បើកខែមករា 2027។ កាលបរិច្ឆេទអាចផ្លាស់ប្តូរ - សូមពិនិត្យទំព័រផ្លូវការមុនដាក់ពាក្យ (កំណែភាសាអង់គ្លេសជាកំណែដែលមានសុពលភាព)។"
+    },
+    "fr": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Ministère de l'Éducation de Singapour (MOE)",
+     "country": "Singapour",
+     "fields": "Enseignement secondaire (Secondary 1 / Secondary 3)",
+     "coverage": "Allocation annuelle avec hébergement en internat, allocation d'installation, billet d'avion aller-retour en classe économique, frais de scolarité, frais d'examen (une fois, le cas échéant), couverture médicale subventionnée et assurance accident",
+     "amount": "",
+     "eligibility": "Élèves indonésiens maîtrisant l'anglais, avec de bons résultats scolaires constants et des activités parascolaires. Sec 1 : nés entre le 2 janv. 2013 et le 1er janv. 2016, actuellement en SD 6 ou SMP 1 (6 ans). Sec 3 : nés entre le 2 janv. 2011 et le 1er janv. 2014, actuellement en SMP 2 ou 3 (4 ans). JC1 non ouvert à l'Indonésie.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Page officielle du MOE (mise à jour le 18 nov. 2026) : la période de candidature 2027 pour l'Indonésie va du lundi 4 janv. au lundi 22 févr. 2027 (PROVISOIRE), ouverture en janvier 2027. Les dates peuvent changer - vérifiez la page officielle avant de postuler (la version anglaise fait foi)."
+    },
+    "pt": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Ministério da Educação de Singapura (MOE)",
+     "country": "Singapura",
+     "fields": "Ensino secundário (Secondary 1 / Secondary 3)",
+     "coverage": "Bolsa anual com alojamento em residência, auxílio de instalação, passagem aérea econômica de ida e volta, taxas escolares, taxas de exame (uma vez, se aplicável), benefícios médicos subsidiados e seguro contra acidentes",
+     "amount": "",
+     "eligibility": "Estudantes indonésios fluentes em inglês, com bons resultados escolares consistentes e atividades extracurriculares. Sec 1: nascidos de 2 jan. 2013 a 1 jan. 2016, atualmente no SD 6 ou SMP 1 (6 anos). Sec 3: nascidos de 2 jan. 2011 a 1 jan. 2014, atualmente no SMP 2 ou 3 (4 anos). JC1 não está aberto à Indonésia.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Página oficial do MOE (atualizada em 18 nov. 2026): o período de inscrição de 2027 para a Indonésia é de segunda 4 jan. a segunda 22 fev. 2027 (PROVISÓRIO), abrindo em janeiro de 2027. As datas podem mudar - confira a página oficial antes de se inscrever (a versão em inglês prevalece)."
+    },
+    "es": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Ministerio de Educación de Singapur (MOE)",
+     "country": "Singapur",
+     "fields": "Educación secundaria (Secondary 1 / Secondary 3)",
+     "coverage": "Asignación anual con alojamiento en residencia, ayuda de instalación, billete de avión de ida y vuelta en clase económica, tasas escolares, tasas de examen (una vez, si corresponde), prestaciones médicas subvencionadas y seguro de accidentes",
+     "amount": "",
+     "eligibility": "Estudiantes indonesios con dominio del inglés, buenos resultados escolares constantes y actividades extracurriculares. Sec 1: nacidos entre el 2 ene. 2013 y el 1 ene. 2016, actualmente en SD 6 o SMP 1 (6 años). Sec 3: nacidos entre el 2 ene. 2011 y el 1 ene. 2014, actualmente en SMP 2 o 3 (4 años). JC1 no está abierto a Indonesia.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Página oficial del MOE (actualizada el 18 nov. 2026): el periodo de solicitud 2027 para Indonesia es del lunes 4 ene. al lunes 22 feb. 2027 (PROVISIONAL), abre en enero de 2027. Las fechas pueden cambiar: consulte la página oficial antes de postular (prevalece la versión en inglés)."
+    },
+    "de": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Bildungsministerium Singapur (MOE)",
+     "country": "Singapur",
+     "fields": "Sekundarbildung (Secondary 1 / Secondary 3)",
+     "coverage": "Jährliche Zulage mit Wohnheimunterkunft, Einrichtungszulage, Hin- und Rückflug in der Economy Class, Schulgebühren, Prüfungsgebühren (einmalig, falls zutreffend), subventionierte medizinische Leistungen und Unfallversicherung",
+     "amount": "",
+     "eligibility": "Indonesische Schüler mit guten Englischkenntnissen, durchgehend guten Schulleistungen und außerschulischem Engagement. Sec 1: geboren 2. Jan. 2013-1. Jan. 2016, derzeit SD 6 oder SMP 1 (6 Jahre). Sec 3: geboren 2. Jan. 2011-1. Jan. 2014, derzeit SMP 2 oder 3 (4 Jahre). JC1 ist für Indonesien nicht geöffnet.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Offizielle MOE-Seite (aktualisiert am 18. Nov. 2026): Bewerbungszeitraum 2027 für Indonesien Montag 4. Jan. - Montag 22. Feb. 2027 (VORLÄUFIG), Öffnung im Januar 2027. Termine können sich ändern - vor der Bewerbung die offizielle Seite prüfen (die englische Fassung ist maßgeblich)."
+    },
+    "it": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Ministero dell'Istruzione di Singapore (MOE)",
+     "country": "Singapore",
+     "fields": "Istruzione secondaria (Secondary 1 / Secondary 3)",
+     "coverage": "Indennità annuale con alloggio in convitto, indennità di sistemazione, volo di andata e ritorno in economy, tasse scolastiche, tasse d'esame (una volta, se previste), prestazioni mediche sovvenzionate e assicurazione infortuni",
+     "amount": "",
+     "eligibility": "Studenti indonesiani con buona padronanza dell'inglese, risultati scolastici costantemente buoni e attività extracurricolari. Sec 1: nati tra il 2 gen. 2013 e il 1 gen. 2016, attualmente in SD 6 o SMP 1 (6 anni). Sec 3: nati tra il 2 gen. 2011 e il 1 gen. 2014, attualmente in SMP 2 o 3 (4 anni). JC1 non è aperto all'Indonesia.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Pagina ufficiale MOE (aggiornata il 18 nov. 2026): finestra di candidatura 2027 per l'Indonesia da lunedì 4 gen. a lunedì 22 feb. 2027 (PROVVISORIA), apertura a gennaio 2027. Le date possono cambiare: verificare la pagina ufficiale prima di candidarsi (fa fede la versione inglese)."
+    },
+    "nl": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Ministerie van Onderwijs Singapore (MOE)",
+     "country": "Singapore",
+     "fields": "Voortgezet onderwijs (Secondary 1 / Secondary 3)",
+     "coverage": "Jaarlijkse toelage met internaatshuisvesting, vestigingstoelage, retourvlucht economy, schoolgeld, examengeld (eenmalig, indien van toepassing), gesubsidieerde medische voorzieningen en ongevallenverzekering",
+     "amount": "",
+     "eligibility": "Indonesische leerlingen die goed Engels beheersen, consequent goede schoolresultaten hebben en buitenschoolse activiteiten. Sec 1: geboren 2 jan. 2013-1 jan. 2016, nu in SD 6 of SMP 1 (6 jaar). Sec 3: geboren 2 jan. 2011-1 jan. 2014, nu in SMP 2 of 3 (4 jaar). JC1 is niet open voor Indonesië.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Officiële MOE-pagina (bijgewerkt 18 nov. 2026): aanmeldperiode 2027 voor Indonesië maandag 4 jan. - maandag 22 feb. 2027 (VOORLOPIG), opent in januari 2027. Data kunnen wijzigen - controleer de officiële pagina voordat u zich aanmeldt (de Engelse versie is leidend)."
+    },
+    "ru": {
+     "name": "ASEAN Scholarship (Indonesia)",
+     "provider": "Министерство образования Сингапура (MOE)",
+     "country": "Сингапур",
+     "fields": "Среднее образование (Secondary 1 / Secondary 3)",
+     "coverage": "Ежегодное пособие с проживанием в общежитии, подъёмные, авиабилет эконом-класса туда и обратно, плата за обучение, экзаменационные сборы (однократно, при наличии), субсидированное медобслуживание и страхование от несчастных случаев",
+     "amount": "",
+     "eligibility": "Индонезийские школьники, хорошо владеющие английским, со стабильно высокими оценками и внеклассной активностью. Sec 1: рождённые 2 янв. 2013-1 янв. 2016, сейчас в SD 6 или SMP 1 (6 лет). Sec 3: рождённые 2 янв. 2011-1 янв. 2014, сейчас в SMP 2 или 3 (4 года). JC1 для Индонезии не открыт.",
+     "english_test": "",
+     "intake": "",
+     "notes": "Официальная страница MOE (обновлена 18 нояб. 2026): приём заявок 2027 для Индонезии с понедельника 4 янв. по понедельник 22 февр. 2027 (ПРЕДВАРИТЕЛЬНО), открытие в январе 2027. Даты могут измениться - проверьте официальную страницу перед подачей (действует английская версия)."
     }
    }
   },
@@ -10147,7 +10306,7 @@
    "deadline": "",
    "intake": "Offer 2026 dan 2027 (offer 2028 bila dipaketkan dengan penyedia English pathway yang disetujui pada 2027)",
    "url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships/family-scholarship",
-   "source_checked": "2026-11-27",
+   "source_checked": "2026-11-30",
    "partner": true,
    "notes": "Isi Scholarship Application Form + bukti hubungan keluarga (akta nikah/lahir atau statutory declaration). Tidak berlaku bila keluarga ambil Bachelor of Nursing; wajib full-time 1 EFTSL/12 bulan. Dokumen berbahasa Inggris/terjemahan tersertifikasi.",
    "i18n": {

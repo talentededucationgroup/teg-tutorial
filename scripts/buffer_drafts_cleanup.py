@@ -7,6 +7,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from post_to_buffer import gql, KEY
 CUT = datetime.datetime(2026, 11, 20, 14, 0, tzinfo=datetime.timezone.utc)  # 21:00 WIB
 MODE = os.environ.get('MODE', 'inspect')
+# ATURAN CHANNEL pemilik 29/11/2026: akun Buffer juga berisi channel bisnis lain (Toko Shin Jun, Bengkel Las).
+# Penghapusan HANYA untuk postingan di channel TEG; channel lain tidak pernah disentuh.
+TEG_ALLOWED = {
+    '6aff3375ece6dfde5f221ba1', '6aff3375ece6dfde5f221ba2', '6aff3375ece6dfde5f221ba3', '6aff3375ece6dfde5f221ba4',
+    '6aff319cece6dfde5f2206b4', '6aff3157ece6dfde5f2203ab', '6aff32d7ece6dfde5f22151d',
+    '6aff31ffece6dfde5f220b47', '6aff3328ece6dfde5f221865', '6aff3a05ece6dfde5f22802a',
+}
 if not KEY:
     print('no key'); sys.exit(0)
 def fields(t):
@@ -100,7 +107,7 @@ if MODE in ('count_queue', 'delete_queue'):
     for o in orgs:
         for _ in range(50):
             d = gql("""query P($o:OrganizationId!){ posts(input:{organizationId:$o, filter:{status:[scheduled]}}, first:100){ edges{ node{ id status channelId } } pageInfo{ hasNextPage endCursor } } }""", {"o": o['id']})['posts']
-            nodes = [e['node'] for e in d['edges'] if e['node']['status'] == 'scheduled']
+            nodes = [e['node'] for e in d['edges'] if e['node']['status'] == 'scheduled' and e['node'].get('channelId') in TEG_ALLOWED]
             seen += len(nodes)
             for n in nodes:
                 per[n.get('channelId')] = per.get(n.get('channelId'), 0) + 1
@@ -118,11 +125,11 @@ total = deleted = 0
 for o in orgs:
     after = None
     while True:
-        d = gql("""query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[draft]}}, first:50, after:$a){ edges{ node{ id status createdAt } } pageInfo{ hasNextPage endCursor } } }""", {"o": o['id'], "a": after})['posts']
+        d = gql("""query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[draft]}}, first:50, after:$a){ edges{ node{ id status createdAt channelId } } pageInfo{ hasNextPage endCursor } } }""", {"o": o['id'], "a": after})['posts']
         for e in d['edges']:
             n = e['node']; total += 1
             ts = datetime.datetime.fromisoformat(n['createdAt'].replace('Z', '+00:00'))
-            if n['status'] == 'draft' and ts < CUT:
+            if n['status'] == 'draft' and ts < CUT and n.get('channelId') in TEG_ALLOWED:
                 r = gql("mutation D($i:PostId!){ deletePost(input:{id:$i}){ __typename } }", {"i": n['id']})
                 deleted += 1
         if not d['pageInfo']['hasNextPage']:

@@ -1883,33 +1883,6 @@
    "auto_updated": false
   },
   {
-   "key": "EVOLUTION HOSPITALITY INSTITUTE",
-   "pricelist_name": "Evolution Hospitality Institute",
-   "official_name": "Evolution Hospitality Institute / Evolution English Language Centre",
-   "cricos_code": "02869G",
-   "country": "Australia",
-   "status": "Sebagian",
-   "levels": [
-    {
-     "level": "Diploma / Advanced Diploma",
-     "ielts": "5.5 overall",
-     "pte": "",
-     "notes": "SIT60322 Advanced Diploma of Hospitality Management (CRICOS 110385G): 'IELTS 5.5 or equivalent' - PTE equivalent not stated; LLN assessed at orientation"
-    }
-   ],
-   "specific_courses": [],
-   "elicos_pathway": "",
-   "source_url": "https://evolution.edu.au/courses/advanced-diploma-of-hospitality-management-2/",
-   "document": "Advanced Diploma of Hospitality Management course page",
-   "checked_date": "2026-11-10",
-   "auto_updated": false,
-   "available": false,
-   "unavailable_note": {
-    "id": "Tidak tersedia - sekolah sedang tutup (tidak menerima siswa baru).",
-    "en": "Not available - school is closing down (not accepting new students)."
-   }
-  },
-  {
    "key": "FEDERATION ACADEMY",
    "pricelist_name": "Federation Academy",
    "official_name": "Federation Academy Australia Pty Ltd (Federation Academy)",

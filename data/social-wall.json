@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01T06:32:54+07:00",
+ "version": "2026-12-01T06:42:03+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -160,6 +160,32 @@
  },
  "items": [
   {
+   "id": "site:2026-12-01:site-02",
+   "kind": "marketing",
+   "date": "2026-12-01",
+   "title": "Hitung Dana Awal & Rekening Koran",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "Mau tahu berapa saldo rekening koran yang disarankan untuk visa pelajar? Pricelist Talented menghitungnya otomatis. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-01:tips",
+   "kind": "marketing",
+   "date": "2026-12-01",
+   "title": "Boleh Kerja Sambil Kuliah?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
+   "caption": "💡 Pemegang visa pelajar Australia boleh bekerja maksimal 48 jam per dua minggu selama periode kuliah berjalan, dan tanpa batas jam saat libur resmi kampus. Cek kondisi visamu sendiri di VEVO.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206%20Reel.mp4"
+  },
+  {
    "id": "trust:2026-11-30",
    "kind": "promo",
    "date": "2026-11-30",
@@ -275,6 +301,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-11-29:blog:pte-vs-ielts-visa-pelajar-australia",
+   "kind": "marketing",
+   "date": "2026-11-29",
+   "title": "PTE vs IELTS untuk visa pelajar Australia: skor minimal 2026 & mana yang cocok",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207.png",
+   "link": "https://info.talentededucationgroup.com/blog/pte-vs-ielts-visa-pelajar-australia/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: PTE vs IELTS untuk visa pelajar Australia: skor minimal 2026 & mana yang cocok (Pontianak/Singkawang)",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207%20Reel.mp4"
   },
   {
    "id": "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-",
@@ -431,45 +470,6 @@
    "country": "Australia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20ECU%20Beasiswa%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20ECU%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-11-26:n",
-   "kind": "promo",
-   "date": "2026-11-26",
-   "title": "S2 Akuntansi & Keuangan di Auckland mulai NZD 31.327/tahun",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Unitec%20Auckland%20Promo%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Unitec%20-%20Auckland",
-   "source": null,
-   "caption": "🇳🇿 S2 Akuntansi & Keuangan di Auckland mulai NZD 31.327/tahun! Kuliah di New Zealand: kampus aman & ramah, boleh kerja paruh waktu sesuai aturan visa pelajar. Info: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Unitec%20Auckland%20Promo%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Unitec%20Auckland%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-11-26:a",
-   "kind": "promo",
-   "date": "2026-11-26",
-   "title": "S1 Bisnis & Manajemen di Melbourne mulai AUD 8.000/semester",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20CIM%20Promo%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Canterbury%20Institute%20of%20Management%20%28CIM%29",
-   "source": null,
-   "caption": "🔥 S1 Bisnis & Manajemen di Melbourne mulai AUD 8.000/semester! Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CIM%20Promo%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CIM%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-26:testi",
-   "kind": "marketing",
-   "date": "2026-11-26",
-   "title": "Hasil asli siswa VSA",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
-   "source": null,
-   "caption": "🎉 Hasil asli Siswa VSA: Overall 64 di PTE Academic (Speaking 67 · Listening 62).",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%20Reel.mp4"
   }
  ]
 }

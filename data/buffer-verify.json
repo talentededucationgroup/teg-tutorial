@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-30T11:32:30+00:00",
+ "checked_at": "2026-11-30T12:01:20+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -45,7 +45,7 @@
   },
   "tiktok|reel": {
    "sentAt": "2026-11-30T00:04:15.246Z",
-   "link": "https://tiktok.com/@talented.education/video/7713748216784719156",
+   "link": "https://www.tiktok.com/@talented.education/video/7713748216784719156?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
   },
   "twitter|feed": {

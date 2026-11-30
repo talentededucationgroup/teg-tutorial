@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01T05:46:54+07:00",
+ "version": "2026-12-01T06:23:24+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,84 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:ch-eskas-2027",
+   "kind": "scholarship",
+   "date": "2026-12-01",
+   "priority": 1,
+   "title": {
+    "id": "🎓 Beasiswa baru: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "en": "🎓 New scholarship: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "th": "🎓 ทุนใหม่: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "vi": "🎓 Học bổng mới: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "zh": "🎓 新奖学金：Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "ja": "🎓 新しい奨学金：Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "ko": "🎓 새 장학금: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "fr": "🎓 Nouvelle bourse : Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "pt": "🎓 Nova bolsa: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "es": "🎓 Nueva beca: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "de": "🎓 Neues Stipendium: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "it": "🎓 Nuova borsa: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "nl": "🎓 Nieuwe beurs: Swiss Government Excellence Scholarships 2027-2028 (Research)",
+    "ru": "🎓 Новая стипендия: Swiss Government Excellence Scholarships 2027-2028 (Research)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Swiss%20Government%20Excellence%20Scholarships%202027-2028%20%28Research%29",
+   "country": "Swiss",
+   "provider": "Pemerintah Swiss (SERI / FCS)",
+   "source": "https://www.sbfi.admin.ch/scholarships_eng",
+   "facts": {
+    "levels": [
+     "S3"
+    ],
+    "coverage": "Tunjangan bulanan CHF 2.450 selama masa beasiswa",
+    "amount": "CHF 2.450/bulan",
+    "eligibility": "Untuk Indonesia: Research Fellowship & PhD. Peneliti muda yang sudah lulus S2 (paling lambat 31 Jul 2027), lahir setelah 31 Des 1991; wajib rencana riset dan surat dukungan supervisor di kampus Swiss.",
+    "english_test": "Sesuai syarat kampus/supervisor di Swiss",
+    "deadline": "",
+    "notes": "Putaran 2027-2028 sudah ditutup (batas untuk Indonesia 30 Nov 2026). Jadwal putaran 2028-2029 belum diumumkan; pendaftaran lewat portal GO ESKAS. Cari supervisor di kampus Swiss sedini mungkin."
+   }
+  },
+  {
+   "id": "scholarship:cn-yenching-academy-pku",
+   "kind": "scholarship",
+   "date": "2026-12-01",
+   "priority": 1,
+   "title": {
+    "id": "🎓 Beasiswa baru: Yenching Academy Scholarship - Peking University",
+    "en": "🎓 New scholarship: Yenching Academy Scholarship - Peking University",
+    "th": "🎓 ทุนใหม่: Yenching Academy Scholarship - Peking University",
+    "vi": "🎓 Học bổng mới: Yenching Academy Scholarship - Peking University",
+    "zh": "🎓 新奖学金：Yenching Academy Scholarship - Peking University",
+    "ja": "🎓 新しい奨学金：Yenching Academy Scholarship - Peking University",
+    "ko": "🎓 새 장학금: Yenching Academy Scholarship - Peking University",
+    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Yenching Academy Scholarship - Peking University",
+    "fr": "🎓 Nouvelle bourse : Yenching Academy Scholarship - Peking University",
+    "pt": "🎓 Nova bolsa: Yenching Academy Scholarship - Peking University",
+    "es": "🎓 Nueva beca: Yenching Academy Scholarship - Peking University",
+    "de": "🎓 Neues Stipendium: Yenching Academy Scholarship - Peking University",
+    "it": "🎓 Nuova borsa: Yenching Academy Scholarship - Peking University",
+    "nl": "🎓 Nieuwe beurs: Yenching Academy Scholarship - Peking University",
+    "ru": "🎓 Новая стипендия: Yenching Academy Scholarship - Peking University"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Yenching%20Academy%20Scholarship%20-%20Peking%20University",
+   "country": "Tiongkok",
+   "provider": "Yenching Academy, Peking University",
+   "source": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Tuition, akomodasi, tunjangan bulanan, satu kali tiket pesawat PP, biaya studi lapangan",
+    "amount": "",
+    "eligibility": "Minimal S1 bidang apa pun (atau mahasiswa tingkat akhir yang lulus paling lambat Agustus tahun masuk), prestasi akademik unggul, minat kuat pada studi Tiongkok, serta prestasi kepemimpinan/kemasyarakatan.",
+    "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dikecualikan bagi penutur asli atau lulusan program berbahasa Inggris)",
+    "deadline": "",
+    "notes": "Pendaftaran angkatan 2027 sudah ditutup (tenggat kandidat internasional 30 Nov 2026). Jadwal angkatan berikutnya belum diumumkan."
+   }
+  },
   {
    "id": "jobs:2026-11-30-153",
    "kind": "jobs",
@@ -629,21 +707,21 @@
    "date": "2026-11-26",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "en": "🎓 Scholarship open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "th": "🎓 เปิดรับทุน: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "vi": "🎓 Học bổng đang mở: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "zh": "🎓 奖学金开放申请：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "ja": "🎓 奨学金募集中：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "ko": "🎓 장학금 모집 중: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "fr": "🎓 Bourse ouverte : Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "pt": "🎓 Bolsa aberta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "es": "🎓 Beca abierta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "de": "🎓 Stipendium offen: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "it": "🎓 Borsa aperta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "nl": "🎓 Beurs open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)",
-    "ru": "🎓 Открыт приём на стипендию: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2026-11-30)"
+    "id": "🎓 Beasiswa dibuka: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "en": "🎓 Scholarship open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "th": "🎓 เปิดรับทุน: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "vi": "🎓 Học bổng đang mở: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "zh": "🎓 奖学金开放申请：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "ja": "🎓 奨学金募集中：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "ko": "🎓 장학금 모집 중: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "fr": "🎓 Bourse ouverte : Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "pt": "🎓 Bolsa aberta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "es": "🎓 Beca abierta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "de": "🎓 Stipendium offen: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "it": "🎓 Borsa aperta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "nl": "🎓 Beurs open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
+    "ru": "🎓 Открыт приём на стипендию: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)"
    },
    "tab": "scholarships",
    "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20International%20Excellence%20Scholarship%20for%20South-East%20Asia%202027",
@@ -659,7 +737,7 @@
     "amount": "NZD 8.000 - 15.000",
     "eligibility": "Warga negara Asia Tenggara (Indonesia termasuk), mahasiswa internasional baru dengan IPK setara min. B+ pada kualifikasi masuk dan offer of place (bersyarat/tanpa syarat) Waikato; full-time min. 120 poin, tinggal & kuliah on-campus di NZ selama 12 bulan.",
     "english_test": "Sesuai syarat masuk program Waikato",
-    "deadline": "2026-11-30",
+    "deadline": "2027-05-31",
     "notes": "Daftar online lewat portal MyWaikato dengan offer of place + esai alasan memilih Waikato. Tenggat pelamar offshore per trimester: A 30 Nov 2026, B 31 Mei 2027, C 31 Agu 2027, H/X 31 Okt 2027 (aplikasi dalam 4 minggu sebelum trimester mulai tidak diproses). Keputusan 3-4 minggu; terima dalam 14 hari. Tidak bisa digabung beasiswa tuition Waikato lain, Education NZ atau Manaaki. Konsultasi gratis dengan Talented."
    }
   },
@@ -1451,7 +1529,7 @@
     "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
     "english_test": "",
     "deadline": "2027-04-30",
-    "notes": "Ronde Semester 1 2027 (buka 14 Sep, tutup 15 Nov 2026) sudah tutup; ronde Semester 2 2027 tanggal buka TBC, tutup 30 April 2027. Pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara."
+    "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
    }
   },
   {
@@ -2841,62 +2919,6 @@
    "provider": "AIH Higher Education (Australian Institute of Higher Education)",
    "country": "AU",
    "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries"
-  },
-  {
-   "id": "promo:cdu-founding-2026",
-   "kind": "promo",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "en": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "th": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "vi": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "zh": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "ja": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "ko": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "km": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "fr": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "pt": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "es": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "de": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "it": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "nl": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%",
-    "ru": "🔥 Promo: Charles Darwin University - CDU Global Merit Scholarship 30%"
-   },
-   "tab": "programs",
-   "url": "https://pricelist.talentededucationgroup.com/?q=Charles%20Darwin",
-   "provider": "Charles Darwin University (CDU)",
-   "country": "AU",
-   "source": "https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf"
-  },
-  {
-   "id": "promo:aiat-founding-2026",
-   "kind": "promo",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "en": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "th": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "vi": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "zh": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "ja": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "ko": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "km": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "fr": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "pt": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "es": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "de": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "it": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "nl": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA",
-    "ru": "🔥 Promo: AIAT Adelaide & Melbourne - IT, AI & MBA"
-   },
-   "tab": "programs",
-   "url": "https://pricelist.talentededucationgroup.com/?q=Australian%20Institute%20of%20Advanced%20Technologies",
-   "provider": "Australian Institute of Advanced Technologies (AIAT)",
-   "country": "AU",
-   "source": "https://search.studyaustralia.gov.au/provider/australian-institute-of-advanced-technologies/2c8cb290bce3fd532d1eb40a5b3d0d3f"
   }
  ]
 }

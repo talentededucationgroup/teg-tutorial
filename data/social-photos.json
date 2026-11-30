@@ -522,6 +522,42 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "country": "ANY",
    "file": "social/photos/2da312dd2fad1f59.jpg"
+  },
+  {
+   "place": "Zurich",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Zurich_city_center.jpg",
+   "author": "Lovasoa",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "CH",
+   "file": "social/photos/558fa8e9519f58a8.jpg"
+  },
+  {
+   "place": "Shanghai skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_Skyline_2012.jpg",
+   "author": "Yourusernamewillbepublic2",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "CN",
+   "file": "social/photos/8a31105cfda7d433.jpg"
+  },
+  {
+   "place": "Shanghai skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_unsplash.jpg",
+   "author": "Adi Constantin",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "CN",
+   "file": "social/photos/a506590c2198328e.jpg"
+  },
+  {
+   "place": "Shanghai skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_Pudong.jpg",
+   "author": "Ernest Jourdier",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "country": "CN",
+   "file": "social/photos/6e3bed16d83e946c.jpg"
   }
  ]
 }

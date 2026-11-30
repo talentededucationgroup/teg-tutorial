@@ -1,5 +1,13 @@
 {
  "items": [
+  "social/photos/87c23f7d1d33fab4.jpg",
+  "social/library/talented-umum/info-session-singkawang-126.jpg",
+  "social/photos/1070be64af583db2.jpg",
+  "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "social/photos/9784c3d82b0a335d.jpg",
+  "social/photos/99e95a504c1517a3.jpg",
+  "social/library/topic-school/5.jpg",
+  "social/photos/c8f8b04892f0de33.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "social/library/topic-childcare/a5f3c7e6c0.jpg",
   "social/photos/5488e103133fcb35.jpg",
@@ -29,15 +37,12 @@
   "social/library/talented-umum/expo-gembala-baik-005.jpg",
   "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
-  "social/library/topic-school/5.jpg",
   "social/library/topic-health/ed5614d8c6.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
   "social/photos/69e6a34e609546a3.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
-  "social/library/talented-umum/career-day.jpg",
-  "social/library/talented-umum/info-session-singkawang-126.jpg",
-  "social/library/talented-umum/career-day-immanuel-006.jpg"
+  "social/library/talented-umum/career-day.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -66,6 +71,12 @@
   "site:2026-12-01:site-02": "social/library/talented-umum/career-day-immanuel-004.jpg",
   "program:2026-12-01:a": "social/library/topic-school/6.jpg",
   "program:2026-12-01:b": "social/library/topic-childcare/a5f3c7e6c0.jpg",
-  "mix:2026-12-01:tips": "social/library/talented-umum/expo-gembala-baik-011.jpg"
+  "mix:2026-12-01:tips": "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "scholarship:ch-eskas-2027": "social/library/topic-school/5.jpg",
+  "scholarship:cn-yenching-academy-pku": "social/photos/99e95a504c1517a3.jpg",
+  "scholarship:cn-yenching-academy-pku#2": "social/photos/9784c3d82b0a335d.jpg",
+  "mix:2026-11-29:blog:pte-vs-ielts-visa-pelajar-australia": "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "scholarship:nz-waikato-vcies-sea-2027|open": "social/library/talented-umum/info-session-singkawang-126.jpg",
+  "scholarship:nz-waikato-vcies-sea-2027|open#2": "social/photos/87c23f7d1d33fab4.jpg"
  }
 }

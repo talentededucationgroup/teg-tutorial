@@ -2,63 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 193,
-   "date": "2026-11-27",
-   "key": "post:2026-11-25-qs-sustainability",
-   "file": "Talented QS World University Program November 2026.png",
-   "provider": "QS World University",
-   "layout": "E",
-   "palette": "N5",
-   "format": "Feed 4:5",
-   "layout_name": "Majalah/editorial",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "grid",
-   "cta": "app",
-   "sig": "efdb4ba6d58e",
-   "rendered_at": "2026-11-27T19:08:46+07:00"
-  },
-  {
-   "no": 194,
-   "date": "2026-11-27",
-   "key": "program:2026-11-25:a",
-   "file": "Talented AIBI Higher Education Promo November 2026.png",
-   "provider": "AIBI Higher Education",
-   "layout": "F",
-   "palette": "N3",
-   "format": "Feed 4:5",
-   "layout_name": "Tiket boarding pass",
-   "photo": "Foto: AIBI Higher Education (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: AIBI Higher Education (brosur resmi)",
-   "font": "poppins",
-   "deco": "rings",
-   "cta": "pill",
-   "sig": "2f56aa4ed4a7",
-   "rendered_at": "2026-11-27T23:00:29+07:00"
-  },
-  {
-   "no": 195,
-   "date": "2026-11-27",
-   "key": "mix:2026-11-25:school:nzma",
-   "file": "Talented NZMA Program November 2026.png",
-   "provider": "NZMA",
-   "layout": "C",
-   "palette": "N10",
-   "format": "Feed 4:5",
-   "layout_name": "Foto atas diagonal",
-   "photo": "Foto: NZMA (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: NZMA (brosur resmi)",
-   "font": "mont",
-   "deco": "plus",
-   "cta": "app",
-   "sig": "1374dcf1be52",
-   "rendered_at": "2026-11-27T19:08:53+07:00"
-  },
-  {
    "no": 196,
    "date": "2026-11-27",
    "key": "scholarship:nz-vuw-undergraduate-international-scholarship|open",
@@ -630,7 +573,7 @@
   },
   {
    "no": 226,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -641,11 +584,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 227,
@@ -1314,7 +1257,7 @@
   },
   {
    "no": 262,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -1325,11 +1268,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 263,
@@ -2017,7 +1960,7 @@
   },
   {
    "no": 299,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -2028,11 +1971,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 300,
@@ -2701,7 +2644,7 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -2712,11 +2655,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 301,
@@ -3385,7 +3328,7 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -3396,11 +3339,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 301,
@@ -4069,7 +4012,7 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -4080,11 +4023,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 301,
@@ -4836,7 +4779,7 @@
   },
   {
    "no": 301,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
    "file": "Talented University of Waikato Beasiswa November 2026.png",
    "provider": "University of Waikato",
@@ -4847,11 +4790,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
+   "font": "anton",
    "deco": "stripes",
-   "cta": "split",
-   "sig": "46aa9ca8989e",
-   "rendered_at": "2026-11-27T19:08:37+07:00"
+   "cta": "sticker",
+   "sig": "9a9be6d138e8",
+   "rendered_at": "2026-12-01T06:23:42+07:00"
   },
   {
    "no": 301,
@@ -5688,6 +5631,63 @@
    "cta": "app",
    "sig": "17528bdeac4a",
    "rendered_at": "2026-12-01T01:03:05+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-30",
+   "key": "scholarship:ch-eskas-2027",
+   "file": "Talented Pemerintah Swiss Beasiswa November 2026.png",
+   "provider": "Pemerintah Swiss",
+   "layout": "E",
+   "palette": "N8",
+   "format": "Feed 4:5",
+   "layout_name": "Majalah/editorial",
+   "photo": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
+   "v": 13,
+   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
+   "font": "anton",
+   "deco": "arc",
+   "cta": "sticker",
+   "sig": "6b618793d582",
+   "rendered_at": "2026-12-01T06:23:29+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-30",
+   "key": "scholarship:cn-yenching-academy-pku",
+   "file": "Talented Yenching Academy Beasiswa November 2026 2.png",
+   "provider": "Yenching Academy",
+   "layout": "J",
+   "palette": "N12",
+   "format": "Feed 4:5",
+   "layout_name": "Kolase polaroid",
+   "photo": "Foto: Astronaut photograph ISS070-E-93528 was acquired on February / Wikimedia Commons, Public domain",
+   "v": 13,
+   "credit": "Foto: Astronaut photograph ISS070-E-93528 was acquired on February / Wikimedia Commons, Public domain",
+   "font": "mont",
+   "deco": "blob",
+   "cta": "split",
+   "sig": "c167cb59a8b9",
+   "rendered_at": "2026-12-01T06:23:34+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-30",
+   "key": "mix:2026-11-29:blog:pte-vs-ielts-visa-pelajar-australia",
+   "file": "Talented Australia Program November 2026 7.png",
+   "provider": "-",
+   "layout": "C",
+   "palette": "N9",
+   "format": "Feed 4:5",
+   "layout_name": "Foto atas diagonal",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "poppins",
+   "deco": "dots",
+   "cta": "app",
+   "sig": "0cf25fcd5664",
+   "rendered_at": "2026-12-01T06:23:38+07:00"
   }
  ]
 }

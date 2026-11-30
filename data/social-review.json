@@ -1176,11 +1176,11 @@
    "score": 3,
    "reasons": [
     "Cek ulang setelah render ulang 29/11 07:23: Wintec NZ Diploma in Enrolled Nursing (L5), Hamilton, NZD 27.600/tahun, 18 bulan; poster kini 'per tahun · 18 bulan' (tidak mengulang).",
-    "SUMBER_TIDAK_TERBUKA: halaman kursus wintec.ac.nz (dibuka 29/11/2026 14.10 WIB) hanya '$9,561* first year' tanpa label internasional; table-of-fees tanpa baris program; PDF International Fee Guideline (redirect ke blob.core.windows.net) gagal dibuka. NZD 27.600 belum terverifikasi.",
+    "SUMBER_TIDAK_TERBUKA: cek ulang 30/11/2026 19.00 WIB - halaman kursus wintec.ac.nz (NZ5354, 18 bulan) tetap hanya '$9,561* first year' tanpa label internasional/tahun; table-of-fees 2026 tanpa baris Enrolled Nursing; 2x WebSearch domain wintec.ac.nz tanpa angka NZD 27.600. Belum terverifikasi.",
     "OK: 18 bulan, Hamilton City Campus, intake Feb & Jul 2027, IELTS 6.5 semua band (PTE tidak diterima) cocok."
    ],
    "fix": "Cek ulang run berikutnya; butuh pemilik: kirim International Fee Guideline Wintec 2027.",
-   "checked_at": "2026-11-29T14:20:00+07:00",
+   "checked_at": "2026-11-30T19:05:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.wintec.ac.nz/study-at-wintec/courses/health-and-wellbeing/nursing/new-zealand-diploma-in-enrolled-nursing"
   },
@@ -1375,6 +1375,19 @@
    ],
    "fix": "Bila ingin diposting: ganti foto dengan tampilan layar mock test asli",
    "checked_at": "2026-11-30T14:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "accommodation:2026-11-30-1": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "D: foto poster = kerumunan peserta seminar (wajah siswa jelas terlihat), tidak sesuai tema akomodasi.",
+    "F: isi generik '1 info akomodasi baru (Melbourne)' tanpa nama penyedia/harga di poster; caption menyebut 'kisaran harga per minggu' & 'dari sumber resmi' tanpa link sumber.",
+    "OK: tanpa rahasia bisnis, tanpa klaim jaminan, maks 3 hashtag, penutup Talented ada."
+   ],
+   "fix": "Pakai foto kamar/gedung akomodasi, sebut penyedia (mis. UniLodge Melbourne) + link resmi; foto dipilih oleh script (bukan data) - tidak diperbaiki otomatis.",
+   "checked_at": "2026-11-30T19:05:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   }

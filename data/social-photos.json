@@ -504,6 +504,24 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0",
    "country": "NZ",
    "file": "social/photos/69e6a34e609546a3.jpg"
+  },
+  {
+   "place": "Toronto skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Toronto_skyline_2025.jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "country": "ANY",
+   "file": "social/photos/f95852d6a227bb8e.jpg"
+  },
+  {
+   "place": "Auckland skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_PA01.jpg",
+   "author": "Paora",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "ANY",
+   "file": "social/photos/2da312dd2fad1f59.jpg"
   }
  ]
 }

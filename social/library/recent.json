@@ -1,5 +1,13 @@
 {
  "items": [
+  "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "social/library/topic-childcare/a5f3c7e6c0.jpg",
+  "social/photos/5488e103133fcb35.jpg",
+  "social/library/topic-school/6.jpg",
+  "social/photos/49ae9196acd9d88e.jpg",
+  "social/library/talented-umum/career-day-immanuel-004.jpg",
+  "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
+  "social/photos/f95852d6a227bb8e.jpg",
   "social/library/talented-umum/seminar-pontianak-085.jpg",
   "social/library/charles-sturt-university/b3.jpg",
   "social/library/talented-umum/bandara-tiba-sydney.jpg",
@@ -13,11 +21,9 @@
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/greenwich-college/b2.jpg",
   "social/library/topic-school/2.jpg",
-  "social/photos/5488e103133fcb35.jpg",
   "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/topic-school/1.jpg",
-  "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
   "social/library/talented-umum/seminar-pontianak-067.jpg",
   "social/library/talented-umum/expo-gembala-baik-005.jpg",
@@ -28,10 +34,8 @@
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
   "social/photos/69e6a34e609546a3.jpg",
-  "social/library/topic-school/6.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/library/talented-umum/career-day.jpg",
-  "social/library/topic-childcare/a5f3c7e6c0.jpg",
   "social/library/talented-umum/info-session-singkawang-126.jpg",
   "social/library/talented-umum/career-day-immanuel-006.jpg"
  ],
@@ -57,6 +61,11 @@
   "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand": "social/library/talented-umum/seminar-pontianak-082.jpg",
   "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-": "social/library/talented-umum/bandara-tiba-sydney.jpg",
   "post:2026-w49-1": "social/library/charles-sturt-university/b3.jpg",
-  "accommodation:2026-11-30-1": "social/library/talented-umum/seminar-pontianak-085.jpg"
+  "accommodation:2026-11-30-1": "social/library/talented-umum/seminar-pontianak-085.jpg",
+  "post:2026-12-01-agen-terpercaya": "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
+  "site:2026-12-01:site-02": "social/library/talented-umum/career-day-immanuel-004.jpg",
+  "program:2026-12-01:a": "social/library/topic-school/6.jpg",
+  "program:2026-12-01:b": "social/library/topic-childcare/a5f3c7e6c0.jpg",
+  "mix:2026-12-01:tips": "social/library/talented-umum/expo-gembala-baik-011.jpg"
  }
 }

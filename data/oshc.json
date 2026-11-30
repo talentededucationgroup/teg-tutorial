@@ -1006,7 +1006,7 @@
   },
   "buy_url": "https://agents.flywire.com/services/2VR4ZK/ovhc-au?utm_source=agent_portal&utm_medium=link_copy&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
   "basis": "Starting from, 1 adult, polis mulai 1 Des 2026 (Flywire, partner 2VR4ZK)",
-  "checked": "2026-11-18",
+  "checked": "2026-11-30",
   "providers": [
    {
     "name": "AIA Health",
@@ -1097,16 +1097,18 @@
       "product": "Bupa Essential Visitor",
       "excess_aud": 0,
       "monthly_aud": 151.03,
-      "on_flywire": false,
-      "buy_mode": "consultant"
+      "on_flywire": true,
+      "buy_mode": "flywire",
+      "flywire_from": "2026-12-01"
      },
      {
       "insurer": "Bupa",
       "product": "Bupa Essential Lite",
       "excess_aud": 750,
       "monthly_aud": 92.52,
-      "on_flywire": false,
-      "buy_mode": "consultant"
+      "on_flywire": true,
+      "buy_mode": "flywire",
+      "flywire_from": "2026-12-01"
      },
      {
       "insurer": "nib",
@@ -1201,8 +1203,9 @@
       "product": "Bupa Mid 60 Visitor Cover",
       "excess_aud": 0,
       "monthly_aud": 399.37,
-      "on_flywire": false,
-      "buy_mode": "consultant"
+      "on_flywire": true,
+      "buy_mode": "flywire",
+      "flywire_from": "2026-12-01"
      },
      {
       "insurer": "Medibank",
@@ -1449,7 +1452,8 @@
     "en": "Medibank prices are 'from' prices for one person on Medibank's official page (checked 18/11/2026); final price depends on age, visa and start date. Products without a figure: see price on Medibank."
    },
    "checked": "2026-11-18"
-  }
+  },
+  "bupa_note": "Bupa OVHC tersedia di platform pembelian agen mulai 1/12/2026 (email platform 30/11/2026); harga contoh tetap dari pengecekan 18/11/2026 - harga final tampil saat membeli."
  },
  "services": {
   "note": "Link referral Flywire milik Talented (partner 2VR4ZK). Tampilkan sebagai tombol 'Beli online' / 'Buka layanan'.",

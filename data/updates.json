@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30T17:58:17+07:00",
+ "version": "2026-11-30T18:29:11+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-11-30-153",
+   "kind": "jobs",
+   "date": "2026-11-30",
+   "priority": 1,
+   "title": {
+    "id": "💼 153 lowongan kerja luar negeri baru (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "en": "💼 153 new overseas job listings (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 153 ตำแหน่ง (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "vi": "💼 153 tin tuyển dụng nước ngoài mới (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "zh": "💼 153 个新的海外职位 (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "ja": "💼 海外の新着求人 153 件 (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 153건 (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 153 (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "fr": "💼 153 nouvelles offres d'emploi à l'étranger (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "pt": "💼 153 novas vagas no exterior (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "es": "💼 153 nuevas ofertas de empleo en el extranjero (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "de": "💼 153 neue Stellenangebote im Ausland (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "it": "💼 153 nuove offerte di lavoro all'estero (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "nl": "💼 153 nieuwe vacatures in het buitenland (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)",
+    "ru": "💼 153 новых вакансий за рубежом (Germany, Canada, Australia, United Kingdom, Singapore, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "accommodation:2026-11-30-1",
    "kind": "accommodation",
@@ -2872,34 +2897,6 @@
    "provider": "Australian Institute of Advanced Technologies (AIAT)",
    "country": "AU",
    "source": "https://search.studyaustralia.gov.au/provider/australian-institute-of-advanced-technologies/2c8cb290bce3fd532d1eb40a5b3d0d3f"
-  },
-  {
-   "id": "promo:apic-promo-2026",
-   "kind": "promo",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🔥 Promo: APIC - Diversity Scholarship hingga 36% biaya 2027",
-    "en": "🔥 Promo: APIC - Diversity Scholarship up to 36% off 2027 fees",
-    "th": "🔥 Promo: APIC - Diversity Scholarship สูงสุด 36% ของค่าเรียนปี 2027",
-    "vi": "🔥 Promo: APIC - Diversity Scholarship đến 36% học phí 2027",
-    "zh": "🔥 Promo: APIC - Diversity Scholarship 最高减免 2027 年学费 36%",
-    "ja": "🔥 Promo: APIC - Diversity Scholarship 2027年学費最大36%",
-    "ko": "🔥 Promo: APIC - Diversity Scholarship 2027년 학비 최대 36%",
-    "km": "🔥 Promo: APIC - Diversity Scholarship រហូតដល់ 36% នៃថ្លៃសិក្សា 2027",
-    "fr": "🔥 Promo: APIC - Diversity Scholarship jusqu’à 36 % des frais 2027",
-    "pt": "🔥 Promo: APIC - Diversity Scholarship de até 36% das taxas de 2027",
-    "es": "🔥 Promo: APIC - Diversity Scholarship de hasta 36 % de las tasas 2027",
-    "de": "🔥 Promo: APIC - Diversity Scholarship bis zu 36 % der Gebühren 2027",
-    "it": "🔥 Promo: APIC - Diversity Scholarship fino al 36% delle tasse 2027",
-    "nl": "🔥 Promo: APIC - Diversity Scholarship tot 36% van het collegegeld 2027",
-    "ru": "🔥 Promo: APIC - Diversity Scholarship до 36% от стоимости обучения 2027"
-   },
-   "tab": "programs",
-   "url": "https://pricelist.talentededucationgroup.com/?q=Asia%20Pacific%20International%20College",
-   "provider": "Asia Pacific International College (APIC)",
-   "country": "AU",
-   "source": "https://www.apicollege.edu.au/fees-and-scholarships"
   }
  ]
 }

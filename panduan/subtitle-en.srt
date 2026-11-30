@@ -71,153 +71,165 @@ Choose OSHC from 5 active providers. Compare cover shows one card per provider: 
 Sort by cheapest, upfront cost, total study cost, recommended bank balance, A–Z or duration.
 
 19
-00:05:16,616 --> 00:05:27,416
-Each card shows upfront cost, total study cost and recommended bank balance, with an IDR estimate.
+00:05:16,616 --> 00:05:31,180
+Each card now shows tuition per period (term, semester) and per year, plus upfront cost and total study cost with an IDR estimate.
 
 20
-00:05:28,016 --> 00:05:48,466
+00:05:31,796 --> 00:05:52,246
 Green badge = scholarship (e.g. automatic 30%); yellow badge = Special discount Talented from the 2nd payment. The card says whether prices are before or after the scholarship.
 
 21
-00:05:49,066 --> 00:05:59,726
+00:05:52,846 --> 00:06:03,506
 Open Programme details to see tuition per period, material and enrolment fees, and the upfront periods.
 
 22
-00:06:00,326 --> 00:06:12,286
+00:06:04,106 --> 00:06:16,066
 Upfront cost, minimum bank balance for the visa, and a refund policy summary with its official source.
 
 23
-00:06:12,886 --> 00:06:27,486
+00:06:16,666 --> 00:06:31,266
 Tick “Add estimated living costs” to include living costs for the whole study period in the total.
 
 24
-00:06:28,086 --> 00:06:50,246
+00:06:31,866 --> 00:06:54,026
 Bringing family: tick partner, enter the number of children and answer the school-age question. Visa, OSHC and recommended balance are calculated; a warning shows the right policy type.
 
 25
-00:06:50,846 --> 00:07:04,076
+00:06:54,626 --> 00:07:07,856
 In the details, the visa fee is shown per person, plus the Professional Admin fee and the Professional Admin fee per dependant – all added to the upfront cost.
 
 26
-00:07:04,676 --> 00:07:16,106
+00:07:08,456 --> 00:07:19,886
 Download a PDF or send it to WhatsApp; Start your application and Ask a consultant are on every card.
 
 27
-00:07:16,706 --> 00:07:30,366
+00:07:20,486 --> 00:07:34,146
 The PDF downloads straight away – every page has the Talented logo, a document code, date, QR code and watermark.
 
 28
-00:07:30,966 --> 00:07:51,586
+00:07:34,746 --> 00:07:55,366
 Catalogue PDF links from your consultant open in your chosen language. When it says ready, click Save PDF / ZIP; if it fails or the link is incomplete, a message and a Try again button appear.
 
 29
-00:07:52,186 --> 00:08:06,396
+00:07:55,966 --> 00:08:10,176
 Tick Select on the programmes you like (up to 10), then click Compare – and download the comparison as a PDF.
 
 30
-00:08:06,996 --> 00:08:22,796
+00:08:10,776 --> 00:08:26,576
 Your selected programmes appear in the bottom bar: download them as a PDF (comparison table and/or full details) or send the PDF to WhatsApp.
 
 31
-00:08:23,396 --> 00:08:39,166
+00:08:27,176 --> 00:08:42,946
 English (ELICOS): weekly fees with a simulation based on each school's base weeks – upfront cost, total cost and recommended balance.
 
 32
-00:08:39,766 --> 00:08:57,816
+00:08:43,546 --> 00:09:01,596
 Pathway packages: VET at one school, then a Bachelor at another, with upfront cost, total and recommended balance.
 
 33
-00:08:58,416 --> 00:09:12,296
+00:09:02,196 --> 00:09:16,076
 Other schools: the official CRICOS directory – 1,539 schools with courses and indicative prices.
 
 34
-00:09:12,896 --> 00:09:26,576
+00:09:16,676 --> 00:09:30,356
 IELTS/PTE preparation with Victory Scholars Academy – TEG is a Pearson PTE Elite Partner 2026.
 
 35
-00:09:27,176 --> 00:09:38,796
+00:09:30,956 --> 00:09:42,576
 Basic English, PTE Foundation, IELTS/PTE Preparation, Japanese and Korean – online and offline, priced in IDR.
 
 36
-00:09:39,396 --> 00:10:03,136
+00:09:43,176 --> 00:10:06,916
 Free Mock Test tab: choose IELTS, PTE, JLPT, TOPIK or HSK, filter by language and click Start. Use WhatsApp to share a test with friends.
 
 37
-00:10:03,736 --> 00:10:25,416
+00:10:07,516 --> 00:10:29,196
 Scholarships: active scholarships for Indonesian students – filter by country, level, provider and funding, or TEG partner campuses. Always check the official source.
 
 38
-00:10:26,016 --> 00:10:47,186
+00:10:29,796 --> 00:10:50,966
 Immigration News: official student-visa updates from Australia, New Zealand, the UK, Canada and the US, including government proposals and consultations. Filter by country and category; every item links to its official source.
 
 39
-00:10:47,786 --> 00:11:12,106
+00:10:51,566 --> 00:11:15,886
 Job listings updated automatically twice a day; share via WhatsApp; the link opens this tab. Never pay to get a job.
 
 40
-00:11:12,706 --> 00:11:36,906
+00:11:16,486 --> 00:11:40,686
 Accommodation: student housing providers with price ranges; WhatsApp link opens this tab. Never transfer money before an official contract.
 
 41
-00:11:37,506 --> 00:12:00,266
+00:11:41,286 --> 00:12:04,046
 Airport pickup: many campuses pick up new students for free – check yours first. Read the safety tips, choose country and city, and see Talented's recommended providers. Never transfer money to a personal account.
 
 42
-00:12:00,866 --> 00:12:10,586
+00:12:04,646 --> 00:12:14,366
 Start your application: document checklist, process steps and a student visa process video.
 
 43
-00:12:11,186 --> 00:12:25,086
+00:12:14,966 --> 00:12:28,866
 Our offices in Sydney, Pontianak and Singkawang, and the Student Information Form (PDF/Excel).
 
 44
-00:12:25,686 --> 00:13:00,536
+00:12:29,466 --> 00:13:04,316
 RPL: work experience assessed by a registered RTO for an Australian qualification. Results are not guaranteed; not a student visa pathway.
 
 45
-00:13:01,436 --> 00:13:11,036
+00:13:05,216 --> 00:13:14,816
 Tap the bell icon at the top right → Enable notifications → Allow. Get scholarship, visa news and promo alerts instantly.
 
 46
-00:13:11,036 --> 00:13:22,236
+00:13:14,816 --> 00:13:26,016
 The “Sound on” button in this panel only controls sounds inside the website.
 
 47
-00:13:22,336 --> 00:13:35,836
+00:13:26,116 --> 00:13:39,616
 For notification sounds, use each device’s settings. Android: Settings → Apps → Chrome → Notifications → sound on.
 
 48
-00:13:35,836 --> 00:13:49,336
+00:13:39,616 --> 00:13:53,116
 iPhone: Share → Add to Home Screen first, then Settings → Notifications → Talented → Sounds on.
 
 49
-00:13:49,336 --> 00:14:03,936
+00:13:53,116 --> 00:14:07,716
 Windows: Settings → System → Notifications → Chrome → sound on. Blocked? Lock icon → Notifications → Allow, then reload.
 
 50
-00:14:04,636 --> 00:14:29,136
+00:14:08,416 --> 00:14:32,916
 Every card in Scholarships, News, Other schools, Jobs, Accommodation, Airport pickup, RPL and Free Mock Test has Pick, WhatsApp and Copy link buttons.
 
 51
-00:14:29,836 --> 00:14:48,236
+00:14:33,616 --> 00:14:52,016
 Tick Pick on up to 10 cards, tap Compare to see them side by side, then share them all at once via WhatsApp or a link.
 
 52
-00:14:48,624 --> 00:15:12,034
+00:14:52,404 --> 00:15:15,814
 Study Tour: short overseas programs (study tours, summer/winter camps, group programs) with Country and Type filters; every card has Official page, WhatsApp, Copy link and Ask Talented.
 
 53
-00:15:12,534 --> 00:15:36,184
+00:15:16,314 --> 00:15:39,964
 Pathway 2 Countries: start in one country and graduate in another. Filter by Start in, Continue to and Field; see route, award, intakes and English requirements.
 
 54
-00:15:36,496 --> 00:16:56,427
+00:15:40,276 --> 00:17:41,577
 Prices are estimates. Official partners in Indonesia: PT. Pilar Pendidikan Internasional & PT. Bintang Samudra Ternama.
 
 55
-00:15:37,078 --> 00:16:02,012
+00:15:40,858 --> 00:16:05,792
 At the bottom of every page: Google reviews of Talented offices in Sydney, Pontianak and Singkawang, followed by videos of Talented events.
 
 56
-00:16:02,812 --> 00:16:31,820
+00:16:06,592 --> 00:16:35,600
 Schools without a price list now show courses, CRICOS code, campuses and official website. Ask a Talented consultant for official prices. Tap Install now when the app prompt appears.
+
+57
+00:16:36,080 --> 00:16:53,250
+Upcoming events & expos at the top of the page: education fairs where Talented will be. Tap Ask / book a consultation or Save to calendar.
+
+58
+00:16:53,850 --> 00:17:05,050
+Medical & Biometrics tab: medical check-up and biometrics info for student visas, per destination country.
+
+59
+00:17:05,050 --> 00:17:16,850
+Official panel clinics in Indonesia with address, phone and hours, plus a link to the official list. Follow the deadline in your medical request letter.

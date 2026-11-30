@@ -1,12 +1,12 @@
 {
- "version": "2026-11-30",
- "updated_at": "2026-11-30T06:45:00+07:00",
+ "version": "2026-12-01",
+ "updated_at": "2026-12-01T06:40:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 125,
  "counts": {
-  "Buka": 75,
-  "Tahunan - jadwal berikutnya belum diumumkan": 47,
-  "Segera dibuka": 3
+  "Buka": 72,
+  "Tahunan - jadwal berikutnya belum diumumkan": 49,
+  "Segera dibuka": 4
  },
  "ui": {
   "title": {
@@ -7577,14 +7577,14 @@
    "amount": "CHF 2.450/bulan",
    "eligibility": "Untuk Indonesia: Research Fellowship & PhD. Peneliti muda yang sudah lulus S2 (paling lambat 31 Jul 2027), lahir setelah 31 Des 1991; wajib rencana riset dan surat dukungan supervisor di kampus Swiss.",
    "english_test": "Sesuai syarat kampus/supervisor di Swiss",
-   "status": "Buka",
-   "open_date": "2026-08-20",
-   "deadline": "2026-11-30",
-   "intake": "September 2027",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
+   "open_date": "",
+   "deadline": "",
+   "intake": "",
    "url": "https://www.sbfi.admin.ch/scholarships_eng",
    "source_checked": "2026-11-23",
    "partner": false,
-   "notes": "Pendaftaran online lewat portal GO ESKAS; batas untuk Indonesia 30 Nov 2026 pukul 23.59 waktu Swiss (daftar negara resmi SERI, Asia, 4 Agu 2026). Cari supervisor sedini mungkin.",
+   "notes": "Putaran 2027-2028 sudah ditutup (batas untuk Indonesia 30 Nov 2026). Jadwal putaran 2028-2029 belum diumumkan; pendaftaran lewat portal GO ESKAS. Cari supervisor di kampus Swiss sedini mungkin.",
    "i18n": {
     "en": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7595,8 +7595,8 @@
      "amount": "CHF 2,450/month",
      "eligibility": "For Indonesia: Research Fellowship & PhD. Early-career researchers with a Master's completed by 31 Jul 2027, born after 31 Dec 1991; research plan and a support letter from a supervisor at a Swiss institution required.",
      "english_test": "As per the Swiss institution/supervisor",
-     "intake": "September 2027",
-     "notes": "Apply online via the GO ESKAS portal; deadline for Indonesia 30 Nov 2026, 11:59pm Swiss time (official SERI country list, Asia, 4 Aug 2026). Find a supervisor early."
+     "intake": "",
+     "notes": "The 2027-2028 round has closed (deadline for Indonesia 30 Nov 2026). The 2028-2029 round has not been announced yet; applications via the GO ESKAS portal. Find a supervisor at a Swiss institution early."
     },
     "th": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7607,8 +7607,8 @@
      "amount": "CHF 2,450/เดือน",
      "eligibility": "นักวิจัยรุ่นใหม่ที่จบปริญญาโทภายใน 31 ก.ค. 2027 เกิดหลัง 31 ธ.ค. 1991 ต้องมีแผนวิจัยและจดหมายสนับสนุนจากอาจารย์ที่ปรึกษาในสถาบันสวิส",
      "english_test": "ตามเกณฑ์สถาบัน/อาจารย์ที่ปรึกษาในสวิส",
-     "intake": "กันยายน 2027",
-     "notes": "สมัครออนไลน์ผ่านพอร์ทัล GO ESKAS กำหนดปิดสำหรับอินโดนีเซีย 30 พ.ย. 2026 (ตรวจสอบอีกครั้งในหน้าประเทศของ SERI) ควรหาอาจารย์ที่ปรึกษาแต่เนิ่น ๆ"
+     "intake": "",
+     "notes": "รอบปี 2027-2028 ปิดรับสมัครแล้ว (กำหนดส่งสำหรับอินโดนีเซีย 30 พ.ย. 2026) ยังไม่ประกาศรอบปี 2028-2029 สมัครผ่านพอร์ทัล GO ESKAS ควรหาอาจารย์ที่ปรึกษาในสถาบันสวิสแต่เนิ่น ๆ"
     },
     "vi": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7619,8 +7619,8 @@
      "amount": "CHF 2.450/tháng",
      "eligibility": "Nhà nghiên cứu trẻ đã có bằng thạc sĩ trước 31/7/2027, sinh sau 31/12/1991; cần kế hoạch nghiên cứu và thư hỗ trợ của người hướng dẫn tại trường Thụy Sĩ.",
      "english_test": "Theo yêu cầu của trường/người hướng dẫn tại Thụy Sĩ",
-     "intake": "Tháng 9/2027",
-     "notes": "Nộp trực tuyến qua cổng GO ESKAS; hạn cho Indonesia 30/11/2026 (kiểm tra lại trên trang quốc gia của SERI). Nên tìm người hướng dẫn sớm."
+     "intake": "",
+     "notes": "Đợt 2027-2028 đã đóng (hạn cho Indonesia 30/11/2026). Đợt 2028-2029 chưa được công bố; nộp hồ sơ qua cổng GO ESKAS. Hãy tìm người hướng dẫn tại trường Thụy Sĩ sớm."
     },
     "zh": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7631,8 +7631,8 @@
      "amount": "每月 CHF 2,450",
      "eligibility": "2027-07-31 前获得硕士学位、1991-12-31 之后出生的青年研究者；需提交研究计划及瑞士院校导师支持信。",
      "english_test": "按瑞士院校/导师要求",
-     "intake": "2027 年 9 月",
-     "notes": "通过 GO ESKAS 门户在线申请；印尼截止日期 2026-11-30（请在 SERI 国别页面复核）。尽早联系导师。"
+     "intake": "",
+     "notes": "2027-2028 轮申请已截止（印尼截止日期 2026 年 11 月 30 日）。2028-2029 轮尚未公布；通过 GO ESKAS 门户申请。请尽早联系瑞士院校的导师。"
     },
     "ja": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7643,8 +7643,8 @@
      "amount": "月 CHF 2,450",
      "eligibility": "2027年7月31日までに修士修了、1991年12月31日以降生まれの若手研究者。研究計画書とスイスの指導教員の支援状が必要。",
      "english_test": "スイスの機関・指導教員の要件に準拠",
-     "intake": "2027年9月",
-     "notes": "GO ESKAS ポータルでオンライン申請。インドネシアの締切は 2026年11月30日（SERI の国別ページで再確認）。指導教員探しは早めに。"
+     "intake": "",
+     "notes": "2027-2028年度の募集は終了しました（インドネシアの締切 2026年11月30日）。2028-2029年度の日程は未発表です。申請は GO ESKAS ポータルから。スイスの大学の指導教員を早めに見つけてください。"
     },
     "ko": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7655,8 +7655,8 @@
      "amount": "월 CHF 2,450",
      "eligibility": "2027-07-31까지 석사 취득, 1991-12-31 이후 출생 신진 연구자; 연구계획서와 스위스 기관 지도교수 지원서 필요.",
      "english_test": "스위스 기관/지도교수 요건에 따름",
-     "intake": "2027년 9월",
-     "notes": "GO ESKAS 포털로 온라인 지원; 인도네시아 마감 2026-11-30(SERI 국가별 페이지에서 재확인). 지도교수를 일찍 찾으세요."
+     "intake": "",
+     "notes": "2027-2028 회차는 마감되었습니다(인도네시아 마감 2026년 11월 30일). 2028-2029 회차는 아직 발표되지 않았으며 GO ESKAS 포털로 지원합니다. 스위스 기관의 지도교수를 일찍 찾으세요."
     },
     "km": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7667,8 +7667,8 @@
      "amount": "CHF 2,450/ខែ",
      "eligibility": "អ្នកស្រាវជ្រាវវ័យក្មេងដែលបញ្ចប់អនុបណ្ឌិតមុន 31 កក្កដា 2027 កើតក្រោយ 31 ធ្នូ 1991; ត្រូវមានផែនការស្រាវជ្រាវ និងលិខិតគាំទ្រពីអ្នកណែនាំនៅស្ថាប័នស្វ៊ីស។",
      "english_test": "តាមលក្ខខណ្ឌស្ថាប័ន/អ្នកណែនាំនៅស្វ៊ីស",
-     "intake": "កញ្ញា 2027",
-     "notes": "ដាក់ពាក្យអនឡាញតាមវិបផតថល GO ESKAS; ផុតកំណត់សម្រាប់ឥណ្ឌូនេស៊ី 30 វិច្ឆិកា 2026 (ពិនិត្យម្តងទៀតនៅទំព័រប្រទេស SERI)។ ស្វែងរកអ្នកណែនាំឱ្យបានឆាប់។"
+     "intake": "",
+     "notes": "ជុំ 2027-2028 បានបិទហើយ (ថ្ងៃផុតកំណត់សម្រាប់ឥណ្ឌូនេស៊ី 30 វិច្ឆិកា 2026)។ ជុំ 2028-2029 មិនទាន់ប្រកាសនៅឡើយ; ដាក់ពាក្យតាមវិបផតថល GO ESKAS។ សូមស្វែងរកអ្នកណែនាំនៅស្ថាប័នស្វីសឱ្យបានឆាប់។"
     },
     "fr": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7679,8 +7679,8 @@
      "amount": "CHF 2 450/mois",
      "eligibility": "Jeunes chercheurs ayant un master obtenu au plus tard le 31 juil. 2027, nés après le 31 déc. 1991 ; plan de recherche et lettre de soutien d’un superviseur en Suisse requis.",
      "english_test": "Selon l’établissement/le superviseur suisse",
-     "intake": "Septembre 2027",
-     "notes": "Candidature en ligne via le portail GO ESKAS ; date limite pour l’Indonésie 30 nov. 2026 (à revérifier sur la page pays du SEFRI). Trouvez un superviseur tôt."
+     "intake": "",
+     "notes": "La session 2027-2028 est close (date limite pour l'Indonésie : 30 nov. 2026). La session 2028-2029 n'est pas encore annoncée ; candidature via le portail GO ESKAS. Trouvez tôt un superviseur dans une institution suisse."
     },
     "pt": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7691,8 +7691,8 @@
      "amount": "CHF 2.450/mês",
      "eligibility": "Pesquisadores em início de carreira com mestrado concluído até 31 jul 2027, nascidos após 31 dez 1991; plano de pesquisa e carta de apoio de orientador em instituição suíça.",
      "english_test": "Conforme a instituição/orientador na Suíça",
-     "intake": "Setembro de 2027",
-     "notes": "Inscrição online pelo portal GO ESKAS; prazo para a Indonésia 30 nov 2026 (confira na página do país na SERI). Procure um orientador cedo."
+     "intake": "",
+     "notes": "A rodada 2027-2028 foi encerrada (prazo para a Indonésia: 30 nov. 2026). A rodada 2028-2029 ainda não foi anunciada; inscrições pelo portal GO ESKAS. Encontre cedo um orientador em uma instituição suíça."
     },
     "es": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7703,8 +7703,8 @@
      "amount": "CHF 2.450/mes",
      "eligibility": "Investigadores noveles con máster terminado antes del 31 jul 2027, nacidos después del 31 dic 1991; plan de investigación y carta de apoyo de un supervisor en una institución suiza.",
      "english_test": "Según la institución/el supervisor en Suiza",
-     "intake": "Septiembre de 2027",
-     "notes": "Solicitud en línea por el portal GO ESKAS; plazo para Indonesia 30 nov 2026 (revisa la página del país en SERI). Busca supervisor con antelación."
+     "intake": "",
+     "notes": "La convocatoria 2027-2028 ha cerrado (plazo para Indonesia: 30 nov. 2026). La convocatoria 2028-2029 aún no se ha anunciado; solicitudes a través del portal GO ESKAS. Busque pronto un supervisor en una institución suiza."
     },
     "de": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7715,8 +7715,8 @@
      "amount": "CHF 2.450/Monat",
      "eligibility": "Nachwuchsforschende mit Masterabschluss bis 31. Juli 2027, geboren nach dem 31. Dez. 1991; Forschungsplan und Unterstützungsschreiben einer Betreuungsperson an einer Schweizer Hochschule erforderlich.",
      "english_test": "Gemäß Schweizer Hochschule/Betreuungsperson",
-     "intake": "September 2027",
-     "notes": "Online-Bewerbung über das Portal GO ESKAS; Frist für Indonesien 30. Nov. 2026 (auf der SBFI-Länderseite nachprüfen). Früh eine Betreuungsperson suchen."
+     "intake": "",
+     "notes": "Die Runde 2027-2028 ist geschlossen (Frist für Indonesien: 30. Nov. 2026). Die Runde 2028-2029 ist noch nicht angekündigt; Bewerbung über das GO-ESKAS-Portal. Suchen Sie frühzeitig eine Betreuungsperson an einer Schweizer Hochschule."
     },
     "it": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7727,8 +7727,8 @@
      "amount": "CHF 2.450/mese",
      "eligibility": "Giovani ricercatori con master conseguito entro il 31 lug 2027, nati dopo il 31 dic 1991; piano di ricerca e lettera di supporto di un supervisore in un istituto svizzero.",
      "english_test": "Secondo l’istituto/il supervisore in Svizzera",
-     "intake": "Settembre 2027",
-     "notes": "Candidatura online tramite il portale GO ESKAS; scadenza per l’Indonesia 30 nov 2026 (ricontrolla sulla pagina paese della SEFRI). Cerca presto un supervisore."
+     "intake": "",
+     "notes": "Il bando 2027-2028 è chiuso (scadenza per l'Indonesia: 30 nov. 2026). Il bando 2028-2029 non è ancora stato annunciato; candidature tramite il portale GO ESKAS. Trova presto un supervisore presso un'istituzione svizzera."
     },
     "nl": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7739,8 +7739,8 @@
      "amount": "CHF 2.450/maand",
      "eligibility": "Beginnende onderzoekers met een master behaald uiterlijk 31 jul 2027, geboren na 31 dec 1991; onderzoeksplan en steunbrief van een begeleider aan een Zwitserse instelling vereist.",
      "english_test": "Volgens de Zwitserse instelling/begeleider",
-     "intake": "September 2027",
-     "notes": "Online aanmelden via het GO ESKAS-portaal; deadline voor Indonesië 30 nov 2026 (controleer op de landenpagina van SERI). Zoek tijdig een begeleider."
+     "intake": "",
+     "notes": "De ronde 2027-2028 is gesloten (deadline voor Indonesië 30 nov. 2026). De ronde 2028-2029 is nog niet aangekondigd; aanvragen via het GO ESKAS-portaal. Zoek tijdig een begeleider aan een Zwitserse instelling."
     },
     "ru": {
      "name": "Swiss Government Excellence Scholarships 2027-2028 (Research)",
@@ -7751,8 +7751,8 @@
      "amount": "CHF 2 450/мес.",
      "eligibility": "Молодые исследователи с магистратурой, завершённой до 31 июля 2027, рождённые после 31 дек. 1991; нужны план исследования и письмо поддержки научного руководителя в швейцарском вузе.",
      "english_test": "Согласно требованиям швейцарского вуза/руководителя",
-     "intake": "Сентябрь 2027",
-     "notes": "Подача онлайн через портал GO ESKAS; срок для Индонезии — 30 нояб. 2026 (перепроверьте на странице страны SERI). Ищите руководителя заранее."
+     "intake": "",
+     "notes": "Набор 2027-2028 закрыт (срок для Индонезии 30 нояб. 2026). Набор 2028-2029 ещё не объявлен; заявки подаются через портал GO ESKAS. Найдите научного руководителя в швейцарском вузе заранее."
     }
    }
   },
@@ -8745,14 +8745,14 @@
    "amount": "Potongan tuition 50%",
    "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
    "english_test": "",
-   "status": "Buka",
-   "open_date": "2026-09-14",
-   "deadline": "2026-11-30",
-   "intake": "Semester 1 2027 (Semester 2 2027 tutup 30 April 2027)",
+   "status": "Segera dibuka",
+   "open_date": "",
+   "deadline": "2027-04-30",
+   "intake": "Semester 2 2027",
    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "source_checked": "2026-11-29",
+   "source_checked": "2026-12-01",
    "partner": true,
-   "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
+   "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
    "i18n": {
     "en": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8763,8 +8763,8 @@
      "amount": "50% tuition reduction",
      "eligibility": "New full-time international students starting in 2027; for Indonesian SMA/SMK graduates min. 90% average in semesters 5 & 6 (equivalent to ATAR 90), or GPA 6.5/7; not sponsored or holding another UTAS scholarship.",
      "english_test": "",
-     "intake": "Semester 1 2027 (Semester 2 2027 closes 30 April 2027)",
-     "notes": "Semester 1 2027 round: opened 14 Sep 2026, closing date extended to 30 Nov 2026 per the official page (previously 15 Nov). Semester 2 2027 round: opening date TBC, closing 30 April 2027. You must first receive a UTAS offer; eligible applicants are then invited to complete a form, a 300-500 word personal statement and an interview."
+     "intake": "Semester 2 2027",
+     "notes": "Semester 1 2027 round closed on 30 Nov 2026. Semester 2 2027 round: opening date TBC, closing 30 April 2027 (official page, checked 1 Dec 2026). You must first receive a UTAS offer; eligible applicants are then invited to complete a form, a 300-500 word personal statement and an interview. Apply through a Talented consultant."
     },
     "th": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8775,8 +8775,8 @@
      "amount": "ลดค่าเล่าเรียน 50%",
      "eligibility": "นักศึกษาต่างชาติใหม่เต็มเวลาที่เริ่มเรียนปี 2027 ผู้จบ SMA/SMK อินโดนีเซียต้องมีเกรดเฉลี่ยภาคเรียนที่ 5 และ 6 อย่างน้อย 90% (เทียบเท่า ATAR 90) หรือ GPA 6.5/7 ไม่มีผู้สนับสนุนหรือทุน UTAS อื่น",
      "english_test": "",
-     "intake": "ภาคเรียนที่ 1 ปี 2027 (ภาคเรียนที่ 2 ปี 2027 ปิด 30 เม.ย. 2027)",
-     "notes": "รอบภาคเรียนที่ 1 ปี 2027: เปิด 14 ก.ย. 2026 ขยายวันปิดเป็น 30 พ.ย. 2026 ตามหน้าเว็บทางการ (เดิม 15 พ.ย.) รอบภาคเรียนที่ 2 ปี 2027: ยังไม่ยืนยันวันเปิด ปิด 30 เม.ย. 2027 ต้องได้รับข้อเสนอจาก UTAS ก่อน ผู้มีคุณสมบัติจะได้รับเชิญให้กรอกแบบฟอร์ม เขียนเรียงความ 300-500 คำ และสัมภาษณ์"
+     "intake": "ภาคเรียนที่ 2 ปี 2027",
+     "notes": "รอบภาคเรียนที่ 1 ปี 2027 ปิดแล้วเมื่อ 30 พ.ย. 2026 รอบภาคเรียนที่ 2 ปี 2027: วันเปิดรับยังไม่ประกาศ (TBC) ปิด 30 เม.ย. 2027 (หน้าเว็บทางการ ตรวจสอบ 1 ธ.ค. 2026) ต้องได้รับ offer จาก UTAS ก่อน ผู้มีคุณสมบัติจะได้รับเชิญให้กรอกแบบฟอร์ม เขียน personal statement 300-500 คำ และสัมภาษณ์ สมัครผ่านที่ปรึกษา Talented"
     },
     "vi": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8787,8 +8787,8 @@
      "amount": "Giảm 50% học phí",
      "eligibility": "Sinh viên quốc tế mới học toàn thời gian bắt đầu năm 2027; học sinh tốt nghiệp SMA/SMK Indonesia có điểm trung bình tối thiểu 90% học kỳ 5 và 6 (tương đương ATAR 90) hoặc GPA 6,5/7; không có tài trợ hay học bổng UTAS khác.",
      "english_test": "",
-     "intake": "Học kỳ 1 năm 2027 (Học kỳ 2 năm 2027 đóng 30/4/2027)",
-     "notes": "Đợt Học kỳ 1 năm 2027: mở 14/9/2026, hạn chót được gia hạn đến 30/11/2026 theo trang chính thức (trước đây 15/11). Đợt Học kỳ 2 năm 2027: ngày mở chưa xác nhận, đóng 30/4/2027. Cần có thư mời nhập học (offer) của UTAS trước; ứng viên đủ điều kiện được mời điền biểu mẫu, viết bài tự giới thiệu 300-500 từ và phỏng vấn."
+     "intake": "Học kỳ 2 năm 2027",
+     "notes": "Đợt Học kỳ 1 năm 2027 đã đóng ngày 30/11/2026. Đợt Học kỳ 2 năm 2027: ngày mở chưa công bố (TBC), đóng 30/4/2027 (trang chính thức, kiểm tra 1/12/2026). Phải có offer của UTAS trước; ứng viên đủ điều kiện sẽ được mời điền mẫu đơn, viết personal statement 300-500 từ và phỏng vấn. Đăng ký qua tư vấn viên Talented."
     },
     "zh": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8799,8 +8799,8 @@
      "amount": "学费减免 50%",
      "eligibility": "2027年入学的全日制国际新生；印尼 SMA/SMK 毕业生第5、6学期平均成绩不低于90%（相当于 ATAR 90）或 GPA 6.5/7；无赞助且未获其他 UTAS 奖学金。",
      "english_test": "",
-     "intake": "2027年第1学期（2027年第2学期于2027年4月30日截止）",
-     "notes": "2027年第1学期轮次：2026年9月14日开放，根据官方页面截止日期延长至2026年11月30日（原为11月15日）。2027年第2学期轮次：开放日期待定，2027年4月30日截止。须先获得UTAS录取通知；符合条件的申请人将受邀填写表格、撰写300-500字个人陈述并参加面试。"
+     "intake": "2027 年第 2 学期",
+     "notes": "2027 年第 1 学期轮次已于 2026 年 11 月 30 日截止。2027 年第 2 学期轮次：开放日期待定（TBC），截止 2027 年 4 月 30 日（官方页面，2026 年 12 月 1 日核查）。须先获得 UTAS offer；符合条件者将受邀填写表格、提交 300-500 字 personal statement 并参加面试。请通过 Talented 顾问申请。"
     },
     "ja": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8811,8 +8811,8 @@
      "amount": "授業料50%減額",
      "eligibility": "2027年入学のフルタイム留学生新入生。インドネシアの SMA/SMK 卒業生は第5・6学期平均90%以上（ATAR 90 相当）または GPA 6.5/7。スポンサーや他の UTAS 奨学金を受けていないこと。",
      "english_test": "",
-     "intake": "2027年第1学期（2027年第2学期は2027年4月30日締切）",
-     "notes": "2027年第1学期の募集：2026年9月14日開始、公式ページによると締切が2026年11月30日に延長（従来は11月15日）。2027年第2学期の募集：開始日未定、締切2027年4月30日。まずUTASのオファーが必要。要件を満たす応募者はフォーム、300〜500語の自己推薦文、面接に招待される。"
+     "intake": "2027年第2セメスター",
+     "notes": "2027年第1セメスターの募集は2026年11月30日に終了しました。2027年第2セメスター：募集開始日は未定（TBC）、締切は2027年4月30日（公式ページ、2026年12月1日確認）。まず UTAS の offer が必要で、条件を満たす方は申請フォーム、300-500語の personal statement、面接に招待されます。Talented のコンサルタント経由で申請してください。"
     },
     "ko": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8823,8 +8823,8 @@
      "amount": "학비 50% 감면",
      "eligibility": "2027년 입학 전일제 신입 유학생; 인도네시아 SMA/SMK 졸업생은 5·6학기 평균 90% 이상(ATAR 90 상당) 또는 GPA 6.5/7; 후원이나 다른 UTAS 장학금 미수혜자.",
      "english_test": "",
-     "intake": "2027년 1학기 (2027년 2학기는 2027년 4월 30일 마감)",
-     "notes": "2027년 1학기 모집: 2026년 9월 14일 개시, 공식 페이지에 따라 마감일이 2026년 11월 30일로 연장(기존 11월 15일). 2027년 2학기 모집: 개시일 미정, 2027년 4월 30일 마감. 먼저 UTAS 오퍼를 받아야 하며, 자격을 갖춘 지원자는 양식 작성, 300~500단어 자기소개서, 면접에 초대됨."
+     "intake": "2027년 2학기",
+     "notes": "2027년 1학기 회차는 2026년 11월 30일 마감되었습니다. 2027년 2학기 회차: 접수 시작일 미정(TBC), 마감 2027년 4월 30일(공식 페이지, 2026년 12월 1일 확인). 먼저 UTAS offer를 받아야 하며, 자격을 갖춘 지원자는 양식 작성, 300-500단어 personal statement, 인터뷰에 초대됩니다. Talented 컨설턴트를 통해 지원하세요."
     },
     "km": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8835,8 +8835,8 @@
      "amount": "បញ្ចុះថ្លៃសិក្សា 50%",
      "eligibility": "និស្សិតអន្តរជាតិថ្មីពេញម៉ោងចាប់ផ្តើមឆ្នាំ 2027 សម្រាប់អ្នកបញ្ចប់ SMA/SMK ឥណ្ឌូនេស៊ី មធ្យមភាគឆមាសទី 5 និង 6 យ៉ាងតិច 90% (ស្មើ ATAR 90) ឬ GPA 6.5/7 មិនមានអ្នកឧបត្ថម្ភ ឬអាហារូបករណ៍ UTAS ផ្សេង",
      "english_test": "",
-     "intake": "ឆមាសទី 1 ឆ្នាំ 2027 (ឆមាសទី 2 ឆ្នាំ 2027 បិទ 30 មេសា 2027)",
-     "notes": "ជុំឆមាសទី 1 ឆ្នាំ 2027៖ បើក 14 កញ្ញា 2026 ថ្ងៃផុតកំណត់ត្រូវបានពន្យារដល់ 30 វិច្ឆិកា 2026 តាមទំព័រផ្លូវការ (ពីមុន 15 វិច្ឆិកា)។ ជុំឆមាសទី 2 ឆ្នាំ 2027៖ ថ្ងៃបើកមិនទាន់បញ្ជាក់ បិទ 30 មេសា 2027។ ត្រូវទទួលបាន offer ពី UTAS ជាមុនសិន បេក្ខជនមានលក្ខណៈសម្បត្តិនឹងត្រូវអញ្ជើញឱ្យបំពេញទម្រង់ សរសេរសេចក្តីថ្លែងការណ៍ផ្ទាល់ខ្លួន 300-500 ពាក្យ និងសម្ភាសន៍។"
+     "intake": "ឆមាសទី 2 ឆ្នាំ 2027",
+     "notes": "ជុំឆមាសទី 1 ឆ្នាំ 2027 បានបិទនៅ 30 វិច្ឆិកា 2026។ ជុំឆមាសទី 2 ឆ្នាំ 2027៖ ថ្ងៃបើកមិនទាន់កំណត់ (TBC) បិទ 30 មេសា 2027 (ទំព័រផ្លូវការ ពិនិត្យ 1 ធ្នូ 2026)។ ត្រូវទទួលបាន offer ពី UTAS ជាមុន; អ្នកមានលក្ខណៈសម្បត្តិនឹងត្រូវអញ្ជើញឱ្យបំពេញទម្រង់ personal statement 300-500 ពាក្យ និងសម្ភាសន៍។ ដាក់ពាក្យតាមរយៈទីប្រឹក្សា Talented។"
     },
     "fr": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8847,8 +8847,8 @@
      "amount": "Réduction de 50 % des frais de scolarité",
      "eligibility": "Nouveaux étudiants internationaux à temps plein débutant en 2027 ; diplômés SMA/SMK indonésiens : moyenne min. 90 % aux semestres 5 et 6 (équivalent ATAR 90) ou GPA 6,5/7 ; non sponsorisés ni titulaires d'une autre bourse UTAS.",
      "english_test": "",
-     "intake": "Semestre 1 2027 (Semestre 2 2027 : clôture le 30 avril 2027)",
-     "notes": "Tour du Semestre 1 2027 : ouvert le 14 sept. 2026, date limite prolongée au 30 nov. 2026 selon la page officielle (auparavant 15 nov.). Tour du Semestre 2 2027 : ouverture à confirmer, clôture le 30 avril 2027. Il faut d'abord recevoir une offre de l'UTAS ; les candidats éligibles sont ensuite invités à remplir un formulaire, une lettre personnelle de 300-500 mots et un entretien."
+     "intake": "Semestre 2 2027",
+     "notes": "La session du semestre 1 2027 a fermé le 30 nov. 2026. Session du semestre 2 2027 : date d'ouverture à confirmer (TBC), clôture le 30 avril 2027 (page officielle, vérifiée le 1er déc. 2026). Il faut d'abord recevoir une offre de l'UTAS ; les candidats éligibles sont ensuite invités à remplir un formulaire, un personal statement de 300-500 mots et un entretien. Postulez via un conseiller Talented."
     },
     "pt": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8859,8 +8859,8 @@
      "amount": "Desconto de 50% na anuidade",
      "eligibility": "Novos estudantes internacionais em tempo integral começando em 2027; formados SMA/SMK da Indonésia com média mín. de 90% nos semestres 5 e 6 (equivalente a ATAR 90) ou GPA 6,5/7; sem patrocínio ou outra bolsa UTAS.",
      "english_test": "",
-     "intake": "Semestre 1 2027 (Semestre 2 2027 fecha em 30 de abril de 2027)",
-     "notes": "Rodada do Semestre 1 2027: abriu em 14 set 2026, prazo prorrogado para 30 nov 2026 segundo a página oficial (antes 15 nov). Rodada do Semestre 2 2027: abertura a confirmar, encerramento em 30 de abril de 2027. É preciso receber primeiro uma oferta da UTAS; candidatos elegíveis são convidados a preencher um formulário, uma declaração pessoal de 300-500 palavras e uma entrevista."
+     "intake": "Semestre 2 de 2027",
+     "notes": "A rodada do Semestre 1 de 2027 encerrou em 30 nov. 2026. Rodada do Semestre 2 de 2027: data de abertura a confirmar (TBC), encerramento em 30 abr. 2027 (página oficial, verificada em 1 dez. 2026). É preciso ter primeiro uma oferta da UTAS; candidatos elegíveis são convidados a preencher um formulário, um personal statement de 300-500 palavras e uma entrevista. Inscreva-se por meio de um consultor Talented."
     },
     "es": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8871,8 +8871,8 @@
      "amount": "Reducción del 50 % de la matrícula",
      "eligibility": "Nuevos estudiantes internacionales a tiempo completo que empiezan en 2027; egresados SMA/SMK de Indonesia con promedio mín. 90 % en los semestres 5 y 6 (equivalente a ATAR 90) o GPA 6,5/7; sin patrocinio ni otra beca UTAS.",
      "english_test": "",
-     "intake": "Semestre 1 2027 (Semestre 2 2027 cierra el 30 de abril de 2027)",
-     "notes": "Ronda del Semestre 1 2027: abrió el 14 sep 2026, plazo ampliado al 30 nov 2026 según la página oficial (antes 15 nov). Ronda del Semestre 2 2027: apertura por confirmar, cierre el 30 de abril de 2027. Primero hay que recibir una oferta de UTAS; los candidatos elegibles son invitados a completar un formulario, una declaración personal de 300-500 palabras y una entrevista."
+     "intake": "Semestre 2 de 2027",
+     "notes": "La convocatoria del Semestre 1 de 2027 cerró el 30 nov. 2026. Convocatoria del Semestre 2 de 2027: fecha de apertura por confirmar (TBC), cierre el 30 abr. 2027 (página oficial, revisada el 1 dic. 2026). Primero debe recibir una oferta de UTAS; los candidatos elegibles son invitados a completar un formulario, un personal statement de 300-500 palabras y una entrevista. Postule a través de un asesor de Talented."
     },
     "de": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8883,8 +8883,8 @@
      "amount": "50 % Studiengebührenermäßigung",
      "eligibility": "Neue internationale Vollzeitstudierende mit Studienbeginn 2027; indonesische SMA/SMK-Absolventen mit mind. 90 % Durchschnitt in Semester 5 und 6 (entspricht ATAR 90) oder GPA 6,5/7; keine Sponsoren oder anderen UTAS-Stipendien.",
      "english_test": "",
-     "intake": "Semester 1 2027 (Semester 2 2027 schließt am 30. April 2027)",
-     "notes": "Runde für Semester 1 2027: geöffnet am 14. Sep. 2026, Frist laut offizieller Seite bis 30. Nov. 2026 verlängert (zuvor 15. Nov.). Runde für Semester 2 2027: Öffnung noch offen (TBC), Schluss 30. April 2027. Zuerst ist ein UTAS-Angebot nötig; geeignete Bewerber werden zu Formular, persönlichem Statement (300-500 Wörter) und Interview eingeladen."
+     "intake": "Semester 2 2027",
+     "notes": "Die Runde für Semester 1 2027 endete am 30. Nov. 2026. Runde für Semester 2 2027: Öffnungsdatum noch offen (TBC), Schluss 30. April 2027 (offizielle Seite, geprüft am 1. Dez. 2026). Zuerst ist ein UTAS-Angebot nötig; berechtigte Bewerber werden dann zu Formular, Personal Statement (300-500 Wörter) und Interview eingeladen. Bewerbung über eine Talented-Beratung."
     },
     "it": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8895,8 +8895,8 @@
      "amount": "Riduzione del 50% della retta",
      "eligibility": "Nuovi studenti internazionali a tempo pieno che iniziano nel 2027; diplomati SMA/SMK indonesiani con media min. 90% nei semestri 5 e 6 (equivalente ATAR 90) o GPA 6,5/7; non sponsorizzati né titolari di altra borsa UTAS.",
      "english_test": "",
-     "intake": "Semestre 1 2027 (Semestre 2 2027 chiude il 30 aprile 2027)",
-     "notes": "Turno del Semestre 1 2027: aperto il 14 set 2026, scadenza prorogata al 30 nov 2026 secondo la pagina ufficiale (prima 15 nov). Turno del Semestre 2 2027: apertura da confermare, chiusura il 30 aprile 2027. Occorre prima ricevere un'offerta UTAS; i candidati idonei sono invitati a compilare un modulo, una dichiarazione personale di 300-500 parole e un colloquio."
+     "intake": "Semestre 2 2027",
+     "notes": "Il bando del Semestre 1 2027 si è chiuso il 30 nov. 2026. Bando del Semestre 2 2027: data di apertura da confermare (TBC), chiusura 30 aprile 2027 (pagina ufficiale, verificata il 1 dic. 2026). Occorre prima ricevere un'offerta UTAS; i candidati idonei sono poi invitati a compilare un modulo, un personal statement di 300-500 parole e un colloquio. Candidati tramite un consulente Talented."
     },
     "nl": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8907,8 +8907,8 @@
      "amount": "50% collegegeldkorting",
      "eligibility": "Nieuwe voltijdse internationale studenten die in 2027 beginnen; Indonesische SMA/SMK-afgestudeerden met min. 90% gemiddeld in semester 5 en 6 (gelijk aan ATAR 90) of GPA 6,5/7; geen sponsor of andere UTAS-beurs.",
      "english_test": "",
-     "intake": "Semester 1 2027 (Semester 2 2027 sluit op 30 april 2027)",
-     "notes": "Ronde Semester 1 2027: geopend op 14 sep 2026, deadline volgens de officiële pagina verlengd tot 30 nov 2026 (eerder 15 nov). Ronde Semester 2 2027: opening nog te bevestigen, sluiting 30 april 2027. Eerst is een aanbod van UTAS nodig; geschikte kandidaten worden uitgenodigd voor een formulier, een persoonlijke verklaring van 300-500 woorden en een interview."
+     "intake": "Semester 2 2027",
+     "notes": "De ronde voor semester 1 2027 sloot op 30 nov. 2026. Ronde semester 2 2027: openingsdatum nog niet bekend (TBC), sluiting 30 april 2027 (officiële pagina, gecontroleerd 1 dec. 2026). Je moet eerst een UTAS-offer hebben; geschikte kandidaten worden uitgenodigd voor een formulier, een personal statement van 300-500 woorden en een interview. Aanmelden via een Talented-consultant."
     },
     "ru": {
      "name": "Tasmanian Aurora Excellence Scholarship",
@@ -8919,8 +8919,8 @@
      "amount": "Скидка 50% на обучение",
      "eligibility": "Новые иностранные студенты очной формы, начинающие в 2027 г.; выпускники индонезийских SMA/SMK со средним баллом не ниже 90% за 5-й и 6-й семестры (эквивалент ATAR 90) или GPA 6,5/7; без спонсора и других стипендий UTAS.",
      "english_test": "",
-     "intake": "Семестр 1 2027 (Семестр 2 2027: закрытие 30 апреля 2027 г.)",
-     "notes": "Раунд на Семестр 1 2027: открыт 14 сент. 2026 г., срок продлён до 30 нояб. 2026 г. согласно официальной странице (ранее 15 нояб.). Раунд на Семестр 2 2027: дата открытия уточняется, закрытие 30 апреля 2027 г. Сначала нужно получить предложение (offer) UTAS; подходящих кандидатов приглашают заполнить форму, написать эссе 300-500 слов и пройти собеседование."
+     "intake": "2-й семестр 2027",
+     "notes": "Набор на 1-й семестр 2027 года закрыт 30 нояб. 2026. Набор на 2-й семестр 2027 года: дата открытия уточняется (TBC), закрытие 30 апр. 2027 (официальная страница, проверено 1 дек. 2026). Сначала нужно получить offer от UTAS; подходящие кандидаты приглашаются заполнить форму, написать personal statement на 300-500 слов и пройти интервью. Подавайте заявку через консультанта Talented."
     }
    }
   },
@@ -10106,14 +10106,14 @@
    "amount": "",
    "eligibility": "Minimal S1 bidang apa pun (atau mahasiswa tingkat akhir yang lulus paling lambat Agustus tahun masuk), prestasi akademik unggul, minat kuat pada studi Tiongkok, serta prestasi kepemimpinan/kemasyarakatan.",
    "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dikecualikan bagi penutur asli atau lulusan program berbahasa Inggris)",
-   "status": "Buka",
-   "open_date": "2026-09-01",
-   "deadline": "2026-11-30",
-   "intake": "September 2027 (angkatan 2027)",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
+   "open_date": "",
+   "deadline": "",
+   "intake": "",
    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
    "source_checked": "2026-11-23",
    "partner": false,
-   "notes": "Tenggat kandidat internasional 30 Nov 2026 pukul 09.00 waktu Beijing (08.00 WIB). Tenggat sangat dekat.",
+   "notes": "Pendaftaran angkatan 2027 sudah ditutup (tenggat kandidat internasional 30 Nov 2026). Jadwal angkatan berikutnya belum diumumkan.",
    "i18n": {
     "en": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10124,8 +10124,8 @@
      "amount": "",
      "eligibility": "At least a Bachelor's degree in any field (or final-year students graduating by August of the entry year), outstanding academic record, strong interest in China studies, and leadership/community achievements.",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (waived for native speakers or graduates of English-taught programmes)",
-     "intake": "September 2027 (Class of 2027)",
-     "notes": "Deadline for international candidates 30 Nov 2026 at 09:00 Beijing time (08:00 WIB). Deadline is very close."
+     "intake": "",
+     "notes": "Applications for the Class of 2027 have closed (international deadline 30 Nov 2026). The next round has not been announced yet."
     },
     "th": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10136,8 +10136,8 @@
      "amount": "",
      "eligibility": "อย่างน้อยปริญญาตรีสาขาใดก็ได้ (หรือนักศึกษาปีสุดท้ายที่จบภายในสิงหาคมของปีที่เข้าเรียน) ผลการเรียนโดดเด่น สนใจจีนศึกษาอย่างจริงจัง และมีผลงานด้านภาวะผู้นำ/บริการสังคม",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (ยกเว้นเจ้าของภาษาหรือผู้จบหลักสูตรภาษาอังกฤษ)",
-     "intake": "กันยายน 2027 (รุ่น 2027)",
-     "notes": "กำหนดปิดสำหรับผู้สมัครต่างชาติ 30 พ.ย. 2026 เวลา 09:00 ตามเวลาปักกิ่ง (08:00 WIB) ใกล้ถึงกำหนดมาก"
+     "intake": "",
+     "notes": "ปิดรับสมัครรุ่นปี 2027 แล้ว (กำหนดส่งผู้สมัครต่างชาติ 30 พ.ย. 2026) ยังไม่ประกาศรอบถัดไป"
     },
     "vi": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10148,8 +10148,8 @@
      "amount": "",
      "eligibility": "Tối thiểu bằng cử nhân bất kỳ ngành nào (hoặc sinh viên năm cuối tốt nghiệp trước tháng 8 năm nhập học), thành tích học tập xuất sắc, quan tâm sâu sắc đến nghiên cứu Trung Quốc và có thành tích lãnh đạo/cộng đồng.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (miễn cho người bản ngữ hoặc tốt nghiệp chương trình dạy bằng tiếng Anh)",
-     "intake": "Tháng 9/2027 (khóa 2027)",
-     "notes": "Hạn chót cho ứng viên quốc tế: 09:00 giờ Bắc Kinh ngày 30/11/2026 (08:00 WIB). Hạn chót rất gần."
+     "intake": "",
+     "notes": "Đợt tuyển khóa 2027 đã đóng (hạn ứng viên quốc tế 30/11/2026). Đợt tiếp theo chưa được công bố."
     },
     "zh": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10160,8 +10160,8 @@
      "amount": "",
      "eligibility": "至少拥有任一专业学士学位（或在入学当年8月前毕业的应届生），学业成绩优异，对中国研究有浓厚兴趣，并有领导力/社会服务成就。",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185（母语者或英语授课项目毕业生可豁免）",
-     "intake": "2027年9月（2027级）",
-     "notes": "国际申请人截止时间：2026年11月30日北京时间09:00（雅加达时间08:00）。截止日期临近。"
+     "intake": "",
+     "notes": "2027 级申请已截止（国际申请者截止日期 2026 年 11 月 30 日）。下一轮尚未公布。"
     },
     "ja": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10172,8 +10172,8 @@
      "amount": "",
      "eligibility": "分野を問わず学士号以上（または入学年の8月までに卒業見込みの最終学年生）、優れた学業成績、中国研究への強い関心、リーダーシップ/社会貢献の実績。",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185（ネイティブまたは英語で授業を行う課程の卒業生は免除）",
-     "intake": "2027年9月（2027年入学）",
-     "notes": "留学生の締切は2026年11月30日北京時間09:00（ジャカルタ時間08:00）。締切間近。"
+     "intake": "",
+     "notes": "2027年入学の募集は終了しました（留学生の締切 2026年11月30日）。次回の日程は未発表です。"
     },
     "ko": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10184,8 +10184,8 @@
      "amount": "",
      "eligibility": "전공 무관 학사 이상(또는 입학 연도 8월까지 졸업 예정인 최종 학년생), 우수한 학업 성적, 중국학에 대한 강한 관심, 리더십/사회 공헌 실적.",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185(원어민 또는 영어 강의 과정 졸업자 면제)",
-     "intake": "2027년 9월(2027학번)",
-     "notes": "국제 지원자 마감: 2026년 11월 30일 베이징 시간 09:00(자카르타 시간 08:00). 마감 임박."
+     "intake": "",
+     "notes": "2027학년도 모집이 마감되었습니다(국제 지원자 마감 2026년 11월 30일). 다음 회차는 아직 발표되지 않았습니다."
     },
     "km": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10196,8 +10196,8 @@
      "amount": "",
      "eligibility": "យ៉ាងតិចបរិញ្ញាបត្រគ្រប់ជំនាញ (ឬនិស្សិតឆ្នាំចុងក្រោយដែលបញ្ចប់មុនខែសីហានៃឆ្នាំចូលរៀន) លទ្ធផលសិក្សាឆ្នើម ចំណាប់អារម្មណ៍ខ្លាំងលើការសិក្សាអំពីចិន និងសមិទ្ធផលភាពជាអ្នកដឹកនាំ/សហគមន៍",
      "english_test": "IELTS Academic 7.0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (លើកលែងសម្រាប់អ្នកនិយាយភាសាកំណើត ឬអ្នកបញ្ចប់កម្មវិធីភាសាអង់គ្លេស)",
-     "intake": "កញ្ញា 2027 (ជំនាន់ 2027)",
-     "notes": "ថ្ងៃផុតកំណត់សម្រាប់បេក្ខជនអន្តរជាតិ៖ 30 វិច្ឆិកា 2026 ម៉ោង 09:00 ម៉ោងប៉េកាំង (08:00 WIB)។ ថ្ងៃផុតកំណត់ជិតមកដល់ហើយ។"
+     "intake": "",
+     "notes": "ការដាក់ពាក្យសម្រាប់ជំនាន់ 2027 បានបិទហើយ (ថ្ងៃផុតកំណត់អន្តរជាតិ 30 វិច្ឆិកា 2026)។ ជុំបន្ទាប់មិនទាន់ប្រកាសនៅឡើយ។"
     },
     "fr": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10208,8 +10208,8 @@
      "amount": "",
      "eligibility": "Au moins une licence dans tout domaine (ou étudiants en dernière année diplômés au plus tard en août de l'année d'entrée), excellent dossier académique, fort intérêt pour les études chinoises et réalisations en leadership/engagement.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dispense pour locuteurs natifs ou diplômés de programmes en anglais)",
-     "intake": "Septembre 2027 (promotion 2027)",
-     "notes": "Date limite pour les candidats internationaux : 30 nov. 2026 à 09h00 heure de Pékin (08h00 WIB). Date limite très proche."
+     "intake": "",
+     "notes": "Les candidatures pour la promotion 2027 sont closes (date limite internationale : 30 nov. 2026). La prochaine session n'est pas encore annoncée."
     },
     "pt": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10220,8 +10220,8 @@
      "amount": "",
      "eligibility": "No mínimo graduação em qualquer área (ou alunos do último ano que se formem até agosto do ano de ingresso), histórico acadêmico excelente, forte interesse em estudos sobre a China e realizações em liderança/comunidade.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dispensado para falantes nativos ou formados em programas em inglês)",
-     "intake": "Setembro 2027 (turma 2027)",
-     "notes": "Prazo para candidatos internacionais: 30 nov 2026 às 09:00, horário de Pequim (08:00 WIB). Prazo muito próximo."
+     "intake": "",
+     "notes": "As inscrições para a turma de 2027 foram encerradas (prazo internacional: 30 nov. 2026). A próxima rodada ainda não foi anunciada."
     },
     "es": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10232,8 +10232,8 @@
      "amount": "",
      "eligibility": "Al menos un grado en cualquier área (o estudiantes de último año que se gradúen a más tardar en agosto del año de ingreso), expediente académico sobresaliente, gran interés en los estudios sobre China y logros de liderazgo/comunidad.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (exentos hablantes nativos o egresados de programas en inglés)",
-     "intake": "Septiembre 2027 (promoción 2027)",
-     "notes": "Fecha límite para candidatos internacionales: 30 nov 2026 a las 09:00 hora de Pekín (08:00 WIB). Fecha límite muy próxima."
+     "intake": "",
+     "notes": "Las solicitudes para la promoción 2027 han cerrado (plazo internacional: 30 nov. 2026). La próxima convocatoria aún no se ha anunciado."
     },
     "de": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10244,8 +10244,8 @@
      "amount": "",
      "eligibility": "Mindestens ein Bachelor in beliebigem Fach (oder Studierende im letzten Jahr mit Abschluss bis August des Eintrittsjahres), herausragende Studienleistungen, starkes Interesse an China-Studien sowie Führungs-/Gemeinwohlleistungen.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (entfällt für Muttersprachler oder Absolventen englischsprachiger Programme)",
-     "intake": "September 2027 (Jahrgang 2027)",
-     "notes": "Frist für internationale Bewerber: 30. Nov. 2026, 09:00 Uhr Pekinger Zeit (08:00 WIB). Frist sehr nah."
+     "intake": "",
+     "notes": "Die Bewerbung für den Jahrgang 2027 ist geschlossen (internationale Frist: 30. Nov. 2026). Die nächste Runde ist noch nicht angekündigt."
     },
     "it": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10256,8 +10256,8 @@
      "amount": "",
      "eligibility": "Almeno una laurea triennale in qualsiasi settore (o studenti all'ultimo anno che si laureano entro agosto dell'anno di ingresso), curriculum accademico eccellente, forte interesse per gli studi sulla Cina e risultati di leadership/impegno civico.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (esenti madrelingua o laureati in programmi in inglese)",
-     "intake": "Settembre 2027 (classe 2027)",
-     "notes": "Scadenza per i candidati internazionali: 30 nov 2026 alle 09:00 ora di Pechino (08:00 WIB). Scadenza molto vicina."
+     "intake": "",
+     "notes": "Le candidature per la classe 2027 sono chiuse (scadenza internazionale: 30 nov. 2026). Il prossimo bando non è ancora stato annunciato."
     },
     "nl": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10268,8 +10268,8 @@
      "amount": "",
      "eligibility": "Minimaal een bachelor in elk vakgebied (of laatstejaars die uiterlijk in augustus van het instroomjaar afstuderen), uitstekende studieresultaten, sterke interesse in Chinastudies en prestaties in leiderschap/maatschappelijke inzet.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (vrijstelling voor moedertaalsprekers of afgestudeerden van Engelstalige opleidingen)",
-     "intake": "September 2027 (lichting 2027)",
-     "notes": "Deadline voor internationale kandidaten: 30 nov 2026 om 09:00 Pekingtijd (08:00 WIB). Deadline zeer dichtbij."
+     "intake": "",
+     "notes": "Aanmelden voor de lichting 2027 is gesloten (internationale deadline 30 nov. 2026). De volgende ronde is nog niet aangekondigd."
     },
     "ru": {
      "name": "Yenching Academy Scholarship - Peking University",
@@ -10280,8 +10280,8 @@
      "amount": "",
      "eligibility": "Как минимум бакалавр любого направления (или выпускники, завершающие обучение до августа года поступления), отличная успеваемость, большой интерес к китаеведению и достижения в лидерстве/общественной деятельности.",
      "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (освобождаются носители языка и выпускники англоязычных программ)",
-     "intake": "Сентябрь 2027 (набор 2027)",
-     "notes": "Срок для иностранных кандидатов: 30 нояб. 2026 г., 09:00 по пекинскому времени (08:00 WIB). Срок очень близко."
+     "intake": "",
+     "notes": "Приём заявок на набор 2027 года закрыт (срок для иностранных кандидатов 30 нояб. 2026). Следующий набор ещё не объявлен."
     }
    }
   },
@@ -11859,10 +11859,10 @@
    "english_test": "Sesuai syarat masuk program Waikato",
    "status": "Buka",
    "open_date": "",
-   "deadline": "2026-11-30",
+   "deadline": "2027-05-31",
    "intake": "2027 (Trimester A, B, C, H/X)",
    "url": "https://www.waikato.ac.nz/assets/Uploads/VCIES-2027-SEA.pdf",
-   "source_checked": "2026-11-26",
+   "source_checked": "2026-12-01",
    "partner": false,
    "notes": "Daftar online lewat portal MyWaikato dengan offer of place + esai alasan memilih Waikato. Tenggat pelamar offshore per trimester: A 30 Nov 2026, B 31 Mei 2027, C 31 Agu 2027, H/X 31 Okt 2027 (aplikasi dalam 4 minggu sebelum trimester mulai tidak diproses). Keputusan 3-4 minggu; terima dalam 14 hari. Tidak bisa digabung beasiswa tuition Waikato lain, Education NZ atau Manaaki. Konsultasi gratis dengan Talented.",
    "i18n": {

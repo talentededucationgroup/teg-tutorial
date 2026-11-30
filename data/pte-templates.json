@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-20",
- "checked": "2026-11-20",
+ "updated": "2026-12-01",
+ "checked": "2026-12-01",
  "source": {
   "title": "Pearson PTE - Updates to PTE Academic (7 August 2025)",
   "url": "https://www.pearsonpte.com/pte-improved"
@@ -103,7 +103,7 @@
    "task": "Summarize Group Discussion",
    "section": "Speaking & Writing",
    "kind": "template",
-   "limit": "new task (from 7 Aug 2025)",
+   "limit": "10 s prep, 2 min (new from 7 Aug 2025)",
    "template": "The group discussed [topic].\nThe first speaker said that [view 1], because [reason].\nThe second speaker argued that [view 2].\nThe third speaker added that [view 3].\nOverall, the group [agreed / disagreed] that [conclusion].",
    "hint": {
     "id": "Tugas baru sejak 7 Agustus 2025: sebutkan pendapat tiap pembicara dan kesimpulannya.",
@@ -128,7 +128,7 @@
    "task": "Respond to a Situation",
    "section": "Speaking & Writing",
    "kind": "template",
-   "limit": "new task (from 7 Aug 2025)",
+   "limit": "10 s prep, 40 s (new from 7 Aug 2025)",
    "template": "Hi [name], [thank you for… / I’m sorry to hear that…].\nI understand that [the situation].\nCould we [your main suggestion]?\nAlternatively, [a second option].\nPlease let me know what works best for you. Thank you.",
    "hint": {
     "id": "Tugas baru: jawab sopan seperti bicara langsung ke orangnya, beri solusi yang jelas.",

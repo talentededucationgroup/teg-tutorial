@@ -1,6 +1,6 @@
 {
- "version": "2026-11-23",
- "updated_at": "2026-11-23T16:00:00+07:00",
+ "version": "2026-11-30",
+ "updated_at": "2026-11-30T18:20:00+07:00",
  "note": "Sekolah yang TIDAK lagi ditawarkan Talented. Website menyembunyikan programnya dari hasil cari & daftar, atau menampilkan label tidak tersedia bila dibuka lewat link lama.",
  "label": {
   "id": "Tidak tersedia",
@@ -80,6 +80,41 @@
    },
    "since": "2026-11-23",
    "source": "Malta Further & Higher Education Authority (MFHEA) mencabut izin, Agustus 2025 (berita 13/08/2025, dicek 23/11/2026)"
+  },
+  {
+   "key": "albright",
+   "name": "Albright Institute of Business and Language (AIBL)",
+   "aliases": [
+    "Albright Institute of Business and Language (AIBL)",
+    "Albright Institute of Business and Language",
+    "Albright Institute of English",
+    "Albright Institute",
+    "Albright",
+    "AIBL",
+    "ANIT Australia Pty Ltd"
+   ],
+   "cricos": [
+    "03553J"
+   ],
+   "reason": {
+    "id": "Tidak tersedia - sekolah sudah tutup sejak 24/11/2026 (tidak menerima siswa baru). Siswa lama dibantu Tuition Protection Service (TPS) - hubungi konsultan Talented.",
+    "en": "Not available - the school closed on 24/11/2026 (not accepting new students). Current students are supported by the Tuition Protection Service (TPS) - contact a Talented consultant.",
+    "th": "ไม่พร้อมให้บริการ - โรงเรียนปิดตัวแล้วตั้งแต่ 24/11/2026 (ไม่รับนักเรียนใหม่) นักเรียนปัจจุบันได้รับความช่วยเหลือจาก Tuition Protection Service (TPS) - ติดต่อที่ปรึกษา Talented",
+    "vi": "Không khả dụng - trường đã đóng cửa từ 24/11/2026 (không nhận học viên mới). Học viên hiện tại được Tuition Protection Service (TPS) hỗ trợ - liên hệ tư vấn viên Talented.",
+    "zh": "暂不可用 - 该校已于 2026/11/24 关闭（不再招收新生）。在读学生由 Tuition Protection Service (TPS) 提供协助——请联系 Talented 顾问。",
+    "ja": "受付停止 - 学校は2026/11/24に閉校しました（新入生の受け入れなし）。在籍中の学生はTuition Protection Service (TPS) がサポートします。Talentedのカウンセラーにご相談ください。",
+    "ko": "이용 불가 - 학교가 2026/11/24 폐교했습니다(신입생 모집 없음). 재학생은 Tuition Protection Service (TPS)의 지원을 받습니다 - Talented 상담사에게 문의하세요.",
+    "km": "មិនមាន - សាលាបានបិទតាំងពីថ្ងៃ 24/11/2026 (មិនទទួលសិស្សថ្មី)។ សិស្សបច្ចុប្បន្នទទួលបានជំនួយពី Tuition Protection Service (TPS) - សូមទាក់ទងអ្នកប្រឹក្សា Talented។",
+    "fr": "Non disponible - l'école a fermé le 24/11/2026 (n'accepte plus de nouveaux étudiants). Les étudiants actuels sont accompagnés par le Tuition Protection Service (TPS) - contactez un conseiller Talented.",
+    "pt": "Indisponível - a escola fechou em 24/11/2026 (não aceita novos alunos). Os alunos atuais recebem apoio do Tuition Protection Service (TPS) - fale com um consultor da Talented.",
+    "es": "No disponible - la escuela cerró el 24/11/2026 (no acepta nuevos estudiantes). Los estudiantes actuales reciben apoyo del Tuition Protection Service (TPS): contacta a un asesor de Talented.",
+    "de": "Nicht verfügbar - die Schule hat am 24.11.2026 geschlossen (keine neuen Studierenden). Aktuelle Studierende werden vom Tuition Protection Service (TPS) unterstützt - wende dich an eine Talented-Beratung.",
+    "it": "Non disponibile - la scuola ha chiuso il 24/11/2026 (non accetta nuovi studenti). Gli studenti attuali sono assistiti dal Tuition Protection Service (TPS): contatta un consulente Talented.",
+    "nl": "Niet beschikbaar - de school is op 24-11-2026 gesloten (neemt geen nieuwe studenten aan). Huidige studenten worden geholpen door de Tuition Protection Service (TPS) - neem contact op met een Talented-adviseur.",
+    "ru": "Недоступно — учебное заведение закрылось 24.11.2026 (новых студентов не принимает). Текущим студентам помогает Tuition Protection Service (TPS) — обратитесь к консультанту Talented."
+   },
+   "since": "2026-11-24",
+   "source": "Albright berhenti beroperasi 24/11/2026 (voluntary administration ANIT Australia Pty Ltd 4/11/2026); email Laurus Education (otorisasi TPS) 30/11/2026"
   }
  ],
  "match_rule": "Cocokkan CRICOS dulu, lalu nama/alias. Alias 'Evolution' hanya cocok bila nama sekolah diawali 'Evolution' (bukan nama program seperti 'Evolutionary Science'). Alias 'IEU Malta' / 'International European University' hanya untuk kampus Malta.",

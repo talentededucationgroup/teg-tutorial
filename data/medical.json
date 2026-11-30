@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "schema": 1,
  "countries": [
   {
@@ -383,6 +383,27 @@
     "CA": "to_confirm"
    },
    "checked": "2026-11-28"
+  },
+  {
+   "id": "normah-kuching",
+   "name": "Normah Medical Specialist Centre",
+   "city": "Kuching (Sarawak, Malaysia)",
+   "address": "Lot 937, Section 30 KTLD, Jalan Tun Abdul Rahman Yakub, Petra Jaya, 93050 Kuching, Sarawak, Malaysia",
+   "phone": "+60 82-440 055",
+   "email": "inquiry@normah.com",
+   "web": "https://normah.com.my/",
+   "countries": [
+    "AU"
+   ],
+   "status": {
+    "AU": "clinic"
+   },
+   "hours": {
+    "days": "1-6",
+    "from": "08:30",
+    "to": "16:30"
+   },
+   "checked": "2026-11-30"
   }
  ],
  "uk_list_updated": "2026-10-23"

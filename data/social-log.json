@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 186,
-   "date": "2026-11-27",
-   "key": "scholarship:au-vu-sydney-brisbane-welcome-grant-2027|open",
-   "file": "Talented Victoria University Beasiswa November 2026.png",
-   "provider": "Victoria University -",
-   "layout": "B",
-   "palette": "N7",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + panel",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "grid",
-   "cta": "split",
-   "sig": "f06fcb45a983",
-   "rendered_at": "2026-11-27T19:08:24+07:00"
-  },
-  {
    "no": 187,
    "date": "2026-11-27",
    "key": "scholarship:au-ecu-asean-international-2027|open",
@@ -5688,6 +5669,25 @@
    "cta": "sticker",
    "sig": "343a29ad8b3e",
    "rendered_at": "2026-11-30T09:55:51+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-11-30",
+   "key": "post:2026-w49-1",
+   "file": "Talented Charles Sturt University Program November 2026.png",
+   "provider": "Charles Sturt University",
+   "layout": "E",
+   "palette": "N12",
+   "format": "Feed 4:5",
+   "layout_name": "Majalah/editorial",
+   "photo": "Foto: Charles Sturt University (brosur resmi)",
+   "v": 13,
+   "credit": "Foto: Charles Sturt University (brosur resmi)",
+   "font": "poppins",
+   "deco": "stripes",
+   "cta": "ticket",
+   "sig": "82709f6cd89d",
+   "rendered_at": "2026-11-30T10:02:16+07:00"
   }
  ]
 }

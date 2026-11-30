@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30T13:40:10+07:00",
+ "version": "2026-11-30T13:58:42+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -186,6 +186,32 @@
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Promo%20November%202026%20Reel.mp4"
   },
   {
+   "id": "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand",
+   "kind": "marketing",
+   "date": "2026-11-30",
+   "title": "Aturan kerja part-time pelajar Australia & New Zealand 2026",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204.png",
+   "link": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
+   "caption": "Di Australia, pemegang visa pelajar boleh kerja maksimal 48 jam per dua minggu saat kuliah berjalan. Di New Zealand batasnya 25 jam per minggu. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w49-1",
+   "kind": "marketing",
+   "date": "2026-11-30",
+   "title": "Beasiswa 15% Charles Sturt University untuk Bachelor of Nursing mulai 2027",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University",
+   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship",
+   "caption": "Charles Sturt University memberi potongan 15% tuition untuk mahasiswa internasional yang mulai kuliah 2027, termasuk Bachelor of Nursing. Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026%20Reel.mp4"
+  },
+  {
    "id": "mix:2026-11-30:info",
    "kind": "marketing",
    "date": "2026-11-30",
@@ -249,6 +275,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-",
+   "kind": "marketing",
+   "date": "2026-11-29",
+   "title": "Free Mock Test IELTS, PTE, JLPT, TOPIK I & HSK Online Gratis – Unlimited, Tanpa Daftar",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205.png",
+   "link": "https://info.talentededucationgroup.com/blog/free-mock-test-ielts-pte-jlpt-topik-hsk-gratis-unlimited/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Free Mock Test IELTS, PTE, JLPT, TOPIK I & HSK Online Gratis – Unlimited, Tanpa Daftar",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205%20Reel.mp4"
   },
   {
    "id": "mix:2026-11-28:info",
@@ -431,45 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:nz-vuw-undergraduate-international-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-25",
-   "title": "Beasiswa dibuka: VUW Undergraduate International Scholarship",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=VUW%20Undergraduate%20International%20Scholarship",
-   "source": "https://www.wgtn.ac.nz/scholarships/current/vuw-undergraduate-international-scholarship",
-   "caption": "Info beasiswa: VUW Undergraduate International Scholarship. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "New Zealand",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:nz-vuw-postgraduate-international-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-25",
-   "title": "Beasiswa dibuka: VUW Postgraduate International Scholarship",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=VUW%20Postgraduate%20International%20Scholarship",
-   "source": "https://www.wgtn.ac.nz/scholarships/current/vuw-postgraduate-international-scholarship",
-   "caption": "Info beasiswa: VUW Postgraduate International Scholarship. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "New Zealand",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Te%20Herenga%20Waka%20Beasiswa%20November%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:id-beasiswa-garuda-sarjana|open",
-   "kind": "scholarship",
-   "date": "2026-11-25",
-   "title": "Beasiswa dibuka: Beasiswa Garuda Sarjana (S1 Luar Negeri) (deadline 2027-01-04)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Kemdiktisaintek%20RI%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Garuda%20Sarjana%20%28S1%20Luar%20Negeri%29",
-   "source": "https://beasiswagaruda.kemdiktisaintek.go.id/buku-panduan-pendaftaran-beasiswa-garuda-2027.pdf",
-   "caption": "Beasiswa Garuda Sarjana (S1 Luar Negeri) sedang dibuka, pendaftaran ditutup 4 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Berbagai negara",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Kemdiktisaintek%20RI%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Kemdiktisaintek%20RI%20Beasiswa%20November%202026%20Reel.mp4"
   }
  ]
 }

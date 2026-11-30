@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01T06:23:24+07:00",
+ "version": "2026-12-01T06:32:54+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-01-189",
+   "kind": "jobs",
+   "date": "2026-12-01",
+   "priority": 1,
+   "title": {
+    "id": "💼 189 lowongan kerja luar negeri baru (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "en": "💼 189 new overseas job listings (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 189 ตำแหน่ง (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "vi": "💼 189 tin tuyển dụng nước ngoài mới (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "zh": "💼 189 个新的海外职位 (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "ja": "💼 海外の新着求人 189 件 (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "ko": "💼 새 해외 채용 공고 189건 (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 189 (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "fr": "💼 189 nouvelles offres d'emploi à l'étranger (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "pt": "💼 189 novas vagas no exterior (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "es": "💼 189 nuevas ofertas de empleo en el extranjero (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "de": "💼 189 neue Stellenangebote im Ausland (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "it": "💼 189 nuove offerte di lavoro all'estero (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "nl": "💼 189 nieuwe vacatures in het buitenland (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)",
+    "ru": "💼 189 новых вакансий за рубежом (Germany, Canada, Australia, United Kingdom, Spain, New Zealand, Switzerland, France)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:ch-eskas-2027",
    "kind": "scholarship",
@@ -2891,34 +2916,6 @@
     "deadline": "2027-01-06",
     "notes": "Call 2027 dibuka Oktober 2026; 6 Jan 2027 adalah tenggat kampus mengirim berkas ke Campus France, sehingga tenggat internal kampus lebih awal. Hasil mulai 12 Apr 2027."
    }
-  },
-  {
-   "id": "promo:aih-promo-2026",
-   "kind": "promo",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🔥 Promo: AIH Higher Education - beasiswa hingga 30% untuk Bachelor 2027",
-    "en": "🔥 Promo: AIH Higher Education - up to 30% scholarship for 2027 Bachelor courses",
-    "th": "🔥 Promo: AIH Higher Education - ทุนการศึกษาสูงสุด 30% สำหรับปริญญาตรีปี 2027",
-    "vi": "🔥 Promo: AIH Higher Education - học bổng đến 30% cho Cử nhân 2027",
-    "zh": "🔥 Promo: AIH Higher Education - 2027 学士课程最高 30% 奖学金",
-    "ja": "🔥 Promo: AIH Higher Education - 2027年学士課程 最大30%奨学金",
-    "ko": "🔥 Promo: AIH Higher Education - 2027 학사 과정 최대 30% 장학금",
-    "km": "🔥 Promo: AIH Higher Education - អាហារូបករណ៍រហូតដល់ 30% សម្រាប់បរិញ្ញាបត្រ 2027",
-    "fr": "🔥 Promo: AIH Higher Education - bourse jusqu’à 30 % pour les Bachelor 2027",
-    "pt": "🔥 Promo: AIH Higher Education - bolsa de até 30% para Bacharelado 2027",
-    "es": "🔥 Promo: AIH Higher Education - beca de hasta 30 % para Bachelor 2027",
-    "de": "🔥 Promo: AIH Higher Education - bis zu 30 % Stipendium für Bachelor 2027",
-    "it": "🔥 Promo: AIH Higher Education - borsa fino al 30% per i Bachelor 2027",
-    "nl": "🔥 Promo: AIH Higher Education - beurs tot 30% voor Bachelor 2027",
-    "ru": "🔥 Promo: AIH Higher Education - стипендия до 30% на бакалавриат 2027"
-   },
-   "tab": "programs",
-   "url": "https://pricelist.talentededucationgroup.com/?q=AIH%20Higher%20Education",
-   "provider": "AIH Higher Education (Australian Institute of Higher Education)",
-   "country": "AU",
-   "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries"
   }
  ]
 }

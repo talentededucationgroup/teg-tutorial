@@ -1,6 +1,6 @@
 {
  "version": "2026-11-18",
- "updated_at": "2026-11-21T13:45:00+07:00",
+ "updated_at": "2026-12-01T05:32:00+07:00",
  "languages": [
   "id",
   "en",
@@ -2368,7 +2368,8 @@
    "focus_it": "Guida locale agli alloggi dell'università",
    "focus_nl": "Lokale woongids van de universiteit",
    "focus_ru": "Местный гид по жилью от университета",
-   "source": "owner list"
+   "source": "owner list",
+   "link_status": "perlu dicek"
   },
   {
    "country": "Australia",
@@ -2446,7 +2447,8 @@
    "focus_it": "Elenco dei fornitori partner dell'università",
    "focus_nl": "Lijst van partneraanbieders van de universiteit",
    "focus_ru": "Список партнёров университета по жилью",
-   "source": "owner list"
+   "source": "owner list",
+   "link_status": "perlu dicek"
   },
   {
    "country": "Australia",
@@ -2472,7 +2474,8 @@
    "focus_it": "Associazione degli studenti indonesiani; sezioni per regione/campus",
    "focus_nl": "Indonesische studentenvereniging; afdelingen per regio/campus",
    "focus_ru": "Ассоциация индонезийских студентов; отделения по регионам/вузам",
-   "source": "owner list"
+   "source": "owner list",
+   "link_status": "perlu dicek"
   },
   {
    "country": "Australia",
@@ -2857,7 +2860,8 @@
    "focus_it": "Info sugli alloggi nel campus per l'anno accademico 2027",
    "focus_nl": "Info over campushuisvesting voor academiejaar 2027",
    "focus_ru": "Информация о жилье в кампусе на 2027 учебный год",
-   "source": "owner list"
+   "source": "owner list",
+   "link_status": "perlu dicek"
   },
   {
    "country": "New Zealand",
@@ -3585,7 +3589,8 @@
    "focus_it": "Residenze e alloggi universitari",
    "focus_nl": "Studentenhuizen en huisvesting van de universiteit",
    "focus_ru": "Общежития и жильё университета",
-   "source": "owner list"
+   "source": "owner list",
+   "link_status": "perlu dicek"
   },
   {
    "country": "United Kingdom",
@@ -3800,7 +3805,7 @@
    "country_code": "DE",
    "city": "",
    "name": "DAAD - Accommodation Finder",
-   "url": "https://www.daad.de/accommodationfinder/",
+   "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/accommodation-finder/",
    "url_level": "page",
    "type": "official",
    "label_id": "Sumber resmi",
@@ -5793,7 +5798,7 @@
    "country": "New Zealand",
    "country_code": "NZ",
    "name": "Trade Me - Fake flatmate or tenant scam",
-   "url": "https://help.trademe.co.nz/hc/en-us/articles/12106043108495-Fake-flatmate-or-tenant-scam",
+   "url": "https://help.trademe.co.nz/hc/en-us/articles/12106043108495-Flatmate-wanted-and-rental-listing-scams",
    "url_level": "page",
    "type": "scam_guide",
    "label_id": "Panduan anti-penipuan",
@@ -5835,13 +5840,14 @@
    "focus_de": "Was tun, wenn ein Mietinserat gefälscht wirkt",
    "focus_it": "Cosa fare se un annuncio sembra falso",
    "focus_nl": "Wat te doen als een huuradvertentie nep lijkt",
-   "focus_ru": "Что делать, если объявление похоже на фейк"
+   "focus_ru": "Что делать, если объявление похоже на фейк",
+   "link_status": "perlu dicek"
   },
   {
    "country": "United Kingdom",
    "country_code": "UK",
    "name": "UKCISA - Frauds and scams",
-   "url": "https://ukcisa.org.uk/student-advice/life-in-the-uk/frauds-and-scams",
+   "url": "https://www.ukcisa.org.uk/student-advice/life-in-the-uk/frauds-and-scams/",
    "url_level": "page",
    "type": "scam_guide",
    "label_id": "Panduan anti-penipuan",

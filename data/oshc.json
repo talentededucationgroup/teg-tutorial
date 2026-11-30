@@ -1,6 +1,6 @@
 {
- "version": "2026-11-18k",
- "checked": "2026-11-16",
+ "version": "2026-12-01a",
+ "checked": "2026-12-01",
  "title": {
   "id": "Perbandingan cover OSHC",
   "en": "OSHC cover comparison"
@@ -212,7 +212,7 @@
    },
    "buy_url": "https://oshcaustralia.com.au?partner=2VR4ZK&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
    "logo": "assets/oshc/allianz-care.png",
-   "checked": "2026-11-16",
+   "checked": "2026-12-01",
    "brand": {
     "color": "#003781",
     "color2": "#003781",
@@ -295,7 +295,7 @@
    "document_dates": {
     "guide": "2026-06-30"
    },
-   "checked": "2026-11-16",
+   "checked": "2026-12-01",
    "brand": {
     "color": "#0079C8",
     "color2": "#0079C8",
@@ -379,7 +379,7 @@
    },
    "buy_url": "https://oshcaustralia.com.au?partner=2VR4ZK&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
    "logo": "assets/oshc/medibank.png",
-   "checked": "2026-11-16",
+   "checked": "2026-12-01",
    "brand": {
     "color": "#DD0822",
     "color2": "#DD0822",
@@ -473,7 +473,7 @@
    "document_dates": {
     "guide": "2026-06-16"
    },
-   "checked": "2026-11-16",
+   "checked": "2026-12-01",
    "brand": {
     "color": "#144A38",
     "color2": "#144A38",
@@ -507,7 +507,7 @@
     "monthly_aud": 60.48,
     "annual_aud": 725.81,
     "basis": "Single, 12 bulan, mulai 1 Des 2026 (situs resmi nib)",
-    "checked": "2026-11-18"
+    "checked": "2026-12-01"
    }
   },
   {
@@ -836,8 +836,8 @@
   }
  },
  "single_quote": {
-  "start": "2026-12-01",
-  "end": "2027-11-30",
+  "start": "2027-01-01",
+  "end": "2027-12-31",
   "adults": 1,
   "annual_aud": {
    "ahm": 681.4,
@@ -846,10 +846,10 @@
    "Medibank": 719.0,
    "nib": 725.81
   },
-  "basis": "Quote 12 bulan Single dicek 16/11/2026 (laporan pemilik/ChatGPT); tarif per bulan perhitungan tetap R103 (selisih <= AUD 0,05/tahun)."
+  "basis": "Cek 01/12/2026 untuk polis 12 bulan 01/01/2027-31/12/2027: nib dikonfirmasi ulang dari rate card resmi nib (AUD 725,81, harga per 29/07/2026). ahm, Allianz Care, Bupa, Medibank: quote resmi belum bisa dibuka otomatis - angka tetap dari cek 16-18/11/2026 (polis mulai 01/12/2026)."
  },
  "rates": {
-  "version": "2026-11-18b",
+  "version": "2026-12-01a",
   "currency": "AUD",
   "basis": "Polis 12 bulan, cover mulai 01/12/2026 (Single: harga Flywire 18/11/2026; nib: rate card nib); per bulan = premi 12 bulan / 12 (dibulatkan 2 desimal). null = belum tersedia di sumber resmi -> tampilkan \"konfirmasi ke konsultan TEG\".",
   "excel_revision": "R111",
@@ -951,8 +951,8 @@
     },
     "source": "quote/rate card resmi provider (lihat Excel Aturan & Tarif)",
     "checked": {
-     "single": "2026-11-18",
-     "couple_single_parent_family": "2026-11-12"
+     "single": "2026-12-01",
+     "couple_single_parent_family": "2026-12-01"
     }
    }
   }

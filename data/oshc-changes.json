@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-01",
+ "changed": [
+  {
+   "provider": "nib",
+   "field": "rates.providers.nib.checked",
+   "old": {
+    "single": "2026-11-18",
+    "couple_single_parent_family": "2026-11-12"
+   },
+   "new": {
+    "single": "2026-12-01",
+    "couple_single_parent_family": "2026-12-01"
+   },
+   "source": "https://www.nib.com.au/docs/oshc-core-rate-card",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "nib",
+   "field": "official_price.checked",
+   "old": "2026-11-18",
+   "new": "2026-12-01",
+   "source": "https://www.nib.com.au/docs/oshc-core-rate-card",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "(semua)",
+   "field": "single_quote.start/end",
+   "old": "2026-12-01 s.d. 2027-11-30",
+   "new": "2027-01-01 s.d. 2027-12-31",
+   "source": "jadwal bulanan",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "Allianz Care, Bupa, Medibank, nib",
+   "field": "providers[].checked",
+   "old": "2026-11-16",
+   "new": "2026-12-01",
+   "source": "dokumen polis/panduan di file dibuka ulang",
+   "checked": "2026-12-01"
+  }
+ ],
+ "held_for_owner": [
+  {
+   "provider": "ahm, Allianz Care, Bupa, Medibank",
+   "field": "premi Single/Couple/Single parent/Family 12 bulan",
+   "reason": "Quote resmi provider memakai formulir JS/izin akses tidak terjawab; angka tidak diubah (tetap cek 12-18/11/2026, polis mulai 01/12/2026). Minta pemilik screenshot quote polis 01/01/2027-31/12/2027.",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "Medibank",
+   "field": "harga halaman OSHC",
+   "reason": "Halaman resmi menampilkan 'Essentials OSHC from $79.10 per month, or $88.88 per year' (basis tidak jelas, beda >10% dari data AUD 56,92-59,92/bln). Tidak diubah.",
+   "source": "https://www.medibank.com.au/overseas-student-health-cover/",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "CBHS International Health",
+   "field": "status",
+   "reason": "Situs resmi bertentangan: banner 'From 1 November 2025, CBHS International policies are no longer sold to new members' tetapi OSHC Essentials 'available for new purchases' dan halaman get-a-quote aktif; privatehealth.gov.au masih mencantumkan CBHS, fact sheet Dept of Health (2026-08) tidak. Status tetap closed.",
+   "source": "https://www.cbhsinternationalhealth.com.au/overseas-students-oshc",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "ahm",
+   "field": "document_dates.policy",
+   "reason": "Member Guide (salinan cloudfront resmi) menyatakan 'current as at May 2023', data file '2023-11'. Tidak diubah karena URL utama ahmoshc.com.au tidak bisa dibuka.",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "nib",
+   "field": "single_parent",
+   "reason": "Tidak tercantum di rate card nib -> tetap null.",
+   "checked": "2026-12-01"
+  }
+ ],
+ "unreadable": [
+  "https://www.ahmoshc.com.au/content/dam/b2c/docs/ahm/ahm_OSHC_Member_Guide.pdf",
+  "https://d35xmj88c21w5o.cloudfront.net/content/dam/b2c/docs/ahm/ahm_OSHC_Student_FAQ.pdf",
+  "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf",
+  "https://www.nib.com.au/docs/oshc-fact-sheet",
+  "https://my.allianzcare.com/myquote/1",
+  "https://www.bupa.com.au/health-insurance/overseas-students/quote",
+  "https://www.bupa.com.au/health-insurance/oshc/get-bupa/-/media/E967B67EA12D4622A7821C9D402433B5.ashx"
+ ]
+}

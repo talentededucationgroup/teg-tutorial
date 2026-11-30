@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-01",
+ "changed": [
+  {
+   "provider": "SHAFSTON",
+   "field": "visa_refused",
+   "old": "Before course start: full refund of tuition less non-refundable fees, minus Visa Rejection Administration Fee of $500 or 5% of tuition fee, whichever is lower. Requires official Shafston refund form plus copy of visa refusal letter to admissions@shafston.edu. After start: VET - no refund unless Director deems compassionate/compelling circumstances (package: second, not-commenced course deposit refunded less non-refundable fees); ELICOS - refund of tuition and learning material fees for unstudied weeks less admin fees and the $500/5% fee.",
+   "new": "Before course start: full refund of tuition less non-refundable fees, minus a Visa Refusal Fee of $500 or 5% of the tuition fee, whichever is lower; refund paid 28 days after the refund application is approved; requires refund form plus visa refusal letter. After start: single VET enrolment - no refund unless the Director finds compassionate and compelling circumstances; packaged VET - no refund for the first course, deposit for a second not-commenced course refunded less non-refundable fees; ELICOS - tuition and learning material fees for undelivered weeks refunded (additional fees payable).",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "withdraw_before_start",
+   "old": "More than 28 days before commencement: full refund less non-refundable fees and $500 cancellation fee. Less than 28 days: 50% of tuition paid less non-refundable fees and $500 cancellation fee (plus administration fee). Learning material fee refunded in full in both cases. Packages <28 days: 50% of first course tuition refunded; later courses refunded in full less non-refundable fees.",
+   "new": "More than 28 days before commencement: full tuition refund less non-refundable fees, no cancellation fee (packages refunded on the same basis). Less than 28 days: VET/ELICOS paid in full - 50% of tuition refunded less non-refundable fees; partial payment - 50% of amount paid less non-refundable fees plus $500 cancellation fee; packages - 50% of first course tuition less non-refundable fees plus $500 cancellation fee, later courses refunded in full less non-refundable fees.",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "withdraw_after_start",
+   "old": "No refund after commencement unless Director deems compassionate and compelling circumstances apply; any exceptional refund is pro rata less $500 cancellation fee with independent evidence.",
+   "new": "No refund after the original start date. Director's discretion for special/extenuating circumstances; chronic illness, disability or death of a close family member: unspent tuition refunded less non-refundable fees with verified documents; discretionary hardship refunds are pro rata less the $500 cancellation fee. No refund for misconduct, unsatisfactory progress or policy breach.",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "non_refundable",
+   "old": "All administrative fees and charges; learning material fees after commencement; if application fee waived/discounted $260 deducted on cancellation; homestay/accommodation placement fee once booking confirmed; airport pick-up (unless changes notified 48h before); OSHC once certificate issued; $1,000 deferral holding fee; $100 per course amendment.",
+   "new": "Additional fees; learning material fees once the course starts; admin charge on cancellation if the application fee was waived (amount not stated); accommodation/homestay placement fees once booking confirmed; airport pick-up unless notice given 48 hours before the flight; OSHC once certificate issued; $100 admin charge if payment plan fee was waived; $1,000 deferral holding fee (non-refundable, creditable on return); $100 per course amendment.",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "provider_default",
+   "old": "Full refund of tuition and non-tuition fees if course withdrawn before commencement; if not delivered in full after commencement, undelivered units/weeks refunded including learning material fee.",
+   "new": "Course withdrawn before start: full refund of tuition and non-tuition fees (paid 28 days after written approval). Course not fully delivered after start: undelivered units/weeks refunded including learning material fees. If no alternative or refund is available, the Tuition Protection Service (TPS) may assist.",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "source_url",
+   "old": "https://shafston.edu/wp-content/uploads/2023/11/International-Students-Fees-and-Charges-Policy_Nov-2023_v1.1.pdf",
+   "new": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "document",
+   "old": "International Students Fees and Charges Policy - v1.1, Nov 2023",
+   "new": "International Student Fees and Charges Policy - v1.1, Nov 2024 (linked from https://shafston.edu/international-student-fees-and-charges-policy/); consistent with VET Terms and Conditions Jan 2026 v1.0",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "SHAFSTON",
+   "field": "summary_id",
+   "old": "Visa ditolak sebelum mulai: refund tuition dikurangi biaya tidak dapat dikembalikan dan fee AUD 500 atau 5% tuition (mana yang lebih kecil). Mundur >28 hari sebelum mulai refund penuh dikurangi cancellation fee AUD 500, <28 hari hanya 50% tuition, setelah mulai umumnya tidak ada refund; biaya admin, OSHC dan placement fee tidak dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "new": "Visa ditolak sebelum mulai: refund tuition dikurangi biaya yang tidak dapat dikembalikan dan Visa Refusal Fee AUD 500 atau 5% tuition (mana yang lebih kecil). Mundur >28 hari sebelum mulai: refund tuition penuh dikurangi biaya yang tidak dapat dikembalikan (tanpa cancellation fee); <28 hari: 50% tuition (ditambah cancellation fee AUD 500 bila baru bayar sebagian); setelah mulai umumnya tidak ada refund, dan biaya tambahan, OSHC serta biaya penempatan akomodasi tidak dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
+   "checked": "2026-12-01"
+  },
+  {
+   "provider": "UNISC ADELAIDE 2",
+   "field": "status + summary_id..summary_ru",
+   "old": "Perlu konfirmasi (summary kosong)",
+   "new": "Terverifikasi; ringkasan 15 bahasa = item UNISC ADELAIDE (dokumen resmi yang sama, Last amended 31 Jan 2025, dibaca ulang 01/12/2026)",
+   "source": "https://www.unisc.edu.au/about/policies-and-procedures/student-fees-charges-and-refunds-procedures",
+   "checked": "2026-12-01"
+  }
+ ],
+ "held_for_owner": [
+  {
+   "key": "MATIC INTERNATIONAL COLLEGE",
+   "note": "Halaman BSB80120 Graduate Diploma of Management masih tampil sebagai kursus aktif per 2026-12-01; sesuai catatan pemilik registrasi CRICOS BSB80120 provider VET ditangguhkan/dibatalkan - perlu konfirmasi (tidak ada sekolah tampak tutup)"
+  },
+  {
+   "key": "SACRED HEART INTERNATIONAL COLLEGE",
+   "type": "english",
+   "note": "Halaman kursus resmi BSB40120 & ICT50220 (shic.vic.edu.au/courses/...) kini menyebut IELTS 5.5 / PTE 42 / TOEFL iBT 54-56, sedangkan data (course outline PDF V1.6 Mei 2026) IELTS 6.0 / PTE 50-57. Data TIDAK diubah - perlu konfirmasi sekolah."
+  },
+  {
+   "key": "SYDNEY METRO COLLEGE",
+   "type": "english",
+   "note": "FAQ resmi menyebut band 6.0 no band less than 5.5 (tes tidak disebut); data: IELTS 6.0 Academic (minimum). Tidak diubah."
+  }
+ ],
+ "unreadable": [
+  {
+   "key": "APIC",
+   "url": "https://cdn.prod.website-files.com/6a44d370149878dc8cc91c5b/6af16c913bceb5d0378eb23d_PHE006%20Refund%20Policy%20v1.1.pdf",
+   "reason": "WebFetch ditolak (izin URL); halaman www.apic.edu.au/downloads/policy-and-procedures kini menampilkan 'Fees and Refund Policy and Procedure' 09/07/2025 (S3) - perlu konfirmasi dokumen mana yang berlaku"
+  },
+  {
+   "key": "AMERICAN COLLEGE",
+   "url": "https://americancollege.edu.au/wp-content/uploads/2025/05/AC-Student-Handbook-_V1.2-Aug-2024.pdf",
+   "reason": "WebFetch ditolak (izin URL); handbook tidak ditemukan lewat pencarian situs; robots.txt situs tidak terbaca"
+  },
+  {
+   "key": "AUSTRALIAN AGRIBUSINESS INSTITUTE",
+   "url": "https://leaders.edu.au/policies_/refund-policy/",
+   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
+  },
+  {
+   "key": "AUSTRALIAN BUSINESS INSTITUTE",
+   "url": "https://leaders.edu.au/policies_/refund-policy/",
+   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
+  },
+  {
+   "key": "AUSTRALIAN BUSINESS AND CULINARY INSITUTE",
+   "url": "https://www.abcinstitute.edu.au/wp-content/uploads/2025/03/ABCI-Fee-payment-and-refund-policy-V4.1.pdf",
+   "reason": "kuota WebSearch habis sebelum dicek"
+  },
+  {
+   "key": "AUSTRALIAN CATHOLIC UNIVERSITY",
+   "url": "https://policy.acu.edu.au/document/view.php?id=273",
+   "reason": "kuota WebSearch habis sebelum dicek"
+  },
+  {
+   "key": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "url": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "reason": "kuota WebSearch habis sebelum dicek"
+  },
+  {
+   "key": "ALICE SPRINGS COLLEGE (english)",
+   "url": "https://asca.edu.au/doc/policy/6.4-ASCA-Policy-ENGLISH-LANGUAGE-PROFICIENCY-ASSESSMENT-POLICY-AND-PROCEDURE-V1.1.pdf",
+   "reason": "WebFetch ditolak (izin URL); course page Adv Dip Hospitality tetap IELTS 6+, PTE skor tidak disebut"
+  },
+  {
+   "key": "AUSTRALIAN INSTITUTE OF DIGITAL TECHNOLOGY",
+   "url": "https://aidt.edu.au/wp-content/uploads/2026/09/Fees-Charges-and-Refunds-Policy-and-Procedure.pdf",
+   "reason": "WebFetch ditolak (provenance) & kuota WebSearch habis - data lama dipertahankan"
+  },
+  {
+   "key": "AUSTRALIAN SKILL MANAGEMENT INSTITUTE",
+   "url": "https://asmitraining.edu.au/wp-content/uploads/2025/07/P03-Refund-Policy-and-Procedure-V4.1-250525.pdf",
+   "reason": "WebFetch ditolak (provenance); halaman International Students tidak memuat link refund; kuota WebSearch habis"
+  },
+  {
+   "key": "BE QUALIFIED",
+   "url": "http://bequalified.edu.au/wp-content/uploads/2025/11/FEES-MANAGEMENT-REFUND-POLICY-AND-PROCEDURE.pdf",
+   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
+  },
+  {
+   "key": "BERKELEY BUSINESS INSTITUTE",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_Berkeley-Student-Pre-enrolment-Information-V7.0.pdf",
+   "reason": "PDF tidak bisa di-fetch (provenance). Halaman resmi Pre-Enrolment kini menautkan http://wellingtonedu.com.au/wp-content/uploads/2026/05/Berkeley-Student-Pre-enrolment-Information-V7.0.pdf (versi sama V7.0, file berbeda) - juga gagal di-fetch"
+  },
+  {
+   "key": "COLLINS INTERNATIONAL COLLEGE",
+   "url": "https://www.collins.vic.edu.au/src/img/library/doc/Fees-and-Refund-Policy-Procedure-V3.0-Jan-2024.pdf",
+   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
+  },
+  {
+   "key": "CROWN INSTITUTE OF HIGHER EDUCATION",
+   "url": "https://www.cihe.edu.au/wp-content/uploads/2024/05/QA36-Int-Student-Refund-Policy-4.0-FINAL.pdf",
+   "reason": "Versi BARU (v4.0, halaman diperbarui 20 Okt 2026) menggantikan v2.2 yang tersimpan; PDF ditolak WebFetch (izin) - data lama dipertahankan, perlu dibaca ulang"
+  },
+  {
+   "key": "FEDERATION ACADEMY",
+   "url": "https://federationacademy.edu.au/wp-content/uploads/2026/01/FA_Student_Handbook_V2025.2-3.pdf",
+   "reason": "robots.txt tidak terbaca (ROBOTS_UNREACHABLE)"
+  },
+  {
+   "key": "GREENWICH COLLEGE",
+   "url": "https://greenwichcollege.edu.au/hubfs/Terms%20and%20Conditions%20v26.1%20(Feb%202026)-1.pdf",
+   "reason": "Ada dokumen lebih baru (Terms and Conditions v26.1 Feb 2026) vs sumber tersimpan (Application Form Apr 2024); redirect ke hubspotusercontent ditolak WebFetch"
+  },
+  {
+   "key": "GEORGE BROWN COLLEGE",
+   "url": "https://georgebrown.nsw.edu.au/wp-content/uploads/2025/12/Fees-and-Refund-of-Fees-Policy-and-Procedure-V1.1-Nov-2025-1.pdf",
+   "reason": "WebFetch ditolak (izin)"
+  },
+  {
+   "key": "ECA COLLEGE",
+   "url": "https://cdn.prod.website-files.com/69780de68f8927319362040d/6a8ba3886cbc7ab80580a47c_ECA-group-fees-and-refund-policy.pdf",
+   "reason": "WebFetch ditolak (izin); dokumen ECA lain (eca.edu.au ECAC Fees and Refunds May 2022) isinya cocok dengan data, tapi sumber tersimpan tidak dibaca - checked_date tidak diubah"
+  },
+  {
+   "key": "HELI",
+   "url": "https://www.heli.edu.au/wp-content/uploads/2026/04/PHE006-Refund-Policy.pdf",
+   "reason": "Link masih dicantumkan di heli.edu.au/policies (nama file sama), PDF ditolak WebFetch (izin)"
+  },
+  {
+   "key": "IMPERIAL INSTITUTE OF SYDNEY",
+   "url": "https://iis.edu.au/wp-content/uploads/2025/07/Fee-Payment-and-Refund-Policy_V3.1-1.pdf",
+   "reason": "Link V3.1 masih dicantumkan di iis.edu.au/useful-links, PDF ditolak WebFetch (izin)"
+  },
+  {
+   "key": "KEYSTONE COLLEGE OF BUSINESS TECHNOLOGY",
+   "url": "http://kcbt.edu.au/wp-content/uploads/2026/03/KCBT-Refund-Policy.-V7-Jan-2026.pdf",
+   "reason": "Link V7 Jan 2026 masih dicantumkan di kcbt.edu.au/policies, PDF ditolak WebFetch (izin)"
+  },
+  {
+   "key": "HARBOURSIDE INSTITUTE OF TECHNOLOGY",
+   "url": "https://harbourside.nsw.edu.au/wp-content/uploads/2026/10/Student-Handbook.VET_.202610.pdf",
+   "reason": "Tidak dibuka (izin WebFetch); halaman enrolment tidak memuat link handbook"
+  },
+  {
+   "key": "IIBT",
+   "url": "https://www.iibt.edu.au/policies-procedures/",
+   "reason": "Redirect berulang https->http, tidak terbaca"
+  },
+  {
+   "key": "INSTITUTE OF VISION AND BUSINESS TECHNOLOGY",
+   "url": "https://ivbt.edu.au/student-support",
+   "reason": "Tombol unduh 'Refund Policy' hanya placeholder (#) - dokumen tidak tersedia publik; tetap Perlu konfirmasi"
+  },
+  {
+   "key": "INUS ZOI",
+   "url": "https://www.inus.edu.au/student-services/home",
+   "reason": "Tidak ada dokumen refund policy; link Student Handbook placeholder (#); tetap Perlu konfirmasi"
+  },
+  {
+   "key": "KAPLAN BUSINESS SCHOOL (english)",
+   "url": "https://kbs.edu.au/admissions/entry-requirements/english-entry-requirements",
+   "reason": "WebFetch ditolak (izin)"
+  },
+  {
+   "key": "LE ROSEY",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Pre-enrolment-Information_V1.pdf",
+   "reason": "WebFetch: izin URL tidak tersedia (run otomatis); lerosey.edu.au/pre-enrolment redirect loop https->http"
+  },
+  {
+   "key": "MAGIL COLLEGE SYDNEY",
+   "url": "https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/06/VET-and-ELICOS-Enrolment-Form-v1.2-2.pdf",
+   "reason": "Halaman Student Information tidak lagi menautkan Enrolment Form/Refund Policy; PDF blob tidak bisa diambil (izin). Calon pengganti: VET Pre-enrolment Pack 2026 v10.0 https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/05/Magill-College-Sydney-VET-Pre-enrolment-Pack-2026-v10.0.pdf"
+  },
+  {
+   "key": "MENZIES INSTITUTE OF TECHNOLOGY",
+   "url": "https://menzies.vic.edu.au/wp-content/uploads/2025/11/MITP10_Refund_Policy_Website_Summary.docx.pdf",
+   "reason": "WebFetch: izin URL tidak tersedia; pencarian hanya menemukan versi lama (Ver 26)"
+  },
+  {
+   "key": "MILLION BROWNS COLLEGE / MBC",
+   "url": "https://millionbrownscollege.com.au/wp-content/uploads/2026/05/Fees-Charges-and-Refunds-Policy-and-Procedure-V2.0.pdf",
+   "reason": "Dokumen yang sama (V2.0) masih ditautkan di halaman policies-and-procedures; isi PDF tidak dibaca ulang (izin)"
+  },
+  {
+   "key": "NAPS",
+   "url": "https://naps.edu.au/rfilemanager/NAPS-POLICIES/NAPS%20SS005%20International%20Student%20Fee%20Refund%20Policy.pdf",
+   "reason": "Halaman naps.edu.au/pages/refund-policy dimuat JavaScript; PDF SS005 tidak bisa diambil (izin)"
+  },
+  {
+   "key": "NEW ERA INSTITUTE",
+   "url": "https://newerainstitute.edu.au/wp-content/uploads/2026/02/Fees-and-Refunds-Policy-Overseas-Students-V1.0-2026.pdf",
+   "reason": "Dokumen yang sama (2026 V1.0) masih ditautkan di halaman Policies & Forms; isi PDF tidak dibaca ulang (izin)"
+  },
+  {
+   "key": "NOVUS COLLEGE",
+   "url": "https://my.novus.edu.au/wp-content/uploads/2023/11/Student-Handbook-.pdf",
+   "reason": "novus.edu.au/forms-and-policies client_error; PDF tidak bisa diambil"
+  },
+  {
+   "key": "NTCA",
+   "url": "https://www.ntca.edu.au/wp-content/uploads/2026/11/Fees-Charges-and-Refunds-Policy-Procedures.pdf",
+   "reason": "PDF ntca.edu.au client_error. Student Handbook v2.13 (Nov 2025) konsisten dengan data (5%/AUD 500; 8+ minggu penuh; 4-8 minggu 60%; <4 minggu tidak ada)"
+  },
+  {
+   "key": "NURSE TRAINING AUSTRALIA",
+   "url": "https://www.nta.edu.au/wp-content/uploads/2025/07/009-Student_Fees-and-Refundsinternational.pdf",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "NVR EDUCATION AUSTRALIA",
+   "url": "https://www.nvr.edu.au/wp-content/uploads/2026/03/Fee-Refund-Policy.pdf",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "OCEANIA COLLEGE OF TECHNOLOGY",
+   "url": "https://oct.edu.au/wp-content/uploads/2025/10/OCT-SS-FT3-Overseas-Student-Handbook-V2.0.pdf",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "OZFORD",
+   "url": "https://www.ozford.edu.au/documents/423/International_Student_Fee_Refund_Policy_2026_QGD4hrN.pdf",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "url": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "MASSEY UNIVERSITY",
+   "url": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "OTAGO POLYTECHNIC",
+   "url": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+  },
+  {
+   "key": "SKILLS INSTITUTE OF AUSTRALIA",
+   "url": "https://skills.qld.edu.au/pdf/SIA_POL_Refund.pdf",
+   "reason": "WebFetch ditolak (izin URL tidak terjawab); link masih tercantum di https://skills.qld.edu.au/downloads/"
+  },
+  {
+   "key": "SYDNEY METRO COLLEGE",
+   "url": "https://sydneymetrocollege.edu.au/wp-content/uploads/2026/05/SMC-FP1-Student-Refund-Policy-V3.1-31.03.2026.pdf",
+   "reason": "WebFetch ditolak (izin URL); file yang sama (V3.1 31.03.2026) masih tercantum di halaman Downloads"
+  },
+  {
+   "key": "SYDNEY INSTITUTE OF HIGHER EDUCATION",
+   "url": "https://sydneyinstitute.edu.au/wp-content/uploads/Tuition-Fee-Refund-Policy.pdf",
+   "reason": "WebFetch ditolak (izin URL); link masih tercantum di Policy Library"
+  },
+  {
+   "key": "ROSEWOOD INTERNATIONAL COLLEGE",
+   "url": "https://rosewood.nsw.edu.au/wp-content/uploads/2026/02/20260219-Refund-Policy-for-International-Students.pdf",
+   "reason": "WebFetch ditolak (izin URL tidak terjawab); pencarian tidak menampilkan URL ini"
+  },
+  {
+   "key": "UNIVERSITY OF NEW CASTLE",
+   "url": "https://cfr2.hunter.edu.au/uploads/2025/11/SC5-IE-Fees-and-Refunds-PP.pdf",
+   "reason": "WebFetch ditolak (izin URL tidak dijawab); link masih tercantum di hunter.edu.au/policies-procedures/ - isi PDF tidak dibaca ulang"
+  },
+  {
+   "key": "WATTLE COLLEGE",
+   "url": "https://wattle.edu.au/wp-content/uploads/2025/03/Fees-Charges-and-Refund-Policy-and-Procedures.pdf",
+   "reason": "isi PDF tidak dibuka (kuota pencarian habis); link masih tercantum di wattle.edu.au/policies-and-procedures/"
+  },
+  {
+   "key": "WIC",
+   "url": "https://www.wic.edu.au/wp-content/uploads/WIC_Fees&charges_V8.3.pdf",
+   "reason": "robots.txt wic.edu.au tidak terbaca (ROBOTS_UNREACHABLE) - minta pemilik upload PDF; ada dokumen T&C V9.2 di situs: https://www.wic.edu.au/wp-content/uploads/WIC_STD%2009.029%20TermsAndCondition%20V.9.2.pdf"
+  },
+  {
+   "key": "WELLINGTON BERKELEY BUSINESS INSTITUTE",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_BBI-Student-Handbook-V13.0.pdf",
+   "reason": "WebFetch ditolak (izin URL)"
+  },
+  {
+   "key": "WELLINGTON LE ROSEY",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Handbook-V3.0.pdf",
+   "reason": "WebFetch ditolak (izin URL)"
+  },
+  {
+   "key": "WELLINGTON YORK BUSINESS INSTITUTE",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_YBI-Student-Handbook-V13.0.pdf",
+   "reason": "WebFetch ditolak (izin URL)"
+  },
+  {
+   "key": "YORK BUSINESS INSTITUTE",
+   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_York-Student-Pre-enrolment-Information-V7.0.pdf",
+   "reason": "WebFetch ditolak (izin URL)"
+  },
+  {
+   "key": "WESTERN SYDNEY COLLEGE",
+   "url": "https://westernsydneycollege.s3.ap-southeast-2.amazonaws.com/209/International-Student-Handbook_-V4_Nov-2025.pdf",
+   "reason": "WebFetch ditolak (izin URL); prospectus V1.1 (222/WSC_Prospectus_2026_V1.1.pdf) client_error"
+  },
+  {
+   "key": "WESTERN SYDNEY UNIVERSITY",
+   "url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL4185_RefundAgreementForm_2026.pdf",
+   "reason": "WebFetch ditolak (izin URL)"
+  },
+  {
+   "key": "WHITE HOUSE INTERNATIONAL COLLEGE",
+   "url": "https://whitehousecollege.edu.au/wp-content/uploads/2026/09/BOOK.pdf",
+   "reason": "WebFetch ditolak (izin URL); halaman /refunds-policy/ terbaca dan konsisten dengan data (2 teks berbeda di halaman itu)"
+  }
+ ]
+}

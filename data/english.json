@@ -1,12 +1,12 @@
 {
  "title": "Syarat Bahasa Inggris (IELTS/PTE) - Sekolah Partner TEG",
- "version": "2026-11-10",
- "updated_at": "2026-11-10",
- "count": 158,
+ "version": "2026-12-01",
+ "updated_at": "2026-12-01T07:30:00+07:00",
+ "count": 157,
  "counts": {
   "Terverifikasi": 74,
-  "Sebagian": 65,
-  "Belum ditemukan": 20
+  "Sebagian": 66,
+  "Belum ditemukan": 17
  },
  "disclaimer": "Ringkasan dari sumber resmi sekolah. Syarat bisa berbeda per kampus/intake dan bisa berubah; keputusan akhir mengikuti sekolah. Skor tes berlaku 2 tahun untuk visa.",
  "fallback_text": "Syarat bahasa Inggris sekolah belum tercantum - pakai syarat minimum umum dan konfirmasi ke konsultan TEG.",
@@ -422,7 +422,7 @@
    "elicos_pathway": "",
    "source_url": "https://aicse.edu.au/wp-content/uploads/2026/10/AICSE-HANDBOOK-V2.1.pdf",
    "document": "AICSE Student Handbook 2026-27 (V2.1) - 2026-27 (uploaded Oct 2026)",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -499,7 +499,7 @@
    "elicos_pathway": "",
    "source_url": "https://asca.edu.au/courses/diploma-of-hospitality-management",
    "document": "ASCA course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -542,7 +542,7 @@
    "elicos_pathway": "",
    "source_url": "https://alpha.edu.au/wp-content/uploads/2025/08/Student-Enrolment-and-Completion-Policy-v2.0.pdf",
    "document": "Student Enrolment and Completion Policy v2.0; International Student Application Form V2.3; International Student Handbook v5.1 - Policy updated 01/07/2025; form Dec 2023",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -572,12 +572,19 @@
      "notes": "BSB80320 Graduate Diploma of Strategic Leadership: 'or other equivalent test scores'; or completed AQF 6"
     }
    ],
-   "specific_courses": [],
+   "specific_courses": [
+    {
+     "course": "BSB50120 Diploma of Business",
+     "ielts": "6.0 (minimum 5.5 in each band)",
+     "pte": "",
+     "notes": "Course page: 'IELTS 6 with a minimum 5.5 in each band, or equivalent' (higher than general admission standard); PTE equivalent not stated"
+    }
+   ],
    "elicos_pathway": "",
    "source_url": "https://www.altec.edu.au/admission-2/",
-   "document": "ALTEC Admission page; BSB80320 course page",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "document": "ALTEC Admission page; BSB80320 and BSB50120 course pages",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "AMERICAN COLLEGE",
@@ -613,14 +620,27 @@
    "official_name": "Analytics Institute of Australia Pty Ltd (t/a Analytics Institute of Australia)",
    "cricos_code": "04059D (TEQSA)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 (no band below 6.0)",
+     "pte": "50 (no skill score below 50)",
+     "notes": "IELTS per Bachelor of Analytics course page ('or equivalent'); PTE per Admissions Transparency page, which states general requirement IELTS 6.0 with no band below 5.5 - band minimum differs between pages; confirm with school"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.0 (no band below 6.0)",
+     "pte": "50 (no skill score below 50)",
+     "notes": "IELTS per Master of Business Analytics course page; PTE per Admissions Transparency page (general rule IELTS 6.0, no band below 5.5) - confirm with school"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
-   "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://analyticsinstitute.edu.au/admissions-transparency/",
+   "document": "Admissions Transparency page; Bachelor of Analytics (/banalytics/) and Master of Business Analytics (/mban/) course pages",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "APEIRO INSTITUTE",
@@ -687,7 +707,7 @@
    "elicos_pathway": "Conditional offer possible requiring completion of an approved intensive English course before commencement",
    "source_url": "https://cdn.prod.website-files.com/6a44d370149878dc8cc91c5b/6abf8902a923871162488cc0_QF006-Admission-Policy.pdf",
    "document": "QF006 Admissions Policy - Version 2.8, approved 20 June 2025",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -901,7 +921,7 @@
    "elicos_pathway": "Support services courses: IELTS 5.0 + up to 10 weeks ELICOS, or IELTS 4.5 + up to 20 weeks ELICOS",
    "source_url": "https://acis.edu.au/wp-content/uploads/2026/04/ACIS-Brochure-2026.pdf",
    "document": "ACIS Brochure 2026 - Uploaded 2026-04",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -910,14 +930,21 @@
    "official_name": "Australian College of Professional Careers",
    "cricos_code": "03834M (third-party; unverified)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0 or equivalent",
+     "pte": "",
+     "notes": "BSB50420 Diploma and BSB60420 Advanced Diploma of Leadership and Management pages: 'The minimum English Language requirement is IELTS 6.0 or equivalent'; PTE equivalent not stated"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
-   "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://www.acpc.edu.au/diploma-of-leadership-and-management/",
+   "document": "ACPC course pages (BSB50420, BSB60420) - English language requirement",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "AUSTRALIAN DATA CYBER INSTITUTE",
@@ -966,7 +993,7 @@
    "elicos_pathway": "Applicants below minimum may complete an English program with an approved ELICOS provider before main course.",
    "source_url": "https://agi.edu.au/entry-requirements/",
    "document": "Entry Requirements - Australian Global Institute",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -1227,14 +1254,27 @@
    "official_name": "Australian Skills Management Institute (ASMI) / ASMI Training (copyright: Australian Hospitality Skills Recognition Pty Ltd)",
    "cricos_code": "03442E",
    "country": "Australia",
-   "status": "Sebagian",
-   "levels": [],
+   "status": "Terverifikasi",
+   "levels": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0",
+     "pte": "50",
+     "notes": "BSB30120 Certificate III in Business page: 'IELTS 6.0 or TOEFL iBT 64 or PTE 50 or CAE 169'"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0",
+     "pte": "50",
+     "notes": "BSB50120 Diploma of Business page: IELTS 6.0 or PTE 50 (TOEFL iBT and CAE also accepted)"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "https://asmitraining.edu.au/courses/bsb50420-diploma-of-leadership-and-management/",
-   "document": "ASMI course pages - Entry Requirements",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://asmitraining.edu.au/courses/business/bsb50120-diploma-of-business/",
+   "document": "ASMI course pages (BSB30120, BSB50120) - English language requirement",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "AUSTRALIAN SOVEREIGN COLLEGE",
@@ -1281,28 +1321,28 @@
     {
      "level": "Certificate III/IV",
      "ielts": "6.0 overall or equivalent",
-     "pte": "",
-     "notes": "TOEFL/PTE/Cambridge accepted as equivalent (PTE score not stated); alternatives: Australian ELICOS at upper intermediate, AQF 5+ course in English, AWS placement test >=60/100; exempt: US/UK/NZ/Canada/Ireland nationals"
+     "pte": "50",
+     "notes": "Admission Policy V2.1 (July 2025): IELTS 6.0 / PTE 50 / TOEFL iBT 64 / CAE 169 / OET B; with 10+ weeks ELICOS IELTS 5.5 / PTE 42; with 20+ weeks ELICOS IELTS 5.0 / PTE 36; alternatives: Australian ELICOS upper intermediate, AQF Cert III+ in Australia, AWS placement test; exempt: UK/USA/Canada/NZ/Ireland graduates"
     },
     {
      "level": "Diploma / Advanced Diploma",
      "ielts": "6.0 overall or equivalent",
-     "pte": "",
-     "notes": "Same wording on course pages"
+     "pte": "50",
+     "notes": "Same college-wide requirement (Admission Policy V2.1)"
     },
     {
      "level": "Graduate Certificate / Graduate Diploma",
      "ielts": "6.0 overall or equivalent",
-     "pte": "",
-     "notes": "BSB80120 - no new offers; no commencements on/after 5 Oct 2026"
+     "pte": "50",
+     "notes": "BSB80120 - no new offers; no commencements on/after 5 Oct 2026; same college-wide requirement (Admission Policy V2.1)"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "Completion of an Australian ELICOS course at upper intermediate level accepted.",
-   "source_url": "https://www.aws.edu.au/courses/bsb60420/",
-   "document": "AWS course pages - Entry Requirements",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://www.aws.edu.au/wp-content/uploads/2025/07/Admission-Policy-and-Procedures_V2.1-July-2025.pdf",
+   "document": "AWS Admission Policy and Procedure V2.1 (July 2025) + course pages",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "BAXTER INSTITUTE",
@@ -1341,18 +1381,24 @@
    "status": "Sebagian",
    "levels": [
     {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 overall",
+     "pte": "",
+     "notes": "CPC30220 Certificate III in Carpentry page: 'IELTS 6.0 or equivalent or undertake an English Language test prior to enrolment'; PTE equivalent not stated"
+    },
+    {
      "level": "Diploma / Advanced Diploma",
      "ielts": "6.0 overall",
      "pte": "",
-     "notes": "BSB50420 page: 'IELTS 6.0 or equivalent or undertake an English Language test prior to enrolment' - PTE not stated"
+     "notes": "BSB50420 & BSB60420 pages: 'IELTS 6.0 or equivalent or undertake an English Language test prior to enrolment'; PTE equivalent not stated"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "",
    "source_url": "https://bequalified.edu.au/bsb50420-diploma-of-leadership-and-management/",
    "document": "BSB50420 Diploma of Leadership and Management course page",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "BERKELEY BUSINESS INSTITUTE",
@@ -1515,7 +1561,7 @@
    "elicos_pathway": "",
    "source_url": "https://capstone.edu.au/sit50422-diploma-of-hospitality-management/",
    "document": "Capstone course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -1612,7 +1658,7 @@
    "elicos_pathway": "IELTS 5.5 + 10 weeks ELICOS; IELTS 5.0 + 20 weeks ELICOS",
    "source_url": "https://collinsacademy.edu.au/courses/diploma-of-project-management",
    "document": "BSB50820 Diploma of Project Management course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -1640,7 +1686,7 @@
    "elicos_pathway": "",
    "source_url": "https://collins.edu.au/wp-content/uploads/2026/04/Student-Hand-Book-V2.2-Updated-25Mar2026.pdf",
    "document": "Student Handbook SC16.1 - V2.2, updated 25 March 2026",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -1851,7 +1897,7 @@
    "elicos_pathway": "",
    "source_url": "https://eton.edu.au/terms-and-conditions-of-enrolment/",
    "document": "Terms and Conditions - International Students / Terms and Conditions of Enrolment",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -2364,7 +2410,7 @@
    "elicos_pathway": "",
    "source_url": "https://kings.nsw.edu.au/entry-requirements/",
    "document": "Entry Requirements - King's School of Culinary Arts",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -2544,7 +2590,7 @@
    "elicos_pathway": "",
    "source_url": "https://lerosey.edu.au/pre-enrolment/",
    "document": "Le Rosey Pre-Enrolment page; LRHI Student Pre-Enrolment Information V1.0 - PDF footer Aug 2024 (file uploaded 2026/10)",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -2611,14 +2657,40 @@
    "official_name": "A2 Education Pty Ltd t/a Matic International College",
    "cricos_code": "04269E (Study Australia)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
-   "specific_courses": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.5 overall",
+     "pte": "58",
+     "notes": "MEM40119 Certificate IV in Engineering page: IELTS 6.5 / PTE 58 / TOEFL iBT 79 (minimum overall; results within the last 2 years)"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.5 overall",
+     "pte": "58",
+     "notes": "BSB80120 Graduate Diploma of Management page: IELTS 6.5 / PTE 58 / TOEFL iBT 79 (minimum overall; results within the last 2 years)"
+    }
+   ],
+   "specific_courses": [
+    {
+     "course": "MEM40119 Certificate IV in Engineering",
+     "ielts": "6.5 overall",
+     "pte": "58",
+     "notes": "TOEFL iBT 79"
+    },
+    {
+     "course": "BSB80120 Graduate Diploma of Management",
+     "ielts": "6.5 overall",
+     "pte": "58",
+     "notes": "TOEFL iBT 79"
+    }
+   ],
    "elicos_pathway": "",
-   "source_url": "",
-   "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://matic.vic.edu.au/mem40119-certificate-iv-in-engineering/",
+   "document": "MEM40119 Certificate IV in Engineering and BSB80120 Graduate Diploma of Management course pages (checked 2026-12-01)",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "MELBOURNE METRO COLLEGE",
@@ -2843,6 +2915,12 @@
    "status": "Sebagian",
    "levels": [
     {
+     "level": "Certificate III/IV",
+     "ielts": "5.5 overall",
+     "pte": "",
+     "notes": "BSB30120 Certificate III in Business page: 'minimum IELTS score of 5.5 or equivalent' (results no more than 2 years old), or Australian Cert III+ qualification, or NCCS English Placement Test; PTE equivalent not stated"
+    },
+    {
      "level": "Diploma / Advanced Diploma",
      "ielts": "5.5 overall",
      "pte": "",
@@ -2853,8 +2931,8 @@
    "elicos_pathway": "",
    "source_url": "https://nccs.nsw.edu.au/accounting/fns50222-diploma-of-accounting-cricos-code-111625k/",
    "document": "FNS50222 Diploma of Accounting course page",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "NEW ERA INSTITUTE",
@@ -2887,7 +2965,7 @@
    "elicos_pathway": "ELICOS mentioned as alternative if enrolment LLN assessment unfavourable (no scores)",
    "source_url": "https://newerainstitute.edu.au/wp-content/uploads/2026/02/International-Student-Handbook-July-2025.pdf",
    "document": "International Student Handbook - V9.0, July 2025",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -2900,9 +2978,9 @@
    "levels": [
     {
      "level": "Certificate III/IV",
-     "ielts": "5.5 or 6.0 overall (brochure contradictory)",
+     "ielts": "6.0 overall",
      "pte": "",
-     "notes": "BSB40120 2024 brochure states IELTS 5.5 in one section and 6.0 in another; PTE/TOEFL accepted if assessed equivalent - PTE equivalent not stated; alternatives: 5 yrs education in English-speaking country, English Placement Test, AQF4+ in Australia within 2 yrs"
+     "notes": "Current course pages (SIT40521 Certificate IV in Kitchen Management, AUR30320 Certificate III in Automotive Electrical Technology): IELTS 6.0, results no more than 2 years old; PTE/TOEFL accepted if equivalent to IELTS 6.0 - PTE equivalent not stated; alternatives: 5 yrs education in English-speaking country, English Placement Test"
     },
     {
      "level": "Diploma / Advanced Diploma",
@@ -2914,9 +2992,9 @@
    "specific_courses": [],
    "elicos_pathway": "",
    "source_url": "https://novus.edu.au/bsb50120-diploma-of-business",
-   "document": "BSB50120 Diploma of Business course page; BSB40120 Certificate IV in Business brochure (2024) - 2024 (Cert IV brochure)",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "document": "Course pages BSB50120 Diploma of Business, SIT50422 Diploma of Hospitality Management, SIT40521 Certificate IV in Kitchen Management, AUR30320 Certificate III in Automotive Electrical Technology (checked 2026-12-01)",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "NTCA",
@@ -2937,7 +3015,7 @@
    "elicos_pathway": "In the absence of formal English evidence NTCA may offer an English Placement Test ($20 per attempt, non-refundable); all students also complete an LLND test.",
    "source_url": "https://form.jotform.com/Media509/ntca-online-enrolment-form",
    "document": "NTCA Online Enrolment Form (international students; NTCA's official form hosted on Jotform) - not stated",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -3161,7 +3239,7 @@
    "elicos_pathway": "",
    "source_url": "https://rosehillcollege.edu.au/international-students",
    "document": "Rosehill College International Students page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -3551,15 +3629,15 @@
      "level": "Diploma / Advanced Diploma",
      "ielts": "6.0 (no band below 5.5) or equivalent",
      "pte": "",
-     "notes": "From BSB60120 Advanced Diploma of Business page (smic.pages.dev mirror, canonical smic.edu.au); PTE not stated"
+     "notes": "BSB50120 Diploma of Business page on official site smic.edu.au: \"Verified evidence of IELTS 6.0 with no band less than 5.5 or equivalent\" (same as earlier BSB60120 Advanced Diploma page); PTE equivalent not stated"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "https://smic.pages.dev/courses/advanced-diploma-business",
-   "document": "Advanced Diploma of Business | SMIC",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "source_url": "https://smic.edu.au/courses/diploma-business/",
+   "document": "BSB50120 Diploma of Business course page - SMIC (smic.edu.au)",
+   "checked_date": "2026-12-01",
+   "auto_updated": true
   },
   {
    "key": "TAFE INTERNATIONAL WESTERN AUSTRALIA",
@@ -3605,7 +3683,7 @@
    "elicos_pathway": "Minimum Academic IELTS 5.0 equivalent to package ELICOS with partner college; approx 10-20 weeks to go from IELTS 5.0 to 6.0",
    "source_url": "https://agents.tafeinternational.wa.edu.au/entry-requirements",
    "document": "Entry requirements (TIWA agent portal) - Updated 16 Dec 2025",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -3968,7 +4046,7 @@
    "elicos_pathway": "Hunter EAP (entry IELTS 5.0, min 4.5) exits at IELTS 5.5 equivalency, described as 'direct, no additional IELTS entry' into Hunter Business/Hospitality Academy Diplomas",
    "source_url": "https://hunter.edu.au/course/diploma-of-business/",
    "document": "Diploma of Business course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {
@@ -4177,7 +4255,7 @@
    "elicos_pathway": "",
    "source_url": "https://vigilinternationalcollege.edu.au/course/sit50422-diploma-of-hospitality-management/",
    "document": "SIT50422 Diploma of Hospitality Management course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2026-12-01",
    "auto_updated": false
   },
   {

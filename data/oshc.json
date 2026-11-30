@@ -106,8 +106,8 @@
     "en": "24/7 nurse & counselling line: 1800 006 745"
    },
    "perks": {
-    "id": "PROMO s.d. 28/02/2027: diskon 3,1% dari premi standar bila dibeli/diperpanjang lewat Talented (semua jenis cover & durasi; tidak bisa digabung promo lain). Klaim dibayar ke rekening dalam 2 hari kerja; aplikasi & daftar provider direct billing; ahm Student Rewards (diskon Apple, Samsung, Hoyts, Uber)",
-    "en": "PROMO until 28/02/2027: 3.1% off the standard premium when bought or renewed through Talented (all cover types & durations; cannot be combined with other offers). Claims paid to your bank within 2 business days; app & direct-billing provider list; ahm Student Rewards (Apple, Samsung, Hoyts, Uber offers)"
+    "id": "PROMO s.d. 28/02/2027: diskon 3,1% dari premi standar bila dibeli/diperpanjang lewat Talented dengan transfer bank, bukan kartu Visa/MasterCard (semua jenis cover & durasi; tidak bisa digabung promo lain). Klaim dibayar ke rekening dalam 2 hari kerja; aplikasi & daftar provider direct billing; ahm Student Rewards (diskon Apple, Samsung, Hoyts, Uber)",
+    "en": "PROMO until 28/02/2027: 3.1% off the standard premium when bought or renewed through Talented by bank transfer, not Visa/MasterCard (all cover types & durations; cannot be combined with other offers). Claims paid to your bank within 2 business days; app & direct-billing provider list; ahm Student Rewards (Apple, Samsung, Hoyts, Uber offers)"
    },
    "upgrade": {
     "id": "-",
@@ -358,8 +358,8 @@
     "en": "24/7 Student Health and Support Line: 1800 887 283"
    },
    "perks": {
-    "id": "PROMO s.d. 28/02/2027: diskon 5% dari premi standar Medibank Essentials OSHC bila dibeli/diperpanjang lewat Talented (semua jenis cover & durasi; tidak bisa digabung promo lain). Ambulans darurat tanpa batas; aplikasi OSHC dengan konsultasi dokter online; RS Members' Choice",
-    "en": "PROMO until 28/02/2027: 5% off the standard Medibank Essentials OSHC premium when bought or renewed through Talented (all cover types & durations; cannot be combined with other offers). Unlimited emergency ambulance; OSHC app with online doctor consults; Members' Choice hospitals"
+    "id": "PROMO s.d. 28/02/2027: diskon 5% dari premi standar Medibank Essentials OSHC bila dibeli/diperpanjang lewat Talented dengan transfer bank, bukan kartu Visa/MasterCard (semua jenis cover & durasi; tidak bisa digabung promo lain). Ambulans darurat tanpa batas; aplikasi OSHC dengan konsultasi dokter online; RS Members' Choice",
+    "en": "PROMO until 28/02/2027: 5% off the standard Medibank Essentials OSHC premium when bought or renewed through Talented by bank transfer, not Visa/MasterCard (all cover types & durations; cannot be combined with other offers). Unlimited emergency ambulance; OSHC app with online doctor consults; Members' Choice hospitals"
    },
    "upgrade": {
     "id": "Comprehensive OSHC: obat s.d. 100% biaya (AUD 1.000/tahun single), psikologi AUD 100 & konseling AUD 70/sesi (limit AUD 200), repatriasi s.d. AUD 100.000",

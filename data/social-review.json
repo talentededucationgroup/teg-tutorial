@@ -1339,6 +1339,44 @@
    "checked_at": "2026-11-30T07:08:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html"
+  },
+  "post:2026-w49-1": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "15% International Student Success Scholarship, commencing 2027, mulai sesi ke-2, otomatis tanpa daftar terpisah, Bachelor of Nursing ada di daftar approved courses - cocok halaman resmi CSU (cek 30/11/2026)",
+    "Fee 2027 Bachelor of Nursing (CRICOS 010599C) AUD 36.096 annual (8 subjek x 4.512), kampus Port Macquarie, Wagga Wagga, Albury-Wodonga, Bathurst - cocok halaman fee resmi CSU 2027; AUD 18.048/semester & ~15.340 setelah potongan = hitungan benar berlabel 'sekitar'/footnote",
+    "Poster cocok dengan caption (CSU, Nursing, regional NSW), logo Talented ada, tanpa rahasia bisnis, 3 hashtag"
+   ],
+   "fix": "",
+   "checked_at": "2026-11-30T14:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship ; https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students"
+  },
+  "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "48 jam per fortnight saat kursus berjalan - cocok Study Australia (cek 30/11/2026)",
+    "NZ 25 jam/minggu (sejak 3/11/2025) sesuai artikel; upah minimum AU AUD 26,44 + casual 25% = 33,05/jam (Fair Work 1/7/2026) -> 48 x 33,05 = AUD 1.586 benar; NZ NZD 23,95 sejak 1/4/2026 (Employment NZ)",
+    "Foto acara kurang sesuai tema kerja & agak buram - mutu poster cukup"
+   ],
+   "fix": "Lain kali pakai foto topik kerja (social/library/topic-work) untuk konten aturan kerja",
+   "checked_at": "2026-11-30T14:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html"
+  },
+  "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "Promo fitur internal (mock test gratis) - tidak ada klaim fakta eksternal/rahasia bisnis",
+    "Topik mock test sering diulang; foto latar 'SYD' buram & tidak sesuai tema; item dari 29/11 sudah lewat jam tayang - skor 2 (tidak diposting)"
+   ],
+   "fix": "Bila ingin diposting: ganti foto dengan tampilan layar mock test asli",
+   "checked_at": "2026-11-30T14:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

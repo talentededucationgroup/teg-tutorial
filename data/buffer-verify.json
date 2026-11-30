@@ -1,37 +1,37 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-30T00:05:59+00:00",
+ "checked_at": "2026-11-30T02:37:17+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-11-30T00:02:36.002Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-11-30T02:34:06.281Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1750419773760853",
+   "text": "📝 Dari blog Talented: Kapan waktu terbaik mengajuk"
   },
   "facebook|reel": {
-   "sentAt": "2026-11-29T00:24:01.342Z",
-   "link": "https://www.facebook.com/reel/1494669749211792/",
-   "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
+   "sentAt": "2026-11-30T02:33:47.818Z",
+   "link": "https://www.facebook.com/reel/1889048055423263/",
+   "text": "🇳🇿 S1 Hospitality, Cookery & Pariwisata di Aucklan"
   },
   "facebook|story": {
-   "sentAt": "2026-11-29T00:24:20.785Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjExMDM1Mzk2MTI2ODg3OTY=/?view_single=1",
+   "sentAt": "2026-11-30T00:02:36.002Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI0NTUwNTE4NjUzNDE0NTI=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-11-30T00:01:54.503Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDo1RFppYVpvTlZkNXp5QXBWbVg5N1FR",
-   "text": "Vice-Chancellor's International Excellence Scholar"
+   "sentAt": "2026-11-30T00:30:28.932Z",
+   "link": "https://local.google.com/place?id=7461406532257566671&use=posts&lpsid=CAIQACoeChxtc3BfaDpwOVRUNXI1cndzbVAxZVlwdjMzMm13",
+   "text": "Gajian akhir bulan, saatnya ganti rice cooker lama"
   },
   "instagram|feed": {
-   "sentAt": "2026-11-30T00:04:00.455Z",
-   "link": "https://www.instagram.com/p/DgWEmLFG44T/",
-   "text": "Vice-Chancellor's International Excellence Scholar"
+   "sentAt": "2026-11-30T02:34:16.215Z",
+   "link": "https://www.instagram.com/p/DgWV6vcIfxl/",
+   "text": "📝 Dari blog Talented: Kapan waktu terbaik mengajuk"
   },
   "instagram|reel": {
-   "sentAt": "2026-11-29T00:25:01.199Z",
-   "link": "https://www.instagram.com/reel/DgTiPUZBccN/",
-   "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
+   "sentAt": "2026-11-30T02:34:43.950Z",
+   "link": "https://www.instagram.com/reel/DgWV4yBhbGf/",
+   "text": "🇳🇿 S1 Hospitality, Cookery & Pariwisata di Aucklan"
   },
   "instagram|story": {
    "sentAt": "2026-11-30T00:04:51.981Z",
@@ -49,9 +49,9 @@
    "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
   },
   "twitter|feed": {
-   "sentAt": "2026-11-30T00:01:56.681Z",
-   "link": "https://x.com/1511766381762531332/status/2127191360788734222",
-   "text": "Beasiswa dibuka: Vice-Chancellor's International E"
+   "sentAt": "2026-11-30T02:34:00.271Z",
+   "link": "https://x.com/1511766381762531332/status/2127229628016193743",
+   "text": "Kapan waktu terbaik mengajukan visa pelajar Austra"
   },
   "youtube|reel": {
    "sentAt": "2026-11-30T00:02:58.176Z",

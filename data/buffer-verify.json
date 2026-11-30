@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-29T23:32:43+00:00",
+ "checked_at": "2026-11-30T00:05:59+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-11-29T17:00:03.000Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1749987313804099",
-   "text": "Advance your academic journey with Talented Educat"
+   "sentAt": "2026-11-30T00:02:36.002Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-11-29T00:24:01.342Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-11-29T00:30:37.242Z",
-   "link": "https://local.google.com/place?id=7461406532257566671&use=posts&lpsid=CAIQACoeChxtc3BfaDpTckJOTXQxY0wxbkI5QkdGRmt6T3pn",
-   "text": "Musim hujan, nyamuk makin banyak! Raket nyamuk lis"
+   "sentAt": "2026-11-30T00:01:54.503Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDo1RFppYVpvTlZkNXp5QXBWbVg5N1FR",
+   "text": "Vice-Chancellor's International Excellence Scholar"
   },
   "instagram|feed": {
-   "sentAt": "2026-11-29T17:00:12.000Z",
-   "link": "https://www.instagram.com/p/DgVUOfHktB6/",
-   "text": "Advance your academic journey with Talented Educat"
+   "sentAt": "2026-11-30T00:04:00.455Z",
+   "link": "https://www.instagram.com/p/DgWEmLFG44T/",
+   "text": "Vice-Chancellor's International Excellence Scholar"
   },
   "instagram|reel": {
    "sentAt": "2026-11-29T00:25:01.199Z",
@@ -34,29 +34,29 @@
    "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
   },
   "instagram|story": {
-   "sentAt": "2026-11-29T00:25:17.184Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4040724042909859067",
+   "sentAt": "2026-11-30T00:04:51.981Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4041438588637717092",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-11-29T00:37:25.774Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7532603591203921921",
-   "text": "Mau tes PTE Academic? Sekarang ada promo resmi Pea"
+   "sentAt": "2026-11-30T00:02:19.814Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7532957146838241280",
+   "text": "Vice-Chancellor's International Excellence Scholar"
   },
   "tiktok|reel": {
-   "sentAt": "2026-11-29T00:25:24.466Z",
-   "link": "https://tiktok.com/@talented.education/video/7713382545877945608",
-   "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
+   "sentAt": "2026-11-30T00:04:15.246Z",
+   "link": "https://tiktok.com/@talented.education/video/7713748216784719156",
+   "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
   },
   "twitter|feed": {
-   "sentAt": "2026-11-29T02:25:08.096Z",
-   "link": "https://x.com/1511766381762531332/status/2126865007937753342",
-   "text": "Kampus Australia di QS Sustainability Rankings 202"
+   "sentAt": "2026-11-30T00:01:56.681Z",
+   "link": "https://x.com/1511766381762531332/status/2127191360788734222",
+   "text": "Beasiswa dibuka: Vice-Chancellor's International E"
   },
   "youtube|reel": {
-   "sentAt": "2026-11-29T00:23:53.700Z",
-   "link": "https://www.youtube.com/shorts/KDh7fXg6sxI",
-   "text": "Seru banget ketemu adik-adik di Career Day 🙌 Kami "
+   "sentAt": "2026-11-30T00:02:58.176Z",
+   "link": "https://www.youtube.com/shorts/fMyNQkmrMbE",
+   "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
   }
  },
  "problems": [],

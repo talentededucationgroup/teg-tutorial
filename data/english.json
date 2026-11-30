@@ -2,7 +2,7 @@
  "title": "Syarat Bahasa Inggris (IELTS/PTE) - Sekolah Partner TEG",
  "version": "2026-11-10",
  "updated_at": "2026-11-10",
- "count": 159,
+ "count": 158,
  "counts": {
   "Terverifikasi": 74,
   "Sebagian": 65,
@@ -422,40 +422,6 @@
    "elicos_pathway": "",
    "source_url": "https://aicse.edu.au/wp-content/uploads/2026/10/AICSE-HANDBOOK-V2.1.pdf",
    "document": "AICSE Student Handbook 2026-27 (V2.1) - 2026-27 (uploaded Oct 2026)",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
-  },
-  {
-   "key": "ALBRIGHT INSTITUTE",
-   "pricelist_name": "Albright Institute",
-   "official_name": "ANIT Australia Pty Ltd T/A Albright Institute of Business and Language and Albright Institute of English",
-   "cricos_code": "03553J",
-   "country": "Australia",
-   "status": "Terverifikasi",
-   "levels": [
-    {
-     "level": "Certificate III/IV",
-     "ielts": "5.0 (Cert III Carpentry, Wall & Floor Tiling, Commercial Cookery); 5.5 (Cert IV Kitchen Management)",
-     "pte": "36 (Cert III); 42 (Cert IV)",
-     "notes": "or Cambridge 154/162, TOEFL iBT 36/46 or equivalent; or 10 weeks General English Upper-Intermediate within last 3 yrs"
-    },
-    {
-     "level": "Diploma / Advanced Diploma",
-     "ielts": "5.5",
-     "pte": "42",
-     "notes": "or Cambridge 162, TOEFL iBT 46; or 10 weeks GE Upper-Intermediate"
-    },
-    {
-     "level": "Graduate Certificate / Graduate Diploma",
-     "ielts": "5.5",
-     "pte": "42",
-     "notes": "BSB80120 Graduate Diploma of Management (Learning)"
-    }
-   ],
-   "specific_courses": [],
-   "elicos_pathway": "VET courses can be combined with ELICOS; min 10 weeks General English Upper-Intermediate accepted",
-   "source_url": "https://albrightinstitute.edu.au/wp-content/uploads/2026/01/DOC-04-Albright-Institute-VET-Brochure-V10.0.pdf",
-   "document": "DOC-04 Albright Institute VET Brochure V10.0 - V10.0 (uploaded 2026-01)",
    "checked_date": "2026-11-10",
    "auto_updated": false
   },

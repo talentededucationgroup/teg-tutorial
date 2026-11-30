@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30T17:43:40+07:00",
+ "version": "2026-11-30T17:58:17+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "accommodation:2026-11-30-1",
+   "kind": "accommodation",
+   "date": "2026-11-30",
+   "priority": 1,
+   "title": {
+    "id": "🏠 1 info akomodasi baru (Melbourne)",
+    "en": "🏠 1 new accommodation listings (Melbourne)",
+    "th": "🏠 ที่พักใหม่ 1 รายการ (Melbourne)",
+    "vi": "🏠 1 chỗ ở mới (Melbourne)",
+    "zh": "🏠 1 条新的住宿信息 (Melbourne)",
+    "ja": "🏠 新しい住まい情報 1 件 (Melbourne)",
+    "ko": "🏠 새 숙소 정보 1개 (Melbourne)",
+    "km": "🏠 កន្លែងស្នាក់នៅថ្មី 1 (Melbourne)",
+    "fr": "🏠 1 nouveaux logements (Melbourne)",
+    "pt": "🏠 1 novas opções de acomodação (Melbourne)",
+    "es": "🏠 1 nuevos alojamientos (Melbourne)",
+    "de": "🏠 1 neue Unterkünfte (Melbourne)",
+    "it": "🏠 1 nuovi alloggi (Melbourne)",
+    "nl": "🏠 1 nieuwe woonruimtes (Melbourne)",
+    "ru": "🏠 1 новых вариантов жилья (Melbourne)"
+   },
+   "tab": "accommodation",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
+  },
   {
    "id": "jobs:2026-11-30-150",
    "kind": "jobs",
@@ -2875,31 +2900,6 @@
    "provider": "Asia Pacific International College (APIC)",
    "country": "AU",
    "source": "https://www.apicollege.edu.au/fees-and-scholarships"
-  },
-  {
-   "id": "accommodation:2026-11-18-1",
-   "kind": "accommodation",
-   "date": "2026-11-18",
-   "priority": 1,
-   "title": {
-    "id": "🏠 1 info akomodasi baru (Melbourne)",
-    "en": "🏠 1 new accommodation listings (Melbourne)",
-    "th": "🏠 ที่พักใหม่ 1 รายการ (Melbourne)",
-    "vi": "🏠 1 chỗ ở mới (Melbourne)",
-    "zh": "🏠 1 条新的住宿信息 (Melbourne)",
-    "ja": "🏠 新しい住まい情報 1 件 (Melbourne)",
-    "ko": "🏠 새 숙소 정보 1개 (Melbourne)",
-    "km": "🏠 កន្លែងស្នាក់នៅថ្មី 1 (Melbourne)",
-    "fr": "🏠 1 nouveaux logements (Melbourne)",
-    "pt": "🏠 1 novas opções de acomodação (Melbourne)",
-    "es": "🏠 1 nuevos alojamientos (Melbourne)",
-    "de": "🏠 1 neue Unterkünfte (Melbourne)",
-    "it": "🏠 1 nuovi alloggi (Melbourne)",
-    "nl": "🏠 1 nieuwe woonruimtes (Melbourne)",
-    "ru": "🏠 1 новых вариантов жилья (Melbourne)"
-   },
-   "tab": "accommodation",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
   }
  ]
 }

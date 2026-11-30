@@ -1390,6 +1390,111 @@
    "checked_at": "2026-11-30T19:05:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "mix:2026-12-01:tips": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: studyaustralia.gov.au (dibuka 01/12/2026): 'work up to 48 hours per fortnight' saat course in session, 'unlimited hours' saat scheduled course breaks - cocok dengan poster & caption",
+    "A4/D: foto Expo Gembala Baik Pontianak (milik Talented) untuk konten AU - boleh; teks tidak terpotong, logo terlihat",
+    "E: ada link resmi, 3 hashtag, penutup lengkap",
+    "F: tips resmi spesifik & relevan; topik kerja part-time belum tayang 7 hari terakhir"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+  },
+  "mix:2026-11-29:blog:pte-vs-ielts-visa-pelajar-australia": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: artikel blog Talented sendiri; angka di artikel (IELTS 6.0/5.5/5.0, PTE 47 sejak 7 Agu 2025, PTE lama 50/42/36) sesuai acuan Home Affairs di instruksi pemilik",
+    "D: poster rapi, logo terlihat, foto Career Day Immanuel milik Talented",
+    "E: 3 hashtag, link blog, penutup ada",
+    "F: 3 - bermanfaat, tetapi promo PTE sudah tayang 27/11 (topik mirip)"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://info.talentededucationgroup.com/blog/pte-vs-ielts-visa-pelajar-australia/"
+  },
+  "site:2026-12-01:site-02": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A-E: fitur Talented sendiri, tanpa klaim angka; poster rapi, logo terlihat, 3 hashtag",
+    "F: 2 - promo fitur generik, fitur yang sama (site-02 Hitung Dana Awal) sudah tayang 20/11"
+   ],
+   "fix": "Tidak perlu tayang hari ini; pakai lagi bila ada angka/fitur baru",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "post:2026-12-01-agen-terpercaya": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "E: caption semula 6 hashtag + baris 'Talented Education Group | PT...' ganda - DIPERBAIKI OTOMATIS di data/social-posts.json (3 hashtag, baris ganda dihapus)",
+    "A/B/C: isi cocok dengan halaman panduan-studi/agen-pendidikan-terpercaya-urus-visa-pelajar (QEAC #10224, PIER Verified Agency, kantor Sydney/Pontianak/Siantan/Singkawang); 'Tidak menjanjikan visa 100% lolos' + footnote keputusan visa di pemerintah - aman",
+    "D: foto library talented-umum/bandara-keberangkatan-soekarno-hatta.jpg menampilkan rak toko/kios (bukan bandara, tanpa orang) - tidak sesuai tema & bisa terlihat seperti postingan toko; foto dipilih tetap per postingan, tidak bisa diganti dari file data"
+   ],
+   "fix": "Butuh pemilik: tandai foto talented-umum/bandara-keberangkatan-soekarno-hatta.jpg 'blocked' di social/library/talented-umum/credits.json lalu render ulang",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/panduan-studi/agen-pendidikan-terpercaya-urus-visa-pelajar/"
+  },
+  "program:2026-12-01:b": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: fee sheet resmi WSU 2027 (ug-intl-fees-2027.pdf, dibuka 01/12/2026): Bachelor of Education (Primary) 1876/103728C, 4 tahun, AUD 34.125/tahun, Bankstown City. Poster/caption AUD 32.500/tahun (8.125/term) = kemungkinan harga 2026; intake terdekat 2027 - angka tidak cocok sumber resmi",
+    "A2/D: nama sekolah, kota & angka poster = caption; foto kelas TK berlatar AS (kalender 2008, bahasa Spanyol) untuk S1 Primary - kurang pas",
+    "IELTS 7.5 (R&W 7.0; S&L 8.0) sesuai syarat profesi guru"
+   ],
+   "fix": "Butuh pemilik: perbarui harga WSU Education 2027 di pricelist (AUD 34.125/tahun = 8.531,25/term) lalu generator membuat ulang; atau tambah keterangan 'harga 2026'",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/ug-intl-fees-2027.pdf"
+  },
+  "program:2026-12-01:a": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: nama program 'Master Diploma Of Information Technology (IT)' tidak ada di Ozford; halaman resmi ozford.edu.au/admissions/fees (dibuka 01/12/2026) memuat 'Master of Information Technology' & 'Graduate Diploma in Information Technology', tanpa 'Bachelor of IT'; angka fee tidak terbaca (tabel interaktif), MIT.pdf gagal dibuka",
+    "A: Ozford memakai TRIMESTER (3/tahun + mid-intake), sedangkan poster 'per term' & ±AUD 18.960/tahun = 4.740 x 4 - cara hitung kemungkinan salah",
+    "D: headline tanpa nama sekolah; foto kampus musim gugur di Eugene, AS (Wikimedia) untuk sekolah Melbourne"
+   ],
+   "fix": "Butuh pemilik: koreksi nama program & periode bayar Ozford (trimester) di Excel/pricelist dengan price list resmi 2027; sementara jangan ditayangkan",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://ozford.edu.au/admissions/fees/"
+  },
+  "scholarship:ch-eskas-2027": {
+   "verdict": "TOLAK",
+   "score": 1,
+   "reasons": [
+    "A: caption sendiri menyatakan putaran 2027-2028 sudah DITUTUP (batas Indonesia 30 Nov 2026) - deadline lewat",
+    "Judul 'Beasiswa baru:' bertentangan dengan isi 'pendaftaran belum dibuka/ditutup' - menyesatkan",
+    "F: negara non-AU/NZ dan tidak bisa didaftar sekarang"
+   ],
+   "fix": "Tidak perlu tayang; posting lagi saat putaran 2028-2029 dibuka",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "scholarship:cn-yenching-academy-pku": {
+   "verdict": "TOLAK",
+   "score": 1,
+   "reasons": [
+    "A: caption sendiri menyatakan pendaftaran angkatan 2027 sudah DITUTUP (tenggat 30 Nov 2026) - deadline lewat",
+    "Judul 'Beasiswa baru:' bertentangan dengan isi - menyesatkan",
+    "F: negara non-AU/NZ dan tidak bisa didaftar sekarang"
+   ],
+   "fix": "Tidak perlu tayang; posting lagi saat angkatan berikutnya dibuka",
+   "checked_at": "2026-12-01T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

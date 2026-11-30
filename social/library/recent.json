@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/talented-umum/bandara-tiba-sydney.jpg",
+  "social/library/talented-umum/seminar-pontianak-082.jpg",
   "social/library/talented-umum/seminar.jpg",
   "social/library/topic-school/4.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
@@ -49,6 +51,8 @@
   "program:2026-11-30:a#2": "social/photos/bcc575da2a33cafe.jpg",
   "program:2026-11-30:n": "social/library/talented-umum/expo-gembala-baik-002.jpg",
   "trust:2026-11-30": "social/library/topic-school/4.jpg",
-  "mix:2026-11-30:info": "social/library/talented-umum/seminar.jpg"
+  "mix:2026-11-30:info": "social/library/talented-umum/seminar.jpg",
+  "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand": "social/library/talented-umum/seminar-pontianak-082.jpg",
+  "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-": "social/library/talented-umum/bandara-tiba-sydney.jpg"
  }
 }

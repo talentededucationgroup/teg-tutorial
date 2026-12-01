@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02T06:43:23+07:00",
+ "version": "2026-12-02T06:48:22+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -171,6 +171,19 @@
    "country": "Taiwan",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-02-ahm-oshc-fasilitas",
+   "kind": "marketing",
+   "date": "2026-12-02",
+   "title": "Fasilitas tambahan untuk pengguna ahm OSHC: dokter online 24/7, direct billing, Student Rewards",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://www.ahmoshc.com.au/oshc-support/member-benefits/",
+   "caption": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang sering tidak dipakai mahasiswa, padahal sudah termasuk. Info & konsultasi gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Reel.mp4"
   },
   {
    "id": "site:2026-12-01:site-02",
@@ -457,19 +470,6 @@
    "country": "Australia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UTS%20Beasiswa%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTS%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-monash-vc-asean-award|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "title": "Beasiswa dibuka: Vice-Chancellor's ASEAN Award",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Monash%20University%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20ASEAN%20Award",
-   "source": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/vice-chancellors-asean-award-6280",
-   "caption": "Info beasiswa: Vice-Chancellor's ASEAN Award. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Monash%20University%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Monash%20University%20Beasiswa%20November%202026%20Reel.mp4"
   }
  ]
 }

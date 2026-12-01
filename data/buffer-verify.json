@@ -1,7 +1,7 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-01T04:01:04+00:00",
- "ok": false,
+ "checked_at": "2026-12-01T07:45:08+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
    "sentAt": "2026-12-01T03:28:40.447Z",
@@ -14,8 +14,8 @@
    "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
   },
   "facebook|story": {
-   "sentAt": "2026-11-30T00:02:36.002Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI0NTUwNTE4NjUzNDE0NTI=/?view_single=1",
+   "sentAt": "2026-12-01T03:23:15.312Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjExNTg0NTQyNDY2NjA4MTE=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -60,7 +60,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-11-30T00:02:36.002Z)"
- ]
+ "stale": []
 }

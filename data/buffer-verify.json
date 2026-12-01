@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-11-30T23:45:13+00:00",
- "ok": true,
+ "checked_at": "2026-12-01T03:26:40+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-11-30T02:34:06.281Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1750419773760853",
-   "text": "📝 Dari blog Talented: Kapan waktu terbaik mengajuk"
+   "sentAt": "2026-12-01T03:23:15.312Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-11-30T02:33:47.818Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-11-30T00:30:28.932Z",
-   "link": "https://local.google.com/place?id=7461406532257566671&use=posts&lpsid=CAIQACoeChxtc3BfaDpwOVRUNXI1cndzbVAxZVlwdjMzMm13",
-   "text": "Gajian akhir bulan, saatnya ganti rice cooker lama"
+   "sentAt": "2026-12-01T03:22:36.885Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDptd05NaEM2M1UwUTJJdVVJbDEteEpR",
+   "text": "💡 Pemegang visa pelajar Australia boleh bekerja ma"
   },
   "instagram|feed": {
-   "sentAt": "2026-11-30T02:34:16.215Z",
-   "link": "https://www.instagram.com/p/DgWV6vcIfxl/",
-   "text": "📝 Dari blog Talented: Kapan waktu terbaik mengajuk"
+   "sentAt": "2026-12-01T03:23:05.646Z",
+   "link": "https://www.instagram.com/p/DgZATPhFLY0/",
+   "text": "💡 Pemegang visa pelajar Australia boleh bekerja ma"
   },
   "instagram|reel": {
    "sentAt": "2026-11-30T02:34:43.950Z",
@@ -34,31 +34,33 @@
    "text": "🇳🇿 S1 Hospitality, Cookery & Pariwisata di Aucklan"
   },
   "instagram|story": {
-   "sentAt": "2026-11-30T13:30:19.000Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4041844416529879669",
+   "sentAt": "2026-12-01T03:24:10.814Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4042263638042932603",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-11-30T00:02:19.814Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7532957146838241280",
-   "text": "Vice-Chancellor's International Excellence Scholar"
+   "sentAt": "2026-12-01T03:23:00.986Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7533370039165468672",
+   "text": "💡 Pemegang visa pelajar Australia boleh bekerja ma"
   },
   "tiktok|reel": {
-   "sentAt": "2026-11-30T00:04:15.246Z",
-   "link": "https://www.tiktok.com/@talented.education/video/7713748216784719156?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
+   "sentAt": "2026-12-01T03:25:10.296Z",
+   "link": "https://tiktok.com/@talented.education/video/7714170990258883892",
+   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
   },
   "twitter|feed": {
-   "sentAt": "2026-11-30T02:34:00.271Z",
-   "link": "https://x.com/1511766381762531332/status/2127229628016193743",
-   "text": "Kapan waktu terbaik mengajukan visa pelajar Austra"
+   "sentAt": "2026-12-01T03:22:38.961Z",
+   "link": "https://x.com/1511766381762531332/status/2127604257767477386",
+   "text": "Boleh Kerja Sambil Kuliah? https://pricelist.talen"
   },
   "youtube|reel": {
-   "sentAt": "2026-11-30T00:02:58.176Z",
-   "link": "https://www.youtube.com/shorts/fMyNQkmrMbE",
-   "text": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.00"
+   "sentAt": "2026-12-01T03:23:39.381Z",
+   "link": "https://www.youtube.com/shorts/N47xMlkzyw0",
+   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-11-30T00:02:36.002Z)"
+ ]
 }

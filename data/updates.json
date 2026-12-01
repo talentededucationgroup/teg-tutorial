@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01T22:34:25+07:00",
+ "version": "2026-12-02T06:23:47+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,164 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:tw-icdf-higher-education|open",
+   "kind": "scholarship",
+   "date": "2026-12-02",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "en": "🎓 Scholarship open: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "th": "🎓 เปิดรับทุน: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "vi": "🎓 Học bổng đang mở: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "zh": "🎓 奖学金开放申请：TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "ja": "🎓 奨学金募集中：TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "ko": "🎓 장학금 모집 중: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "fr": "🎓 Bourse ouverte : TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "pt": "🎓 Bolsa aberta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "es": "🎓 Beca abierta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "de": "🎓 Stipendium offen: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "it": "🎓 Borsa aperta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "nl": "🎓 Beurs open: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+    "ru": "🎓 Открыт приём на стипендию: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=TaiwanICDF%20International%20Higher%20Education%20Scholarship%20Program",
+   "country": "Taiwan",
+   "provider": "Taiwan International Cooperation and Development Fund (TaiwanICDF)",
+   "source": "https://www.icdf.org.tw/wSite/np?ctNode=31566&CtUnit=368&BaseDSD=7&mp=2",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "coverage": "Tiket pesawat PP, asrama, tuition, asuransi, buku, tunjangan bulanan",
+    "amount": "Tunjangan NTD 18.000/bulan (S2), NTD 20.000/bulan (S3)",
+    "eligibility": "WNI (Indonesia termasuk negara Asia Pasifik yang eligible) dan memenuhi syarat program studi ICDF yang dipilih.",
+    "english_test": "Sesuai syarat program (program berbahasa Inggris)",
+    "deadline": "2027-03-15",
+    "notes": "Pendaftaran 2027 DIBUKA 1 Des 2026-15 Mar 2027 (laman resmi Apply Now TaiwanICDF, diperbarui 1 Des 2026) lewat sistem aplikasi online TaiwanICDF. Katalog 2027: 35 program (3 S3, 27 S2, 5 S1) di 21 universitas Taiwan, a.l. National Taiwan University, National Tsing Hua University, National Cheng Kung University, Taipei Medical University; tenggat aplikasi ke universitas berbeda per program (21 Feb-31 Mar 2027, waktu Taiwan) - cek tenggat program pilihan. Nominal tunjangan & daftar negara eligible mengikuti Guidebook 2027 (konfirmasi di Guidebook resmi)."
+   }
+  },
+  {
+   "id": "scholarship:sg-astar-singa",
+   "kind": "scholarship",
+   "date": "2026-12-02",
+   "priority": 1,
+   "title": {
+    "id": "🎓 Beasiswa baru: Singapore International Graduate Award (SINGA)",
+    "en": "🎓 New scholarship: Singapore International Graduate Award (SINGA)",
+    "th": "🎓 ทุนใหม่: Singapore International Graduate Award (SINGA)",
+    "vi": "🎓 Học bổng mới: Singapore International Graduate Award (SINGA)",
+    "zh": "🎓 新奖学金：Singapore International Graduate Award (SINGA)",
+    "ja": "🎓 新しい奨学金：Singapore International Graduate Award (SINGA)",
+    "ko": "🎓 새 장학금: Singapore International Graduate Award (SINGA)",
+    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Singapore International Graduate Award (SINGA)",
+    "fr": "🎓 Nouvelle bourse : Singapore International Graduate Award (SINGA)",
+    "pt": "🎓 Nova bolsa: Singapore International Graduate Award (SINGA)",
+    "es": "🎓 Nueva beca: Singapore International Graduate Award (SINGA)",
+    "de": "🎓 Neues Stipendium: Singapore International Graduate Award (SINGA)",
+    "it": "🎓 Nuova borsa: Singapore International Graduate Award (SINGA)",
+    "nl": "🎓 Nieuwe beurs: Singapore International Graduate Award (SINGA)",
+    "ru": "🎓 Новая стипендия: Singapore International Graduate Award (SINGA)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Singapore%20International%20Graduate%20Award%20%28SINGA%29",
+   "country": "Singapura",
+   "provider": "A*STAR, NUS, NTU, SUTD (Singapura)",
+   "source": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+   "facts": {
+    "levels": [
+     "S3"
+    ],
+    "coverage": "Tuition penuh, tunjangan bulanan, tunjangan tiket pesawat dan settling-in",
+    "amount": "Stipend S$2.700/bulan (sebelum Qualifying Exam), S$3.200/bulan (setelah lulus QE)",
+    "eligibility": "Mahasiswa internasional (non-WN/PR Singapura) dengan nilai S1/S2 sangat baik dan minat riset sains & teknik.",
+    "english_test": "",
+    "deadline": "",
+    "notes": "Putaran intake Agustus 2027 ditutup 1 Des 2026. Menurut pola resmi dua jendela per tahun (intake Agustus: 2 Jun-1 Des; intake Januari: 2 Des-1 Jun), jendela intake Januari 2028 seharusnya dibuka mulai 2 Des 2026, tetapi tanggal ini belum dapat diverifikasi di halaman resmi A*STAR saat pengecekan 2 Des 2026 - cek a-star.edu.sg sebelum mendaftar. Institusi: A*STAR, NUS, NTU, SUTD, SMU, SIT."
+   }
+  },
+  {
+   "id": "scholarship:nl-leiden-excellence-scholarship",
+   "kind": "scholarship",
+   "date": "2026-12-02",
+   "priority": 1,
+   "title": {
+    "id": "🎓 Beasiswa baru: Leiden University Excellence Scholarship (LExS)",
+    "en": "🎓 New scholarship: Leiden University Excellence Scholarship (LExS)",
+    "th": "🎓 ทุนใหม่: Leiden University Excellence Scholarship (LExS)",
+    "vi": "🎓 Học bổng mới: Leiden University Excellence Scholarship (LExS)",
+    "zh": "🎓 新奖学金：Leiden University Excellence Scholarship (LExS)",
+    "ja": "🎓 新しい奨学金：Leiden University Excellence Scholarship (LExS)",
+    "ko": "🎓 새 장학금: Leiden University Excellence Scholarship (LExS)",
+    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Leiden University Excellence Scholarship (LExS)",
+    "fr": "🎓 Nouvelle bourse : Leiden University Excellence Scholarship (LExS)",
+    "pt": "🎓 Nova bolsa: Leiden University Excellence Scholarship (LExS)",
+    "es": "🎓 Nueva beca: Leiden University Excellence Scholarship (LExS)",
+    "de": "🎓 Neues Stipendium: Leiden University Excellence Scholarship (LExS)",
+    "it": "🎓 Nuova borsa: Leiden University Excellence Scholarship (LExS)",
+    "nl": "🎓 Nieuwe beurs: Leiden University Excellence Scholarship (LExS)",
+    "ru": "🎓 Новая стипендия: Leiden University Excellence Scholarship (LExS)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Leiden%20University%20Excellence%20Scholarship%20%28LExS%29",
+   "country": "Belanda",
+   "provider": "Universiteit Leiden, Belanda",
+   "source": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan sebagian tuition",
+    "amount": "EUR 10.000 / 15.000 / 17.500 / 18.500 / 19.000",
+    "eligibility": "Pemegang paspor non-EEA/EFTA (termasuk WNI), sekitar 10% lulusan terbaik, mendaftar program Master Leiden mulai September; belum memiliki gelar Master Leiden. Sekitar 25 penerima per tahun.",
+    "english_test": "Sesuai syarat program",
+    "deadline": "",
+    "notes": "Putaran untuk mulai kuliah September ditutup 1 Des 2026 (aplikasi terlambat tidak diterima); notifikasi akhir Maret 2027. Jadwal putaran berikutnya belum diumumkan. Cara daftar: ajukan admisi dulu, lalu lengkapi bagian beasiswa + motivation letter maks. 500 kata."
+   }
+  },
+  {
+   "id": "scholarship:ie-lpdp-ucd-scholarship-2027",
+   "kind": "scholarship",
+   "date": "2026-12-02",
+   "priority": 1,
+   "title": {
+    "id": "🎓 Beasiswa baru: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "en": "🎓 New scholarship: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "th": "🎓 ทุนใหม่: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "vi": "🎓 Học bổng mới: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "zh": "🎓 新奖学金：LPDP-UCD Scholarship Programme (Co-Funding)",
+    "ja": "🎓 新しい奨学金：LPDP-UCD Scholarship Programme (Co-Funding)",
+    "ko": "🎓 새 장학금: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "km": "🎓 អាហារូបករណ៍ថ្មី៖ LPDP-UCD Scholarship Programme (Co-Funding)",
+    "fr": "🎓 Nouvelle bourse : LPDP-UCD Scholarship Programme (Co-Funding)",
+    "pt": "🎓 Nova bolsa: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "es": "🎓 Nueva beca: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "de": "🎓 Neues Stipendium: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "it": "🎓 Nuova borsa: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "nl": "🎓 Nieuwe beurs: LPDP-UCD Scholarship Programme (Co-Funding)",
+    "ru": "🎓 Новая стипендия: LPDP-UCD Scholarship Programme (Co-Funding)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=LPDP-UCD%20Scholarship%20Programme%20%28Co-Funding%29",
+   "country": "Irlandia",
+   "provider": "University College Dublin (UCD) & LPDP (Kemenkeu RI)",
+   "source": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/lpdp",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Beasiswa 100% tuition dan stipend untuk biaya hidup di Dublin",
+    "amount": "",
+    "eligibility": "WNI, berstatus non-EU untuk biaya kuliah, sudah memegang offer program Master taught 1 tahun yang memenuhi syarat di UCD (offer wajib diterima sebelum mengajukan beasiswa), studi di Dublin dan tidak ada bagian program yang diberikan institusi lain.",
+    "english_test": "Sesuai syarat masuk program UCD (tidak disebutkan di halaman beasiswa)",
+    "deadline": "",
+    "notes": "Pendaftaran 2026/27 (28 Okt-1 Des 2026, via portal LPDP; wajib sudah punya offer UCD) sudah ditutup. Wawancara kandidat terpilih 25 Jan-11 Feb 2027; pengumuman akhir April 2027. Jadwal putaran berikutnya belum diumumkan. Bagian dari program LPDP Co-Funding 2026. Kontak: internationalscholarships@ucd.ie."
+   }
+  },
   {
    "id": "jobs:2026-12-01-221",
    "kind": "jobs",
@@ -2743,163 +2901,6 @@
     "english_test": "",
     "deadline": "2026-12-01",
     "notes": "Dua jendela per tahun (dikonfirmasi halaman SINGA SIT): intake Agustus (2 Jun-1 Des) dan intake Januari (2 Des-1 Jun). Institusi: A*STAR, NUS, NTU, SUTD, SMU, SIT."
-   }
-  },
-  {
-   "id": "scholarship:au-aih-next-gen-award|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: AIH Australian Next Gen Award (30%) (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AIH%20Australian%20Next%20Gen%20Award%20%2830%25%29",
-   "country": "Australia",
-   "provider": "Australian Institute of Higher Education (AIH)",
-   "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan tuition hingga 3 tahun",
-    "amount": "Potongan tuition 30% (hingga AUD 16.080)",
-    "eligibility": "Pendaftar offshore dengan rekam akademik kuat untuk program Bachelor; terbatas 100 pendaftar pertama intake 2027.",
-    "english_test": "",
-    "deadline": "2026-12-31",
-    "notes": "Harus mendaftar dan menerima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah."
-   }
-  },
-  {
-   "id": "scholarship:au-aih-global-access-award|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: AIH Global Access Award (15%) (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: AIH Global Access Award (15%) (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AIH%20Global%20Access%20Award%20%2815%25%29",
-   "country": "Australia",
-   "provider": "Australian Institute of Higher Education (AIH)",
-   "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan tuition setiap tahun",
-    "amount": "Potongan tuition 15%",
-    "eligibility": "Mahasiswa internasional yang mendaftar dari luar negeri untuk program pascasarjana, mulai 2026/2027.",
-    "english_test": "",
-    "deadline": "2026-12-31",
-    "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah."
-   }
-  },
-  {
-   "id": "scholarship:au-aih-international-support-bursary|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: AIH International Support Bursary (20%, khusus siswa di Australia) (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: AIH International Support Bursary (20%, students already in Australia) (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AIH%20International%20Support%20Bursary%20%2820%25%29",
-   "country": "Australia",
-   "provider": "Australian Institute of Higher Education (AIH)",
-   "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan tuition setiap tahun",
-    "amount": "Potongan tuition 20%",
-    "eligibility": "Mahasiswa internasional onshore (sudah di Australia) jenjang S1/S2 yang mulai 2026/2027.",
-    "english_test": "",
-    "deadline": "2026-12-31",
-    "notes": "Untuk WNI yang sudah berada di Australia. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah."
-   }
-  },
-  {
-   "id": "scholarship:au-aih-future-innovator|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: AIH Future Innovator Scholarship (30%) (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AIH%20Future%20Innovator%20Scholarship%20%2830%25%29",
-   "country": "Australia",
-   "provider": "Australian Institute of Higher Education (AIH)",
-   "source": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan tuition setiap tahun studi",
-    "amount": "Potongan tuition 30% (hingga AUD 21.600)",
-    "eligibility": "Mahasiswa internasional program Master of Research (ICT); terbatas 100 pendaftar pertama intake 2026/27.",
-    "english_test": "",
-    "deadline": "2026-12-31",
-    "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah."
    }
   }
  ]

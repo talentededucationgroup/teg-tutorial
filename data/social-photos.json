@@ -558,6 +558,33 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0",
    "country": "CN",
    "file": "social/photos/6e3bed16d83e946c.jpg"
+  },
+  {
+   "place": "Taipei",
+   "file_page": "https://commons.wikimedia.org/wiki/File:October_2005,_Taipei_around_the_airport_6.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "TW",
+   "file": "social/photos/3e4407503cf8f400.jpg"
+  },
+  {
+   "place": "Taipei",
+   "file_page": "https://commons.wikimedia.org/wiki/File:October_2005_Taipei_5.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "TW",
+   "file": "social/photos/b5f5526892278207.jpg"
+  },
+  {
+   "place": "Rotterdam",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Urban_Villa%27s_in_de_Coolsestraat_in_Rotterdam.jpg",
+   "author": "Sterz",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "NL",
+   "file": "social/photos/26cd41bf8a55c9b4.jpg"
   }
  ]
 }

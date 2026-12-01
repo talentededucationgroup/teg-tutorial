@@ -109,6 +109,7 @@
 "id-lpdp-stem-industri-strategis",
 "id-lpdp-talenta-riset-doctor-by-research",
 "ie-goi-ies",
+"ie-lpdp-ucd-scholarship-2027",
 "ie-lpdp-ucd-scholarship-2027|open",
 "in-iccr-scholarship",
 "jp-adb-jsp",
@@ -124,6 +125,7 @@
 "kr-gks-undergraduate",
 "kr-kaist-scholarship-undergraduate-2027|open",
 "my-mohe-mis",
+"nl-leiden-excellence-scholarship",
 "nl-leiden-excellence-scholarship|open",
 "nl-nl-scholarship|open",
 "nl-university-of-twente-scholarship|open",
@@ -132,6 +134,7 @@
 "nz-vuw-undergraduate-international-scholarship|open",
 "nz-waikato-vcies-sea-2027|open",
 "se-si-scholarship-global-professionals",
+"sg-astar-singa",
 "sg-astar-singa|open",
 "sg-moe-asean-scholarship-indonesia",
 "sg-ntu-asean-undergraduate-scholarship|open",
@@ -143,6 +146,7 @@
 "th-rsu-ric-network-scholarship",
 "tr-turkiye-burslari",
 "tw-icdf-higher-education",
+"tw-icdf-higher-education|open",
 "tw-moe-taiwan-scholarship",
 "uk-chevening",
 "uk-great-scholarships-indonesia",
@@ -5581,10 +5585,6 @@
 },
 "push_log": [],
 "pending": [
-"news:au-485-fee-2026-03",
-"jobs:2026-11-23-137",
-"scholarship:jp-mext-japanese-studies-teacher-training",
-"scholarship:jp-jasso-student-exchange-support",
 "scholarship:jp-inpex-scholarship-indonesia",
 "scholarship:jp-frf-scholarship-indonesia",
 "scholarship:jp-nomura-foundation-scholarship",
@@ -5630,6 +5630,10 @@
 "scholarship:ch-eskas-2027",
 "scholarship:cn-yenching-academy-pku",
 "jobs:2026-12-01-189",
-"jobs:2026-12-01-221"
+"jobs:2026-12-01-221",
+"scholarship:tw-icdf-higher-education|open",
+"scholarship:sg-astar-singa",
+"scholarship:nl-leiden-excellence-scholarship",
+"scholarship:ie-lpdp-ucd-scholarship-2027"
 ]
 }

@@ -1590,6 +1590,22 @@
    "source": null,
    "checked_at": "2026-12-02T06:55:00+07:00",
    "model": "claude (QA terjadwal)"
+  },
+  "post:2026-12-02-ahm-oshc-fasilitas": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "Auto-koreksi 06:55 (commit 80cd3bc, caption dibuat ulang 23:43Z): Student Rewards 'Apple, JB Hi-Fi dan Woolworths' -> 'Apple, Samsung, Hoyts dan Uber' (sesuai ahmoshc.com.au/student-rewards & beranda, dibuka 02/12/2026); '5 provider' -> '6 provider' (data/oshc.json berisi 6); tahun 'Canstar 2026' dihapus (beranda ahm menyebut Outstanding Value tanpa tahun; canstar.com.au tidak bisa dibuka - izin URL tidak dijawab); link 'Ketentuan resmi' diganti dari canstar (pihak ketiga) ke ahmoshc.com.au/oshc-support/member-benefits.",
+    "A: member-benefits resmi: diskon 15% Medibank Travel Insurance & 10% Pet Insurance cocok.",
+    "A: dokter online 24/7 (16+), ±2.500 direct billing, support line 24/7, ambulans 100% berasal dari brosur resmi ahm (footnote poster); PDF flyer/Member Guide ahm gagal dibuka (client_error situs) - tidak bertentangan dengan sumber yang terbuka.",
+    "D: poster ahm (foto brosur resmi), logo Talented & ahm terlihat, teks tidak terpotong; poster tidak berubah dan tidak memuat angka yang dikoreksi.",
+    "B/C/E: tanpa rahasia bisnis/klaim jaminan; 3 hashtag; penutup ada; tanpa nomor telepon.",
+    "F: info praktis & spesifik untuk pelajar AU -> 4."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-02T07:00:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.ahmoshc.com.au/oshc-support/member-benefits/"
   }
  }
 }

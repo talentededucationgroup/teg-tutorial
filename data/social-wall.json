@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02T06:23:47+07:00",
+ "version": "2026-12-02T06:43:23+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:tw-icdf-higher-education|open",
+   "kind": "scholarship",
+   "date": "2026-12-02",
+   "title": "Beasiswa dibuka: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=TaiwanICDF%20International%20Higher%20Education%20Scholarship%20Program",
+   "source": "https://www.icdf.org.tw/wSite/np?ctNode=31566&CtUnit=368&BaseDSD=7&mp=2",
+   "caption": "TaiwanICDF International Higher Education Scholarship Program sedang dibuka, pendaftaran ditutup 15 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Taiwan",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-01:site-02",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "Australia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Monash%20University%20Beasiswa%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Monash%20University%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-ecu-asean-international-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "title": "Beasiswa dibuka: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20ECU%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=2027%20ECU%20ASEAN%20International%20Scholarship",
-   "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship",
-   "caption": "2027 ECU ASEAN International Scholarship sedang dibuka, pendaftaran ditutup 31 Desember 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20ECU%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20ECU%20Beasiswa%20November%202026%20Reel.mp4"
   }
  ]
 }

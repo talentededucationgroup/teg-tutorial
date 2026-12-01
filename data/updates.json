@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01T18:35:12+07:00",
+ "version": "2026-12-01T19:35:55+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-01-221",
+   "kind": "jobs",
+   "date": "2026-12-01",
+   "priority": 1,
+   "title": {
+    "id": "💼 221 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 221 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 221 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 221 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 221 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 221 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 221건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 221 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 221 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 221 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 221 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 221 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 221 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 221 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 221 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-01-189",
    "kind": "jobs",
@@ -2875,46 +2900,6 @@
     "english_test": "",
     "deadline": "2026-12-31",
     "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah."
-   }
-  },
-  {
-   "id": "scholarship:fr-eiffel-excellence|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "en": "🎓 Scholarship open: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "th": "🎓 เปิดรับทุน: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "vi": "🎓 Học bổng đang mở: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "zh": "🎓 奖学金开放申请：Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "ja": "🎓 奨学金募集中：Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "ko": "🎓 장학금 모집 중: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "fr": "🎓 Bourse ouverte : Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "pt": "🎓 Bolsa aberta: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "es": "🎓 Beca abierta: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "de": "🎓 Stipendium offen: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "it": "🎓 Borsa aperta: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "nl": "🎓 Beurs open: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)",
-    "ru": "🎓 Открыт приём на стипендию: Eiffel Excellence Scholarship Programme (deadline 2027-01-06)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Eiffel%20Excellence%20Scholarship%20Programme",
-   "country": "Prancis",
-   "provider": "Kementerian Eropa dan Luar Negeri Prancis (dikelola Campus France)",
-   "source": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-   "facts": {
-    "levels": [
-     "S2",
-     "S3"
-    ],
-    "coverage": "Tunjangan bulanan, tiket pesawat PP, asuransi kesehatan, kegiatan budaya (tuition tidak termasuk)",
-    "amount": "",
-    "eligibility": "Calon mahasiswa asing usia maks. 29 tahun (Master) atau 35 tahun (PhD); aplikasi diajukan oleh institusi pendidikan tinggi Prancis, bukan individu.",
-    "english_test": "",
-    "deadline": "2027-01-06",
-    "notes": "Call 2027 dibuka Oktober 2026; 6 Jan 2027 adalah tenggat kampus mengirim berkas ke Campus France, sehingga tenggat internal kampus lebih awal. Hasil mulai 12 Apr 2027."
    }
   }
  ]

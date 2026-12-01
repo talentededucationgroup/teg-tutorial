@@ -30,8 +30,9 @@ for e in sorted(d['items'], key=lambda x: x['start']):
         L += [f"DTSTART;VALUE=DATE:{e['start'].replace('-', '')}", f'DTEND;VALUE=DATE:{nxt}']
     title = e['title'].get('id') or e['title'].get('en')
     aud = (e.get('audience') or {}).get('id', '')
+    partner = (e.get('partner') or {}).get('id', '')
     days = e['start'] if end == e['start'] else f"{e['start']} s.d. {end}"
-    desc = f"{aud}\nTanggal: {days}, {e.get('time','')}\nKonsultasi gratis bersama Talented Education Group (studi Australia & New Zealand).\nInfo & daftar: https://linktr.ee/talentededucationgroup"
+    desc = f"{aud}\nTanggal: {days}, {e.get('time','')}\nKonsultasi gratis bersama Talented Education Group (studi Australia & New Zealand).{(chr(10)+partner) if partner else ""}\nInfo & daftar: https://linktr.ee/talentededucationgroup"
     L += [fold('SUMMARY:' + esc(title)), fold('LOCATION:' + esc(e.get('venue') or e.get('city', ''))),
           fold('DESCRIPTION:' + esc(desc)), 'URL:https://info.talentededucationgroup.com/events/', 'STATUS:CONFIRMED', 'TRANSP:OPAQUE', 'END:VEVENT']
 L.append('END:VCALENDAR')

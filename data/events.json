@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "note": "Daftar event/expo yang diikuti Talented Education Group. Website pricelist & halaman /events/ menampilkan otomatis event yang belum lewat (end >= hari ini, WIB). Tambah event baru di items[]; event lewat otomatis pindah ke 'Sudah lewat'. Jangan masukkan biaya stand, rekening, atau kontak panitia.",
  "labels": {
   "heading": {
@@ -164,6 +164,23 @@
     "it": "Studenti delle superiori (SMA/SMK) dalla 10ª alla 12ª classe di Singkawang, Bengkayang e Sambas, e genitori",
     "nl": "Scholieren (SMA/SMK) klas 10–12 uit Singkawang, Bengkayang & Sambas en ouders",
     "ru": "Старшеклассники (SMA/SMK) 10–12 классов из Сингкаванга, Бенгкаянга и Самбаса, а также родители"
+   },
+   "partner": {
+    "id": "Booth kolaborasi Talented × King's School of Culinary Arts (Sydney)",
+    "en": "Joint booth: Talented × King's School of Culinary Arts (Sydney)",
+    "th": "บูธร่วม: Talented × King's School of Culinary Arts (ซิดนีย์)",
+    "vi": "Gian hàng chung: Talented × King's School of Culinary Arts (Sydney)",
+    "zh": "联合展位：Talented × King's School of Culinary Arts（悉尼）",
+    "ja": "共同ブース：Talented × King's School of Culinary Arts（シドニー）",
+    "ko": "공동 부스: Talented × King's School of Culinary Arts (시드니)",
+    "km": "ស្តង់រួម៖ Talented × King's School of Culinary Arts (ស៊ីដនី)",
+    "fr": "Stand commun : Talented × King's School of Culinary Arts (Sydney)",
+    "pt": "Estande conjunto: Talented × King's School of Culinary Arts (Sydney)",
+    "es": "Stand conjunto: Talented × King's School of Culinary Arts (Sídney)",
+    "de": "Gemeinsamer Stand: Talented × King's School of Culinary Arts (Sydney)",
+    "it": "Stand congiunto: Talented × King's School of Culinary Arts (Sydney)",
+    "nl": "Gezamenlijke stand: Talented × King's School of Culinary Arts (Sydney)",
+    "ru": "Совместный стенд: Talented × King's School of Culinary Arts (Сидней)"
    }
   },
   {
@@ -207,6 +224,23 @@
     "it": "Studenti delle superiori dalla 10ª alla 12ª classe della Sekolah Kasih Yobel e di altre scuole di Singkawang e dintorni",
     "nl": "Scholieren klas 10–12 van Sekolah Kasih Yobel en andere scholen in en rond Singkawang",
     "ru": "Старшеклассники 10–12 классов Sekolah Kasih Yobel и других школ Сингкаванга и окрестностей"
+   },
+   "partner": {
+    "id": "Booth kolaborasi Talented × Astra Institute of Higher Education (Sydney)",
+    "en": "Joint booth: Talented × Astra Institute of Higher Education (Sydney)",
+    "th": "บูธร่วม: Talented × Astra Institute of Higher Education (ซิดนีย์)",
+    "vi": "Gian hàng chung: Talented × Astra Institute of Higher Education (Sydney)",
+    "zh": "联合展位：Talented × Astra Institute of Higher Education（悉尼）",
+    "ja": "共同ブース：Talented × Astra Institute of Higher Education（シドニー）",
+    "ko": "공동 부스: Talented × Astra Institute of Higher Education (시드니)",
+    "km": "ស្តង់រួម៖ Talented × Astra Institute of Higher Education (ស៊ីដនី)",
+    "fr": "Stand commun : Talented × Astra Institute of Higher Education (Sydney)",
+    "pt": "Estande conjunto: Talented × Astra Institute of Higher Education (Sydney)",
+    "es": "Stand conjunto: Talented × Astra Institute of Higher Education (Sídney)",
+    "de": "Gemeinsamer Stand: Talented × Astra Institute of Higher Education (Sydney)",
+    "it": "Stand congiunto: Talented × Astra Institute of Higher Education (Sydney)",
+    "nl": "Gezamenlijke stand: Talented × Astra Institute of Higher Education (Sydney)",
+    "ru": "Совместный стенд: Talented × Astra Institute of Higher Education (Сидней)"
    }
   }
  ]

@@ -24,7 +24,7 @@
     const d = s => s.replace(/-/g, ''), end = new Date(e.end + 'T00:00:00Z'); end.setUTCDate(end.getUTCDate() + 1);
     const t = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Talented Education Group//Events//ID', 'BEGIN:VEVENT', 'UID:' + e.id + '@talentededucationgroup.com',
       'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z', 'DTSTART;VALUE=DATE:' + d(e.start), 'DTEND;VALUE=DATE:' + end.toISOString().slice(0, 10).replace(/-/g, ''),
-      'SUMMARY:' + loc(e.title, l).replace(/[,;]/g, ' '), 'LOCATION:' + (e.venue || '').replace(/[,;]/g, ' '), 'DESCRIPTION:' + (e.time || '') + ' - Talented Education Group https://linktr.ee/talentededucationgroup', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      'SUMMARY:' + loc(e.title, l).replace(/[,;]/g, ' '), 'LOCATION:' + (e.venue || '').replace(/[,;]/g, ' '), 'DESCRIPTION:' + (e.time || '') + (e.partner ? ' - ' + loc(e.partner, l).replace(/[,;]/g, ' ') : '') + ' - Talented Education Group https://linktr.ee/talentededucationgroup', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(t);
   }
   async function mount(box, lang, opt = {}) {
@@ -42,6 +42,7 @@
         <div class="tev-meta">📍 ${esc(e.venue || e.city || '')}</div>
         ${e.audience ? `<div class="tev-meta">🎓 ${esc(loc(L.who, l))}: ${esc(loc(e.audience, l))} · ${esc(loc(L.free, l))}</div>` : ''}
         <div class="tev-booth">⭐ ${esc(loc(L.booth, l))}</div>
+        ${e.partner ? `<div class="tev-booth tev-partner">🤝 ${esc(loc(e.partner, l))}</div>` : ''}
         <div class="tev-btns"><a class="tev-ask" href="https://linktr.ee/talentededucationgroup" target="_blank" rel="noopener">💬 ${esc(loc(L.ask, l))}</a><a class="tev-ics" href="${ics(e, l)}" download="${esc(e.id)}.ics">📅 ${esc(loc(L.calendar, l))}</a></div></div></article>`).join('')}</div></section>`;
     } catch (err) { box.innerHTML = ''; box.hidden = true; }
   }

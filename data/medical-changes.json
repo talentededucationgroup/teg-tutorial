@@ -1,0 +1,12 @@
+[
+ {
+  "run": "2026-12-01",
+  "changes": [],
+  "failed": [
+   "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics: HTTP Error 403: Forbidden",
+   "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations: HTTP Error 403: Forbidden",
+   "https://www.id.emb-japan.go.jp/: HTTP Error 403: Forbidden",
+   "https://www.siloamhospitals.com/mcu/cari-paket: HTTP Error 403: Forbidden"
+  ]
+ }
+]

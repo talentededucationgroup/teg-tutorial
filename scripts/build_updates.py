@@ -114,7 +114,14 @@ def collect():
         name = it.get('name', '')
         en = (it.get('i18n', {}).get('en', {}) or {}).get('name') or name
         st = it.get('status', '')
-        key = it['id'] + ('|open' if st == 'Buka' else '')
+        # Hanya beasiswa yang BENAR-BENAR sedang dibuka yang diumumkan. Status lain (tahunan/belum diumumkan,
+        # segera dibuka, ditutup) tidak boleh menjadi postingan "Beasiswa baru" (temuan audit 02/12/2026: ESKAS & Yenching).
+        if st != 'Buka':
+            continue
+        dl_raw = it.get('deadline') or ''
+        if re.match(r'\d{4}-\d{2}-\d{2}$', dl_raw) and dl_raw < TODAY:
+            continue  # tenggat sudah lewat walau status belum diperbarui
+        key = it['id'] + '|open'
         dl = it.get('deadline') or ''
         out['scholarship'][key] = entry(
             'scholarship', key,

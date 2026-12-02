@@ -1,24 +1,28 @@
 {
  "items": [
+  "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "social/library/topic-school/2.jpg",
+  "social/library/talented-umum/career-day.jpg",
+  "social/photos/49ae9196acd9d88e.jpg",
+  "social/library/topic-school/1.jpg",
+  "social/photos/bcc575da2a33cafe.jpg",
+  "social/library/kaplan-business-school/b1.jpg",
+  "social/library/kaplan-business-school/b2.jpg",
   "social/library/massey-university/2.jpg",
   "social/library/topic-school/5.jpg",
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/topic-school/6.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
-  "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-school/4.jpg",
-  "social/photos/bcc575da2a33cafe.jpg",
   "social/library/topic-school/3.jpg",
   "social/photos/e97f02c824d9fa48.jpg",
-  "social/library/topic-school/2.jpg",
   "social/photos/1a6360f010f3b77c.jpg",
   "social/photos/5c16a7fcdf45d843.jpg",
   "social/photos/3e4407503cf8f400.jpg",
   "social/library/witt/1.jpg",
   "social/library/topic-construction/2223c06ff3.jpg",
   "social/photos/5f2dd1aee28895bb.jpg",
-  "social/library/topic-school/1.jpg",
   "social/library/ahm-oshc/ahm-app-di-hp.jpg",
   "social/photos/87c23f7d1d33fab4.jpg",
   "social/library/talented-umum/info-session-singkawang-126.jpg",
@@ -49,9 +53,7 @@
   "social/library/topic-health/ed5614d8c6.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
-  "social/photos/69e6a34e609546a3.jpg",
-  "social/library/talented-umum/career-day-immanuel-009.jpg",
-  "social/library/talented-umum/career-day.jpg"
+  "social/photos/69e6a34e609546a3.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -94,6 +96,12 @@
   "scholarship:tw-icdf-higher-education|open": "social/photos/3e4407503cf8f400.jpg",
   "scholarship:sg-astar-singa": "social/photos/5c16a7fcdf45d843.jpg",
   "scholarship:nl-leiden-excellence-scholarship": "social/library/topic-school/2.jpg",
-  "scholarship:ie-lpdp-ucd-scholarship-2027": "social/library/topic-school/3.jpg"
+  "scholarship:ie-lpdp-ucd-scholarship-2027": "social/library/topic-school/3.jpg",
+  "post:2026-w49-2": "social/library/kaplan-business-school/b2.jpg",
+  "post:2026-w49-2#2": "social/library/kaplan-business-school/b1.jpg",
+  "program:2026-12-03:a": "social/library/topic-school/1.jpg",
+  "program:2026-12-03:b": "social/library/talented-umum/career-day.jpg",
+  "trust:2026-12-03": "social/library/topic-school/2.jpg",
+  "mix:2026-12-03:kuis": "social/library/talented-umum/career-day-immanuel-009.jpg"
  }
 }

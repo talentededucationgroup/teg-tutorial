@@ -1291,14 +1291,14 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "A: harga di caption & poster AUD 5.513/trimester (± AUD 16.539/tahun, total 9 trimester AUD 49.617) berasal dari pricelist dengan status 'Sebelum beasiswa', tetapi halaman resmi SIHE Bachelor of Information Technology (sydneyinstitute.edu.au/courses/bachelor-of-information-technology, dicek 30/11/2026) menulis 'Tuition Fee (Without Scholarship)' AUD 58.800 untuk 3 tahun; PDF resmi SIHE Tuition Fees 2025: AUD 19.600/tahun (± AUD 6.533/trimester). Register CRICOS 110405H juga AUD 58.800. Harga postingan ±16% di bawah harga resmi tanpa bukti promo publik - bisa harga khusus agen; jangan dipromosikan di sosmed sebelum dikonfirmasi.",
-    "E: baris bahasa Inggris di caption terpotong ('... for tests on/after 7 Aug 2025; 50 (min…').",
-    "A2/D: poster cocok dengan caption (SIHE, Sydney, AUD 5.513), logo Talented terlihat, teks tidak terpotong. B/C: tidak ada nama master agent/komisi/klaim jaminan. Beasiswa SIHE 25% Offshore (seleksi) tercatat di data/scholarships.json (sumber Study Australia); halaman beasiswa SIHE tidak bisa dibuka (izin akses tidak dijawab)."
+    "Re-check setelah render ulang 02/12 (sekolah kini SHEA): halaman resmi shea.edu.au Bachelor of Information Technology (CRICOS 114970B, Surry Hills Sydney, dibuka 02/12/2026): International Students Fee AUD 59.400 untuk 3 tahun, 'three trimesters' per tahun = ± AUD 19.800/tahun ± AUD 6.600/trimester. Poster/caption AUD 4.455 'per term' & ±AUD 17.820/tahun: periode salah (trimester, bukan term) dan ±10% di bawah harga resmi tanpa bukti promo publik. Study Australia mencantumkan AUD 52.000 (tahun fee tidak jelas)",
+    "D/A4: foto kampus musim gugur di Eugene, AS (Rick Obst, Wikimedia) untuk sekolah di Sydney - menyesatkan",
+    "B/C: tidak ada rahasia bisnis/klaim jaminan"
    ],
-   "fix": "Butuh pemilik: konfirmasi apakah AUD 5.513/trimester harga resmi/promo SIHE yang boleh dipublikasikan (sertakan brosur/email SIHE). Bila tidak, perbaiki harga di Excel ke harga resmi (AUD 19.600/tahun) atau tahan SIHE dari promo sosmed.",
-   "checked_at": "2026-11-30T07:08:00+07:00",
+   "fix": "Butuh pemilik: perbarui harga SHEA BIT di Excel ke harga resmi (AUD 59.400/9 trimester) atau kirim bukti promo/harga khusus dari SHEA; sementara jangan ditayangkan",
+   "checked_at": "2026-12-02T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://sydneyinstitute.edu.au/courses/bachelor-of-information-technology/"
+   "source": "https://shea.edu.au/courses/bachelor-of-information-technology/"
   },
   "program:2026-11-30:n": {
    "verdict": "LOLOS",
@@ -1445,15 +1445,15 @@
    "source": "https://pricelist.talentededucationgroup.com/panduan-studi/agen-pendidikan-terpercaya-urus-visa-pelajar/"
   },
   "program:2026-12-01:b": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 3,
    "reasons": [
-    "A: fee sheet resmi WSU 2027 (ug-intl-fees-2027.pdf, dibuka 01/12/2026): Bachelor of Education (Primary) 1876/103728C, 4 tahun, AUD 34.125/tahun, Bankstown City. Poster/caption AUD 32.500/tahun (8.125/term) = kemungkinan harga 2026; intake terdekat 2027 - angka tidak cocok sumber resmi",
-    "A2/D: nama sekolah, kota & angka poster = caption; foto kelas TK berlatar AS (kalender 2008, bahasa Spanyol) untuk S1 Primary - kurang pas",
-    "IELTS 7.5 (R&W 7.0; S&L 8.0) sesuai syarat profesi guru"
+    "Re-check setelah poster dibuat ulang 02/12 10:41: WSU fee sheet 2027 (ug-intl-fees-2027.pdf, last updated Sep 2026, dibuka 02/12/2026): Bachelor of Education (Primary) 1876 / CRICOS 103728C, 4 tahun, Bankstown City, AUD 34.125/tahun = cocok dengan poster & caption (AUD 8.531/term = 34.125/4, cara hitung pricelist)",
+    "A2/D: sekolah, kota, angka poster = caption; logo Talented terlihat; foto kelas anak sesuai tema; JSA 2025 shortage disebut umum. B/C: tidak ada rahasia bisnis/klaim jaminan",
+    "E minor: baris syarat bahasa Inggris di caption terpotong '…' (otomatis generator) - masih terbaca, IELTS 7.5 sesuai syarat profesi guru"
    ],
-   "fix": "Butuh pemilik: perbarui harga WSU Education 2027 di pricelist (AUD 34.125/tahun = 8.531,25/term) lalu generator membuat ulang; atau tambah keterangan 'harga 2026'",
-   "checked_at": "2026-12-01T06:50:00+07:00",
+   "fix": "",
+   "checked_at": "2026-12-02T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/ug-intl-fees-2027.pdf"
   },
@@ -1461,14 +1461,14 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "A: nama program 'Master Diploma Of Information Technology (IT)' tidak ada di Ozford; halaman resmi ozford.edu.au/admissions/fees (dibuka 01/12/2026) memuat 'Master of Information Technology' & 'Graduate Diploma in Information Technology', tanpa 'Bachelor of IT'; angka fee tidak terbaca (tabel interaktif), MIT.pdf gagal dibuka",
-    "A: Ozford memakai TRIMESTER (3/tahun + mid-intake), sedangkan poster 'per term' & ±AUD 18.960/tahun = 4.740 x 4 - cara hitung kemungkinan salah",
-    "D: headline tanpa nama sekolah; foto kampus musim gugur di Eugene, AS (Wikimedia) untuk sekolah Melbourne"
+    "Re-check setelah render ulang 02/12 (sekolah kini KOI): koi.edu.au course-summary & 'Current Course Fees for 2027' (dibuka 02/12/2026): Master of IT 16 subjek, 4 trimester dalam 2 tahun, total AUD 36.000 (AUD 9.000/trimester, AUD 2.250/subjek) = ± AUD 18.000/tahun. Poster/caption AUD 8.000/trimester & '±AUD 24.000/tahun' (8.000 x 3) - estimasi per tahun salah (MIT hanya 2 trimester/tahun) dan per trimester di bawah harga resmi",
+    "A: 'Harga promo s.d. 12/03/2027' tidak ditemukan di situs resmi KOI (fees, course summary, halaman KISS); syarat ELICOS 10/20 minggu & PTE tidak tercantum di sumber resmi (resmi: IELTS 6.5, no band <6.0)",
+    "A2/D: logo KOI & angka poster = caption; logo Talented terlihat. B: tidak ada nama master agent"
    ],
-   "fix": "Butuh pemilik: koreksi nama program & periode bayar Ozford (trimester) di Excel/pricelist dengan price list resmi 2027; sementara jangan ditayangkan",
-   "checked_at": "2026-12-01T06:50:00+07:00",
+   "fix": "Butuh pemilik: konfirmasi sumber promo KOI s.d. 12/03/2027 (brosur/email KOI) dan perbaiki estimasi per tahun di Excel (MIT = 2 trimester/tahun, resmi 2027 AUD 36.000 total); sementara jangan ditayangkan",
+   "checked_at": "2026-12-02T14:20:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://ozford.edu.au/admissions/fees/"
+   "source": "https://koi.edu.au/courses/course-summary/"
   },
   "scholarship:ch-eskas-2027": {
    "verdict": "TOLAK",

@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-01T23:51:38+00:00",
+ "checked_at": "2026-12-02T00:12:41+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-01T03:28:40.447Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1751659860303511",
-   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
+   "sentAt": "2026-12-02T00:08:28.994Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-01T03:28:22.770Z",
-   "link": "https://www.facebook.com/reel/1533817991986835/",
-   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
+   "sentAt": "2026-12-02T00:09:02.141Z",
+   "link": "https://www.facebook.com/reel/2336598177186665/",
+   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "facebook|story": {
    "sentAt": "2026-12-01T03:23:15.312Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-01T03:22:36.885Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDptd05NaEM2M1UwUTJJdVVJbDEteEpR",
-   "text": "💡 Pemegang visa pelajar Australia boleh bekerja ma"
+   "sentAt": "2026-12-02T00:09:29.258Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpYTWNWNTQ1OUxxTlMyczZSU0xkOHln",
+   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "instagram|feed": {
    "sentAt": "2026-12-01T03:28:49.757Z",
@@ -29,29 +29,34 @@
    "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-01T03:29:19.997Z",
-   "link": "https://www.instagram.com/reel/DgZA7YbBBwd/",
-   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
+   "sentAt": "2026-12-02T00:10:00.421Z",
+   "link": "https://www.instagram.com/reel/DgbO6OPBm8a/",
+   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "instagram|story": {
-   "sentAt": "2026-12-01T03:24:10.814Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4042263638042932603",
+   "sentAt": "2026-12-02T00:09:25.818Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4042890393916538190",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-01T03:23:00.986Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7533370039165468672",
-   "text": "💡 Pemegang visa pelajar Australia boleh bekerja ma"
+   "sentAt": "2026-12-02T00:09:51.353Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7533683816230457344",
+   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-01T03:25:10.296Z",
-   "link": "https://tiktok.com/@talented.education/video/7714170990258883892",
-   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
+   "sentAt": "2026-12-02T00:09:23.464Z",
+   "link": "https://tiktok.com/@talented.education/video/7714491923813256468",
+   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-01T03:28:35.264Z",
-   "link": "https://x.com/1511766381762531332/status/2127605752072221013",
-   "text": "Beasiswa dibuka: Tasmanian Aurora Excellence Schol"
+   "sentAt": "2026-12-02T00:09:41.522Z",
+   "link": "https://x.com/1511766381762531332/status/2127918086284083240",
+   "text": "S1 Hospitality, Cookery & Pariwisata di Auckland m"
+  },
+  "youtube|feed": {
+   "sentAt": "2026-12-02T00:08:52.889Z",
+   "link": "https://www.youtube.com/watch?v=fsnxcW_DQDQ",
+   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "youtube|reel": {
    "sentAt": "2026-12-01T03:23:39.381Z",

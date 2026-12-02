@@ -1552,31 +1552,27 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "A: fee sheet resmi Kent (DOC-Tuition-and-Service-Fees-International.pdf, dibuka 02/12/2026): Bachelor of Accounting CRICOS 074601G AUD 2.060/unit, AUD 8.240/trimester (4 unit), total AUD 49.440 untuk 6 trimester / 3 tahun -> ± AUD 16.480/tahun. Poster & caption menulis '± AUD 24.720/tahun' (8.240 x 3) = SALAH.",
-    "A: fee sheet itu berlabel 'fees quoted are for the 2025 calendar year' - harga 2026/2027 belum terkonfirmasi.",
-    "A: halaman kursus kent.edu.au: kampus Sydney & Melbourne, IELTS 6.0 (no band <5.5) cocok; PTE tidak disebut di halaman kursus.",
-    "D: foto = Suzzallo Library (University of Washington, AS), bukan kampus Kent - kurang sesuai.",
-    "Tidak bisa dikoreksi dari repo: angka berasal dari pricelist-data.json.gz (Excel) via scripts/program_posts.py."
+    "Re-check setelah render ulang 02/12 18:38 (kini Sheridan, Perth). sheridan.edu.au/index.php/study/fees-scholarships (dibuka 03/12/2026): Bachelor of Business 'All students (domestic and international)' AUD 700/unit, AUD 2.800/semester (2027), 3.300 (2028), 3.900 (2029) - BERBEDA jauh dengan poster/caption AUD 7.520/semester (± AUD 15.040/tahun).",
+    "A: halaman kursus BBus (Accounting) tidak menyebut CRICOS 096490E maupun IELTS/PTE; hanya provider CRICOS 03391M, Perth.",
+    "D: foto taman generik Wikimedia (bukan Sheridan/Perth)."
    ],
-   "fix": "Butuh pemilik/pricelist: Kent Bachelor of Accounting estimasi per tahun = total 49.440 / 3 tahun (2 trimester wajib/tahun), konfirmasi harga 2027 ke Kent.",
-   "source": "https://kent.edu.au/wp-content/uploads/DOC-Tuition-and-Service-Fees-International.pdf",
-   "checked_at": "2026-12-02T06:55:00+07:00",
-   "model": "claude (QA terjadwal)"
+   "fix": "Butuh pemilik/pricelist: konfirmasi fee internasional Sheridan BBus (Accounting) 2027 ke sekolah; perbarui Excel bila AUD 2.800/semester berlaku untuk internasional.",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://sheridan.edu.au/index.php/study/fees-scholarships"
   },
   "program:2026-12-02:n": {
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "A: laman resmi auckland.ac.nz (postgraduate international fees 2027, dibuka 02/12/2026): Engineering NZD 485,48/poin = NZD 58.257,60/tahun (120 poin) - judul & poster NZD 58.258/tahun BENAR.",
-    "A: caption baris durasi menulis 'estimasi ± NZD 38.839/tahun' (= 58.258 / 1,5) - bertentangan dengan judul; benar ± NZD 58.258/tahun (180 poin ≈ NZD 87.386 total).",
-    "A: tarif per kategori 'Engineering', tidak menyebut MEngSt Construction Management secara khusus.",
-    "B/C/E OK; hashtag NZ benar.",
-    "Tidak bisa dikoreksi dari repo: baris estimasi berasal dari pricelist-data.json.gz (Durasi '1-1.5 tahun' dibagi 1,5) via scripts/program_posts.py."
+    "Re-check setelah render ulang 02/12 18:38 (kini Massey). massey.ac.nz Master of Construction (dibuka 03/12/2026): fee internasional 2027 NZD 47.490-51.700/tahun (120 credits), 12-18 bulan, 180 credits (120 advanced entry), Auckland campus - judul, poster & caption COCOK. Toroa International Postgraduate Fee Scholarship ada.",
+    "A minor: IELTS 6.5/PTE 58 tidak tercantum di halaman kursus (merujuk syarat umum Massey).",
+    "D: foto = dokter hewan dengan kuda (tema Veterinary), tidak sesuai jurusan Konstruksi - menyesatkan secara visual."
    ],
-   "fix": "Butuh pemilik/pricelist: estimasi per tahun UoA MEngSt = NZD 58.258 (biaya per 120 poin), bukan dibagi durasi maksimum.",
-   "source": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/postgraduate-international-fees.html",
-   "checked_at": "2026-12-02T06:55:00+07:00",
-   "model": "claude (QA terjadwal)"
+   "fix": "Butuh pemilik: foto Massey bertema konstruksi/kampus Auckland untuk kartu program Massey Construction.",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/master-of-construction-PMCNT/"
   },
   "mix:2026-12-02:school:witt": {
    "verdict": "REVISI",
@@ -1606,6 +1602,72 @@
    "checked_at": "2026-12-02T07:00:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ahmoshc.com.au/oshc-support/member-benefits/"
+  },
+  "post:2026-w49-2": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: kbs.edu.au/documents/asia-international-student-scholarship (dibuka 03/12/2026): 2027 International Student Scholarship (Southeast & Northeast Asia), Bachelor of Business standar AUD 72.480 -> beasiswa AUD 65.232 (=10%), diberikan tiap trimester, jumlah terbatas, harus diajukan sebelum menerima Offer of Admission, berlaku sejak Desember 2026 - cocok.",
+    "A: kbs.edu.au Bachelor of Business: 3 tahun / 9 trimester -> AUD 7.248 & 8.053 per trimester hitungan benar (label 'sekitar'). English entry requirements: IELTS 6.0 (S/W 6.0, L/R 5.5) / PTE 50 - cocok.",
+    "A minor: kampus BBus juga Adelaide & Melbourne; caption/poster hanya menyebut Sydney, Brisbane, Perth (tidak salah, tidak lengkap).",
+    "A2/B/C/D/E OK: poster = caption, logo Talented terlihat, foto brosur KBS, tanpa nama master agent, 3 hashtag."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.kbs.edu.au/documents/asia-international-student-scholarship"
+  },
+  "mix:2026-12-03:kuis": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: jawaban PTE 47 (tanpa ELICOS), 39 (ELICOS 10 mgg), 31 (20 mgg) untuk tes mulai 7 Agu 2025 - cocok dengan data/english.json Talented & IDP (PTE 47 tanpa ELICOS). Halaman immi.homeaffairs.gov.au student-visa English tidak bisa dibuka sesi ini (izin URL tidak terjawab); student-500 & studyaustralia.gov.au terbuka tapi tanpa angka.",
+    "D/E OK: logo Talented, teks terbaca, foto kegiatan Talented, link resmi Home Affairs, 3 hashtag.",
+    "Skor 3: format kuis interaktif, tetapi topik PTE berulang (reel PTE 01/12, trust Pearson PTE hari ini)."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.idp.com/australia/study-to-migrate/new-english-requirements-for-australian-visas-2025"
+  },
+  "trust:2026-12-03": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A/B: kredensial Pearson PTE Elite Partner 2026 sesuai badges Talented.",
+    "C/A: kalimat 'bisa ikut kelas & mock test PTE/IELTS gratis' menyiratkan KELAS gratis - tidak ada sumber (caption Kaplan hari ini: kelas VSA private/group; footer hanya 'Free Mock Test'). Teks berasal dari scripts/trust_posts.py baris 56 (QA tidak boleh mengubah scripts/).",
+    "Skor 2: topik PTE berulang (kuis PTE hari ini, reel PTE 01/12); foto perpustakaan generik Wikimedia."
+   ],
+   "fix": "Butuh pemilik: ubah scripts/trust_posts.py baris 56 jadi 'ikut kelas persiapan PTE/IELTS dan mock test gratis' (bila kelas memang berbayar).",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "data/badges.json"
+  },
+  "program:2026-12-03:a": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: PDF fee CIHE (CIHE-Australia-International-Course-Fees-2026-5-March.pdf) error server 2x; 2026_International_Course_Fees_v1.1.pdf ditolak (izin URL tidak terjawab); halaman kursus & /fees/ tanpa angka. AUD 3.850/term (Sydney) belum terverifikasi; pricelist Canberra AUD 4.500/term.",
+    "A: halaman kursus cihe.edu.au: Master of Professional Accounting 1,5 tahun - cocok. Fee schedule berlabel 2026 (bukan 2027).",
+    "A2/D: logo CIHE & angka poster = caption, logo Talented terlihat; foto aula perpustakaan bergaya gothic (Wikimedia) - pastikan bukan kampus luar Australia."
+   ],
+   "fix": "Cek ulang run berikutnya; bila PDF tetap tertutup, pemilik konfirmasi fee 2026/2027 CIHE Sydney dari brosur.",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.cihe.edu.au/wp-content/uploads/2026/02/CIHE-Australia-International-Course-Fees-2026-5-March.pdf"
+  },
+  "program:2026-12-03:b": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi.",
+    "C/A: judul 'Certificate IV Kesehatan & Keperawatan' untuk Cert IV in Ageing Support (perawatan lansia, bukan keperawatan/nursing) bisa menyesatkan; label bidang dari scripts/program_posts.py.",
+    "D: foto = spanduk Talented buram/terpotong (kualitas rendah)."
+   ],
+   "fix": "Butuh pemilik: link fee/brosur resmi NTA; pertimbangkan headline 'Aged Care / Perawatan Lansia' untuk Ageing Support.",
+   "checked_at": "2026-12-03T06:44:29+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

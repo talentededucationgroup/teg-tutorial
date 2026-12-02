@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02T06:48:22+07:00",
+ "version": "2026-12-02T07:08:04+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -163,6 +163,31 @@
     "deadline": "2027-03-15",
     "notes": "Pendaftaran 2027 DIBUKA 1 Des 2026-15 Mar 2027 (laman resmi Apply Now TaiwanICDF, diperbarui 1 Des 2026) lewat sistem aplikasi online TaiwanICDF. Katalog 2027: 35 program (3 S3, 27 S2, 5 S1) di 21 universitas Taiwan, a.l. National Taiwan University, National Tsing Hua University, National Cheng Kung University, Taipei Medical University; tenggat aplikasi ke universitas berbeda per program (21 Feb-31 Mar 2027, waktu Taiwan) - cek tenggat program pilihan. Nominal tunjangan & daftar negara eligible mengikuti Guidebook 2027 (konfirmasi di Guidebook resmi)."
    }
+  },
+  {
+   "id": "jobs:2026-12-02-232",
+   "kind": "jobs",
+   "date": "2026-12-02",
+   "priority": 1,
+   "title": {
+    "id": "💼 232 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "en": "💼 232 new overseas job listings (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 232 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "vi": "💼 232 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "zh": "💼 232 个新的海外职位 (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 232 件 (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 232건 (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 232 (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "fr": "💼 232 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "pt": "💼 232 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "es": "💼 232 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "de": "💼 232 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "it": "💼 232 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "nl": "💼 232 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)",
+    "ru": "💼 232 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, Switzerland, Spain, France, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:sg-astar-singa",
@@ -2863,45 +2888,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:sg-astar-singa|open",
-   "kind": "scholarship",
-   "date": "2026-11-18",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "en": "🎓 Scholarship open: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "th": "🎓 เปิดรับทุน: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "vi": "🎓 Học bổng đang mở: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "zh": "🎓 奖学金开放申请：Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "ja": "🎓 奨学金募集中：Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "ko": "🎓 장학금 모집 중: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "fr": "🎓 Bourse ouverte : Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "pt": "🎓 Bolsa aberta: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "es": "🎓 Beca abierta: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "de": "🎓 Stipendium offen: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "it": "🎓 Borsa aperta: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "nl": "🎓 Beurs open: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)",
-    "ru": "🎓 Открыт приём на стипендию: Singapore International Graduate Award (SINGA) (deadline 2026-12-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Singapore%20International%20Graduate%20Award%20%28SINGA%29",
-   "country": "Singapura",
-   "provider": "A*STAR, NUS, NTU, SUTD (Singapura)",
-   "source": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
-   "facts": {
-    "levels": [
-     "S3"
-    ],
-    "coverage": "Tuition penuh, tunjangan bulanan, tunjangan tiket pesawat dan settling-in",
-    "amount": "Stipend S$2.700/bulan (sebelum Qualifying Exam), S$3.200/bulan (setelah lulus QE)",
-    "eligibility": "Mahasiswa internasional (non-WN/PR Singapura) dengan nilai S1/S2 sangat baik dan minat riset sains & teknik.",
-    "english_test": "",
-    "deadline": "2026-12-01",
-    "notes": "Dua jendela per tahun (dikonfirmasi halaman SINGA SIT): intake Agustus (2 Jun-1 Des) dan intake Januari (2 Des-1 Jun). Institusi: A*STAR, NUS, NTU, SUTD, SMU, SIT."
-   }
   }
  ]
 }

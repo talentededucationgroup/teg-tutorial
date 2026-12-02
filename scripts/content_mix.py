@@ -183,7 +183,7 @@ def posts(now, closing, back_days=3):
             print('mix skipped', day, str(ex)[:120]); continue
         if e:
             e['caption'] = e['caption'] + f"\n\nKonsultasi gratis: {closing['lt']}\nScan QR di gambar atau klik link di bio.\n\n" + closing['text'] + \
-                "\n\n#KuliahDiAustralia #StudyAbroad #TalentedEducation"
+                "\n\n" + {'NZ': '#KuliahDiNewZealand #StudyInNewZealand', 'ANY': '#KuliahDiLuarNegeri #StudyAbroad'}.get(e.get('country'), '#KuliahDiAustralia #StudyAbroad') + " #TalentedEducation"  # QA 02/12/2026 mix:2026-12-02:school:witt
             out.append(e)
     return out
 

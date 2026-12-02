@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-02T03:46:52+00:00",
+ "checked_at": "2026-12-02T04:20:59+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-02T03:43:41.635Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1752871010182396",
-   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
+   "sentAt": "2026-12-02T04:17:48.694Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1752895893513241",
+   "text": "Di Australia, pemegang visa pelajar boleh kerja ma"
   },
   "facebook|reel": {
    "sentAt": "2026-12-02T00:09:02.141Z",
@@ -24,9 +24,9 @@
    "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-02T03:43:52.083Z",
-   "link": "https://www.instagram.com/p/DgbneMhDgXg/",
-   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
+   "sentAt": "2026-12-02T04:17:59.177Z",
+   "link": "https://www.instagram.com/p/DgbrYFNjgVd/",
+   "text": "Di Australia, pemegang visa pelajar boleh kerja ma"
   },
   "instagram|reel": {
    "sentAt": "2026-12-02T00:10:00.421Z",

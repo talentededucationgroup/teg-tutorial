@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02T18:38:02+07:00",
+ "version": "2026-12-02T19:32:05+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -163,6 +163,31 @@
     "deadline": "2027-03-15",
     "notes": "Pendaftaran 2027 DIBUKA 1 Des 2026-15 Mar 2027 (laman resmi Apply Now TaiwanICDF, diperbarui 1 Des 2026) lewat sistem aplikasi online TaiwanICDF. Katalog 2027: 35 program (3 S3, 27 S2, 5 S1) di 21 universitas Taiwan, a.l. National Taiwan University, National Tsing Hua University, National Cheng Kung University, Taipei Medical University; tenggat aplikasi ke universitas berbeda per program (21 Feb-31 Mar 2027, waktu Taiwan) - cek tenggat program pilihan. Nominal tunjangan & daftar negara eligible mengikuti Guidebook 2027 (konfirmasi di Guidebook resmi)."
    }
+  },
+  {
+   "id": "jobs:2026-12-02-198",
+   "kind": "jobs",
+   "date": "2026-12-02",
+   "priority": 1,
+   "title": {
+    "id": "💼 198 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 198 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 198 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 198 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 198 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 198 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 198건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 198 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 198 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 198 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 198 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 198 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 198 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 198 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 198 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-02-232",
@@ -2860,31 +2885,6 @@
     "it": "💼 253 nuovi lavori part-time/studenti (Australia, Canada, France, Germany)",
     "nl": "💼 253 nieuwe bijbaantjes/studentenbanen (Australia, Canada, France, Germany)",
     "ru": "💼 253 новых вакансий с частичной занятостью (Australia, Canada, France, Germany)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "jobs:2026-11-20-257",
-   "kind": "jobs",
-   "date": "2026-11-20",
-   "priority": 1,
-   "title": {
-    "id": "💼 257 lowongan kerja baru (Australia, Canada, France, Germany)",
-    "en": "💼 257 new part-time/student jobs (Australia, Canada, France, Germany)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนใหม่ 257 ตำแหน่ง (Australia, Canada, France, Germany)",
-    "vi": "💼 257 việc làm bán thời gian/sinh viên mới (Australia, Canada, France, Germany)",
-    "zh": "💼 257 个新的兼职/学生工作 (Australia, Canada, France, Germany)",
-    "ja": "💼 新しいアルバイト・学生向け求人 257 件 (Australia, Canada, France, Germany)",
-    "ko": "💼 새 파트타임/학생 일자리 257개 (Australia, Canada, France, Germany)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សថ្មី 257 (Australia, Canada, France, Germany)",
-    "fr": "💼 257 nouveaux jobs étudiants/temps partiel (Australia, Canada, France, Germany)",
-    "pt": "💼 257 novas vagas meio período/estudante (Australia, Canada, France, Germany)",
-    "es": "💼 257 nuevos empleos de medio tiempo/estudiante (Australia, Canada, France, Germany)",
-    "de": "💼 257 neue Teilzeit-/Studentenjobs (Australia, Canada, France, Germany)",
-    "it": "💼 257 nuovi lavori part-time/studenti (Australia, Canada, France, Germany)",
-    "nl": "💼 257 nieuwe bijbaantjes/studentenbanen (Australia, Canada, France, Germany)",
-    "ru": "💼 257 новых вакансий с частичной занятостью (Australia, Canada, France, Germany)"
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"

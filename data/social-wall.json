@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T06:23:22+07:00",
+ "version": "2026-12-03T06:46:15+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-w49-2",
+   "kind": "marketing",
+   "date": "2026-12-03",
+   "title": "S1 Business di Kaplan Business School sekitar AUD 7.248 per trimester dengan beasiswa 10%",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Kaplan%20Business%20School",
+   "source": "https://www.kbs.edu.au/documents/asia-international-student-scholarship",
+   "caption": "Bachelor of Business di Kaplan Business School bisa sekitar AUD 7.248 per trimester lewat beasiswa Southeast Asia 2027. Cek detailnya: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-03:kuis",
+   "kind": "marketing",
+   "date": "2026-12-03",
+   "title": "Kuis: Skor Pte Untuk Visa Pelajar?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/student-visa",
+   "caption": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B) PTE 47  C) PTE 58",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "scholarship:tw-icdf-higher-education|open",
    "kind": "scholarship",
@@ -444,32 +470,6 @@
    "country": "ID",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pearson%20PTE%20Program%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pearson%20PTE%20Program%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-27:kami",
-   "kind": "marketing",
-   "date": "2026-11-27",
-   "title": "Semua info Talented di satu tempat",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "📲 Semua info Talented di satu tempat: cek biaya kuliah 1 menit di pricelist (bisa dipasang jadi app gratis), beasiswa aktif, berita visa resmi, lowongan & akomodasi pelajar, sampai free mock test IELTS/PTE.",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20November%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:nz-waikato-vcies-sea-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "title": "Beasiswa dibuka: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Waikato%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20International%20Excellence%20Scholarship%20for%20South-East%20Asia%202027",
-   "source": "https://www.waikato.ac.nz/assets/Uploads/VCIES-2027-SEA.pdf",
-   "caption": "Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 sedang dibuka, pendaftaran ditutup 31 Mei 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "New Zealand",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Waikato%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Waikato%20Beasiswa%20November%202026%20Reel.mp4"
   }
  ]
 }

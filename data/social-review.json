@@ -1556,10 +1556,11 @@
     "A: halaman kursus BBus (Accounting) tidak menyebut CRICOS 096490E maupun IELTS/PTE; hanya provider CRICOS 03391M, Perth.",
     "D: foto taman generik Wikimedia (bukan Sheridan/Perth)."
    ],
-   "fix": "Butuh pemilik/pricelist: konfirmasi fee internasional Sheridan BBus (Accounting) 2027 ke sekolah; perbarui Excel bila AUD 2.800/semester berlaku untuk internasional.",
+   "fix": "Pricelist R197 (03/12/2026) sudah diperbarui: fee resmi 2027 Sheridan Bachelor of Business AUD 2.800/semester (5.600/tahun; 2028 3.300, 2029 3.900), berlaku juga untuk internasional (sheridan.edu.au). Poster lama AUD 7.520 TIDAK boleh tayang - render ulang dengan harga baru + foto Perth/Sheridan, lalu QA ulang.",
    "checked_at": "2026-12-03T06:44:29+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://sheridan.edu.au/index.php/study/fees-scholarships"
+   "source": "https://sheridan.edu.au/index.php/study/fees-scholarships",
+   "pricelist_updated": "R197 2026-12-03"
   },
   "program:2026-12-02:n": {
    "verdict": "REVISI",

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04T06:42:33+07:00",
+ "version": "2026-12-04T06:49:59+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -160,6 +160,45 @@
  },
  "items": [
   {
+   "id": "site:2026-12-04:site-03",
+   "kind": "marketing",
+   "date": "2026-12-04",
+   "title": "Beasiswa Aktif Di Satu Tempat",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships",
+   "source": null,
+   "caption": "Daftar beasiswa luar negeri yang masih buka, lengkap dengan deadline, ada di tab Beasiswa pricelist Talented. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-04-panduan-studi",
+   "kind": "marketing",
+   "date": "2026-12-04",
+   "title": "Panduan kuliah ke luar negeri: biaya dalam Rupiah, visa, rekening koran, IELTS/PTE",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/panduan-studi/",
+   "source": null,
+   "caption": "Cari program studi ke luar negeri? Mulai dari panduan gratis ini: https://pricelist.talentededucationgroup.com/panduan-studi/",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-04:kami",
+   "kind": "marketing",
+   "date": "2026-12-04",
+   "title": "Semua info Talented di satu tempat",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "📲 Semua info Talented di satu tempat: cek biaya kuliah 1 menit di pricelist (bisa dipasang jadi app gratis), beasiswa aktif, berita visa resmi, lowongan & akomodasi pelajar, sampai free mock test IELTS/PTE.",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
    "id": "post:2026-w49-2",
    "kind": "marketing",
    "date": "2026-12-03",
@@ -171,6 +210,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
+   "kind": "news",
+   "date": "2026-12-03",
+   "title": "Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "source": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+   "caption": "Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut. Ringkasan dan link sumber resminya ada di https://linktr.ee/talentededucationgroup",
+   "country": "GB",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%20Reel.mp4"
   },
   {
    "id": "mix:2026-12-03:kuis",
@@ -418,58 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-11-27:site-09",
-   "kind": "marketing",
-   "date": "2026-11-27",
-   "title": "Pasang Jadi App Di Hp",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Pasang%20Jadi%20App%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "Pricelist Talented bisa dipasang jadi app di HP, gratis dan tanpa Play Store. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Pasang%20Jadi%20App%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Pasang%20Jadi%20App%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:kr-kaist-scholarship-undergraduate-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-27",
-   "title": "Beasiswa dibuka: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KAIST%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KAIST%20Scholarship%20-%20Undergraduate%20International%20Admission%202027%20%28Regular%20Admissions%29",
-   "source": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-   "caption": "KAIST Scholarship - Undergraduate 2027 sedang dibuka, pendaftaran ditutup 14 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Korea Selatan",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KAIST%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KAIST%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-11-27:a",
-   "kind": "promo",
-   "date": "2026-11-27",
-   "title": "S2 Manajemen Kesehatan di Brisbane mulai AUD 8.200/trimester",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=ECA%20College%20of%20Health%20Sciences%20%28CHS%29",
-   "source": null,
-   "caption": "🔥 S2 Manajemen Kesehatan di Brisbane mulai AUD 8.200/trimester! Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CHS%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-11-27-pte-promo-indowhv26",
-   "kind": "marketing",
-   "date": "2026-11-27",
-   "title": "Promo Pearson: diskon 10% tes PTE Academic di Indonesia, kode indoWHV26 (s.d. 31 Des 2026)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pearson%20PTE%20Program%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&tab=pte",
-   "source": "https://www.pearsonpte.com/help-center/general-faqs/pte-academic/",
-   "caption": "Mau tes PTE Academic? Sekarang ada promo resmi Pearson: diskon 10% untuk booking tes PTE Academic di Indonesia dengan kode promo indoWHV26, berlaku sampai 31 Desember 2026. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ID",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pearson%20PTE%20Program%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pearson%20PTE%20Program%20November%202026%20Reel.mp4"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-03T08:09:34+00:00",
+ "checked_at": "2026-12-03T11:48:41+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -39,9 +39,9 @@
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-03T00:23:10.614Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534049557039583232",
-   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
+   "sentAt": "2026-12-03T08:40:22.437Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534174680933527553",
+   "text": "Our onshore team in Sydney attended the ASTRA Inst"
   },
   "tiktok|reel": {
    "sentAt": "2026-12-03T00:22:22.210Z",

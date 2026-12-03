@@ -1,10 +1,10 @@
 {
- "version": "2026-12-02",
- "updated_at": "2026-12-02T06:45:00+07:00",
+ "version": "2026-12-03",
+ "updated_at": "2026-12-03T10:20:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 125,
+ "count": 126,
  "counts": {
-  "Buka": 70,
+  "Buka": 71,
   "Tahunan - jadwal berikutnya belum diumumkan": 51,
   "Segera dibuka": 4
  },
@@ -12227,6 +12227,200 @@
      "english_test": "Согласно требованиям KAIST для иностранных абитуриентов (см. официальный Application Guide)",
      "intake": "Осень 2027 (занятия начинаются в конце августа 2027)",
      "notes": "Отдельная заявка на стипендию не нужна: отметьте вариант \"KAIST scholarship\" в разделе Statement of Financial Resources онлайн-заявки. Regular Admissions (Fall Track): подача заявки и документов 10.11.2026-14.01.2027, 18:00 KST; рекомендательное письмо до 21.01.2027; онлайн-собеседование (при необходимости) 03.03.2027; результаты 25.03.2027. Официальный график: admission.kaist.ac.kr (Application Timeline 2027)."
+    }
+   }
+  },
+  {
+   "id": "au-ecu-phd-breast-cancer-supportive-care-2027",
+   "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+   "provider": "Edith Cowan University (ECU)",
+   "type": "Kampus / Sekolah",
+   "country": "Australia",
+   "levels": [
+    "S3"
+   ],
+   "fields": "PhD (riset) - School of Nursing and Midwifery: hasil pengobatan kanker payudara & kebutuhan perawatan suportif (data klinis/registri, analisis kuantitatif), kampus Joondalup",
+   "funding": "Penuh",
+   "coverage": "Sponsor tuition hingga 4 tahun; tunjangan hidup AUD 37.500/tahun hingga 3 tahun (dibayar 2 mingguan); penggantian sebagian biaya visa; OSHC single (bila berlaku)",
+   "amount": "Tuition penuh + AUD 37.500/tahun",
+   "eligibility": "Pendaftar internasional (termasuk WNI) yang mulai PhD full-time di ECU tahun 2027, punya proyek riset Honours atau Master (atau pengalaman riset setara yang diterima ECU). Tersedia 1 beasiswa.",
+   "english_test": "Sesuai syarat bahasa Inggris PhD ECU (School of Nursing and Midwifery)",
+   "status": "Buka",
+   "open_date": "2026-11-23",
+   "deadline": "2027-01-25",
+   "intake": "2027 (full-time)",
+   "url": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs",
+   "source_checked": "2026-12-03",
+   "partner": true,
+   "notes": "Daftar dengan mengirim email expression of interest ke principal supervisor (kontak di halaman resmi): CV + 2 referee akademik, pernyataan 1 halaman sesuai kriteria seleksi, transkrip & ijazah, bukti bahasa Inggris. Tutup 25 Jan 2027. Proyek kedua ECU (AI in Cancer Survivorship) sudah tutup 30/06/2026.",
+   "i18n": {
+    "en": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australia",
+     "fields": "PhD (research) - School of Nursing and Midwifery: breast cancer outcomes & supportive care (clinical/registry data, quantitative analysis), Joondalup Campus",
+     "coverage": "Tuition sponsorship up to 4 years; stipend AUD 37,500/year up to 3 years (paid fortnightly); partial visa application fee reimbursement; single OSHC (where applicable)",
+     "amount": "Full tuition + AUD 37,500/year stipend",
+     "eligibility": "International applicants commencing full-time PhD study at ECU in 2027 with an Honours or Master's research project (or equivalent research training accepted by ECU). 1 scholarship available.",
+     "english_test": "Meet ECU PhD English language admission requirements (School of Nursing and Midwifery)",
+     "intake": "2027 (full-time)",
+     "notes": "Apply by emailing an expression of interest to the principal supervisor (contact on the official page): CV with 2 academic referees, 1-page statement on the selection criteria, transcripts & degree certificates, English evidence. Closes 25 Jan 2027."
+    },
+    "th": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "ออสเตรเลีย",
+     "fields": "ปริญญาเอก (วิจัย) - School of Nursing and Midwifery: ผลลัพธ์และการดูแลสนับสนุนผู้ป่วยมะเร็งเต้านม (ข้อมูลทางคลินิก/ทะเบียน การวิเคราะห์เชิงปริมาณ) วิทยาเขต Joondalup",
+     "coverage": "ค่าเล่าเรียนสูงสุด 4 ปี; เงินเดือน AUD 37,500/ปี สูงสุด 3 ปี (จ่ายทุก 2 สัปดาห์); คืนค่าวีซ่าบางส่วน; OSHC แบบเดี่ยว (ถ้ามี)",
+     "amount": "ค่าเล่าเรียนเต็ม + AUD 37,500/ปี",
+     "eligibility": "ผู้สมัครต่างชาติที่จะเริ่มเรียนปริญญาเอกเต็มเวลาที่ ECU ในปี 2027 มีโครงการวิจัยระดับ Honours หรือปริญญาโท (หรือเทียบเท่าที่ ECU ยอมรับ) มี 1 ทุน",
+     "english_test": "ตามเกณฑ์ภาษาอังกฤษสำหรับปริญญาเอกของ ECU",
+     "intake": "2027 (เต็มเวลา)",
+     "notes": "สมัครโดยส่งอีเมลแสดงความสนใจถึงอาจารย์ที่ปรึกษาหลัก (ดูหน้าทางการ): CV พร้อมผู้รับรอง 2 คน, คำชี้แจง 1 หน้า, ใบแสดงผลการเรียนและปริญญาบัตร, หลักฐานภาษาอังกฤษ ปิดรับ 25 ม.ค. 2027"
+    },
+    "vi": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Úc",
+     "fields": "Tiến sĩ (nghiên cứu) - School of Nursing and Midwifery: kết quả điều trị và nhu cầu chăm sóc hỗ trợ ung thư vú (dữ liệu lâm sàng/sổ đăng ký, phân tích định lượng), cơ sở Joondalup",
+     "coverage": "Tài trợ học phí tối đa 4 năm; sinh hoạt phí AUD 37.500/năm tối đa 3 năm (trả 2 tuần/lần); hoàn một phần phí visa; OSHC đơn (nếu áp dụng)",
+     "amount": "Toàn bộ học phí + AUD 37.500/năm",
+     "eligibility": "Ứng viên quốc tế bắt đầu học Tiến sĩ toàn thời gian tại ECU năm 2027, có dự án nghiên cứu Honours hoặc Thạc sĩ (hoặc tương đương được ECU chấp nhận). 1 suất.",
+     "english_test": "Theo yêu cầu tiếng Anh đầu vào Tiến sĩ của ECU",
+     "intake": "2027 (toàn thời gian)",
+     "notes": "Nộp bằng email bày tỏ quan tâm gửi giảng viên hướng dẫn chính (xem trang chính thức): CV kèm 2 người tham chiếu, bản trình bày 1 trang, bảng điểm & bằng, chứng chỉ tiếng Anh. Hạn 25/01/2027."
+    },
+    "zh": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "澳大利亚",
+     "fields": "博士（研究型）- 护理与助产学院：乳腺癌结局与支持性护理需求（临床/登记数据、定量分析），Joondalup 校区",
+     "coverage": "学费资助最长 4 年；生活津贴每年 AUD 37,500，最长 3 年（每两周发放）；部分签证申请费报销；单人 OSHC（如适用）",
+     "amount": "全额学费 + 每年 AUD 37,500",
+     "eligibility": "2027 年在 ECU 开始全日制博士学习的国际申请人，具有 Honours 或硕士研究项目经历（或 ECU 认可的同等研究训练）。名额 1 个。",
+     "english_test": "符合 ECU 博士英语入学要求",
+     "intake": "2027 年（全日制）",
+     "notes": "通过电子邮件向主导师提交意向（联系方式见官方页面）：含两位学术推荐人的简历、一页针对评选标准的陈述、成绩单及学位证书、英语证明。截止 2027 年 1 月 25 日。"
+    },
+    "ja": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "オーストラリア",
+     "fields": "博士課程（研究）- School of Nursing and Midwifery：乳がんのアウトカムと支援ケアのニーズ（臨床／登録データ、定量分析）、Joondalupキャンパス",
+     "coverage": "授業料最長4年支援；奨学金 年 AUD 37,500（最長3年、2週間ごと支給）；ビザ申請料の一部払い戻し；単身OSHC（該当する場合）",
+     "amount": "授業料全額 + 年 AUD 37,500",
+     "eligibility": "2027年にECUでフルタイムの博士課程を開始する留学生で、Honoursまたは修士の研究プロジェクト経験（またはECUが認める同等の研究経験）がある方。1名。",
+     "english_test": "ECU博士課程の英語入学要件を満たすこと",
+     "intake": "2027年（フルタイム）",
+     "notes": "主指導教員へ関心表明をメールで送付（連絡先は公式ページ）：推薦者2名を記載したCV、選考基準に関する1ページの文書、成績証明書・学位証明書、英語能力の証明。締切 2027年1月25日。"
+    },
+    "ko": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "호주",
+     "fields": "박사(연구) - 간호·조산학부: 유방암 치료 결과 및 지지적 돌봄 요구(임상/등록 데이터, 정량 분석), Joondalup 캠퍼스",
+     "coverage": "등록금 최대 4년 지원; 생활비 연 AUD 37,500 최대 3년(2주마다 지급); 비자 신청비 일부 환급; 단독 OSHC(해당 시)",
+     "amount": "등록금 전액 + 연 AUD 37,500",
+     "eligibility": "2027년 ECU에서 전일제 박사과정을 시작하는 국제 지원자로 Honours 또는 석사 연구 프로젝트(또는 ECU가 인정하는 동등한 연구 경험) 보유. 1명.",
+     "english_test": "ECU 박사과정 영어 입학 요건 충족",
+     "intake": "2027년 (전일제)",
+     "notes": "주지도교수에게 관심 표명 이메일 제출(연락처는 공식 페이지): 학술 추천인 2명 포함 CV, 선발 기준에 대한 1쪽 진술서, 성적증명서·학위증, 영어 증빙. 마감 2027년 1월 25일."
+    },
+    "km": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "អូស្ត្រាលី",
+     "fields": "បណ្ឌិត (ស្រាវជ្រាវ) - School of Nursing and Midwifery: លទ្ធផល និងតម្រូវការថែទាំគាំទ្រជំងឺមហារីកសុដន់ (ទិន្នន័យគ្លីនិក/បញ្ជី ការវិភាគបរិមាណ) នៅ Joondalup",
+     "coverage": "ឧបត្ថម្ភថ្លៃសិក្សារហូតដល់ 4 ឆ្នាំ; ប្រាក់ឧបត្ថម្ភ AUD 37,500/ឆ្នាំ រហូតដល់ 3 ឆ្នាំ; សងថ្លៃទិដ្ឋាការមួយផ្នែក; OSHC បុគ្គល (បើពាក់ព័ន្ធ)",
+     "amount": "ថ្លៃសិក្សាពេញ + AUD 37,500/ឆ្នាំ",
+     "eligibility": "បេក្ខជនអន្តរជាតិដែលចាប់ផ្តើមបណ្ឌិតពេញម៉ោងនៅ ECU ក្នុងឆ្នាំ 2027 មានគម្រោងស្រាវជ្រាវ Honours ឬអនុបណ្ឌិត (ឬសមមូល)។ មាន 1 អាហារូបករណ៍។",
+     "english_test": "តាមលក្ខខណ្ឌភាសាអង់គ្លេសរបស់ ECU សម្រាប់បណ្ឌិត",
+     "intake": "2027 (ពេញម៉ោង)",
+     "notes": "ដាក់ពាក្យតាមអ៊ីមែលទៅសាស្ត្រាចារ្យណែនាំ (មើលទំព័រផ្លូវការ)៖ CV និងអ្នកយោង 2 នាក់ សេចក្តីថ្លែង 1 ទំព័រ ព្រឹត្តិបត្រពិន្ទុ និងសញ្ញាបត្រ ភស្តុតាងភាសាអង់គ្លេស។ ផុតកំណត់ 25 មករា 2027។"
+    },
+    "fr": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australie",
+     "fields": "Doctorat (recherche) - School of Nursing and Midwifery : résultats du cancer du sein et besoins en soins de support (données cliniques/registres, analyse quantitative), campus de Joondalup",
+     "coverage": "Frais de scolarité pris en charge jusqu'à 4 ans ; allocation de 37 500 AUD/an jusqu'à 3 ans (versée toutes les deux semaines) ; remboursement partiel des frais de visa ; OSHC individuelle (le cas échéant)",
+     "amount": "Frais de scolarité complets + 37 500 AUD/an",
+     "eligibility": "Candidats internationaux débutant un doctorat à temps plein à ECU en 2027, avec un projet de recherche de Honours ou de Master (ou formation équivalente reconnue par ECU). 1 bourse.",
+     "english_test": "Conditions d'anglais d'ECU pour le doctorat",
+     "intake": "2027 (temps plein)",
+     "notes": "Candidature par e-mail de manifestation d'intérêt au directeur de thèse (contact sur la page officielle) : CV avec 2 référents, déclaration d'une page, relevés et diplômes, preuve d'anglais. Clôture le 25 janv. 2027."
+    },
+    "pt": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Austrália",
+     "fields": "Doutorado (pesquisa) - School of Nursing and Midwifery: desfechos do câncer de mama e necessidades de cuidados de suporte (dados clínicos/de registro, análise quantitativa), campus Joondalup",
+     "coverage": "Patrocínio da mensalidade por até 4 anos; bolsa de AUD 37.500/ano por até 3 anos (paga quinzenalmente); reembolso parcial da taxa de visto; OSHC individual (quando aplicável)",
+     "amount": "Mensalidade integral + AUD 37.500/ano",
+     "eligibility": "Candidatos internacionais que iniciarão doutorado em tempo integral na ECU em 2027, com projeto de pesquisa de Honours ou Mestrado (ou formação equivalente aceita pela ECU). 1 bolsa.",
+     "english_test": "Requisitos de inglês da ECU para doutorado",
+     "intake": "2027 (tempo integral)",
+     "notes": "Inscrição por e-mail de manifestação de interesse ao orientador principal (contato na página oficial): CV com 2 referências, declaração de 1 página, históricos e diplomas, comprovante de inglês. Encerra em 25 jan 2027."
+    },
+    "es": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australia",
+     "fields": "Doctorado (investigación) - School of Nursing and Midwifery: resultados del cáncer de mama y necesidades de cuidados de apoyo (datos clínicos/de registro, análisis cuantitativo), campus Joondalup",
+     "coverage": "Patrocinio de matrícula hasta 4 años; estipendio de AUD 37.500/año hasta 3 años (pago quincenal); reembolso parcial de la tasa de visado; OSHC individual (si aplica)",
+     "amount": "Matrícula completa + AUD 37.500/año",
+     "eligibility": "Candidatos internacionales que comiencen un doctorado a tiempo completo en ECU en 2027, con un proyecto de investigación de Honours o Máster (o formación equivalente aceptada por ECU). 1 beca.",
+     "english_test": "Requisitos de inglés de ECU para doctorado",
+     "intake": "2027 (tiempo completo)",
+     "notes": "Postulación por correo de expresión de interés al director principal (contacto en la página oficial): CV con 2 referencias académicas, declaración de 1 página, expedientes y títulos, prueba de inglés. Cierra el 25 ene 2027."
+    },
+    "de": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australien",
+     "fields": "Promotion (Forschung) - School of Nursing and Midwifery: Behandlungsergebnisse bei Brustkrebs und unterstützender Versorgungsbedarf (klinische/Registerdaten, quantitative Analyse), Campus Joondalup",
+     "coverage": "Studiengebühren bis zu 4 Jahre; Stipendium AUD 37.500/Jahr bis zu 3 Jahre (zweiwöchentlich); teilweise Erstattung der Visumgebühr; Einzel-OSHC (falls zutreffend)",
+     "amount": "Volle Studiengebühren + AUD 37.500/Jahr",
+     "eligibility": "Internationale Bewerber, die 2027 eine Vollzeit-Promotion an der ECU beginnen, mit Honours- oder Master-Forschungsprojekt (oder gleichwertiger, von ECU anerkannter Forschungserfahrung). 1 Stipendium.",
+     "english_test": "Englischanforderungen der ECU für die Promotion",
+     "intake": "2027 (Vollzeit)",
+     "notes": "Bewerbung per E-Mail (Interessenbekundung) an den Hauptbetreuer (Kontakt auf der offiziellen Seite): Lebenslauf mit 2 Referenzen, einseitige Stellungnahme, Zeugnisse und Abschlüsse, Englischnachweis. Frist 25. Jan. 2027."
+    },
+    "it": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australia",
+     "fields": "Dottorato (ricerca) - School of Nursing and Midwifery: esiti del tumore al seno e bisogni di cure di supporto (dati clinici/di registro, analisi quantitativa), campus Joondalup",
+     "coverage": "Copertura delle tasse fino a 4 anni; borsa di AUD 37.500/anno fino a 3 anni (pagata ogni due settimane); rimborso parziale della tassa di visto; OSHC singola (se applicabile)",
+     "amount": "Tasse complete + AUD 37.500/anno",
+     "eligibility": "Candidati internazionali che iniziano un dottorato a tempo pieno presso ECU nel 2027, con progetto di ricerca Honours o Master (o formazione equivalente riconosciuta da ECU). 1 borsa.",
+     "english_test": "Requisiti di inglese ECU per il dottorato",
+     "intake": "2027 (tempo pieno)",
+     "notes": "Candidatura via e-mail di manifestazione di interesse al supervisore principale (contatto sulla pagina ufficiale): CV con 2 referenze, dichiarazione di 1 pagina, certificati e diplomi, prova d'inglese. Scade il 25 gen 2027."
+    },
+    "nl": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Australië",
+     "fields": "Promotie (onderzoek) - School of Nursing and Midwifery: uitkomsten bij borstkanker en behoefte aan ondersteunende zorg (klinische/registerdata, kwantitatieve analyse), campus Joondalup",
+     "coverage": "Collegegeld tot 4 jaar; toelage AUD 37.500/jaar tot 3 jaar (tweewekelijks); gedeeltelijke vergoeding visumkosten; individuele OSHC (indien van toepassing)",
+     "amount": "Volledig collegegeld + AUD 37.500/jaar",
+     "eligibility": "Internationale kandidaten die in 2027 voltijds promoveren aan ECU, met een Honours- of masteronderzoeksproject (of gelijkwaardige door ECU erkende onderzoekservaring). 1 beurs.",
+     "english_test": "Engelse taaleisen van ECU voor promotie",
+     "intake": "2027 (voltijds)",
+     "notes": "Aanmelden per e-mail (interesse) bij de hoofdbegeleider (contact op de officiële pagina): cv met 2 referenties, verklaring van 1 pagina, cijferlijsten en diploma's, bewijs van Engels. Sluit 25 jan 2027."
+    },
+    "ru": {
+     "name": "International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs",
+     "provider": "Edith Cowan University (ECU)",
+     "country": "Австралия",
+     "fields": "PhD (исследования) - School of Nursing and Midwifery: исходы рака молочной железы и потребности в поддерживающей помощи (клинические/регистровые данные, количественный анализ), кампус Joondalup",
+     "coverage": "Оплата обучения до 4 лет; стипендия AUD 37 500 в год до 3 лет (выплата раз в две недели); частичное возмещение визового сбора; индивидуальная OSHC (при необходимости)",
+     "amount": "Полная оплата обучения + AUD 37 500 в год",
+     "eligibility": "Иностранные кандидаты, начинающие очную PhD в ECU в 2027 году, с исследовательским проектом Honours или магистратуры (или равноценным опытом, признанным ECU). 1 стипендия.",
+     "english_test": "Требования ECU к английскому для PhD",
+     "intake": "2027 (очно)",
+     "notes": "Подача заявки письмом с выражением интереса научному руководителю (контакт на официальной странице): CV с 2 рекомендателями, заявление на 1 страницу, выписки и дипломы, подтверждение английского. Срок — 25 янв. 2027."
     }
    }
   }

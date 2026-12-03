@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03",
- "updated_at": "2026-12-03T06:40:00+07:00",
+ "version": "2026-12-04",
+ "updated_at": "2026-12-04T06:40:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -374,6 +374,108 @@
  ],
  "rules": "Hanya berita dengan link sumber resmi pemerintah/sekolah (official=true) yang boleh menjadi sumber utama; link media hanya pelengkap. BOLEH memuat usulan, konsultasi publik, rencana pemerintah yang terbukti dari dokumen/halaman resmi (status consultation/proposed) - wajib tampil label status & tanggal tutup (deadline) bila ada; jangan ditulis seolah sudah berlaku. Field: date = tanggal terbit/pengumuman, effective_date = tanggal berlaku (bila ada), deadline = tanggal tutup konsultasi. Urut tanggal terbaru. Arsipkan item > 12 bulan kecuali masih relevan. Semua teks 15 bahasa (id,en,th,vi,zh,ja,ko,km,fr,pt,es,de,it,nl,ru); cadangan en. Jangan memuat nama master agent atau info internal.",
  "items": [
+  {
+   "id": "gb-bnu-sponsor-licence-revoked-2026-12-03",
+   "date": "2026-12-03",
+   "effective": "2026-12-03",
+   "effective_date": "2026-12-03",
+   "deadline": null,
+   "country": "GB",
+   "category": "school",
+   "status": "in_force",
+   "title": {
+    "id": "Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut",
+    "en": "UK: Buckinghamshire New University's licence to sponsor international students revoked",
+    "th": "สหราชอาณาจักร: เพิกถอนใบอนุญาตสปอนเซอร์นักศึกษาต่างชาติของ Buckinghamshire New University",
+    "vi": "Anh: Buckinghamshire New University bị thu hồi giấy phép bảo lãnh sinh viên quốc tế",
+    "zh": "英国：Buckinghamshire New University 的国际学生担保资格被撤销",
+    "ja": "英国：Buckinghamshire New University の留学生スポンサーライセンスが取り消し",
+    "ko": "영국: Buckinghamshire New University 유학생 스폰서 라이선스 취소",
+    "km": "ចក្រភពអង់គ្លេស៖ អាជ្ញាប័ណ្ណឧបត្ថម្ភនិស្សិតអន្តរជាតិរបស់ Buckinghamshire New University ត្រូវបានដកហូត",
+    "fr": "Royaume-Uni : la licence de parrainage d'étudiants internationaux de Buckinghamshire New University est révoquée",
+    "pt": "Reino Unido: licença de patrocínio de estudantes internacionais da Buckinghamshire New University é revogada",
+    "es": "Reino Unido: revocada la licencia de patrocinio de estudiantes internacionales de Buckinghamshire New University",
+    "de": "Vereinigtes Königreich: Sponsorlizenz für internationale Studierende der Buckinghamshire New University widerrufen",
+    "it": "Regno Unito: revocata la licenza di sponsor per studenti internazionali della Buckinghamshire New University",
+    "nl": "VK: sponsorlicentie voor internationale studenten van Buckinghamshire New University ingetrokken",
+    "ru": "Великобритания: у Buckinghamshire New University отозвана лицензия спонсора иностранных студентов"
+   },
+   "summary": {
+    "id": "Home Office mencabut izin sponsor pelajar internasional Buckinghamshire New University (diumumkan 3 Des 2026) karena tingkat kelulusan kursus hanya 73%, di bawah batas minimum 85%. Pelajar internasional yang sedang kuliah tidak harus langsung berhenti; banyak yang bisa menyelesaikan kursusnya, dan satuan tugas akan membantu yang lain pindah ke universitas lain di Inggris. Pelajar yang membutuhkan sponsor baru sebaiknya menghubungi universitasnya terlebih dahulu.",
+    "en": "The Home Office revoked Buckinghamshire New University's licence to sponsor international students (announced 3 Dec 2026) because its course completion rate was 73%, below the 85% minimum. Current international students do not have to stop studying immediately; many can finish their course, and a taskforce will help others move to another UK university. Students who need a new sponsor should contact the university first.",
+    "th": "Home Office เพิกถอนใบอนุญาตสปอนเซอร์นักศึกษาต่างชาติของ Buckinghamshire New University (ประกาศ 3 ธ.ค. 2026) เนื่องจากอัตราการเรียนจบหลักสูตรอยู่ที่ 73% ต่ำกว่าขั้นต่ำ 85% นักศึกษาต่างชาติปัจจุบันไม่จำเป็นต้องหยุดเรียนทันที หลายคนเรียนจบหลักสูตรได้ และคณะทำงานจะช่วยผู้อื่นย้ายไปมหาวิทยาลัยอื่นในสหราชอาณาจักร นักศึกษาที่ต้องการสปอนเซอร์ใหม่ควรติดต่อมหาวิทยาลัยก่อน",
+    "vi": "Home Office đã thu hồi giấy phép bảo lãnh sinh viên quốc tế của Buckinghamshire New University (công bố ngày 3/12/2026) do tỷ lệ hoàn thành khóa học chỉ 73%, thấp hơn mức tối thiểu 85%. Sinh viên quốc tế đang học không phải dừng học ngay; nhiều người có thể hoàn thành khóa học, và một tổ công tác sẽ hỗ trợ những người khác chuyển sang trường đại học khác tại Anh. Sinh viên cần nhà bảo lãnh mới nên liên hệ trường trước.",
+    "zh": "英国内政部（Home Office）撤销了 Buckinghamshire New University 的国际学生担保资格（2026年12月3日公布），原因是其课程完成率仅为73%，低于85%的最低要求。在读国际学生无需立即停止学习；许多人可以完成课程，专门工作组将协助其他学生转入英国其他大学。需要新担保方的学生应先联系所在大学。",
+    "ja": "Home Office は Buckinghamshire New University の留学生スポンサーライセンスを取り消しました（2026年12月3日発表）。コース修了率が73%で、最低基準の85%を下回ったためです。在学中の留学生はすぐに学業を中止する必要はなく、多くはコースを修了できます。タスクフォースが英国の他大学への移籍を支援します。新しいスポンサーが必要な学生は、まず大学に連絡してください。",
+    "ko": "Home Office는 Buckinghamshire New University의 유학생 스폰서 라이선스를 취소했습니다(2026년 12월 3일 발표). 과정 이수율이 73%로 최소 기준 85%에 미달했기 때문입니다. 재학 중인 유학생은 즉시 학업을 중단할 필요가 없으며 다수는 과정을 마칠 수 있고, 태스크포스가 다른 영국 대학으로의 이동을 지원합니다. 새 스폰서가 필요한 학생은 먼저 대학에 문의해야 합니다.",
+    "km": "Home Office បានដកហូតអាជ្ញាប័ណ្ណឧបត្ថម្ភនិស្សិតអន្តរជាតិរបស់ Buckinghamshire New University (ប្រកាសថ្ងៃទី 3 ធ្នូ 2026) ដោយសារអត្រាបញ្ចប់វគ្គសិក្សាមានត្រឹម 73% ទាបជាងកម្រិតអប្បបរមា 85%។ និស្សិតអន្តរជាតិបច្ចុប្បន្នមិនចាំបាច់ឈប់សិក្សាភ្លាមៗទេ ច្រើននាក់អាចបញ្ចប់វគ្គសិក្សាបាន ហើយក្រុមការងារពិសេសនឹងជួយអ្នកផ្សេងទៀតផ្ទេរទៅសាកលវិទ្យាល័យផ្សេងនៅចក្រភពអង់គ្លេស។ និស្សិតដែលត្រូវការអ្នកឧបត្ថម្ភថ្មីគួរទាក់ទងសាកលវិទ្យាល័យជាមុនសិន។",
+    "fr": "Le Home Office a révoqué la licence de parrainage d'étudiants internationaux de Buckinghamshire New University (annoncé le 3 déc. 2026), son taux d'achèvement des cours étant de 73 %, sous le minimum de 85 %. Les étudiants internationaux actuels ne doivent pas arrêter leurs études immédiatement ; beaucoup peuvent terminer leur cursus et une cellule d'appui aidera les autres à rejoindre une autre université britannique. Les étudiants ayant besoin d'un nouveau sponsor doivent d'abord contacter l'université.",
+    "pt": "O Home Office revogou a licença de patrocínio de estudantes internacionais da Buckinghamshire New University (anunciado em 3 dez. 2026) porque sua taxa de conclusão de cursos foi de 73%, abaixo do mínimo de 85%. Os estudantes internacionais atuais não precisam parar de estudar imediatamente; muitos podem concluir o curso, e uma força-tarefa ajudará os demais a se transferir para outra universidade do Reino Unido. Quem precisar de um novo patrocinador deve contatar primeiro a universidade.",
+    "es": "El Home Office revocó la licencia de patrocinio de estudiantes internacionales de Buckinghamshire New University (anunciado el 3 dic. 2026) porque su tasa de finalización de cursos fue del 73 %, por debajo del mínimo del 85 %. Los estudiantes internacionales actuales no tienen que dejar de estudiar de inmediato; muchos pueden terminar su curso y un grupo de trabajo ayudará a los demás a pasar a otra universidad del Reino Unido. Quienes necesiten un nuevo patrocinador deben contactar primero con la universidad.",
+    "de": "Das Home Office hat die Sponsorlizenz der Buckinghamshire New University für internationale Studierende widerrufen (bekanntgegeben am 3. Dez. 2026), da die Abschlussquote der Kurse mit 73 % unter dem Minimum von 85 % lag. Aktuelle internationale Studierende müssen ihr Studium nicht sofort abbrechen; viele können ihren Kurs beenden, und eine Taskforce hilft anderen beim Wechsel an eine andere britische Universität. Wer einen neuen Sponsor braucht, sollte sich zuerst an die Universität wenden.",
+    "it": "L'Home Office ha revocato la licenza di sponsor per studenti internazionali della Buckinghamshire New University (annunciato il 3 dic. 2026) perché il tasso di completamento dei corsi era del 73%, sotto il minimo dell'85%. Gli studenti internazionali attuali non devono interrompere subito gli studi; molti possono completare il corso e una task force aiuterà gli altri a trasferirsi in un'altra università del Regno Unito. Chi ha bisogno di un nuovo sponsor deve prima contattare l'università.",
+    "nl": "Het Home Office heeft de sponsorlicentie voor internationale studenten van Buckinghamshire New University ingetrokken (aangekondigd op 3 dec. 2026) omdat het voltooiingspercentage van cursussen 73% was, onder het minimum van 85%. Huidige internationale studenten hoeven niet direct te stoppen; velen kunnen hun opleiding afmaken en een taskforce helpt anderen over te stappen naar een andere Britse universiteit. Wie een nieuwe sponsor nodig heeft, neemt eerst contact op met de universiteit.",
+    "ru": "Home Office отозвал у Buckinghamshire New University лицензию спонсора иностранных студентов (объявлено 3 дек. 2026), так как доля завершивших курс составила 73% при минимуме 85%. Нынешним иностранным студентам не нужно сразу прекращать учёбу; многие смогут закончить курс, а рабочая группа поможет остальным перевестись в другой университет Великобритании. Студентам, которым нужен новый спонсор, следует сначала обратиться в университет."
+   },
+   "links": [
+    {
+     "label": "GOV.UK - Buckinghamshire New University's student sponsor licence revoked (3 Dec 2026)",
+     "url": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+     "official": true
+    }
+   ]
+  },
+  {
+   "id": "ca-cap-2027-allocations",
+   "date": "2026-12-01",
+   "effective": null,
+   "effective_date": null,
+   "deadline": null,
+   "country": "CA",
+   "category": "policy",
+   "status": "announced",
+   "title": {
+    "id": "Kanada: kuota izin studi 2027 diumumkan, maksimal 309.670 aplikasi wajib PAL/TAL",
+    "en": "Canada: 2027 study permit cap announced, up to 309,670 PAL/TAL applications",
+    "th": "แคนาดา: ประกาศโควตาใบอนุญาตศึกษาปี 2027 รับใบสมัครที่ต้องมี PAL/TAL สูงสุด 309,670 ใบ",
+    "vi": "Canada: công bố hạn mức giấy phép du học 2027, tối đa 309.670 hồ sơ cần PAL/TAL",
+    "zh": "加拿大：公布2027年学习许可配额，最多受理309,670份需PAL/TAL的申请",
+    "ja": "カナダ：2027年の就学許可上限を発表、PAL/TAL が必要な申請は最大309,670件",
+    "ko": "캐나다: 2027년 학업 허가 상한 발표, PAL/TAL 필요 신청 최대 309,670건",
+    "km": "កាណាដា៖ ប្រកាសកូតាលិខិតអនុញ្ញាតសិក្សាឆ្នាំ 2027 ពាក្យស្នើសុំដែលត្រូវការ PAL/TAL អតិបរមា 309,670",
+    "fr": "Canada : plafond 2027 des permis d'études annoncé, jusqu'à 309 670 demandes avec PAL/TAL",
+    "pt": "Canadá: anunciado o limite de permissões de estudo para 2027, até 309.670 pedidos com PAL/TAL",
+    "es": "Canadá: anunciado el límite de permisos de estudio 2027, hasta 309.670 solicitudes con PAL/TAL",
+    "de": "Kanada: Obergrenze für Studiengenehmigungen 2027 bekanntgegeben, bis zu 309.670 PAL/TAL-Anträge",
+    "it": "Canada: annunciato il tetto 2027 dei permessi di studio, fino a 309.670 domande con PAL/TAL",
+    "nl": "Canada: plafond studievergunningen 2027 bekendgemaakt, maximaal 309.670 PAL/TAL-aanvragen",
+    "ru": "Канада: объявлен лимит учебных разрешений на 2027 год — до 309 670 заявлений с PAL/TAL"
+   },
+   "summary": {
+    "id": "IRCC merencanakan hingga 403.000 izin studi pada 2027 (150.000 untuk pendatang baru, 253.000 perpanjangan), turun dari 408.000 pada 2026. Maksimal 309.670 aplikasi dari pelajar yang wajib PAL/TAL akan diproses, dengan alokasi per provinsi sama seperti 2026. Dikecualikan: pelajar Master & doktoral di institusi publik, pelajar K-12, dan pemegang izin yang memperpanjang di institusi & jenjang yang sama.",
+    "en": "IRCC plans up to 403,000 study permits in 2027 (150,000 for new arrivals, 253,000 extensions), down from 408,000 in 2026. A maximum of 309,670 applications from students who need a PAL/TAL will be accepted for processing, with the same provincial allocations as 2026. Exempt: Master's and doctoral students at public institutions, K-12 students and permit holders extending at the same institution and level.",
+    "th": "IRCC วางแผนออกใบอนุญาตศึกษาสูงสุด 403,000 ใบในปี 2027 (ผู้มาใหม่ 150,000 ต่ออายุ 253,000) ลดลงจาก 408,000 ในปี 2026 จะรับพิจารณาใบสมัครจากนักเรียนที่ต้องมี PAL/TAL สูงสุด 309,670 ใบ โดยการจัดสรรรายจังหวัดเท่ากับปี 2026 ได้รับยกเว้น: นักศึกษาปริญญาโทและเอกในสถาบันรัฐ นักเรียน K-12 และผู้ถือใบอนุญาตที่ต่ออายุในสถาบันและระดับเดิม",
+    "vi": "IRCC dự kiến cấp tối đa 403.000 giấy phép du học năm 2027 (150.000 cho người mới, 253.000 gia hạn), giảm so với 408.000 năm 2026. Tối đa 309.670 hồ sơ của học sinh cần PAL/TAL sẽ được tiếp nhận xử lý, phân bổ theo tỉnh giữ nguyên như 2026. Được miễn: học viên thạc sĩ và tiến sĩ tại cơ sở công lập, học sinh K-12 và người gia hạn giấy phép tại cùng trường, cùng bậc học.",
+    "zh": "IRCC 计划在2027年签发最多403,000份学习许可（新抵达者150,000份，延期253,000份），低于2026年的408,000份。需要 PAL/TAL 的学生申请最多受理309,670份，各省配额与2026年相同。豁免对象：公立院校的硕士和博士生、K-12学生，以及在同一院校同一层级延期的许可持有人。",
+    "ja": "IRCC は2027年に最大403,000件の就学許可を予定しています（新規入国150,000件、延長253,000件）。2026年の408,000件から減少です。PAL/TAL が必要な学生の申請は最大309,670件まで受理され、州ごとの配分は2026年と同じです。対象外：公立機関の修士・博士課程の学生、K-12の生徒、同じ機関・同じ課程で延長する許可保持者。",
+    "ko": "IRCC는 2027년 학업 허가를 최대 403,000건(신규 입국 150,000건, 연장 253,000건) 발급할 계획으로, 2026년 408,000건보다 줄었습니다. PAL/TAL이 필요한 학생의 신청은 최대 309,670건까지 접수되며 주별 배정은 2026년과 같습니다. 면제 대상: 공립 기관 석사·박사 과정생, K-12 학생, 같은 기관·같은 과정에서 연장하는 허가 소지자.",
+    "km": "IRCC គ្រោងចេញលិខិតអនុញ្ញាតសិក្សារហូតដល់ 403,000 ក្នុងឆ្នាំ 2027 (អ្នកមកថ្មី 150,000 និងបន្ត 253,000) ថយចុះពី 408,000 ក្នុងឆ្នាំ 2026។ ពាក្យស្នើសុំពីសិស្សដែលត្រូវការ PAL/TAL នឹងត្រូវទទួលពិនិត្យអតិបរមា 309,670 ដោយការបែងចែកតាមខេត្តដូចឆ្នាំ 2026។ ការលើកលែង៖ និស្សិតថ្នាក់អនុបណ្ឌិត និងបណ្ឌិតនៅស្ថាប័នសាធារណៈ សិស្ស K-12 និងអ្នកកាន់លិខិតអនុញ្ញាតដែលបន្តនៅស្ថាប័ន និងកម្រិតដដែល។",
+    "fr": "IRCC prévoit jusqu'à 403 000 permis d'études en 2027 (150 000 nouveaux arrivants, 253 000 prolongations), contre 408 000 en 2026. Au maximum 309 670 demandes d'étudiants devant fournir une PAL/TAL seront acceptées pour traitement, avec les mêmes allocations provinciales qu'en 2026. Exemptés : étudiants de maîtrise et de doctorat dans des établissements publics, élèves de la maternelle à la 12e année et titulaires prolongeant dans le même établissement et au même niveau.",
+    "pt": "O IRCC prevê até 403.000 permissões de estudo em 2027 (150.000 para novos ingressantes, 253.000 prorrogações), abaixo das 408.000 de 2026. No máximo 309.670 pedidos de estudantes que precisam de PAL/TAL serão aceitos para processamento, com as mesmas cotas por província de 2026. Isentos: estudantes de mestrado e doutorado em instituições públicas, alunos K-12 e titulares que prorrogam na mesma instituição e nível.",
+    "es": "IRCC prevé hasta 403.000 permisos de estudio en 2027 (150.000 para nuevos llegados, 253.000 prórrogas), frente a 408.000 en 2026. Se aceptarán para tramitación como máximo 309.670 solicitudes de estudiantes que necesitan PAL/TAL, con las mismas asignaciones provinciales que en 2026. Exentos: estudiantes de máster y doctorado en instituciones públicas, alumnos K-12 y titulares que prorrogan en la misma institución y nivel.",
+    "de": "IRCC plant für 2027 bis zu 403.000 Studiengenehmigungen (150.000 für Neuankömmlinge, 253.000 Verlängerungen), weniger als 408.000 im Jahr 2026. Höchstens 309.670 Anträge von Studierenden, die einen PAL/TAL benötigen, werden zur Bearbeitung angenommen; die Provinzkontingente bleiben wie 2026. Ausgenommen: Master- und Promotionsstudierende an öffentlichen Einrichtungen, K-12-Schüler und Inhaber, die an derselben Einrichtung und Stufe verlängern.",
+    "it": "IRCC prevede fino a 403.000 permessi di studio nel 2027 (150.000 per i nuovi arrivi, 253.000 proroghe), in calo rispetto ai 408.000 del 2026. Saranno accettate al massimo 309.670 domande di studenti che necessitano di PAL/TAL, con le stesse quote provinciali del 2026. Esenti: studenti di master e dottorato in istituzioni pubbliche, studenti K-12 e titolari che prorogano nello stesso istituto e livello.",
+    "nl": "IRCC plant in 2027 tot 403.000 studievergunningen (150.000 voor nieuwkomers, 253.000 verlengingen), minder dan 408.000 in 2026. Maximaal 309.670 aanvragen van studenten die een PAL/TAL nodig hebben worden in behandeling genomen, met dezelfde provinciale toewijzingen als in 2026. Vrijgesteld: master- en promotiestudenten aan publieke instellingen, K-12-leerlingen en houders die verlengen bij dezelfde instelling en hetzelfde niveau.",
+    "ru": "IRCC планирует выдать в 2027 году до 403 000 учебных разрешений (150 000 для новых студентов, 253 000 продлений) против 408 000 в 2026 году. К рассмотрению примут не более 309 670 заявлений студентов, которым нужен PAL/TAL; распределение по провинциям такое же, как в 2026 году. Исключения: магистранты и аспиранты государственных учебных заведений, школьники K-12 и владельцы разрешений, продлевающие их в том же заведении и на том же уровне."
+   },
+   "links": [
+    {
+     "label": "IRCC - 2027 provincial and territorial allocations under the international student cap (1 Dec 2026)",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+     "official": true
+    }
+   ]
+  },
   {
    "id": "au-onshore-application-charge-2026-11-28",
    "date": "2026-11-27",
@@ -1476,7 +1578,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

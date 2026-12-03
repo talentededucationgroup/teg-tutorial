@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/talented-umum/info-session-singkawang-125.jpg",
+  "social/photos/5488e103133fcb35.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/library/topic-school/2.jpg",
   "social/library/talented-umum/career-day.jpg",
@@ -12,7 +14,6 @@
   "social/library/topic-school/5.jpg",
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/topic-school/6.jpg",
-  "social/photos/5488e103133fcb35.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
   "social/library/topic-school/4.jpg",
   "social/library/topic-school/3.jpg",
@@ -52,7 +53,6 @@
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/topic-health/ed5614d8c6.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
-  "social/library/talented-umum/info-session-singkawang-125.jpg",
   "social/photos/69e6a34e609546a3.jpg"
  ],
  "by_seed": {
@@ -102,6 +102,7 @@
   "program:2026-12-03:a": "social/library/topic-school/1.jpg",
   "program:2026-12-03:b": "social/library/talented-umum/career-day.jpg",
   "trust:2026-12-03": "social/library/topic-school/2.jpg",
-  "mix:2026-12-03:kuis": "social/library/talented-umum/career-day-immanuel-009.jpg"
+  "mix:2026-12-03:kuis": "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open": "social/library/talented-umum/info-session-singkawang-125.jpg"
  }
 }

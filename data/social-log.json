@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 209,
-   "date": "2026-11-27",
-   "key": "scholarship:ie-lpdp-ucd-scholarship-2027|open",
-   "file": "Talented UCD Beasiswa November 2026.png",
-   "provider": "UCD",
-   "layout": "G",
-   "palette": "N2",
-   "format": "Feed 4:5",
-   "layout_name": "Kalender deadline",
-   "photo": "Foto: Szalax / Wikimedia Commons, CC0",
-   "v": 13,
-   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
-   "font": "anton",
-   "deco": "none",
-   "cta": "split",
-   "sig": "57f22819734e",
-   "rendered_at": "2026-11-27T19:09:39+07:00"
-  },
-  {
    "no": 210,
    "date": "2026-11-26",
    "key": "news:au-485-fee-2026-03",
@@ -5688,6 +5669,25 @@
    "cta": "pill",
    "sig": "afec52b2e1b4",
    "rendered_at": "2026-12-03T06:23:48+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-03",
+   "key": "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
+   "file": "Talented ECU Beasiswa Desember 2026.png",
+   "provider": "ECU",
+   "layout": "G",
+   "palette": "N3",
+   "format": "Feed 4:5",
+   "layout_name": "Kalender deadline",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "mont",
+   "deco": "stripes",
+   "cta": "app",
+   "sig": "66ebdcb18083",
+   "rendered_at": "2026-12-03T10:12:35+07:00"
   }
  ]
 }

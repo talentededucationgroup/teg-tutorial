@@ -44,6 +44,7 @@
 "au-destination-australia",
 "au-ecu-asean-international-2027|open",
 "au-ecu-kickstart-bursary-2027|open",
+"au-ecu-phd-breast-cancer-supportive-care-2027|open",
 "au-greenwich-elicos-vet-package-voucher-2027|open",
 "au-griffith-international-academic-merit|open",
 "au-kbs-excellence-indonesia-2027|open",
@@ -6228,7 +6229,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-11-24-189",
 "scholarship:au-sihe-35-onshore",
 "scholarship:id-kemendikdasmen-chevening",
 "scholarship:id-kemdiktisaintek-doktor-penyelesaian-studi",
@@ -6277,6 +6277,7 @@
 "scholarship:ie-lpdp-ucd-scholarship-2027",
 "jobs:2026-12-02-232",
 "jobs:2026-12-02-198",
-"jobs:2026-12-03-213"
+"jobs:2026-12-03-213",
+"scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open"
 ]
 }

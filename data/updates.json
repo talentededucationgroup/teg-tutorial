@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T07:21:22+07:00",
+ "version": "2026-12-03T10:12:28+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-03",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "en": "🎓 Scholarship open: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "th": "🎓 เปิดรับทุน: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "vi": "🎓 Học bổng đang mở: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "zh": "🎓 奖学金开放申请：International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "ja": "🎓 奨学金募集中：International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "ko": "🎓 장학금 모집 중: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "fr": "🎓 Bourse ouverte : International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "pt": "🎓 Bolsa aberta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "es": "🎓 Beca abierta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "de": "🎓 Stipendium offen: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "it": "🎓 Borsa aperta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "nl": "🎓 Beurs open: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
+    "ru": "🎓 Открыт приём на стипендию: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=International%20PhD%20Scholarship%3A%20Breast%20Cancer%20Outcomes%20and%20Supportive%20Care%20Needs",
+   "country": "Australia",
+   "provider": "Edith Cowan University (ECU)",
+   "source": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs",
+   "facts": {
+    "levels": [
+     "S3"
+    ],
+    "coverage": "Sponsor tuition hingga 4 tahun; tunjangan hidup AUD 37.500/tahun hingga 3 tahun (dibayar 2 mingguan); penggantian sebagian biaya visa; OSHC single (bila berlaku)",
+    "amount": "Tuition penuh + AUD 37.500/tahun",
+    "eligibility": "Pendaftar internasional (termasuk WNI) yang mulai PhD full-time di ECU tahun 2027, punya proyek riset Honours atau Master (atau pengalaman riset setara yang diterima ECU). Tersedia 1 beasiswa.",
+    "english_test": "Sesuai syarat bahasa Inggris PhD ECU (School of Nursing and Midwifery)",
+    "deadline": "2027-01-25",
+    "notes": "Daftar dengan mengirim email expression of interest ke principal supervisor (kontak di halaman resmi): CV + 2 referee akademik, pernyataan 1 halaman sesuai kriteria seleksi, transkrip & ijazah, bukti bahasa Inggris. Tutup 25 Jan 2027. Proyek kedua ECU (AI in Cancer Survivorship) sudah tutup 30/06/2026."
+   }
+  },
   {
    "id": "jobs:2026-12-03-213",
    "kind": "jobs",
@@ -2848,45 +2887,6 @@
     "english_test": "Sesuai syarat masuk program sarjana SIM",
     "deadline": "2027-03-19",
     "notes": "Belum dibuka. Situs resmi SIM: periode aplikasi berikutnya 1-19 Maret 2027 (untuk SIM STARRR Award dan SIM Award/Sports & Artistic Talent Award); aplikasi dibuka dua kali setahun (Maret & September, tutup minggu ketiga) via BrightSparks. SIM Award (S$15.000) untuk mahasiswa yang sudah menerima min. satu set hasil ujian dari universitas mitra; STARRR untuk mahasiswa baru. Tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:sg-sim-uob-mba-scholarship",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: SIM-University of Birmingham MBA Scholarship",
-    "en": "🎓 New scholarship: SIM-University of Birmingham MBA Scholarship",
-    "th": "🎓 ทุนใหม่: SIM-University of Birmingham MBA Scholarship",
-    "vi": "🎓 Học bổng mới: SIM-University of Birmingham MBA Scholarship",
-    "zh": "🎓 新奖学金：SIM-University of Birmingham MBA Scholarship",
-    "ja": "🎓 新しい奨学金：SIM-University of Birmingham MBA Scholarship",
-    "ko": "🎓 새 장학금: SIM-University of Birmingham MBA Scholarship",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ SIM-University of Birmingham MBA Scholarship",
-    "fr": "🎓 Nouvelle bourse : SIM-University of Birmingham MBA Scholarship",
-    "pt": "🎓 Nova bolsa: SIM-University of Birmingham MBA Scholarship",
-    "es": "🎓 Nueva beca: SIM-University of Birmingham MBA Scholarship",
-    "de": "🎓 Neues Stipendium: SIM-University of Birmingham MBA Scholarship",
-    "it": "🎓 Nuova borsa: SIM-University of Birmingham MBA Scholarship",
-    "nl": "🎓 Nieuwe beurs: SIM-University of Birmingham MBA Scholarship",
-    "ru": "🎓 Новая стипендия: SIM-University of Birmingham MBA Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIM-University%20of%20Birmingham%20MBA%20Scholarship",
-   "country": "Singapura",
-   "provider": "Singapore Institute of Management (SIM)",
-   "source": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan biaya SGD 10.000 per penerima (maks. 6 penerima)",
-    "amount": "SGD 10.000",
-    "eligibility": "Mahasiswa MBA University of Birmingham di SIM (intake Januari 2027 / Januari 2028, skema pilot) dengan status baik; telah lulus 6 modul inti + 1 elektif tahun pertama dengan nilai min. Merit, min. 70 kredit, kehadiran 90%; satu kategori per pelamar (Dean's Excellence, Global Citizenship, Responsible Leadership, Community Engagement Impact, Women in Business Leadership, Environmental Activism).",
-    "english_test": "Sesuai syarat masuk MBA University of Birmingham di SIM",
-    "deadline": "",
-    "notes": "Menurut T&C resmi (24 Jul 2026): skema pilot untuk intake Januari 2027 dan Januari 2028; aplikasi biasanya dibuka April dan tutup Mei pada tahun kedua studi (mis. 2028 untuk intake Jan 2027), jadwal dapat berubah. Berupa reimbursement satu kali (biasanya November) untuk tuition MBA saja. Tanggal pasti belum diumumkan. Daftar lewat konsultan Talented."
    }
   }
  ]

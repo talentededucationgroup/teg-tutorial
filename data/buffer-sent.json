@@ -93,6 +93,12 @@
 "program:2026-11-30:n|feed|6aff3328ece6dfde5f221865",
 "program:2026-11-30:n|reel|6aff3157ece6dfde5f2203ab",
 "program:2026-11-30:n|reel|6aff319cece6dfde5f2206b4",
+"program:2026-12-01:b|feed|6aff32d7ece6dfde5f22151d",
+"program:2026-12-01:b|feed|6aff3328ece6dfde5f221865",
+"program:2026-12-01:b|feed|6aff3375ece6dfde5f221ba1",
+"program:2026-12-01:b|feed|6aff3375ece6dfde5f221ba2",
+"program:2026-12-01:b|feed|6aff3375ece6dfde5f221ba3",
+"program:2026-12-01:b|feed|6aff3375ece6dfde5f221ba4",
 "promo:aih-promo-2026|feed|6aff3328ece6dfde5f221865",
 "promo:cdu-founding-2026|feed|6aff3328ece6dfde5f221865",
 "scholarship:ae-murdoch-dubai-academic-merit|open|feed|6aff3157ece6dfde5f2203ab",
@@ -127,6 +133,10 @@
 "scholarship:au-utas-tasmanian-aurora-excellence|open|feed|6aff3375ece6dfde5f221ba2",
 "scholarship:au-utas-tasmanian-aurora-excellence|open|feed|6aff3375ece6dfde5f221ba3",
 "scholarship:au-utas-tasmanian-aurora-excellence|open|feed|6aff3375ece6dfde5f221ba4",
+"scholarship:au-utas-tasmanian-aurora-excellence|open|reel|6aff31ffece6dfde5f220b47",
+"scholarship:au-utas-tasmanian-aurora-excellence|open|reel|6aff3a05ece6dfde5f22802a",
+"scholarship:au-utas-tasmanian-aurora-excellence|open|story|6aff3157ece6dfde5f2203ab",
+"scholarship:au-utas-tasmanian-aurora-excellence|open|story|6aff319cece6dfde5f2206b4",
 "scholarship:au-uts-southeast-asia-international|open|feed|6aff3157ece6dfde5f2203ab",
 "scholarship:au-uts-southeast-asia-international|open|feed|6aff319cece6dfde5f2206b4",
 "scholarship:au-uts-southeast-asia-international|open|feed|6aff32d7ece6dfde5f22151d",
@@ -205,6 +215,8 @@
 "video:career-day-immanuel:2026-11-28|reel|6aff3a05ece6dfde5f22802a",
 "video:career-day-immanuel:2026-11-28|story|6aff3157ece6dfde5f2203ab",
 "video:career-day-immanuel:2026-11-28|story|6aff319cece6dfde5f2206b4",
+"video:expo-gembala-baik:2026-12-02|reel|6aff3157ece6dfde5f2203ab",
+"video:expo-gembala-baik:2026-12-02|reel|6aff319cece6dfde5f2206b4",
 "video:office-tour:2026-11-21|reel|6aff3157ece6dfde5f2203ab",
 "video:office-tour:2026-11-21|reel|6aff319cece6dfde5f2206b4",
 "video:office-tour:2026-11-21|reel|6aff31ffece6dfde5f220b47",
@@ -228,25 +240,9 @@
 "video:vsa-pte-promo:2026-11-30|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-11-30|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-02T23:46:19.624930+00:00",
+"last_run": "2026-12-03T00:21:27.151059+00:00",
 "last_errors": [],
 "daily": {
-"2026-11-25": {
-"6aff3a05ece6dfde5f22802a|reel": 1,
-"6aff31ffece6dfde5f220b47|reel": 1,
-"6aff319cece6dfde5f2206b4|reel": 1,
-"6aff3157ece6dfde5f2203ab|reel": 1,
-"6aff319cece6dfde5f2206b4|story": 1,
-"6aff3157ece6dfde5f2203ab|story": 1,
-"6aff3375ece6dfde5f221ba4|feed": 1,
-"6aff3375ece6dfde5f221ba3|feed": 1,
-"6aff3375ece6dfde5f221ba2|feed": 1,
-"6aff3375ece6dfde5f221ba1|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 2,
-"6aff32d7ece6dfde5f22151d|feed": 1,
-"6aff319cece6dfde5f2206b4|feed": 2,
-"6aff3157ece6dfde5f2203ab|feed": 2
-},
 "2026-11-26": {
 "6aff3375ece6dfde5f221ba4|feed": 1,
 "6aff3375ece6dfde5f221ba3|feed": 1,
@@ -364,23 +360,34 @@
 "6aff3328ece6dfde5f221865|feed": 2,
 "6aff319cece6dfde5f2206b4|feed": 2,
 "6aff3157ece6dfde5f2203ab|feed": 2
+},
+"2026-12-03": {
+"6aff3a05ece6dfde5f22802a|reel": 1,
+"6aff31ffece6dfde5f220b47|reel": 1,
+"6aff319cece6dfde5f2206b4|story": 1,
+"6aff3157ece6dfde5f2203ab|story": 1,
+"6aff319cece6dfde5f2206b4|reel": 1,
+"6aff3157ece6dfde5f2203ab|reel": 1,
+"6aff3375ece6dfde5f221ba4|feed": 1,
+"6aff3375ece6dfde5f221ba3|feed": 1,
+"6aff3375ece6dfde5f221ba2|feed": 1,
+"6aff3375ece6dfde5f221ba1|feed": 1,
+"6aff3328ece6dfde5f221865|feed": 1,
+"6aff32d7ece6dfde5f22151d|feed": 1
 }
 },
 "waiting_review": [],
 "daily_other": {
-"2026-11-25": [],
 "2026-11-26": [],
 "2026-11-27": [],
 "2026-11-28": [],
 "2026-11-29": [],
 "2026-11-30": [],
 "2026-12-01": [],
-"2026-12-02": []
+"2026-12-02": [],
+"2026-12-03": []
 },
 "daily_prefix": {
-"2026-11-25": {
-"scholarship:": []
-},
 "2026-11-26": {
 "scholarship:": [
 "scholarship:au-uts-southeast-asia-international|open"
@@ -432,6 +439,12 @@
 "scholarship:": [
 "scholarship:au-utas-tasmanian-aurora-excellence|open"
 ]
+},
+"2026-12-03": {
+"scholarship:": [
+"scholarship:au-utas-tasmanian-aurora-excellence|open"
+],
+"mix:": []
 }
 },
 "weekly_prefix": {

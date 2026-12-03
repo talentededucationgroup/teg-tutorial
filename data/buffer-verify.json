@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-02T23:49:29+00:00",
- "ok": true,
+ "checked_at": "2026-12-03T00:25:59+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-02T17:00:03.000Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1753638436772320",
-   "text": "Navigate your academic journey with confidence thr"
+   "sentAt": "2026-12-03T00:22:02.093Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-02T00:09:02.141Z",
-   "link": "https://www.facebook.com/reel/2336598177186665/",
-   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
+   "sentAt": "2026-12-03T00:22:20.538Z",
+   "link": "https://www.facebook.com/reel/1146132604877057/",
+   "text": "Suasana expo pendidikan bersama Talented 🎪 Banyak "
   },
   "facebook|story": {
    "sentAt": "2026-12-02T00:08:28.994Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-02T00:09:29.258Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpYTWNWNTQ1OUxxTlMyczZSU0xkOHln",
-   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
+   "sentAt": "2026-12-03T00:22:46.727Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpBZmxQODBuUk5JenF1RnhjMjQ0RS13",
+   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "instagram|feed": {
    "sentAt": "2026-12-02T17:00:13.000Z",
@@ -29,29 +29,29 @@
    "text": "Navigate your academic journey with confidence thr"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-02T00:10:00.421Z",
-   "link": "https://www.instagram.com/reel/DgbO6OPBm8a/",
-   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
+   "sentAt": "2026-12-03T00:23:20.113Z",
+   "link": "https://www.instagram.com/reel/Dgd1QubN7PR/",
+   "text": "Suasana expo pendidikan bersama Talented 🎪 Banyak "
   },
   "instagram|story": {
-   "sentAt": "2026-12-02T00:09:25.818Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4042890393916538190",
+   "sentAt": "2026-12-03T00:22:59.928Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4043621989867665538",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-02T00:09:51.353Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7533683816230457344",
-   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
+   "sentAt": "2026-12-03T00:23:10.614Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534049557039583232",
+   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-02T00:09:23.464Z",
-   "link": "https://tiktok.com/@talented.education/video/7714491923813256468",
-   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
+   "sentAt": "2026-12-03T00:22:22.210Z",
+   "link": "https://tiktok.com/@talented.education/video/7714866146377288961",
+   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-02T03:43:36.393Z",
-   "link": "https://x.com/1511766381762531332/status/2127971919605506085",
-   "text": "Fasilitas tambahan untuk pengguna ahm OSHC: dokter"
+   "sentAt": "2026-12-03T00:22:48.463Z",
+   "link": "https://x.com/1511766381762531332/status/2128283774810992855",
+   "text": "S1 Pendidikan & Mengajar di Sydney mulai AUD 8.531"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",
@@ -59,11 +59,13 @@
    "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-01T03:23:39.381Z",
-   "link": "https://www.youtube.com/shorts/N47xMlkzyw0",
-   "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
+   "sentAt": "2026-12-03T00:21:51.826Z",
+   "link": "https://www.youtube.com/shorts/ajtCFsfl5FY",
+   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-02T00:08:28.994Z)"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T18:56:53+07:00",
+ "version": "2026-12-03T19:39:15+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "2027-01-25",
     "notes": "Daftar dengan mengirim email expression of interest ke principal supervisor (kontak di halaman resmi): CV + 2 referee akademik, pernyataan 1 halaman sesuai kriteria seleksi, transkrip & ijazah, bukti bahasa Inggris. Tutup 25 Jan 2027. Proyek kedua ECU (AI in Cancer Survivorship) sudah tutup 30/06/2026."
    }
+  },
+  {
+   "id": "jobs:2026-12-03-196",
+   "kind": "jobs",
+   "date": "2026-12-03",
+   "priority": 1,
+   "title": {
+    "id": "💼 196 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 196 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 196 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 196 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 196 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 196 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 196건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 196 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 196 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 196 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 196 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 196 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 196 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 196 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 196 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-03-213",
@@ -2849,45 +2874,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:sg-sim-undergraduate-scholarship-2027",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "en": "🎓 New scholarship: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "th": "🎓 ทุนใหม่: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "vi": "🎓 Học bổng mới: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "zh": "🎓 新奖学金：SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "ja": "🎓 新しい奨学金：SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "ko": "🎓 새 장학금: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "fr": "🎓 Nouvelle bourse : SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "pt": "🎓 Nova bolsa: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "es": "🎓 Nueva beca: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "de": "🎓 Neues Stipendium: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "it": "🎓 Nuova borsa: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "nl": "🎓 Nieuwe beurs: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)",
-    "ru": "🎓 Новая стипендия: SIM Undergraduate Scholarship & SIM STARRR Award 2027 (deadline 2027-03-19)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIM%20Undergraduate%20Scholarship%20%26%20SIM%20STARRR%20Award%202027",
-   "country": "Singapura",
-   "provider": "Singapore Institute of Management (SIM)",
-   "source": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-starrr-award-for-new-undergraduate-students",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "SIM Undergraduate Scholarship: S$15.000 per penerima. SIM STARRR Award: total S$51.000 (tuition s.d. S$36.000, tunjangan hidup S$6.500, akomodasi s.d. S$5.000, tiket program pertukaran s.d. S$1.500, komputer s.d. S$2.000).",
-    "amount": "STARRR: tuition hingga S$36.000 + tunjangan; SIM GE Scholarship S$15.000 (mahasiswa yang sudah kuliah)",
-    "eligibility": "Terbuka untuk siswa internasional. Undergraduate: nilai A Level/IB/Year 12 sangat baik, kegiatan & kontribusi komunitas, kepemimpinan dan komunikasi kuat (jalur Academic Excellence & Leadership atau Sports & Artistic Talent); harus diterima di program dulu. STARRR: mahasiswa baru, ko-kurikuler baik, tes High Potential Trait Indicator untuk kandidat terpilih.",
-    "english_test": "Sesuai syarat masuk program sarjana SIM",
-    "deadline": "2027-03-19",
-    "notes": "Belum dibuka. Situs resmi SIM: periode aplikasi berikutnya 1-19 Maret 2027 (untuk SIM STARRR Award dan SIM Award/Sports & Artistic Talent Award); aplikasi dibuka dua kali setahun (Maret & September, tutup minggu ketiga) via BrightSparks. SIM Award (S$15.000) untuk mahasiswa yang sudah menerima min. satu set hasil ujian dari universitas mitra; STARRR untuk mahasiswa baru. Tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented."
-   }
   }
  ]
 }

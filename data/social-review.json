@@ -1661,12 +1661,12 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi. | Run 14.10 WIB: WebSearch ulang - tidak ada situs resmi Nurse Training Australia; hasil hanya provider lain (IHNA, TAFE NSW) & StudyAustralia tanpa angka NTA. | Run 19.05 WIB: WebSearch ulang - tetap tidak ada situs resmi Nurse Training Australia (hanya StudyAustralia, TAFE NSW, IHNA, Alana Kaye).",
+    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi. | Run 14.10 WIB: WebSearch ulang - tidak ada situs resmi Nurse Training Australia; hasil hanya provider lain (IHNA, TAFE NSW) & StudyAustralia tanpa angka NTA. | Run 19.05 WIB: WebSearch ulang - tetap tidak ada situs resmi Nurse Training Australia (hanya StudyAustralia, TAFE NSW, IHNA, Alana Kaye). | Run 04/12 06.50 WIB: WebSearch ulang 'Nurse Training Australia Certificate IV in Ageing Support' - tetap tidak ada situs resmi NTA (hanya TAFE NSW, IHNA, Alana Kaye, StudyAustralia, hotcourses).",
     "C/A: judul 'Certificate IV Kesehatan & Keperawatan' untuk Cert IV in Ageing Support (perawatan lansia, bukan keperawatan/nursing) bisa menyesatkan; label bidang dari scripts/program_posts.py.",
     "D: foto = spanduk Talented buram/terpotong (kualitas rendah)."
    ],
    "fix": "Butuh pemilik: link fee/brosur resmi NTA; pertimbangkan headline 'Aged Care / Perawatan Lansia' untuk Ageing Support.",
-   "checked_at": "2026-12-03T19:05:00+07:00",
+   "checked_at": "2026-12-04T06:55:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   },
@@ -1683,6 +1683,83 @@
    "checked_at": "2026-12-03T14:10:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs"
+  },
+  "news:gb-bnu-sponsor-licence-revoked-2026-12-03": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: gov.uk (3 Des 2026) cocok: izin sponsor BNU dicabut, completion 73% < minimum 85%, pelajar tidak harus langsung berhenti, taskforce bantu pindah, hubungi universitas dulu.",
+    "A3: berita hari ini/H+1, 'Diumumkan 3 Des 2026' tepat. A4: foto taman (Wikimedia, atribusi di caption), tanpa banner AU.",
+    "B/C/E: tanpa rahasia bisnis/klaim jaminan; link resmi ada; 3 hashtag; penutup ada. F: berita resmi baru & relevan (negara non-fokus, tetap informatif)."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked"
+  },
+  "post:2026-12-04-panduan-studi": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "Auto-koreksi commit 6227918: caption semula 5 hashtag + baris 'Talented Education Group | PT. Pilar...' ganda; kini 3 hashtag, penutup tunggal (render ulang 6dd5c9a dicek).",
+    "A: halaman /panduan-studi/ ada di repo teg-pricelist-site (site/panduan-studi/, artikel biaya AUD dalam Rupiah, cara memilih program, agen terpercaya, dll.); WebFetch halaman ditolak izin alat sesi (PROVENANCE_REQUIRED). Tidak ada angka spesifik di poster/caption.",
+    "D: logo Talented jelas, teks tidak terpotong; foto seminar Talented. F: panduan bermanfaat namun umum."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/panduan-studi/"
+  },
+  "mix:2026-12-04:kami": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A/B/C: promo fitur Talented (pricelist, beasiswa, berita visa, lowongan, akomodasi, mock test) sesuai fitur situs; tanpa klaim jaminan/rahasia bisnis.",
+    "D: logo Talented, foto expo SMA Gembala Baik Pontianak 2026 (kegiatan Talented), teks tidak terpotong. E: link resmi, 3 hashtag, penutup ada.",
+    "F: pilar 'tentang Talented' harian - cukup."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "site:2026-12-04:site-03": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A/B/C/E: isi wajar (tab Beasiswa pricelist), 3 hashtag, penutup ada, tanpa rahasia bisnis.",
+    "D/F: foto lorong bandara buram & headline 'BEASISWA AKTIF DI SATU TEMPAT' + 'BEASISWA' berulang; promo fitur generik, topik mirip dengan mix:2026-12-04:kami hari yang sama -> skor 2 (tidak diposting)."
+   ],
+   "fix": "Ganti foto dengan tangkapan layar tab Beasiswa / foto kegiatan Talented yang tajam.",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "program:2026-12-04:a": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: halaman kursus UTAS H3O Bachelor of Nursing (3 URL: utas.edu.au/courses/health/..., ?year=2026, /chm/...) gagal dibuka (client_error dari situs utas.edu.au); WebSearch domain utas.edu.au tidak memberi cuplikan biaya -> AUD 10.738/term (± AUD 42.950/tahun) & kampus Sydney belum terverifikasi.",
+    "A (terverifikasi): syarat Inggris Nursing di utas.edu.au/study/apply/admission-requirements/english-language-requirements = IELTS 7.0 (R/L/S 7.0, W 6.5) / PTE 63 (R59 L58 S76 W60) - cocok dengan caption.",
+    "A2/D: poster & caption sama (UTAS, Sydney, angka); logo Talented & UTAS jelas; foto expo umum, wajah siswa terlihat."
+   ],
+   "fix": "Cek ulang biaya 2027 & kampus Sydney di halaman resmi UTAS run berikutnya; bila tetap tertutup, pemilik kirim fee schedule UTAS.",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.utas.edu.au/study/apply/admission-requirements/english-language-requirements"
+  },
+  "program:2026-12-04:n": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: massey.ac.nz/.../graduate-diploma-in-arts-GDART: endorsement Education di Manawatū (Palmerston North), 1 tahun, international 2027 NZD 35.250-43.570/tahun -> 'mulai NZD 35.250/tahun' BENAR.",
+    "A: syarat Inggris SALAH: halaman GDArt menyatakan standar Inggris sama dengan sarjana (undergraduate) = IELTS 6.0 (min 5.5) / PTE 50 (min 42) per halaman entry requirements Massey; caption menulis IELTS 6.5 (min 6.0) / PTE 58 (min 50) (standar pascasarjana). Teks berasal dari data pricelist/english (bukan file yang boleh diubah QA).",
+    "C: headline 'Pendidikan & Mengajar' (label bidang dari scripts/program_posts.py) bisa terkesan kualifikasi guru; GDArt Education = setara major pendidikan, bukan registrasi guru."
+   ],
+   "fix": "Butuh pemilik: perbaiki kolom Syarat Bahasa Inggris Massey Graduate Diploma in Arts di Excel menjadi 'IELTS 6.0 (no band <5.5) / PTE 50 (no band <42)'; pertimbangkan label bidang 'Pendidikan' untuk program non-teaching.",
+   "checked_at": "2026-12-04T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/graduate-diploma-in-arts-GDART/"
   }
  }
 }

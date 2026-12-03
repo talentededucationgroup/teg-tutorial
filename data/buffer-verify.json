@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-03T00:25:59+00:00",
- "ok": false,
+ "checked_at": "2026-12-03T03:18:24+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-03T00:22:02.093Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-03T03:15:11.504Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1754103900059107",
+   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "facebook|reel": {
    "sentAt": "2026-12-03T00:22:20.538Z",
@@ -14,8 +14,8 @@
    "text": "Suasana expo pendidikan bersama Talented 🎪 Banyak "
   },
   "facebook|story": {
-   "sentAt": "2026-12-02T00:08:28.994Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE4MjIyMDgwNDkwMTc5Njk=/?view_single=1",
+   "sentAt": "2026-12-03T00:22:02.093Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI0MjY5NDM5ODEzNzk0MTU=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,9 +24,9 @@
    "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-02T17:00:13.000Z",
-   "link": "https://www.instagram.com/p/DgdCnOHEr-r/",
-   "text": "Navigate your academic journey with confidence thr"
+   "sentAt": "2026-12-03T03:15:25.341Z",
+   "link": "https://www.instagram.com/p/DgeJAobFRfq/",
+   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "instagram|reel": {
    "sentAt": "2026-12-03T00:23:20.113Z",
@@ -49,9 +49,9 @@
    "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-03T00:22:48.463Z",
-   "link": "https://x.com/1511766381762531332/status/2128283774810992855",
-   "text": "S1 Pendidikan & Mengajar di Sydney mulai AUD 8.531"
+   "sentAt": "2026-12-03T03:15:24.628Z",
+   "link": "https://x.com/1511766381762531332/status/2128327211711107556",
+   "text": "Kuis: Skor Pte Untuk Visa Pelajar? https://priceli"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",
@@ -65,7 +65,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-02T00:08:28.994Z)"
- ]
+ "stale": []
 }

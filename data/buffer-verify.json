@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-03T03:18:24+00:00",
+ "checked_at": "2026-12-03T03:58:28+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-03T03:15:11.504Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1754103900059107",
-   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
+   "sentAt": "2026-12-03T03:55:17.931Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1754135063389324",
+   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
   },
   "facebook|reel": {
    "sentAt": "2026-12-03T00:22:20.538Z",
@@ -24,9 +24,9 @@
    "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-03T03:15:25.341Z",
-   "link": "https://www.instagram.com/p/DgeJAobFRfq/",
-   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
+   "sentAt": "2026-12-03T03:55:28.934Z",
+   "link": "https://www.instagram.com/p/DgeNmLFET_t/",
+   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
   },
   "instagram|reel": {
    "sentAt": "2026-12-03T00:23:20.113Z",

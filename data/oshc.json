@@ -1,5 +1,5 @@
 {
- "version": "2026-12-01a",
+ "version": "2026-12-03a",
  "checked": "2026-12-01",
  "title": {
   "id": "Perbandingan cover OSHC",
@@ -1467,7 +1467,36 @@
    },
    "checked": "2026-11-18"
   },
-  "bupa_note": "Bupa OVHC tersedia di platform pembelian agen mulai 1/12/2026 (email platform 30/11/2026); harga contoh tetap dari pengecekan 18/11/2026 - harga final tampil saat membeli."
+  "bupa_note": "Bupa OVHC tersedia di platform pembelian agen mulai 1/12/2026 (email platform 30/11/2026); harga contoh tetap dari pengecekan 18/11/2026 - harga final tampil saat membeli.",
+  "promos": [
+   {
+    "key": "medibank-owhc-10wk-2026",
+    "insurer": "Medibank",
+    "from": "2026-12-01",
+    "until": "2027-03-31",
+    "text": {
+     "id": "PROMO Medibank Overseas Workers Health Cover (OWHC): gratis 10 minggu untuk polis OWHC baru yang memenuhi syarat, dibeli 01/12/2026–31/03/2027. Syarat: bayar bulanan dengan direct debit dan cover dipertahankan minimal 42 hari berturut-turut sejak tanggal mulai polis. Syarat & ketentuan Medibank berlaku – tanya konsultan Talented.",
+     "en": "PROMO Medibank Overseas Workers Health Cover (OWHC): 10 weeks free on eligible new OWHC policies purchased 01/12/2026–31/03/2027. Conditions: monthly direct debit and cover held for at least 42 consecutive days from the policy start date. Medibank terms and conditions apply – ask a Talented consultant.",
+     "th": "โปรโมชัน Medibank Overseas Workers Health Cover (OWHC): ฟรี 10 สัปดาห์สำหรับกรมธรรม์ OWHC ใหม่ที่เข้าเงื่อนไข ซื้อระหว่าง 01/12/2026–31/03/2027 เงื่อนไข: ชำระรายเดือนแบบ direct debit และคงความคุ้มครองอย่างน้อย 42 วันติดต่อกันนับจากวันเริ่มกรมธรรม์ เป็นไปตามข้อกำหนดของ Medibank – สอบถามที่ปรึกษา Talented (ฉบับภาษาอังกฤษมีผลบังคับ)",
+     "vi": "KHUYẾN MÃI Medibank Overseas Workers Health Cover (OWHC): miễn phí 10 tuần cho hợp đồng OWHC mới đủ điều kiện, mua từ 01/12/2026–31/03/2027. Điều kiện: thanh toán hàng tháng bằng direct debit và duy trì bảo hiểm ít nhất 42 ngày liên tục kể từ ngày bắt đầu. Áp dụng điều khoản của Medibank – hỏi tư vấn viên Talented (bản tiếng Anh có hiệu lực).",
+     "zh": "优惠：Medibank 海外工作者健康保险（OWHC）——于 01/12/2026–31/03/2027 购买符合条件的新 OWHC 保单可免费 10 周。条件：按月 direct debit 付款，且自保单生效日起连续保持保险至少 42 天。以 Medibank 条款为准——请咨询 Talented 顾问（以英文版本为准）。",
+     "ja": "プロモ：Medibank Overseas Workers Health Cover（OWHC）— 01/12/2026〜31/03/2027 に購入した対象の新規 OWHC 保険が 10 週間無料。条件：毎月 direct debit で支払い、保険開始日から 42 日以上連続して加入を維持すること。Medibank の規約が適用されます — Talented のコンサルタントにご相談ください（英語版が優先）。",
+     "ko": "프로모션: Medibank Overseas Workers Health Cover(OWHC) — 01/12/2026–31/03/2027 기간에 구매한 조건 충족 신규 OWHC 보험 10주 무료. 조건: 매월 direct debit 결제 및 보험 시작일부터 최소 42일 연속 유지. Medibank 약관 적용 — Talented 상담사에게 문의하세요(영어판이 우선).",
+     "km": "ប្រូម៉ូសិន Medibank Overseas Workers Health Cover (OWHC)៖ ឥតគិតថ្លៃ 10 សប្តាហ៍ សម្រាប់បណ្ណសន្យា OWHC ថ្មីដែលមានលក្ខខណ្ឌគ្រប់គ្រាន់ ទិញចន្លោះ 01/12/2026–31/03/2027។ លក្ខខណ្ឌ៖ បង់ប្រចាំខែតាម direct debit និងរក្សាការធានារ៉ាប់រងយ៉ាងហោចណាស់ 42 ថ្ងៃជាប់គ្នា ចាប់ពីថ្ងៃចាប់ផ្តើម។ អនុវត្តតាមលក្ខខណ្ឌ Medibank – សួរទីប្រឹក្សា Talented (កំណែភាសាអង់គ្លេសមានសុពលភាព)។",
+     "fr": "PROMO Medibank Overseas Workers Health Cover (OWHC) : 10 semaines offertes pour les nouvelles polices OWHC éligibles souscrites du 01/12/2026 au 31/03/2027. Conditions : prélèvement mensuel (direct debit) et couverture maintenue au moins 42 jours consécutifs à partir du début de la police. Conditions générales Medibank applicables – demandez à un conseiller Talented (la version anglaise fait foi).",
+     "pt": "PROMOÇÃO Medibank Overseas Workers Health Cover (OWHC): 10 semanas grátis em novas apólices OWHC elegíveis contratadas de 01/12/2026 a 31/03/2027. Condições: pagamento mensal por débito automático (direct debit) e cobertura mantida por pelo menos 42 dias consecutivos a partir do início da apólice. Termos e condições da Medibank se aplicam – fale com um consultor Talented (vale a versão em inglês).",
+     "es": "PROMOCIÓN Medibank Overseas Workers Health Cover (OWHC): 10 semanas gratis en pólizas OWHC nuevas que cumplan los requisitos, contratadas del 01/12/2026 al 31/03/2027. Condiciones: pago mensual por domiciliación (direct debit) y cobertura mantenida al menos 42 días consecutivos desde el inicio de la póliza. Aplican los términos y condiciones de Medibank – consulta a un asesor de Talented (prevalece la versión en inglés).",
+     "de": "AKTION Medibank Overseas Workers Health Cover (OWHC): 10 Wochen gratis für berechtigte neue OWHC-Policen, abgeschlossen vom 01.12.2026 bis 31.03.2027. Bedingungen: monatliche Zahlung per Lastschrift (direct debit) und Versicherungsschutz mindestens 42 aufeinanderfolgende Tage ab Policenbeginn. Es gelten die Bedingungen von Medibank – frag eine Talented-Beratung (die englische Fassung ist maßgeblich).",
+     "it": "PROMO Medibank Overseas Workers Health Cover (OWHC): 10 settimane gratis sulle nuove polizze OWHC idonee acquistate dal 01/12/2026 al 31/03/2027. Condizioni: pagamento mensile con addebito diretto (direct debit) e copertura mantenuta per almeno 42 giorni consecutivi dall'inizio della polizza. Si applicano i termini e le condizioni di Medibank – chiedi a un consulente Talented (fa fede la versione inglese).",
+     "nl": "PROMO Medibank Overseas Workers Health Cover (OWHC): 10 weken gratis op nieuwe OWHC-polissen die in aanmerking komen, afgesloten van 01/12/2026 t/m 31/03/2027. Voorwaarden: maandelijkse automatische incasso (direct debit) en dekking minimaal 42 aaneengesloten dagen vanaf de ingangsdatum. De voorwaarden van Medibank zijn van toepassing – vraag een Talented-consulent (de Engelse versie is leidend).",
+     "ru": "АКЦИЯ Medibank Overseas Workers Health Cover (OWHC): 10 недель бесплатно для новых подходящих полисов OWHC, оформленных с 01/12/2026 по 31/03/2027. Условия: ежемесячная оплата через direct debit и действие страховки не менее 42 дней подряд с даты начала полиса. Действуют условия Medibank – спросите консультанта Talented (приоритет у английской версии)."
+    },
+    "source": "Kampanye Medibank OWHC 01/12/2026-31/03/2027 (email kampanye 03/12/2026); S&K di situs Medibank",
+    "visa_groups": [
+     "workers"
+    ]
+   }
+  ]
  },
  "services": {
   "note": "Link referral Flywire milik Talented (partner 2VR4ZK). Tampilkan sebagai tombol 'Beli online' / 'Buka layanan'.",

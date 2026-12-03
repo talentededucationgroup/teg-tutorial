@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T22:52:40+07:00",
+ "version": "2026-12-04T06:23:00+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,40 @@
   }
  },
  "items": [
+  {
+   "id": "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
+   "kind": "news",
+   "date": "2026-12-03",
+   "priority": 2,
+   "title": {
+    "id": "📰 Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut",
+    "en": "📰 UK: Buckinghamshire New University's licence to sponsor international students revoked",
+    "th": "📰 สหราชอาณาจักร: เพิกถอนใบอนุญาตสปอนเซอร์นักศึกษาต่างชาติของ Buckinghamshire New University",
+    "vi": "📰 Anh: Buckinghamshire New University bị thu hồi giấy phép bảo lãnh sinh viên quốc tế",
+    "zh": "📰 英国：Buckinghamshire New University 的国际学生担保资格被撤销",
+    "ja": "📰 英国：Buckinghamshire New University の留学生スポンサーライセンスが取り消し",
+    "ko": "📰 영국: Buckinghamshire New University 유학생 스폰서 라이선스 취소",
+    "km": "📰 ចក្រភពអង់គ្លេស៖ អាជ្ញាប័ណ្ណឧបត្ថម្ភនិស្សិតអន្តរជាតិរបស់ Buckinghamshire New University ត្រូវបានដកហូត",
+    "fr": "📰 Royaume-Uni : la licence de parrainage d'étudiants internationaux de Buckinghamshire New University est révoquée",
+    "pt": "📰 Reino Unido: licença de patrocínio de estudantes internacionais da Buckinghamshire New University é revogada",
+    "es": "📰 Reino Unido: revocada la licencia de patrocinio de estudiantes internacionales de Buckinghamshire New University",
+    "de": "📰 Vereinigtes Königreich: Sponsorlizenz für internationale Studierende der Buckinghamshire New University widerrufen",
+    "it": "📰 Regno Unito: revocata la licenza di sponsor per studenti internazionali della Buckinghamshire New University",
+    "nl": "📰 VK: sponsorlicentie voor internationale studenten van Buckinghamshire New University ingetrokken",
+    "ru": "📰 Великобритания: у Buckinghamshire New University отозвана лицензия спонсора иностранных студентов"
+   },
+   "tab": "news",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "country": "GB",
+   "source": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+   "category": "school",
+   "effective": "2026-12-03",
+   "fee_checked": null,
+   "card": null,
+   "facts": {
+    "summary": "Home Office mencabut izin sponsor pelajar internasional Buckinghamshire New University (diumumkan 3 Des 2026) karena tingkat kelulusan kursus hanya 73%, di bawah batas minimum 85%. Pelajar internasional yang sedang kuliah tidak harus langsung berhenti; banyak yang bisa menyelesaikan kursusnya, dan satuan tugas akan membantu yang lain pindah ke universitas lain di Inggris. Pelajar yang membutuhkan sponsor baru sebaiknya menghubungi universitasnya terlebih dahulu."
+   }
+  },
   {
    "id": "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
    "kind": "scholarship",
@@ -418,6 +452,40 @@
     "english_test": "Sesuai syarat masuk program UCD (tidak disebutkan di halaman beasiswa)",
     "deadline": "",
     "notes": "Pendaftaran 2026/27 (28 Okt-1 Des 2026, via portal LPDP; wajib sudah punya offer UCD) sudah ditutup. Wawancara kandidat terpilih 25 Jan-11 Feb 2027; pengumuman akhir April 2027. Jadwal putaran berikutnya belum diumumkan. Bagian dari program LPDP Co-Funding 2026. Kontak: internationalscholarships@ucd.ie."
+   }
+  },
+  {
+   "id": "news:ca-cap-2027-allocations",
+   "kind": "news",
+   "date": "2026-12-01",
+   "priority": 2,
+   "title": {
+    "id": "📰 Kanada: kuota izin studi 2027 diumumkan, maksimal 309.670 aplikasi wajib PAL/TAL",
+    "en": "📰 Canada: 2027 study permit cap announced, up to 309,670 PAL/TAL applications",
+    "th": "📰 แคนาดา: ประกาศโควตาใบอนุญาตศึกษาปี 2027 รับใบสมัครที่ต้องมี PAL/TAL สูงสุด 309,670 ใบ",
+    "vi": "📰 Canada: công bố hạn mức giấy phép du học 2027, tối đa 309.670 hồ sơ cần PAL/TAL",
+    "zh": "📰 加拿大：公布2027年学习许可配额，最多受理309,670份需PAL/TAL的申请",
+    "ja": "📰 カナダ：2027年の就学許可上限を発表、PAL/TAL が必要な申請は最大309,670件",
+    "ko": "📰 캐나다: 2027년 학업 허가 상한 발표, PAL/TAL 필요 신청 최대 309,670건",
+    "km": "📰 កាណាដា៖ ប្រកាសកូតាលិខិតអនុញ្ញាតសិក្សាឆ្នាំ 2027 ពាក្យស្នើសុំដែលត្រូវការ PAL/TAL អតិបរមា 309,670",
+    "fr": "📰 Canada : plafond 2027 des permis d'études annoncé, jusqu'à 309 670 demandes avec PAL/TAL",
+    "pt": "📰 Canadá: anunciado o limite de permissões de estudo para 2027, até 309.670 pedidos com PAL/TAL",
+    "es": "📰 Canadá: anunciado el límite de permisos de estudio 2027, hasta 309.670 solicitudes con PAL/TAL",
+    "de": "📰 Kanada: Obergrenze für Studiengenehmigungen 2027 bekanntgegeben, bis zu 309.670 PAL/TAL-Anträge",
+    "it": "📰 Canada: annunciato il tetto 2027 dei permessi di studio, fino a 309.670 domande con PAL/TAL",
+    "nl": "📰 Canada: plafond studievergunningen 2027 bekendgemaakt, maximaal 309.670 PAL/TAL-aanvragen",
+    "ru": "📰 Канада: объявлен лимит учебных разрешений на 2027 год — до 309 670 заявлений с PAL/TAL"
+   },
+   "tab": "news",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "country": "CA",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+   "category": "policy",
+   "effective": null,
+   "fee_checked": null,
+   "card": null,
+   "facts": {
+    "summary": "IRCC merencanakan hingga 403.000 izin studi pada 2027 (150.000 untuk pendatang baru, 253.000 perpanjangan), turun dari 408.000 pada 2026. Maksimal 309.670 aplikasi dari pelajar yang wajib PAL/TAL akan diproses, dengan alokasi per provinsi sama seperti 2026. Dikecualikan: pelajar Master & doktoral di institusi publik, pelajar K-12, dan pemegang izin yang memperpanjang di institusi & jenjang yang sama."
    }
   },
   {
@@ -2810,70 +2878,6 @@
     "deadline": "2027-12-31",
     "notes": "Kampus Sydney, Melbourne, Brisbane, Gold Coast, Perth, Adelaide. Flyer juga mencantumkan \"No Enrolment Fee\" - konfirmasi detailnya ke konsultan Talented. Flyer resmi Greenwich versi 4, benar per 02/11/2026."
    }
-  },
-  {
-   "id": "scholarship:au-kbs-excellence-indonesia-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "en": "🎓 Scholarship open: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "th": "🎓 เปิดรับทุน: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "vi": "🎓 Học bổng đang mở: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "zh": "🎓 奖学金开放申请：KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "ja": "🎓 奨学金募集中：KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "ko": "🎓 장학금 모집 중: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "fr": "🎓 Bourse ouverte : KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "pt": "🎓 Bolsa aberta: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "es": "🎓 Beca abierta: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "de": "🎓 Stipendium offen: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "it": "🎓 Borsa aperta: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "nl": "🎓 Beurs open: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)",
-    "ru": "🎓 Открыт приём на стипендию: KBS Excellence Scholarship 2027 - Indonesia (deadline 2027-03-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KBS%20Excellence%20Scholarship%202027%20-%20Indonesia",
-   "country": "Australia",
-   "provider": "Kaplan Business School Australia",
-   "source": "https://www.kbs.edu.au",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan tuition (kredit ke biaya kuliah; hanya tuition, tidak bisa ditukar uang)",
-    "amount": "2 beasiswa 50% (1 Bachelor of Business, 1 Bachelor of IT); juara 2 & 3 (runner-up) s.d. 30%",
-    "eligibility": "Paspor Indonesia; rata-rata nilai SMA kelas 12 (SMA3) min. 90% atau setara; memenuhi syarat akademik & bahasa Inggris KBS; punya Offer of Admission KBS untuk program sarjana Business atau IT mulai 2027; bukan mahasiswa bersponsor.",
-    "english_test": "Sesuai syarat bahasa Inggris KBS untuk program yang dipilih (boleh dipenuhi sebelum mulai kuliah)",
-    "deadline": "2027-03-31",
-    "notes": "Seleksi kompetitif: formulir + video kreatif orisinal 30 detik (Tahap 1), lalu wawancara akademik maks. 15 menit (Tahap 2). Tidak bisa digabung dengan beasiswa/diskon/promo KBS lain kecuali disetujui KBS tertulis. Daftar lewat konsultan Talented (formulir & video dikirim lewat konsultan). Kuota terbatas: pendaftaran ditutup lebih awal bila 80 aplikasi pertama sudah masuk, meski belum 31 Maret 2027 - daftar secepatnya."
-   }
-  },
-  {
-   "id": "jobs:2026-11-20-245",
-   "kind": "jobs",
-   "date": "2026-11-20",
-   "priority": 1,
-   "title": {
-    "id": "💼 245 lowongan kerja baru (Australia, Canada, Germany, New Zealand)",
-    "en": "💼 245 new part-time/student jobs (Australia, Canada, Germany, New Zealand)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนใหม่ 245 ตำแหน่ง (Australia, Canada, Germany, New Zealand)",
-    "vi": "💼 245 việc làm bán thời gian/sinh viên mới (Australia, Canada, Germany, New Zealand)",
-    "zh": "💼 245 个新的兼职/学生工作 (Australia, Canada, Germany, New Zealand)",
-    "ja": "💼 新しいアルバイト・学生向け求人 245 件 (Australia, Canada, Germany, New Zealand)",
-    "ko": "💼 새 파트타임/학생 일자리 245개 (Australia, Canada, Germany, New Zealand)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សថ្មី 245 (Australia, Canada, Germany, New Zealand)",
-    "fr": "💼 245 nouveaux jobs étudiants/temps partiel (Australia, Canada, Germany, New Zealand)",
-    "pt": "💼 245 novas vagas meio período/estudante (Australia, Canada, Germany, New Zealand)",
-    "es": "💼 245 nuevos empleos de medio tiempo/estudiante (Australia, Canada, Germany, New Zealand)",
-    "de": "💼 245 neue Teilzeit-/Studentenjobs (Australia, Canada, Germany, New Zealand)",
-    "it": "💼 245 nuovi lavori part-time/studenti (Australia, Canada, Germany, New Zealand)",
-    "nl": "💼 245 nieuwe bijbaantjes/studentenbanen (Australia, Canada, Germany, New Zealand)",
-    "ru": "💼 245 новых вакансий с частичной занятостью (Australia, Canada, Germany, New Zealand)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

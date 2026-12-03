@@ -9,7 +9,9 @@
 "au-onshore-application-charge-2026-11-28",
 "au-visa-fee-asean-2026-07",
 "ca-cap-2026",
+"ca-cap-2027-allocations",
 "ca-levels-2027-2029",
+"gb-bnu-sponsor-licence-revoked-2026-12-03",
 "nz-ac-2026-32",
 "nz-pswv-eligibility-2026-11-16",
 "nz-stgwv-2026-11-16",
@@ -6425,8 +6427,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:id-kemendikdasmen-chevening",
-"scholarship:id-kemdiktisaintek-doktor-penyelesaian-studi",
 "scholarship:au-utas-tasmanian-aurora-excellence",
 "scholarship:au-uon-vc-international-academic-merit-2027|open",
 "scholarship:au-uon-global-access-grant-2027|open",
@@ -6474,6 +6474,8 @@
 "jobs:2026-12-02-198",
 "jobs:2026-12-03-213",
 "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
-"jobs:2026-12-03-196"
+"jobs:2026-12-03-196",
+"news:gb-bnu-sponsor-licence-revoked-2026-12-03",
+"news:ca-cap-2027-allocations"
 ]
 }

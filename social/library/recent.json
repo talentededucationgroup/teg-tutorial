@@ -1,5 +1,15 @@
 {
  "items": [
+  "social/photos/96dc61e3a951ef67.jpg",
+  "social/library/topic-school/4.jpg",
+  "social/library/talented-umum/expo-gembala-baik-005.jpg",
+  "social/library/massey-university/1.jpg",
+  "social/library/massey-university/3.jpg",
+  "social/library/talented-umum/career-day-immanuel-012.jpg",
+  "social/photos/bcc575da2a33cafe.jpg",
+  "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
+  "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "social/photos/2da312dd2fad1f59.jpg",
   "social/library/topic-school/3.jpg",
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
@@ -9,14 +19,12 @@
   "social/library/talented-umum/career-day.jpg",
   "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-school/1.jpg",
-  "social/photos/bcc575da2a33cafe.jpg",
   "social/library/kaplan-business-school/b1.jpg",
   "social/library/kaplan-business-school/b2.jpg",
   "social/library/massey-university/2.jpg",
   "social/library/topic-school/5.jpg",
   "social/library/topic-school/6.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
-  "social/library/topic-school/4.jpg",
   "social/photos/e97f02c824d9fa48.jpg",
   "social/photos/1a6360f010f3b77c.jpg",
   "social/photos/5c16a7fcdf45d843.jpg",
@@ -48,11 +56,7 @@
   "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/talented-umum/seminar-pontianak-067.jpg",
-  "social/library/talented-umum/expo-gembala-baik-005.jpg",
-  "social/library/talented-umum/career-day-immanuel-012.jpg",
-  "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/topic-health/ed5614d8c6.jpg",
-  "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/69e6a34e609546a3.jpg"
  ],
  "by_seed": {
@@ -103,6 +107,14 @@
   "program:2026-12-03:b": "social/library/talented-umum/career-day.jpg",
   "trust:2026-12-03": "social/library/topic-school/2.jpg",
   "mix:2026-12-03:kuis": "social/library/talented-umum/career-day-immanuel-009.jpg",
-  "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open": "social/library/talented-umum/info-session-singkawang-125.jpg"
+  "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open": "social/library/talented-umum/info-session-singkawang-125.jpg",
+  "post:2026-12-04-panduan-studi": "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "site:2026-12-04:site-03": "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
+  "program:2026-12-04:a": "social/library/talented-umum/career-day-immanuel-012.jpg",
+  "program:2026-12-04:n": "social/library/massey-university/3.jpg",
+  "program:2026-12-04:n#2": "social/library/massey-university/1.jpg",
+  "mix:2026-12-04:kami": "social/library/talented-umum/expo-gembala-baik-005.jpg",
+  "news:gb-bnu-sponsor-licence-revoked-2026-12-03": "social/library/topic-school/4.jpg",
+  "news:ca-cap-2027-allocations": "social/photos/96dc61e3a951ef67.jpg"
  }
 }

@@ -585,6 +585,42 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "country": "NL",
    "file": "social/photos/26cd41bf8a55c9b4.jpg"
+  },
+  {
+   "place": "Toronto skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline,_Ontario_Canada.jpg",
+   "author": "Peter_Glyn",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "ANY",
+   "file": "social/photos/e7a39cafcc240577.jpg"
+  },
+  {
+   "place": "Toronto skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Toronto_skyline_-_2024_(54114665313).jpg",
+   "author": "Randolph Croft",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "country": "CA",
+   "file": "social/photos/9d9f039b5dbcf6dd.jpg"
+  },
+  {
+   "place": "Vancouver skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_BC.jpg",
+   "author": "Quintin Soloviev",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "country": "CA",
+   "file": "social/photos/ba4722443d3283fe.jpg"
+  },
+  {
+   "place": "Montreal skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "CA",
+   "file": "social/photos/96dc61e3a951ef67.jpg"
   }
  ]
 }

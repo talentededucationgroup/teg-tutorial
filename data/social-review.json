@@ -1648,25 +1648,25 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: PDF fee CIHE (CIHE-Australia-International-Course-Fees-2026-5-March.pdf) error server 2x; 2026_International_Course_Fees_v1.1.pdf ditolak (izin URL tidak terjawab); halaman kursus & /fees/ tanpa angka. AUD 3.850/term (Sydney) belum terverifikasi; pricelist Canberra AUD 4.500/term. | Run 14.10 WIB: PDF fee internasional CIHE 2026 (5 March) tetap error client_error; WebSearch domain cihe.edu.au hanya memberi judul dokumen tanpa angka.",
-    "A: halaman kursus cihe.edu.au: Master of Professional Accounting 1,5 tahun - cocok. Fee schedule berlabel 2026 (bukan 2027).",
-    "A2/D: logo CIHE & angka poster = caption, logo Talented terlihat; foto aula perpustakaan bergaya gothic (Wikimedia) - pastikan bukan kampus luar Australia."
+    "A: sumber resmi kini terbuka - CIHE 2026 International Course Fees v1.1 (Published March 2026): Master of Professional Accounting (CRICOS 114297H) 1,5 tahun, delivery NSW/ACT, Indicative Course Fee AUD 33.000 (= ±AUD 22.000/tahun), enrolment AUD 350, material AUD 400. Tidak ada rincian per term & tidak ada fee khusus Sydney.",
+    "A: caption 'mulai AUD 3.850/term' & 'estimasi ± AUD 15.400/tahun' ±30% di bawah fee resmi dan tidak bisa dicocokkan dengan sumber resmi (kemungkinan harga promo/agen - tidak boleh ditampilkan tanpa bukti promo resmi).",
+    "A2/D: logo CIHE & angka poster = caption, logo Talented terlihat; foto aula gothic (Wikimedia) - pastikan bukan kampus luar Australia."
    ],
-   "fix": "Cek ulang run berikutnya; bila PDF tetap tertutup, pemilik konfirmasi fee 2026/2027 CIHE Sydney dari brosur.",
-   "checked_at": "2026-12-03T14:10:00+07:00",
+   "fix": "Butuh pemilik: konfirmasi apakah AUD 3.850/term harga promo resmi CIHE Sydney (ada brosur/email); bila tidak, perbarui pricelist ke fee resmi AUD 33.000/kursus lalu poster dibuat ulang.",
+   "checked_at": "2026-12-03T19:05:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": "https://www.cihe.edu.au/wp-content/uploads/2026/02/CIHE-Australia-International-Course-Fees-2026-5-March.pdf"
+   "source": "https://www.cihe.edu.au/wp-content/uploads/2026/08/2026_International_Course_Fees_v1.1.pdf"
   },
   "program:2026-12-03:b": {
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi. | Run 14.10 WIB: WebSearch ulang - tidak ada situs resmi Nurse Training Australia; hasil hanya provider lain (IHNA, TAFE NSW) & StudyAustralia tanpa angka NTA.",
+    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi. | Run 14.10 WIB: WebSearch ulang - tidak ada situs resmi Nurse Training Australia; hasil hanya provider lain (IHNA, TAFE NSW) & StudyAustralia tanpa angka NTA. | Run 19.05 WIB: WebSearch ulang - tetap tidak ada situs resmi Nurse Training Australia (hanya StudyAustralia, TAFE NSW, IHNA, Alana Kaye).",
     "C/A: judul 'Certificate IV Kesehatan & Keperawatan' untuk Cert IV in Ageing Support (perawatan lansia, bukan keperawatan/nursing) bisa menyesatkan; label bidang dari scripts/program_posts.py.",
     "D: foto = spanduk Talented buram/terpotong (kualitas rendah)."
    ],
    "fix": "Butuh pemilik: link fee/brosur resmi NTA; pertimbangkan headline 'Aged Care / Perawatan Lansia' untuk Ageing Support.",
-   "checked_at": "2026-12-03T14:10:00+07:00",
+   "checked_at": "2026-12-03T19:05:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   },

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T06:46:15+07:00",
+ "version": "2026-12-03T07:21:22+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-03-213",
+   "kind": "jobs",
+   "date": "2026-12-03",
+   "priority": 1,
+   "title": {
+    "id": "💼 213 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "en": "💼 213 new overseas job listings (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 213 ตำแหน่ง (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "vi": "💼 213 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "zh": "💼 213 个新的海外职位 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "ja": "💼 海外の新着求人 213 件 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 213건 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 213 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "fr": "💼 213 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "pt": "💼 213 novas vagas no exterior (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "es": "💼 213 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "de": "💼 213 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "it": "💼 213 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "nl": "💼 213 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
+    "ru": "💼 213 новых вакансий за рубежом (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:tw-icdf-higher-education|open",
    "kind": "scholarship",
@@ -2863,31 +2888,6 @@
     "deadline": "",
     "notes": "Menurut T&C resmi (24 Jul 2026): skema pilot untuk intake Januari 2027 dan Januari 2028; aplikasi biasanya dibuka April dan tutup Mei pada tahun kedua studi (mis. 2028 untuk intake Jan 2027), jadwal dapat berubah. Berupa reimbursement satu kali (biasanya November) untuk tuition MBA saja. Tanggal pasti belum diumumkan. Daftar lewat konsultan Talented."
    }
-  },
-  {
-   "id": "jobs:2026-11-20-253",
-   "kind": "jobs",
-   "date": "2026-11-20",
-   "priority": 1,
-   "title": {
-    "id": "💼 253 lowongan kerja baru (Australia, Canada, France, Germany)",
-    "en": "💼 253 new part-time/student jobs (Australia, Canada, France, Germany)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนใหม่ 253 ตำแหน่ง (Australia, Canada, France, Germany)",
-    "vi": "💼 253 việc làm bán thời gian/sinh viên mới (Australia, Canada, France, Germany)",
-    "zh": "💼 253 个新的兼职/学生工作 (Australia, Canada, France, Germany)",
-    "ja": "💼 新しいアルバイト・学生向け求人 253 件 (Australia, Canada, France, Germany)",
-    "ko": "💼 새 파트타임/학생 일자리 253개 (Australia, Canada, France, Germany)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សថ្មី 253 (Australia, Canada, France, Germany)",
-    "fr": "💼 253 nouveaux jobs étudiants/temps partiel (Australia, Canada, France, Germany)",
-    "pt": "💼 253 novas vagas meio período/estudante (Australia, Canada, France, Germany)",
-    "es": "💼 253 nuevos empleos de medio tiempo/estudiante (Australia, Canada, France, Germany)",
-    "de": "💼 253 neue Teilzeit-/Studentenjobs (Australia, Canada, France, Germany)",
-    "it": "💼 253 nuovi lavori part-time/studenti (Australia, Canada, France, Germany)",
-    "nl": "💼 253 nieuwe bijbaantjes/studentenbanen (Australia, Canada, France, Germany)",
-    "ru": "💼 253 новых вакансий с частичной занятостью (Australia, Canada, France, Germany)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

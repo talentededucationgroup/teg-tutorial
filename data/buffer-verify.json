@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-03T23:28:48+00:00",
+ "checked_at": "2026-12-03T23:45:42+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -24,9 +24,9 @@
    "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-03T03:55:28.934Z",
-   "link": "https://www.instagram.com/p/DgeNmLFET_t/",
-   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
+   "sentAt": "2026-12-03T23:37:12.018Z",
+   "link": "https://www.instagram.com/p/DggU1K0mJy8/",
+   "text": "Tim onshore Talented di Sydney hadir di acara ASTR"
   },
   "instagram|reel": {
    "sentAt": "2026-12-03T00:23:20.113Z",

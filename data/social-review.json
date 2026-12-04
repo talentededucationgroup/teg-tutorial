@@ -1769,6 +1769,35 @@
    "checked_at": "2026-12-04T06:55:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/graduate-diploma-in-arts-GDART/"
+  },
+  "post:2026-w49-3": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: dicek 05/12/2026 ke witt.ac.nz: beasiswa NZD 2.500 untuk Bachelor of Applied Management intake 2027, otomatis untuk aplikasi baru, satu tahun saja, hangus bila ditunda (halaman International Scholarships); tuition NZD 23.942/tahun 'current for 2027 start dates' (International Prospectus 2027); intake 22 Feb & 19 Jul 2027, IELTS 6.0 no band <5.5 (halaman program). Hitungan 23.942/2 = 11.971 per semester dan 23.942-2.500 = 21.442 benar, diberi label 'sekitar'.",
+    "A2: poster WITT (logo WITT, New Plymouth, NZD 2.500, NZD 11.971/semester, Applied Management) cocok dengan caption.",
+    "B/C: tanpa nama master agent/komisi; tanpa klaim jaminan. E: link resmi ada, penutup Talented ada, 3 hashtag netral (#KuliahLuarNegeri), tanpa nomor telepon, istilah 'New Zealand' benar.",
+    "D: logo Talented terlihat, teks tidak terpotong. Catatan kecil: foto brosur WITT menampilkan mahasiswa berseragam perawat, sedangkan program Management - tidak menyesatkan karena judul & info jelas.",
+    "F: beasiswa resmi dengan angka jelas, sekolah NZ (fokus) = 4."
+   ],
+   "fix": "Opsional: lain kali pakai foto WITT bertema bisnis/kampus.",
+   "checked_at": "2026-12-05T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.witt.ac.nz/international-students/international-scholarships"
+  },
+  "mix:2026-12-05:testi": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: skor cocok dengan poster resmi VSA assets/testimoni-pte/pte-85.jpg (PTE Academic Overall 85, Speaking 90, Listening 80; nama, ID & foto disensor, tes 18 Jun 2026).",
+    "C: ada kalimat 'Hasil tiap siswa berbeda', tanpa jaminan skor. B: tanpa data pribadi siswa / rahasia bisnis.",
+    "D: logo Talented & VSA terlihat, teks tidak terpotong; foto acara (siswa dari belakang) tanpa identitas peserta tes. E: 3 hashtag, tanpa nomor telepon, link mock test & linktree.",
+    "F: format testimoni berulang (terakhir 26/11, >7 hari), skor baru PTE 85 = 3."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-05T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://info.talentededucationgroup.com/assets/testimoni-pte/pte-85.jpg"
   }
  }
 }

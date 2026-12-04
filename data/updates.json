@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04T17:28:18+07:00",
+ "version": "2026-12-04T18:20:27+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-04-197",
+   "kind": "jobs",
+   "date": "2026-12-04",
+   "priority": 1,
+   "title": {
+    "id": "💼 197 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 197 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 197 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 197 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 197 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 197 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 197건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 197 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 197 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 197 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 197 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 197 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 197 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 197 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 197 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-04-199",
    "kind": "jobs",
@@ -2823,45 +2848,6 @@
     "english_test": "Sesuai syarat masuk program Diploma SIM",
     "deadline": "2026-12-31",
     "notes": "Berlaku selama durasi minimum kursus, tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented. Dokumen (scan, di-zip): ijazah/transkrip/rapor (+ terjemahan Inggris), bukti bahasa Inggris (IELTS/TOEFL/PTE dll.), sertifikat kegiatan/prestasi (bila ada), personal statement, paspor, dan bukti aplikasi Diploma SIM."
-   }
-  },
-  {
-   "id": "scholarship:au-ucsh-welcome-success-reward-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: UCSH Welcome Success Reward 2027 (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UCSH%20Welcome%20Success%20Reward%202027",
-   "country": "Australia",
-   "provider": "University of Canberra – Sydney Hills (UCSH)",
-   "source": "https://www.canberra.edu.au",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Kredit tuition AUD 2.500 (satu kali, untuk biaya kuliah berikutnya; bukan diskon di awal, tidak bisa ditukar uang)",
-    "amount": "AUD 2.500",
-    "eligibility": "Paspor Indonesia (atau negara lain di daftar); Bachelor of Nursing (CRICOS 095076E) atau Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); terima offer, bayar deposit, dapat CoE, lalu ajukan visa pelajar (subclass 500) Oktober-Desember 2026 untuk mulai Februari atau Agustus 2027; apply dari luar Australia atau dari Greater Sydney.",
-    "english_test": "Sesuai syarat bahasa Inggris UCSH untuk program yang dipilih",
-    "deadline": "2026-12-31",
-    "notes": "Kredit diberikan setelah siswa lulus 2 semester berturut-turut (kuliah terus, progres akademik memenuhi, tidak ada tunggakan). Batal bila mundur, menunda, berhenti, atau pindah kampus. Tidak bisa digabung dengan beasiswa/diskon UCSH lain kecuali disetujui tertulis. Syarat lengkap: minta ke konsultan Talented sebelum menerima offer."
    }
   }
  ]

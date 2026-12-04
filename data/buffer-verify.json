@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-04T00:15:41+00:00",
+ "checked_at": "2026-12-04T03:15:18+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-04T00:12:00.298Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-04T03:12:05.054Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1755287129940784",
+   "text": "Charles Sturt University memberi potongan 15% tuit"
   },
   "facebook|reel": {
    "sentAt": "2026-12-04T00:11:40.204Z",
@@ -14,8 +14,8 @@
    "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   },
   "facebook|story": {
-   "sentAt": "2026-12-03T00:22:02.093Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI0MjY5NDM5ODEzNzk0MTU=/?view_single=1",
+   "sentAt": "2026-12-04T00:12:00.298Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE3Mzk4NDcyMzQyMDM5NDc=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,9 +24,9 @@
    "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
   },
   "instagram|feed": {
-   "sentAt": "2026-12-03T23:37:12.018Z",
-   "link": "https://www.instagram.com/p/DggU1K0mJy8/",
-   "text": "Tim onshore Talented di Sydney hadir di acara ASTR"
+   "sentAt": "2026-12-04T03:12:16.784Z",
+   "link": "https://www.instagram.com/p/DggtcjQlq8J/",
+   "text": "Charles Sturt University memberi potongan 15% tuit"
   },
   "instagram|reel": {
    "sentAt": "2026-12-04T00:12:44.983Z",
@@ -45,13 +45,13 @@
   },
   "tiktok|reel": {
    "sentAt": "2026-12-04T00:11:53.604Z",
-   "link": "https://tiktok.com/@talented.education/video/7715234669654002945",
+   "link": "https://www.tiktok.com/@talented.education/video/7715234669654002945?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   },
   "twitter|feed": {
-   "sentAt": "2026-12-04T00:12:40.649Z",
-   "link": "https://x.com/1511766381762531332/status/2128643612871131349",
-   "text": "Beasiswa 15% Charles Sturt University untuk Bachel"
+   "sentAt": "2026-12-04T03:12:17.889Z",
+   "link": "https://x.com/1511766381762531332/status/2128688816303067211",
+   "text": "S1 Business di Kaplan Business School sekitar AUD "
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",

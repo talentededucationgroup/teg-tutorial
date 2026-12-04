@@ -196,11 +196,11 @@ def derive_price(r):
 
 CTA = 'Download app Talented: pricelist.talentededucationgroup.com'
 CONFIDENTIAL = _re.compile(r'komisi|commission|master agent|bonus agen|incentive', _re.I)
-from secret_terms import HASHES as CONFIDENTIAL_HASHES, leaks as _leaks
+from secret_terms import leaks as _leaks
 
 
-def leaks(text, hashes=None):
-    return bool(CONFIDENTIAL.search(text)) or _leaks(text, CONFIDENTIAL_HASHES if hashes is None else hashes)
+def leaks(text):
+    return bool(CONFIDENTIAL.search(text)) or _leaks(text)
 VERIFIED_FILE = 'data/verified-prices.json'
 
 

@@ -5311,7 +5311,7 @@
   },
   {
    "no": 301,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "key": "program:2026-12-02:a",
    "file": "Talented Adelaide University Promo Desember 2026.png",
    "provider": "Adelaide University",
@@ -5319,14 +5319,14 @@
    "palette": "N4",
    "format": "Feed 4:5",
    "layout_name": "Foto lingkaran + blok warna",
-   "photo": "Foto: Szalax / Wikimedia Commons, CC0",
+   "photo": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
    "v": 13,
-   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
-   "font": "poppins",
+   "credit": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
+   "font": "anton",
    "deco": "rings",
-   "cta": "ticket",
-   "sig": "0079768d98cb",
-   "rendered_at": "2026-12-03T15:01:25+07:00"
+   "cta": "split",
+   "sig": "48446e2c6a91",
+   "rendered_at": "2026-12-04T22:13:39+07:00"
   },
   {
    "no": 301,
@@ -5596,7 +5596,7 @@
   },
   {
    "no": 301,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "key": "program:2026-12-04:a",
    "file": "Talented UTAS Promo Desember 2026.png",
    "provider": "UTAS",
@@ -5607,11 +5607,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
-   "deco": "stripes",
-   "cta": "app",
-   "sig": "42cd7c2fe607",
-   "rendered_at": "2026-12-04T06:23:14+07:00"
+   "font": "anton",
+   "deco": "dots",
+   "cta": "pill",
+   "sig": "3743324fa7c8",
+   "rendered_at": "2026-12-04T22:13:36+07:00"
   },
   {
    "no": 301,

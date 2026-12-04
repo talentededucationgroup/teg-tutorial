@@ -171,6 +171,10 @@ def posts(now, closing, back_days=3):
                 continue
             level, field, r = hist[(day, slot)]
             per = PER.get(str(r['period']).split(' ')[0], 'term')
+            # QA 04/12/2026 (program:2026-12-04:a UTAS Nursing, audit RE-06): universitas mempublikasikan biaya TAHUNAN; angka
+            # per term di pricelist = biaya tahunan / 4 (estimasi TEG, bukan jumlah tagihan resmi) -> sosmed pakai biaya per tahun.
+            if per == 'term' and 'university' in str(r['school']).lower() and r.get('annual') and abs(r['annual'] - 4 * r['tuition']) <= max(4, 0.01 * r['annual']):
+                per = 'tahun'; r = dict(r, tuition=r['annual'])
             lvl_id = {'Bachelor': 'S1', 'Master': 'S2', 'Certificate (NZ/negara lain)': 'Certificate',
                       'Graduate Diploma (NZ, Level 7)': 'Graduate Diploma', 'Graduate Certificate/Diploma (AU, AQF 8)': 'Graduate Diploma',
                       'Postgraduate Certificate/Diploma (NZ & negara lain)': 'Postgraduate Diploma'}.get(r['level'], r['level'])

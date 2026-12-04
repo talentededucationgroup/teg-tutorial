@@ -91,7 +91,12 @@ def part_b():
     res.append(('B06 Greenwich special schedule without official record -> HOLD', P.pricing_record(gw, TODAY, [REC]) is None))
     res.append(('B07 missing CTA in caption -> reject', not P.consistent(pr, cap.replace(P.CTA, ''), pr['hero'], pl, UT, ft)))
     res.append(('B07b missing CTA on poster footnote -> reject', not P.consistent(pr, cap, pr['hero'], pl, UT, '*Perkiraan.')))
-    res.append(('B08 confidential leakage (komisi / master agent name) -> reject', not P.consistent(pr, cap + ' komisi 30%', pr['hero'], pl, UT, ft) and not P.consistent(pr, cap + ' via Yes Education', pr['hero'], pl, UT, ft)))
+    import hashlib
+    fake = hashlib.sha256(b'contoh mitra rahasia').hexdigest()[:16]  # placeholder: real partner names are only stored as hashes
+    saved = set(P.CONFIDENTIAL_HASHES); P.CONFIDENTIAL_HASHES.add(fake)
+    leak_ok = not P.consistent(pr, cap + ' komisi 30%', pr['hero'], pl, UT, ft) and not P.consistent(pr, cap + ' via Contoh Mitra Rahasia', pr['hero'], pl, UT, ft) and P.consistent(pr, cap, pr['hero'], pl, UT, ft)
+    P.CONFIDENTIAL_HASHES.clear(); P.CONFIDENTIAL_HASHES.update(saved)
+    res.append(('B08 confidential leakage (komisi / hashed partner name) -> reject', leak_ok and len(P.CONFIDENTIAL_HASHES) >= 9))
     res.append(('B09 non-finite / invalid numbers -> HOLD', all(P.pricing_record(dict(UT, tuition=t), TODAY, [REC]) is None for t in (float('nan'), float('inf'), -1, 0, '10737.5', None)) and P.pricing_record(UT, TODAY, [rec(amount=float('nan'))]) is None))
     res.append(('B10 wrong campus (Hobart record, Sydney post) -> HOLD', P.pricing_record(UT, TODAY, [rec(campuses=['Hobart'])]) is None))
     res.append(('B11 onshore record for offshore post -> HOLD', P.pricing_record(UT, TODAY, [rec(side='Onshore')]) is None))

@@ -195,7 +195,22 @@ def derive_price(r):
 
 
 CTA = 'Download app Talented: pricelist.talentededucationgroup.com'
-CONFIDENTIAL = _re.compile(r'komisi|commission|master agent|yes ?edu|\bAIG\b|asia pacific group|\bAPG\b|upgrad|global study partners|bonus agen|incentive', _re.I)
+CONFIDENTIAL = _re.compile(r'komisi|commission|master agent|bonus agen|incentive', _re.I)
+# Nama mitra rahasia TIDAK ditulis di repo publik: hanya sidik sha256[:16] dari frasa huruf kecil (1-3 kata).
+CONFIDENTIAL_HASHES = set(['029d2ab4c8956349', '09d7e519c5f3dcc4', '229a4b0753f710dd', '4785977e0e0c03ef', '70b50f3421e61463', '76cfec1c272a6aa7', '813218b48346d249', 'e6ac4caa83d14c04', 'ecd14c1083a27c48'])
+
+
+def leaks(text, hashes=None):
+    import hashlib
+    hs = CONFIDENTIAL_HASHES if hashes is None else hashes
+    if CONFIDENTIAL.search(text):
+        return True
+    w = _re.findall(r"[a-z0-9]+", text.lower())
+    for n in (1, 2, 3):
+        for i in range(len(w) - n + 1):
+            if hashlib.sha256(' '.join(w[i:i + n]).encode()).hexdigest()[:16] in hs:
+                return True
+    return False
 VERIFIED_FILE = 'data/verified-prices.json'
 
 
@@ -278,7 +293,7 @@ def consistent(pr, cap, hero, per_line, r, footnote=''):
             return False
     if CTA not in cap or CTA not in footnote:
         return False
-    if CONFIDENTIAL.search(cap + ' ' + per_line + ' ' + footnote):
+    if leaks(cap + ' ' + per_line + ' ' + footnote):
         return False
     return True
 

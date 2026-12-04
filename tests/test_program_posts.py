@@ -57,7 +57,7 @@ TODAY = _dt.date(2026, 12, 5)
 UT = row(school='University of Tasmania (UTAS)', program='Bachelor of Nursing', level='Bachelor', period='Term', tuition=10737.5, annual=42950, side='Offshore')
 REC = {'id': 'utas', 'provider': 'University of Tasmania (UTAS)', 'program': 'Bachelor of Nursing', 'campuses': ['Sydney'], 'side': 'Offshore',
        'currency': 'AUD', 'amount': 42950, 'billing_period': 'tahun', 'annual_amount': 42950, 'academic_year': 2027, 'price_type': 'official',
-       'source_url': 'https://www.utas.edu.au/courses/h3o', 'verified_at': '2026-12-04', 'valid_from': '2026-12-04', 'valid_to': '2027-12-31', 'status': 'verified'}
+       'source_url': 'https://www.utas.edu.au/courses/h3o', 'source_ref': 'International tab: 2027 annual international student tuition fee', 'official_domains': ['utas.edu.au'], 'verified_at': '2026-12-04', 'valid_from': '2026-12-04', 'valid_to': '2027-12-31', 'status': 'verified'}
 
 
 def rec(**kw):
@@ -105,6 +105,12 @@ def part_b():
     res.append(('B09 non-finite / invalid numbers -> HOLD', all(P.pricing_record(dict(UT, tuition=t), TODAY, [REC]) is None for t in (float('nan'), float('inf'), -1, 0, '10737.5', None)) and P.pricing_record(UT, TODAY, [rec(amount=float('nan'))]) is None))
     res.append(('B10 wrong campus (Hobart record, Sydney post) -> HOLD', P.pricing_record(UT, TODAY, [rec(campuses=['Hobart'])]) is None))
     res.append(('B11 onshore record for offshore post -> HOLD', P.pricing_record(UT, TODAY, [rec(side='Onshore')]) is None))
+    res.append(('B12 verified_at not a real date -> HOLD', P.pricing_record(UT, TODAY, [rec(verified_at='2026-13-40')]) is None))
+    res.append(('B13 verified_at in the future -> HOLD', P.pricing_record(UT, TODAY, [rec(verified_at='2026-12-31')]) is None))
+    res.append(('B14 source not on provider official domain -> HOLD', P.pricing_record(UT, TODAY, [rec(source_url='https://www.agent-portal.example/utas')]) is None))
+    res.append(('B15 missing source reference -> HOLD', P.pricing_record(UT, TODAY, [rec(source_ref='')]) is None))
+    res.append(('B16 conflicting fee year (biaya 2026 + 2027) -> reject', not P.consistent(pr, cap + ' biaya kuliah 2026 lebih murah', pr['hero'], pl, UT, ft)))
+    res.append(('B17 confidential term only on poster text -> reject', not P.consistent(pr, cap, pr['hero'], pl, UT, ft, 'S1 NURSING via Contoh Mitra Rahasia')))
     for n, g in res:
         print('PASS' if g else 'FAIL', n)
     return sum(g for _, g in res), len(res)

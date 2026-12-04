@@ -273,6 +273,7 @@ def posts(now, closing, back_days=3):
                 det.append(f"🗣 Bahasa Inggris: {eng}")
             lines.append('\n'.join(det))
             lines.append(f"Cek dana awal, total biaya studi & saran rekening koran untuk visa di pricelist Talented (gratis): {url}\n\n*Perkiraan. Biaya final mengikuti offer letter resmi sekolah.")
+            lines.append("Download app Talented: pricelist.talentededucationgroup.com")  # AP-05: CTA baku
             lines.append("Scan QR di gambar atau klik link di bio untuk konsultasi gratis.")
             tags = '#KuliahDiNewZealand #StudyInNewZealand #TalentedEducation' if r['country'] == 'NZ' else '#KuliahDiAustralia #StudyInAustralia #TalentedEducation'
             cap = '\n\n'.join(lines) + '\n\n' + closing['text'] + '\n\n' + tags

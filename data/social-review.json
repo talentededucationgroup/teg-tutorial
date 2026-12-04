@@ -1736,22 +1736,25 @@
    "source": null
   },
   "program:2026-12-04:a": {
-   "verdict": "LOLOS",
-   "score": 3,
+   "verdict": "REVISI",
+   "score": 2,
    "reasons": [
-    "A (terverifikasi 04/12/2026 22:13 WIB, WebFetch utas.edu.au/courses/h3o): '2027 annual international student tuition fee: $42,950 AUD'; lokasi kursus mencantumkan Sydney (selain Cradle Coast, Hobart, Launceston). Judul, poster & caption kini memakai biaya PER TAHUN resmi (AUD 42.950/tahun), bukan estimasi per term (generator diperbaiki commit abc5815).",
-    "A (terverifikasi sebelumnya): syarat Inggris Nursing IELTS 7.0 (W 6.5) / PTE 63 sesuai halaman English language requirements UTAS.",
-    "A2/D: poster & caption cocok (UTAS, Sydney, AUD 42.950 per tahun, 3 tahun); logo Talented & UTAS jelas; label *Perkiraan ada.",
-    "Riwayat: putusan REVISI sebelumnya (angka 10.738/term & kampus Sydney belum terverifikasi) diselesaikan."
+    "AP-05 (audit 04/12/2026, diterapkan 05/12/2026 00:50 WIB): harga & periode poster = caption (AUD 42.950 per tahun, 3 tahun, UTAS, Sydney) TETAPI label tahun biaya resmi belum ada (\"2027 international tuition fee\") dan CTA baku \"Download app Talented: pricelist.talentededucationgroup.com\" belum ada di poster. Ditahan sampai poster & caption memuat keduanya."
    ],
-   "fix": "",
-   "checked_at": "2026-12-04T22:20:00+07:00",
+   "fix": "Tambahkan label \"biaya kuliah internasional 2027\" di poster & caption dan CTA baku; render ulang kartu.",
+   "checked_at": "2026-12-05T00:50:00+07:00",
    "model": "claude (perbaikan atas permintaan pemilik)",
    "source": "https://www.utas.edu.au/courses/h3o",
    "previous": {
-    "verdict": "REVISI",
-    "checked_at": "2026-12-04T18:58:00+07:00",
-    "fix": "Cek ulang biaya 2027 & kampus Sydney di halaman resmi UTAS run berikutnya; bila tetap tertutup, pemilik kirim fee schedule UTAS."
+    "verdict": "LOLOS",
+    "score": 3,
+    "reasons": [
+     "A (terverifikasi 04/12/2026 22:13 WIB, WebFetch utas.edu.au/courses/h3o): '2027 annual international student tuition fee: $42,950 AUD'; lokasi kursus mencantumkan Sydney (selain Cradle Coast, Hobart, Launceston). Judul, poster & caption kini memakai biaya PER TAHUN resmi (AUD 42.950/tahun), bukan estimasi per term (generator diperbaiki commit abc5815).",
+     "A (terverifikasi sebelumnya): syarat Inggris Nursing IELTS 7.0 (W 6.5) / PTE 63 sesuai halaman English language requirements UTAS.",
+     "A2/D: poster & caption cocok (UTAS, Sydney, AUD 42.950 per tahun, 3 tahun); logo Talented & UTAS jelas; label *Perkiraan ada.",
+     "Riwayat: putusan REVISI sebelumnya (angka 10.738/term & kampus Sydney belum terverifikasi) diselesaikan."
+    ],
+    "checked_at": "2026-12-04T22:20:00+07:00"
    }
   },
   "program:2026-12-04:n": {

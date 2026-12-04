@@ -1,0 +1,26 @@
+{
+ "note": "AP-07 (audit 05/12/2026): harga resmi terverifikasi untuk promo program otomatis. Tanpa catatan 'verified' + 'official' yang masih berlaku, postingan program DITAHAN (fail closed). Satu catatan = provider + program + kampus + offshore/onshore. Isi hanya dari situs/dokumen resmi; jangan dari portal agen.",
+ "updated": "2026-12-05",
+ "records": [
+  {
+   "id": "utas-h3o-sydney-offshore-2027",
+   "provider": "University of Tasmania (UTAS)",
+   "program": "Bachelor of Nursing",
+   "program_code": "H3O (CRICOS 102253H)",
+   "campuses": ["Sydney"],
+   "side": "Offshore",
+   "currency": "AUD",
+   "amount": 42950,
+   "billing_period": "tahun",
+   "annual_amount": 42950,
+   "academic_year": 2027,
+   "price_type": "official",
+   "source_url": "https://www.utas.edu.au/courses/h3o",
+   "source_ref": "International tab: '2027 annual international student tuition fee: $42,950 AUD'; indicative total AUD 135,400 (screenshot AP-04, 04/12/2026)",
+   "verified_at": "2026-12-04",
+   "valid_from": "2026-12-04",
+   "valid_to": "2027-12-31",
+   "status": "verified"
+  }
+ ]
+}

@@ -147,7 +147,7 @@ HE_LEVELS = ('Bachelor', 'Master', 'Doctor', 'Graduate Certificate/Diploma (AU, 
              'Postgraduate Certificate/Diploma (NZ & negara lain)')
 
 
-def pricing_record(r):
+def derive_price(r):
     """AP-07 (audit 04/12/2026): SATU catatan harga terstruktur untuk poster DAN caption. Mengembalikan None (fail closed)
     bila mata uang, nominal, periode atau kecocokan dengan estimasi per tahun tidak jelas.
     - Pendidikan tinggi (Bachelor/Master/Graduate) yang disimpan per term = biaya tahunan / 4 (estimasi TEG, bukan
@@ -193,13 +193,92 @@ def pricing_record(r):
             'hero': f"{cur} {money(amount)}", 'basis': 'per tahun (biaya resmi tahunan)' if per == 'tahun' else f'per {per}'}
 
 
-def consistent(pr, cap, hero, per_line, r):
-    """Poster (hero + baris periode) dan caption harus memuat nominal & periode yang sama; pendidikan tinggi tidak boleh 'per term'."""
-    if hero != pr['hero'] or hero not in cap:
+
+CTA = 'Download app Talented: pricelist.talentededucationgroup.com'
+CONFIDENTIAL = _re.compile(r'komisi|commission|master agent|yes ?edu|\bAIG\b|asia pacific group|\bAPG\b|upgrad|global study partners|bonus agen|incentive', _re.I)
+VERIFIED_FILE = 'data/verified-prices.json'
+
+
+def load_verified():
+    import os
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), VERIFIED_FILE)
+    try:
+        return json.load(open(p, encoding='utf-8')).get('records', [])
+    except (OSError, ValueError):
+        return []
+
+
+def _finite(x):
+    import math
+    return isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x) and x > 0
+
+
+def verified_for(r, today, records):
+    """Catatan harga resmi yang cocok & masih berlaku, atau None. Semua syarat wajib (fail closed)."""
+    for v in records or []:
+        if v.get('provider') != r.get('school') or v.get('program') != r.get('program') or v.get('side') != r.get('side'):
+            continue
+        if r.get('city') not in (v.get('campuses') or []):
+            continue
+        if v.get('status') != 'verified' or v.get('price_type') != 'official':
+            return None
+        if not str(v.get('source_url') or '').startswith('https://') or not v.get('verified_at'):
+            return None
+        if not isinstance(v.get('academic_year'), int) or not _finite(v.get('amount')) or not _finite(v.get('annual_amount')):
+            return None
+        if v.get('currency') != {'AU': 'AUD', 'NZ': 'NZD'}.get(r.get('country')):
+            return None
+        try:
+            vf, vt = datetime.date.fromisoformat(v['valid_from']), datetime.date.fromisoformat(v['valid_to'])
+        except (KeyError, TypeError, ValueError):
+            return None
+        if not (vf <= today <= vt):
+            return None
+        if v.get('billing_period') not in ('tahun', 'semester', 'trimester', 'term', 'program'):
+            return None
+        return v
+    return None
+
+
+def pricing_record(r, today=None, records=None):
+    """AP-07 v2: harga yang dipromosikan HARUS dari catatan resmi terverifikasi (data/verified-prices.json).
+    derive_price() (cek aritmetika pricelist) tetap jalan; bila pricelist tidak cocok dengan harga resmi -> tahan."""
+    today = today or datetime.date.today()
+    if any(not _finite(r.get(k)) for k in ('tuition', 'annual')):
+        return None
+    if 'greenwich' in str(r.get('school') or '').lower() and not verified_for(r, today, records if records is not None else load_verified()):
+        return None  # jadwal bayar khusus (±6x/tahun): hanya dengan catatan resmi
+    v = verified_for(r, today, records if records is not None else load_verified())
+    if not v:
+        return None  # tanpa bukti harga resmi = HOLD
+    d = derive_price(r)
+    if not d or abs(float(d['annual']) - float(v['annual_amount'])) > max(4, 0.01 * float(v['annual_amount'])):
+        return None  # pricelist belum sama dengan harga resmi
+    per = v['billing_period']
+    return {'currency': v['currency'], 'amount': float(v['amount']), 'period': per, 'annual': float(v['annual_amount']), 'total': None,
+            'year': v['academic_year'], 'hero': f"{v['currency']} {money(v['amount'])}", 'source': v['source_url'], 'verified_at': v['verified_at'],
+            'price_type': 'official', 'basis': f"biaya kuliah internasional {v['academic_year']} (resmi)"}
+
+
+def consistent(pr, cap, hero, per_line, r, footnote=''):
+    """Poster (hero, baris periode, footnote) & caption: nominal, periode, tahun akademik, CTA baku sama; tanpa info rahasia."""
+    if not pr or hero != pr['hero'] or hero not in cap:
         return False
-    if pr['period'] not in ('program',) and f"per {pr['period']}" not in per_line:
-        return False
+    per = pr['period']
+    if per != 'program':
+        if f"per {per}" not in per_line or not _re.search(_re.escape(hero) + r'\s?/\s?' + per + r'\b', cap):
+            return False
+        if _re.search(_re.escape(hero) + r'\s?/\s?(?!' + per + r'\b)\w+', cap):
+            return False
     if r.get('level') in HE_LEVELS and _re.search(r'/\s?term\b|per term', cap + ' ' + per_line, _re.I):
+        return False
+    if pr.get('year'):
+        y = str(pr['year'])
+        if y not in per_line or y not in cap:
+            return False
+    if CTA not in cap or CTA not in footnote:
+        return False
+    if CONFIDENTIAL.search(cap + ' ' + per_line + ' ' + footnote):
         return False
     return True
 
@@ -234,7 +313,7 @@ def posts(now, closing, back_days=3):
             if (day, slot) not in hist:
                 continue
             level, field, r = hist[(day, slot)]
-            pr = pricing_record(r)
+            pr = pricing_record(r, day)
             if not pr:  # AP-07: harga tidak bisa dinyatakan dengan yakin -> postingan TIDAK dibuat (fail closed)
                 continue
             per, r = pr['period'], dict(r, tuition=pr['amount'])
@@ -250,18 +329,19 @@ def posts(now, closing, back_days=3):
             head = f"{lvl_id} {fid} di {r['city']}"
             cur = pr['currency']
             hero = pr['hero']
+            yl = f" (biaya kuliah internasional {pr['year']})" if pr.get('year') else ''
             promo = str(r.get('note', '')) if 'promo' in str(r.get('note', '')).lower() else ''
             sch = (r.get('scholarship') or {}).get('type')
             q = urllib.request.quote(r['school'])
             url = f"{SITE}/?lang=id&q={q}"
             lines = []
             if slot == 'n':
-                lines.append(f"🇳🇿 {head} mulai {hero}/{per}! Kuliah di New Zealand: kampus aman & ramah, boleh kerja paruh waktu sesuai aturan visa pelajar. Info: {closing['lt']}")
+                lines.append(f"🇳🇿 {head} mulai {hero}/{per}{yl}! Kuliah di New Zealand: kampus aman & ramah, boleh kerja paruh waktu sesuai aturan visa pelajar. Info: {closing['lt']}")
             elif slot == 'b':
-                lines.append(f"🇦🇺 Jurusan yang dibutuhkan di Australia: {fid}.\nMenurut Jobs and Skills Australia (Occupation Shortage List 2025), bidang kesehatan, pendidikan, konstruksi & trades termasuk yang masih kekurangan tenaga kerja. Info: {closing['lt']}")
+                lines.append(f"🇦🇺 Jurusan yang dibutuhkan di Australia: {fid}.\nMenurut Jobs and Skills Australia (Occupation Shortage List 2025), bidang kesehatan, pendidikan, konstruksi & trades termasuk yang masih kekurangan tenaga kerja.\n{head} mulai {hero}/{per}{yl}. Info: {closing['lt']}")
             else:
-                lines.append(f"🔥 {head} mulai {hero}/{per}! Info: {closing['lt']}")
-            det = [f"🏫 {r['school']}", f"📚 {r['program']}", f"⏱ {dur_id(r['duration'])} · " + (f"biaya seluruh program ± {cur} {money(r['programTotal'])}" if r.get('programTotal') else f"estimasi ± {cur} {money(r['annual'])}/tahun")]
+                lines.append(f"🔥 {head} mulai {hero}/{per}{yl}! Info: {closing['lt']}")
+            det = [f"🏫 {r['school']}", f"📚 {r['program']}", f"⏱ {dur_id(r['duration'])} · " + (f"biaya seluruh program ± {cur} {money(r['programTotal'])}" if r.get('programTotal') else (f"biaya resmi {pr['year']}: {cur} {money(pr['annual'])}/tahun" if pr.get('year') else f"estimasi ± {cur} {money(r['annual'])}/tahun"))]
             if promo:
                 det.append(f"🎁 {promo}")
             elif sch == 'Seleksi':
@@ -272,22 +352,23 @@ def posts(now, closing, back_days=3):
                     eng = eng[:110].rsplit(' ', 1)[0].rstrip(' /(,;') + '…'
                 det.append(f"🗣 Bahasa Inggris: {eng}")
             lines.append('\n'.join(det))
-            lines.append(f"Cek dana awal, total biaya studi & saran rekening koran untuk visa di pricelist Talented (gratis): {url}\n\n*Perkiraan. Biaya final mengikuti offer letter resmi sekolah.")
-            lines.append("Download app Talented: pricelist.talentededucationgroup.com")  # AP-05: CTA baku
+            lines.append(f"Cek dana awal, total biaya studi & saran rekening koran untuk visa di pricelist Talented (gratis): {url}\n\nBiaya lain (OSHC, visa, material) di app. Biaya final mengikuti offer letter resmi sekolah.")
+            lines.append(CTA)  # AP-05: CTA baku
             lines.append("Scan QR di gambar atau klik link di bio untuk konsultasi gratis.")
             tags = '#KuliahDiNewZealand #StudyInNewZealand #TalentedEducation' if r['country'] == 'NZ' else '#KuliahDiAustralia #StudyInAustralia #TalentedEducation'
             cap = '\n\n'.join(lines) + '\n\n' + closing['text'] + '\n\n' + tags
             # QA 29/11/2026 (CHS 'AUD 7.800' tanpa periode): baris periode bayar SELALU baris info pertama (layout hanya
             # menggambar 2 baris info; dulu slot b menggeser baris periode ke posisi ke-3 sehingga hilang dari poster)
             per_line = (f"seluruh program · {dur_id(r['duration'])}" if r.get('programTotal')
-                        else f"per {per} · ± {cur} {money(r['annual'])}/tahun" if per != 'tahun' else f"per tahun · {dur_id(r['duration'])}")
-            info = [per_line, r['school']]  # QA 27/11/2026: nama sekolah jangan terpotong
-            if not consistent(pr, cap, hero, per_line, r):  # AP-07: poster & caption wajib dari catatan harga yang sama
+                        else f"per {per} · biaya internasional {pr['year']}" if per != 'tahun' else f"per tahun · biaya internasional {pr['year']}")
+            info = [per_line, f"{r['program']} · {dur_id(r['duration'])}", r['school']]  # AP-05: nama program di poster; nama sekolah jangan terpotong
+            foot = ("Jurusan dibutuhkan di Australia (JSA 2025) · " if slot == 'b' else '') + CTA
+            if not consistent(pr, cap, hero, per_line, r, foot):  # AP-07: poster & caption wajib dari catatan harga yang sama
                 continue
             out.append({"id": f"program:{day.isoformat()}:{slot}", "kind": "promo", "date": day.isoformat(),
                         "title": {"id": head + ' mulai ' + hero + '/' + per}, "caption": cap, "country": r['country'], "provider": r['school'],
-                        "spec": {"headline": head.upper(), "hero": hero, "info": info[:2],
-                                 "footnote": ("Jurusan dibutuhkan di Australia (JSA 2025) · " if slot == 'b' else '') + "*Perkiraan. pricelist.talentededucationgroup.com",
+                        "spec": {"headline": head.upper(), "hero": hero, "info": info[:3],
+                                 "footnote": foot,
                                  "topic": topic_for('Health Management' if r.get('subfield') == 'Health Management' else field, day, slot, r['country'])},
-                        "url": url, "source": None})
+                        "url": url, "source": pr.get('source'), "price_record": {k: pr.get(k) for k in ('currency', 'amount', 'period', 'annual', 'year', 'source', 'verified_at', 'price_type')}})
     return out

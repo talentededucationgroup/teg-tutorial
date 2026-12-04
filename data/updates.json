@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04T06:49:59+07:00",
+ "version": "2026-12-04T07:11:01+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-04-199",
+   "kind": "jobs",
+   "date": "2026-12-04",
+   "priority": 1,
+   "title": {
+    "id": "💼 199 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "en": "💼 199 new overseas job listings (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 199 ตำแหน่ง (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "vi": "💼 199 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "zh": "💼 199 个新的海外职位 (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 199 件 (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 199건 (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 199 (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "fr": "💼 199 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "pt": "💼 199 novas vagas no exterior (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "es": "💼 199 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "de": "💼 199 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "it": "💼 199 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "nl": "💼 199 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)",
+    "ru": "💼 199 новых вакансий за рубежом (Germany, Australia, United Kingdom, Canada, Switzerland, France, Spain, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
    "kind": "news",
@@ -2837,46 +2862,6 @@
     "english_test": "Sesuai syarat bahasa Inggris UCSH untuk program yang dipilih",
     "deadline": "2026-12-31",
     "notes": "Kredit diberikan setelah siswa lulus 2 semester berturut-turut (kuliah terus, progres akademik memenuhi, tidak ada tunggakan). Batal bila mundur, menunda, berhenti, atau pindah kampus. Tidak bisa digabung dengan beasiswa/diskon UCSH lain kecuali disetujui tertulis. Syarat lengkap: minta ke konsultan Talented sebelum menerima offer."
-   }
-  },
-  {
-   "id": "scholarship:au-greenwich-elicos-vet-package-voucher-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Greenwich: voucher AUD 500 paket ELICOS + VET (deadline 2027-12-31)",
-    "en": "🎓 Scholarship open: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "th": "🎓 เปิดรับทุน: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "vi": "🎓 Học bổng đang mở: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "zh": "🎓 奖学金开放申请：Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "ja": "🎓 奨学金募集中：Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "ko": "🎓 장학금 모집 중: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "fr": "🎓 Bourse ouverte : Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "pt": "🎓 Bolsa aberta: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "es": "🎓 Beca abierta: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "de": "🎓 Stipendium offen: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "it": "🎓 Borsa aperta: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "nl": "🎓 Beurs open: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: Greenwich: AUD 500 voucher for ELICOS + VET packages (deadline 2027-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Greenwich%3A%20voucher%20AUD%20500%20paket%20ELICOS%20%2B%20VET",
-   "country": "Australia",
-   "provider": "Greenwich College",
-   "source": "https://www.greenwichcollege.edu.au",
-   "facts": {
-    "levels": [
-     "Short course/Non-gelar",
-     "Diploma/Vokasi"
-    ],
-    "coverage": "Voucher hadiah AUD 500 untuk siswa (dibayarkan setelah visa terbit dan siswa mulai belajar)",
-    "amount": "AUD 500",
-    "eligibility": "Siswa offshore dari negara Asia (Assessment Level 1 & 2) - tanyakan konsultan Talented apakah berlaku untuk Anda; paket ELICOS min. 18 minggu + min. 2 kursus VET atau Bachelor Greenwich Higher Education; booking mulai 1 Juli 2026; VET mulai paling lambat 31 Desember 2027.",
-    "english_test": "Lewat paket ELICOS Greenwich",
-    "deadline": "2027-12-31",
-    "notes": "Kampus Sydney, Melbourne, Brisbane, Gold Coast, Perth, Adelaide. Flyer juga mencantumkan \"No Enrolment Fee\" - konfirmasi detailnya ke konsultan Talented. Flyer resmi Greenwich versi 4, benar per 02/11/2026."
    }
   }
  ]

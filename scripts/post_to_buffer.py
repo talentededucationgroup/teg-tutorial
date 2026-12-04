@@ -122,7 +122,7 @@ OAI = os.environ.get('OPENAI_API_KEY', '').strip()
 CHECKLIST = """Kamu PEMERIKSA KEDUA (QA) postingan sosmed Talented Education Group (agen pendidikan luar negeri). Nilai SATU postingan.
 Gagal salah satu = bukan LOLOS:
 A. Fakta/angka/tanggal di judul, poster & caption harus cocok dengan TEKS SUMBER RESMI yang diberikan (bila ada). Sumber harus domain resmi kampus/pemerintah. Deadline/promo tidak boleh sudah lewat (tanggal hari ini diberikan). Biaya ditulis per semester/term/trimester bila ada biaya.
-B. RAHASIA BISNIS: tidak boleh ada nama/link master agent atau agregator (Yes Education, yesedugroup, AIG, upGrad, GSP, APG, Asia Pacific Group), portal agen, komisi, harga agen, "potongan agent", catatan internal, data/foto siswa.
+B. RAHASIA BISNIS: tidak boleh ada nama/link master agent atau agregator mana pun (daftar nama ada di sistem internal; teks yang memuatnya sudah diblok otomatis sebelum QA), portal agen, komisi, harga agen, "potongan agent", catatan internal, data/foto siswa.
 C. Tidak ada klaim "pasti visa", "dijamin", jaminan skor, "termurah se-...". "Sponsored" hanya untuk pengiklan berbayar.
 D. Poster: logo Talented terlihat, teks tidak terpotong/bertabrakan parah, foto tanpa tulisan mengganggu, tidak menyesatkan.
 E. Caption: bahasa Indonesia wajar, ada link resmi bila menyebut ketentuan, penutup Talented ada, maks 3 hashtag, tanpa nomor telepon.

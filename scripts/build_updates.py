@@ -275,8 +275,7 @@ LT = 'https://linktr.ee/talentededucationgroup'
 HASH = {'AU': '#KuliahDiAustralia', 'NZ': '#KuliahDiNewZealand', 'GB': '#KuliahDiInggris', 'CA': '#KuliahDiKanada'}
 
 
-SECRET = re.compile(r"yes\s*edu|yesedugroup|\baig\b|australian\s+international\s+group|upgrad|\bgsp\b|\bapg\b|asia\s+pacific\s+group|"
-                    r"potongan\s+agen|komisi\s+agen|agent\s+commission|master\s+agent|harga\s+agen|agent\s+price|special\s+price\s+agent", re.I)
+from secret_terms import SECRET  # nama mitra disimpan sebagai sidik hash (tidak tertulis di repo publik)
 
 
 def official_link(e):

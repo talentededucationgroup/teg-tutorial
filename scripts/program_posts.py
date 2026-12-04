@@ -140,6 +140,67 @@ def pick(rows, level, field, city, used):
     return None
 
 
+HE_LEVELS = ('Bachelor', 'Master', 'Doctor', 'Graduate Certificate/Diploma (AU, AQF 8)', 'Graduate Diploma (NZ, Level 7)',
+             'Postgraduate Certificate/Diploma (NZ & negara lain)')
+
+
+def pricing_record(r):
+    """AP-07 (audit 04/12/2026): SATU catatan harga terstruktur untuk poster DAN caption. Mengembalikan None (fail closed)
+    bila mata uang, nominal, periode atau kecocokan dengan estimasi per tahun tidak jelas.
+    - Pendidikan tinggi (Bachelor/Master/Graduate) yang disimpan per term = biaya tahunan / 4 (estimasi TEG, bukan
+      tagihan resmi) -> ditampilkan PER TAHUN (semua provider, bukan hanya nama 'University').
+    - Trimester/semester harus cocok dengan biaya tahunan (x3 / x2, toleransi 15%)."""
+    try:
+        amount = float(r.get('tuition') or 0); annual = float(r.get('annual') or 0)
+    except (TypeError, ValueError):
+        return None
+    cur = r.get('currency')
+    exp = {'AU': 'AUD', 'NZ': 'NZD'}.get(r.get('country'))
+    if not exp or cur not in (None, '', exp):
+        return None
+    cur = exp
+    if amount <= 0 or annual <= 0:
+        return None
+    p0 = str(r.get('period') or '').split(' ')[0]
+    per = PER.get(p0)
+    if not per or per == 'unit':
+        return None
+    if r.get('programTotal'):
+        tot = float(r['programTotal'])
+        return {'currency': cur, 'amount': tot, 'period': 'program', 'annual': annual, 'total': tot,
+                'hero': f"{cur} {money(tot)}", 'basis': 'biaya seluruh program'}
+    if per == 'term':
+        k = 4
+        if r.get('level') in HE_LEVELS:
+            if abs(annual - k * amount) > max(4, 0.01 * annual):
+                return None  # angka per term bukan turunan biaya tahunan -> tidak jelas, tahan
+            per, amount = 'tahun', annual
+        elif abs(annual - k * amount) > 0.15 * annual and 'rata-rata' not in str(r.get('note') or ''):
+            return None
+    elif per in ('trimester', 'semester'):
+        k = 3 if per == 'trimester' else 2
+        if abs(annual - k * amount) > 0.15 * annual:
+            return None
+    elif per == 'tahun':
+        if abs(annual - amount) > max(4, 0.01 * annual):
+            return None
+    elif per == 'program':
+        return None  # kursus sekali bayar tanpa programTotal: tidak jelas
+    return {'currency': cur, 'amount': amount, 'period': per, 'annual': annual, 'total': None,
+            'hero': f"{cur} {money(amount)}", 'basis': 'per tahun (biaya resmi tahunan)' if per == 'tahun' else f'per {per}'}
+
+
+def consistent(pr, cap, hero, per_line, r):
+    """Poster (hero + baris periode) dan caption harus memuat nominal & periode yang sama; pendidikan tinggi tidak boleh 'per term'."""
+    if hero != pr['hero'] or hero not in cap:
+        return False
+    if pr['period'] not in ('program',) and f"per {pr['period']}" not in per_line:
+        return False
+    if r.get('level') in HE_LEVELS and _re.search(r'/\s?term\b|per term', cap + ' ' + per_line, _re.I):
+        return False
+    return True
+
+
 def posts(now, closing, back_days=3):
     rows = load()
     out = []
@@ -170,11 +231,10 @@ def posts(now, closing, back_days=3):
             if (day, slot) not in hist:
                 continue
             level, field, r = hist[(day, slot)]
-            per = PER.get(str(r['period']).split(' ')[0], 'term')
-            # QA 04/12/2026 (program:2026-12-04:a UTAS Nursing, audit RE-06): universitas mempublikasikan biaya TAHUNAN; angka
-            # per term di pricelist = biaya tahunan / 4 (estimasi TEG, bukan jumlah tagihan resmi) -> sosmed pakai biaya per tahun.
-            if per == 'term' and 'university' in str(r['school']).lower() and r.get('annual') and abs(r['annual'] - 4 * r['tuition']) <= max(4, 0.01 * r['annual']):
-                per = 'tahun'; r = dict(r, tuition=r['annual'])
+            pr = pricing_record(r)
+            if not pr:  # AP-07: harga tidak bisa dinyatakan dengan yakin -> postingan TIDAK dibuat (fail closed)
+                continue
+            per, r = pr['period'], dict(r, tuition=pr['amount'])
             lvl_id = {'Bachelor': 'S1', 'Master': 'S2', 'Certificate (NZ/negara lain)': 'Certificate',
                       'Graduate Diploma (NZ, Level 7)': 'Graduate Diploma', 'Graduate Certificate/Diploma (AU, AQF 8)': 'Graduate Diploma',
                       'Postgraduate Certificate/Diploma (NZ & negara lain)': 'Postgraduate Diploma'}.get(r['level'], r['level'])
@@ -185,8 +245,8 @@ def posts(now, closing, back_days=3):
                 pl_ = str(r['program']).lower()
                 fid = 'Early Childhood' if 'early childhood' in pl_ else 'Community Services' if 'community' in pl_ else fid
             head = f"{lvl_id} {fid} di {r['city']}"
-            cur = r.get('currency') or ('NZD' if r['country'] == 'NZ' else 'AUD')
-            hero = f"{cur} {money(r['tuition'])}"
+            cur = pr['currency']
+            hero = pr['hero']
             promo = str(r.get('note', '')) if 'promo' in str(r.get('note', '')).lower() else ''
             sch = (r.get('scholarship') or {}).get('type')
             q = urllib.request.quote(r['school'])
@@ -218,6 +278,8 @@ def posts(now, closing, back_days=3):
             per_line = (f"seluruh program · {dur_id(r['duration'])}" if r.get('programTotal')
                         else f"per {per} · ± {cur} {money(r['annual'])}/tahun" if per != 'tahun' else f"per tahun · {dur_id(r['duration'])}")
             info = [per_line, r['school']]  # QA 27/11/2026: nama sekolah jangan terpotong
+            if not consistent(pr, cap, hero, per_line, r):  # AP-07: poster & caption wajib dari catatan harga yang sama
+                continue
             out.append({"id": f"program:{day.isoformat()}:{slot}", "kind": "promo", "date": day.isoformat(),
                         "title": {"id": head + ' mulai ' + hero + '/' + per}, "caption": cap, "country": r['country'], "provider": r['school'],
                         "spec": {"headline": head.upper(), "hero": hero, "info": info[:2],

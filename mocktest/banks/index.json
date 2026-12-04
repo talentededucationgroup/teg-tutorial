@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28c",
+ "version": "2026-12-04a",
  "tests": [
   {
    "id": "ielts",
@@ -19,7 +19,7 @@
    "icon": "🎧",
    "ready": true,
    "desc": {
-    "id": "Reading & Listening dinilai otomatis (Talented Pearson PTE Elite Partner 2026)",
+    "id": "Reading & Listening dinilai otomatis",
     "en": "Auto-marked Reading & Listening"
    }
   },

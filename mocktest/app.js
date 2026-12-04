@@ -43,18 +43,57 @@ function shareBar(id,label,url,msg){const enc=encodeURIComponent;return `<sectio
 function bindShare(){$$('[data-nshare]').forEach(b=>b.onclick=()=>{const url=b.dataset.nshare,msg=b.dataset.msg;if(navigator.share){navigator.share({title:document.title,text:msg,url}).catch(()=>{})}else{const c=b.parentNode.querySelector('[data-copy]');c&&c.click()}});
  $$('[data-copy]').forEach(b=>b.onclick=()=>{const url=b.dataset.copy,ok=()=>{const m=b.parentNode.querySelector('.copied');if(m){m.hidden=false;setTimeout(()=>m.hidden=true,1800)}};try{navigator.clipboard.writeText(url).then(ok,()=>{prompt(t('copy_link'),url)})}catch(e){prompt(t('copy_link'),url)}})}
 const CAT={ielts:'en',pte:'en',jlpt:'ja',topik:'ko',hsk:'zh'};
+/* Homepage A+ Revisi 2 (02/12/2026): desain lulus audit. Semua gaya di bawah .home-v2 (style.css), tanpa mengubah token global.
+   Fungsi lama tetap: kategori, buka file .tegmock, kembali ke website Talented, Mode Guru, share (WA/Telegram/Facebook/bawaan/salin), pasang app, konsultasi. */
+const HV_ICON={resume:'<path d="M3 7h6l2 2h10v10H3z"/><path d="M12 12v5M9.5 14.5L12 17l2.5-2.5"/>',app:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7M9 11l3 3 3-3"/>',teacher:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',back:'<path d="M15 18l-6-6 6-6"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>',chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>',check:'<path d="M5 12l5 5 9-10"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',level:'<path d="M5 20v-6M12 20V9M19 20V4"/>',mark:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'};
+function hvI(n,s){return `<svg class="hv-i" viewBox="0 0 24 24" width="${s||18}" height="${s||18}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HV_ICON[n]}</svg>`}
+/* data kartu: durasi = jumlah timer bank versi ini (IELTS 30+60+60+14+2 review, PTE 80+30+35, TOPIK 40+60, JLPT 90-165, HSK 32-80 per level) */
+function hvCard(x){const m=n=>t('hv_min').replace('{n}',n),D=d=>t('hv_dur').replace('{d}',d),PL=d=>t('hv_per_level').replace('{d}',d);
+  const C={ielts:{g:'EN',sub:t('hv_sub_ielts'),lv:t('hv_lv_ielts'),dur:D(m(166)),sk:'Listening · Reading · Writing · Speaking',mk:t('hv_mk_ielts')},
+    pte:{g:'EN',sub:t('hv_sub_pte'),lv:t('hv_lv_pte'),dur:D(m(145)),sk:'Speaking & Writing · Reading · Listening',mk:t('hv_mk_pte')},
+    jlpt:{g:'日',sub:'Japanese-Language Proficiency Test',lv:'N5 – N1',dur:D(PL(m('90–165'))),sk:t('hv_sk_jlpt'),mk:t('hv_mk_auto')},
+    topik:{g:'한',sub:'Test of Proficiency in Korean',lv:t('hv_lv_topik'),dur:D(m(100)),sk:'듣기 Listening · 읽기 Reading',mk:t('hv_mk_auto')},
+    hsk:{g:'中',sub:'Hanyu Shuiping Kaoshi',lv:'HSK 1 – 3',dur:D(PL(m('32–80'))),sk:'听力 Listening · 阅读 Reading · 书写 Writing (HSK 3)',mk:t('hv_mk_auto')}}[x.id]||{g:x.icon||'',sub:L(x.desc),lv:'',dur:'',sk:'',mk:''};
+  return `<a class="hv-card" data-cat="${CAT[x.id]||'all'}" href="?test=${x.id}&lang=${LANG}"><span class="hv-ch"><span class="hv-glyph" aria-hidden="true">${esc(C.g)}</span><span class="hv-status ${x.ready?'ok':'soon'}">${x.ready?hvI('check',13):''}${esc(x.ready?t('available'):t('coming_soon'))}</span></span>
+  <span class="hv-name"><b>${esc(x.title)}</b><small>${esc(C.sub)}</small></span>
+  <span class="hv-chips">${C.lv?`<span class="hv-chip">${hvI('level',14)}${esc(C.lv)}</span>`:''}${C.dur?`<span class="hv-chip">${hvI('clock',14)}${esc(C.dur)}</span>`:''}</span>
+  ${C.sk?`<span class="hv-skills">${esc(C.sk)}</span>`:''}${C.mk?`<span class="hv-mark">${hvI('mark',14)}<span>${esc(C.mk)}</span></span>`:''}
+  <span class="hv-go">${esc(t('start'))} ${hvI('arrow')}</span></a>`}
 function home(){
   document.title=t('free_mock')+' - Victory Scholars Academy';
-  app().innerHTML=header(t('free_mock'),esc(t('home_sub')))+`<div class="acts top"><a class="btn back" href="${backHref()}" id="backSite">← ${esc(t('back_site'))}</a> ${fileBtn('hFile','📥 '+t('open_file'))} <button class="btn app-dl" id="appDl" type="button">📲 ${esc(t('app_download'))}</button></div><h2 class="choose">${esc(t('choose_test'))}</h2><div class="tabs cats" role="tablist">${['all','en','ja','ko','zh'].filter(c=>c==='all'||IDX.tests.some(x=>(CAT[x.id]||'all')===c)).map(c=>`<button type="button" role="tab" class="tab" data-cat="${c}" aria-selected="false">${esc(t('tab_'+c))}</button>`).join('')}</div><div class="grid">${IDX.tests.map(x=>`<a class="card test" data-cat="${CAT[x.id]||'all'}" href="?test=${x.id}&lang=${LANG}"><span class="flag">${x.icon||''}</span><b>${esc(x.title)}</b><small>${esc(L(x.desc))}</small><span class="status ${x.ready?'ok':'soon'}">${x.ready?esc(t('available')):esc(t('coming_soon'))}</span></a>`).join('')}</div>
-${shareBar('shHome',t('invite_title'),pageUrl(),t('invite_msg').replace('{test}',t('all_free')))}
-  <section class="note">${esc(t('disclaimer'))}<br><a href="?mode=guru&lang=${LANG}">👩‍🏫 ${esc(t('teacher_mode'))}</a></section>`+footer();
+  const tr=t('hv_tr');const cats=['all','en','ja','ko','zh'].filter(c=>c==='all'||IDX.tests.some(x=>(CAT[x.id]||'all')===c));
+  app().innerHTML=`<div class="home-v2">
+<header class="hv-top"><div class="hv-wrap hv-hbar"><a class="hv-brand" href="?lang=${LANG}"><img src="${BASE}vsa-logo.png" alt="Victory Scholars Academy" onerror="this.remove()"><span><b>Victory Scholars Academy</b><small>${esc(t('sponsored_by'))} <img src="${BASE}logo.png" alt="" onerror="this.remove()"> Talented Education Group</small></span></a>
+<label class="hv-lang"><span class="hv-vh">Language</span>🌐 <select id="langSel">${LANGS.map(l=>`<option value="${l}"${l===LANG?' selected':''}>${UI._langnames?UI._langnames[l]:l}</option>`).join('')}</select></label></div>
+<div class="hv-spm">${esc(t('sponsored_by'))} <img src="${BASE}logo.png" alt="" onerror="this.remove()"> <b>Talented Education Group</b></div></header>
+<section class="hv-hero"><div class="hv-wrap hv-hgrid"><div>
+<p class="hv-kick">${esc(t('hv_kicker'))}</p><h1>${esc(t('hv_title'))}</h1>${tr&&tr!=='-'?`<p class="hv-tr">${esc(tr)}</p>`:''}
+<p class="hv-sub">${esc(t('hv_sub'))}</p><p class="hv-hcta"><a class="hv-btn hv-prim" href="#hvTests">${esc(t('hv_cta_tests'))} ${hvI('arrow')}</a></p>
+<ul class="hv-trust"><li>${hvI('check',16)} ${esc(t('hv_t1'))}</li><li>${hvI('check',16)} ${esc(t('hv_t2'))}</li><li>${hvI('check',16)} ${esc(t('hv_t3'))}</li><li>${hvI('check',16)} ${esc(t('hv_t4'))}</li></ul></div>
+<nav class="hv-qa" aria-label="${esc(t('hv_quick'))}"><h2>${esc(t('hv_quick'))}</h2>
+<label class="hv-tile hv-t1">${hvI('resume',20)}<span><b>${esc(t('hv_resume'))}</b><small>${esc(t('hv_resume_h'))}</small></span><input type="file" id="hFile" class="vh"></label>
+<a class="hv-tile hv-t2" href="?mode=guru&lang=${LANG}">${hvI('teacher',20)}<span><b>${esc(t('teacher_mode'))}</b><small>${esc(t('hv_teacher_h'))}</small></span></a>
+<button class="hv-tile hv-t3" id="appDl" type="button">${hvI('app',20)}<span><b>${esc(t('hv_install'))}</b><small>${esc(t('hv_install_h'))}</small></span></button></nav>
+</div></section>
+<section class="hv-main" id="hvTests"><div class="hv-wrap">
+<div class="hv-sech"><h2>${esc(t('choose_test'))}</h2><a class="hv-back" href="${backHref()}" id="backSite">${hvI('back')} ${esc(t('back_site'))}</a></div>
+<div class="tabs cats hv-cats" role="tablist">${cats.map(c=>`<button type="button" role="tab" class="tab" data-cat="${c}" aria-selected="false"><span class="hv-l">${esc(t('tab_'+c))}</span><span class="hv-s">${esc(c==='all'?t('tab_all'):t('hv_cat_'+c))}</span></button>`).join('')}</div>
+<div class="hv-grid">${IDX.tests.map(hvCard).join('')}</div>
+<div class="hv-share">${shareBar('shHome',t('invite_title'),pageUrl(),t('invite_msg').replace('{test}',t('all_free')))}<p class="hv-note">${esc(t('hv_share_note'))}</p></div>
+<section class="hv-cta"><div><h3>${esc(t('hv_cta_t'))}</h3><p>${esc(t('hv_cta_s'))}</p></div><a class="hv-btn hv-gold" href="https://linktr.ee/talentededucationgroup" target="_blank" rel="noopener">${hvI('chat')} ${esc(t('ask_consultant'))}</a></section>
+</div></section>${homeFooter()}</div>`;
   bindLang(); bindFile('hFile',openStudentFile);
-  const setCat=c=>{$$('.tabs.cats .tab').forEach(b=>{const on=b.dataset.cat===c;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});$$('.grid .card.test').forEach(a=>a.hidden=!(c==='all'||a.dataset.cat===c))};
+  const setCat=c=>{$$('.tabs.cats .tab').forEach(b=>{const on=b.dataset.cat===c;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});$$('.hv-grid .hv-card').forEach(a=>a.hidden=!(c==='all'||a.dataset.cat===c))};
   $$('.tabs.cats .tab').forEach(b=>b.onclick=()=>setCat(b.dataset.cat));
   const qc=Q.get('cat'); setCat(['en','ja','ko','zh'].includes(qc)?qc:'all');
   bindShare(); appPrompt(); appDlBtn();
   $('#backSite').onclick=e=>{try{if(document.referrer&&new URL(document.referrer).host.includes('talentededucationgroup')&&history.length>1){e.preventDefault();history.back()}}catch(_){}};
 }
+/* footer khusus homepage (tanpa klaim Pearson); footer() halaman lain tidak diubah */
+function homeFooter(){return `<footer class="hv-foot"><div class="hv-wrap hv-fgrid"><div class="hv-brand"><img src="${BASE}vsa-logo.png" alt="" onerror="this.remove()"><span><b>Victory Scholars Academy</b><small>${esc(t('sponsored_by'))} <img src="${BASE}logo.png" alt="" onerror="this.remove()"> Talented Education Group</small></span></div>
+<div class="hv-fdisc"><p>${esc(t('hv_disc'))}</p><p>${esc(t('disclaimer'))}</p>
+<details class="hv-priv"><summary>${hvI('shield',15)} ${esc(t('hv_privacy'))}</summary><p>${esc(t('privacy'))}</p></details>
+<p class="hv-fmeta"><span>${esc(t('hv_version'))} ${esc(IDX.version||'')}</span><a href="?mode=guru&lang=${LANG}">${esc(t('teacher_mode'))}</a><span>© Talented Education Group</span></p></div></div></footer>`}
 function footer(){return `<footer><p>${esc(t('footer_vsa'))}</p><p><a class="btn gold" href="https://linktr.ee/talentededucationgroup" target="_blank" rel="noopener">💬 ${esc(t('ask_consultant'))}</a></p><p class="small">© Talented Education Group · ${esc(t('privacy'))}</p></footer>`}
 function testPage(){
   try{history.replaceState({mock:'test'},'')}catch(e){}
@@ -98,7 +137,7 @@ function startSection(i,exam){
   let n=0; parts.forEach(p=>(p.questions||[]).forEach(q=>{q.n=++n;q.kind=q.kind||p.slot;q._tr=p.transcript||'';q._pass=p.passage||''; if(q.options&&q.shuffle!==false&&['mcq','multi'].includes(q.type)){const idx=shuffle(q.options.map((_,k)=>k));q._map=idx;q._opts=idx.map(k=>q.options[k])}else q._opts=q.options}));
   RUN={name:CAND,rid:FULL?FULL.rid:newRid(),sec,secIdx:i,parts,ids,answers:{},exam,start:Date.now(),limit:(sec.minutes+(sec.review_minutes||0))*60,cur:0,done:false,audioPlayed:{},speech:{},saveId:FULL?FULL.saveId:null,round:ROUND};
   markSeen(BANK.id,ids);
-  window.onbeforeunload=()=>RUN&&!RUN.done?true:null;
+  unloadGuard();
   const go=()=>{if(!RUN||RUN.done)return;RUN.start=Date.now();renderRun();tick();scrollTo(0,0)};
   if(hasSpeak(sec))micCheck(go);else go();
 }
@@ -137,11 +176,11 @@ function renderRun(){
   const passage=p.passage?`<article class="passage">${p.passage}</article>`:'';
   app().innerHTML=`<div class="runbar"><b>${esc(BANK.title)} · ${esc(L(sec.title))}${FULL?` <span class="fullpos">(${FULL.pos+1}/${FULL.def.sections.length})</span>`:''}</b><span id="timer" class="timer">--:--</span><span class="rbtns"><button class="btn ghost small" id="saveTop" title="${esc(t('save_later'))}" aria-label="${esc(t('save_later'))}">💾</button> <button class="btn" id="submit">${esc(t('submit'))}</button></span></div>
   <nav class="tabs">${tabs}</nav>
-  <div class="run ${p.passage?'split':''}">${passage}<div class="qs">${RUN.round&&RUN.cur===0?`<p class="flash" role="status">🔄 ${esc(t('round_new'))}</p>`:''}${p.text_only?`<p class="warnc">⚠ ${esc(t('text_only'))}</p>`:''}${p.instructions?`<p class="ins">${L(p.instructions)}</p>`:''}${BANK.ai&&(p.questions||[]).some(q=>q.type==='speak')?`<p class="small ainote">🤖 ${esc(t('speech_note'))}${(window.SpeechRecognition||window.webkitSpeechRecognition)?'':' <b>'+esc(t('speech_unsupported'))+'</b>'}</p>`:''}${audio}${groups.map(g=>`${g.g?`<p class="ins">${g.g}</p>`:''}${g.qs.map(q=>qHTML(q,p)).join('')}`).join('')}
+  <div class="run ${p.passage?'split':''}">${passage}<div class="qs">${RUN.round&&RUN.cur===0?`<p class="flash" role="status">🔄 ${esc(t('round_new'))}</p>`:''}${p.text_only?`<p class="warnc">⚠ ${esc(t('text_only'))}</p>`:''}${p.instructions?`<p class="ins">${L(p.instructions)}</p>`:''}${(p.questions||[]).some(q=>q.type==='speak')?`<p class="small ainote" id="spInfo"></p>${BANK.ai?`<p class="small ainote">🤖 ${esc(t('speech_note'))}</p>`:''}`:''}${audio}${groups.map(g=>`${g.g?`<p class="ins">${g.g}</p>`:''}${g.qs.map(q=>qHTML(q,p)).join('')}`).join('')}
   <p class="flowst" id="flowst"></p><div class="navbtns">${RUN.cur>0&&!IT?`<button class="btn ghost" data-go="-1">← ${esc(t('prev'))}</button>`:''}${IT?`<span class="small itpos">${esc(t('item'))} ${RUN.cur+1} / ${RUN.parts.length} · ${esc(t('no_back'))}</span>`:''}${RUN.cur<RUN.parts.length-1?`<button class="btn" data-go="1">${esc(t('next'))} →</button>`:`<button class="btn" id="submit2">${esc(t('submit'))}</button>`}</div>
-  <div class="toolrow"><button class="btn ghost" id="saveLater">💾 ${esc(t('save_later'))}</button> <button class="btn ghost" id="sendT">📤 ${esc(t('send_teacher'))}</button><small>${esc(t('save_note'))}</small></div></div></div>
+  <div class="toolrow"><button class="btn ghost" id="saveLater">💾 ${esc(t('save_later'))}</button> <button class="btn ghost" id="sendT">📤 ${esc(t('send_teacher'))}</button><small>${esc(t('save_note'))} ${esc(t('send_teacher_note'))}</small></div></div></div>
   <div id="confirm" class="modal" hidden><div class="box"><p>${esc(t('confirm_submit'))}</p><p id="unans" class="small"></p><button class="btn" id="yes">${esc(t('submit'))}</button> <button class="btn ghost" id="no">${esc(t('back'))}</button></div></div>`;
-  bindRun(); tickOnce(); autoFlow(p);
+  speechInfo($('#spInfo')); bindRun(); tickOnce(); autoFlow(p);
 }
 function tickOnce(){const left=RUN.limit-(Date.now()-RUN.start)/1000;const el=$('#timer');if(el)el.textContent=fmt(left)}
 function save(e){if(!RUN||RUN.done)return;const el=e.target;const m=(el.name||'').match(/^q(\d+)$/);
@@ -182,8 +221,18 @@ function runSpeakQ(q,done){if(!RUN||RUN.done)return;const sp0=RUN.speech[q.n];if
   if(q.prep>0){let s=q.prep;barRun(q,q.prep,'prep');const upd=()=>{if(e.st)e.st.textContent='⏳ '+t('beginning_in').replace('{n}',s)};upd();
     const iv=setInterval(()=>{s--;if(s<=0){clearInterval(iv);go()}else upd()},1000);FLOW.push(iv)}
   else go()}
+/* PRIV-13 (02/12/2026): pengenal suara HANYA di perangkat (processLocally). Tidak ada pengenalan suara eksternal.
+   Bila tidak tersedia: tanpa teks ucapan, rekaman tetap lokal untuk dinilai guru; soal tidak dihitung salah (max 0). */
+/* SPEECH_LOCAL_TRY=false (02/12/2026): di Chromium 153 uji, SpeechRecognition.available({processLocally:true}) dan start() dengan processLocally=true
+   membuat tab CRASH. Sampai diuji aman di HP/laptop fisik, pengenal suara tidak dipakai sama sekali: rekaman lokal + penilaian guru. */
+const SPEECH_LOCAL_TRY=false;
+let SPEECH_LOCAL=null;
+async function speechLocal(){if(SPEECH_LOCAL)return SPEECH_LOCAL;const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let r={ok:false,lang:''};
+  try{if(SPEECH_LOCAL_TRY&&SR&&typeof SR.available==='function'){for(const lg of ['en-AU','en-GB','en-US']){const st=await SR.available({langs:[lg],processLocally:true});if(st==='available'){r={ok:true,lang:lg};break}}}}catch(_){}
+  return SPEECH_LOCAL=r}
+function speechInfo(el){if(!el)return;el.textContent='🎙 '+t('speech_local_checking');speechLocal().then(r=>{el.textContent='🎙 '+t(r.ok?'speech_local_on':'speech_local_off')})}
 function recordAuto(q,done){const n=q.n;const e=recEls(q);if(!e.box||!RUN||RUN.done)return;
-  const sp=RUN.speech[n]={t0:Date.now(),secs:0,conf:0,pauses:0,unsupported:!(window.SpeechRecognition||window.webkitSpeechRecognition)};const AUD=(RUN.audio=RUN.audio||{});
+  const LOC=SPEECH_LOCAL&&SPEECH_LOCAL.ok?SPEECH_LOCAL:null;const sp=RUN.speech[n]={t0:Date.now(),secs:0,conf:0,pauses:0,unsupported:!LOC};const AUD=(RUN.audio=RUN.audio||{});
   const fin=(msg)=>{sp.secs=(Date.now()-sp.t0)/1000;sp.done=1;const x=recEls(q);if(x.box){x.box.classList.remove('on','prep');x.box.classList.add('done');if(x.st)x.st.textContent='✓ '+t('rec_completed')+(msg?' · '+msg:'');if(x.bar)x.bar.style.width='100%';if(x.end)x.end.remove()}
     const fs=$('#flowst');if(fs)fs.textContent='';done&&setTimeout(done,800)};
   barRun(q,q.speak||30,'on');if(e.st)e.st.textContent='● '+t('recording');if(e.end)e.end.hidden=false;
@@ -193,15 +242,15 @@ function recordAuto(q,done){const n=q.n;const e=recEls(q);if(!e.box||!RUN||RUN.d
   try{try{mediaRec=new MediaRecorder(MIC,{audioBitsPerSecond:32000})}catch(_){mediaRec=new MediaRecorder(MIC)}}catch(_){mediaRec={state:'recording',stop(){this.state='inactive';fin(t('no_mic_rec'))}};return}
   mediaRec.ondataavailable=ev=>{if(ev.data&&ev.data.size)ch.push(ev.data)};
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let finals=[],confs=[],lastEnd=Date.now();
-  if(SR){try{recog=new SR();recog.lang='en-AU';recog.continuous=true;recog.interimResults=false;recog.maxAlternatives=1;
+  if(SR&&LOC){try{recog=new SR();recog.processLocally=true;recog.lang=LOC.lang;recog.continuous=true;recog.interimResults=false;recog.maxAlternatives=1;
     recog.onresult=ev=>{for(let k=ev.resultIndex;k<ev.results.length;k++){const r=ev.results[k];if(r.isFinal){finals.push(r[0].transcript);if(r[0].confidence)confs.push(r[0].confidence);const now=Date.now();if(now-lastEnd>3000&&finals.length>1)sp.pauses++;lastEnd=now;sp.lastAt=now}}
       RUN.answers[n]=finals.join(' ').trim();sp.conf=confs.length?confs.reduce((x,y)=>x+y,0)/confs.length:0};
-    recog.onerror=ev=>{if(ev.error==='not-allowed'||ev.error==='service-not-allowed'||ev.error==='audio-capture')sp.unsupported=true};
+    recog.onerror=ev=>{if(['not-allowed','service-not-allowed','audio-capture','language-not-supported','network'].includes(ev.error))sp.unsupported=true};
     recog.onend=()=>{if(mediaRec&&mediaRec.state==='recording'){try{recog.start()}catch(_){}}};
     recog.start()}catch(_){sp.unsupported=true}}
   const mr=mediaRec;
   mr.onstop=()=>{clearTimeout(recTimer);const rr=recog;recog=null;if(rr){try{rr.stop()}catch(_){}}
-    if(ch.length){const bl=new Blob(ch,{type:mr.mimeType||'audio/webm'});q._rec=URL.createObjectURL(bl);if(bl.size<1400000){try{const fr=new FileReader();fr.onload=()=>{AUD[n]=String(fr.result)};fr.readAsDataURL(bl)}catch(_){}}}fin(why)};
+    if(ch.length){const bl=new Blob(ch,{type:mr.mimeType||'audio/webm'});q._rec=URL.createObjectURL(bl);if(bl.size<1400000){try{const fr=new FileReader();fr.onload=()=>{AUD[n]=String(fr.result)};fr.readAsDataURL(bl)}catch(_){}}else sp.big=1}fin(why)};
   mr.start();
   // PTE: microphone closes after ~3 s of silence (also if the candidate does not start speaking within 3 s)
   if(BANK.flow==='item'){try{const AC=window.AudioContext||window.webkitAudioContext;if(!ACX)ACX=new AC();const an=ACX.createAnalyser();an.fftSize=1024;const src=ACX.createMediaStreamSource(MIC);src.connect(an);const buf=new Float32Array(an.fftSize);let quiet=0;
@@ -213,9 +262,9 @@ function speakFlow(p){const qs=(p.questions||[]).filter(q=>q.type==='speak');let
 // microphone check before any section with speaking (like the PTE "Microphone check" screen)
 function hasSpeak(sec){return (sec.slots||[]).some(sl=>(sl.sets||sl.items||[]).some(g=>(g.questions||[]).some(q=>q.type==='speak')))}
 function micCheck(go){if(micLive()){go();return}
-  app().innerHTML=`<section class="card miccheck"><h2>🎙 ${esc(t('mic_check_title'))}</h2><p>${esc(t('mic_check_body'))}</p><div class="micmeter"><i id="mlvl"></i></div><p id="mst" class="small">${esc(t('mic_asking'))}</p>
+  app().innerHTML=`<section class="card miccheck"><h2>🎙 ${esc(t('mic_check_title'))}</h2><p>${esc(t('mic_check_body'))}</p><p class="small ainote" id="spInfo"></p><div class="micmeter"><i id="mlvl"></i></div><p id="mst" class="small">${esc(t('mic_asking'))}</p>
   <div class="acts"><button class="btn" id="mGo" disabled>${esc(t('mic_start'))}</button> <button class="btn ghost" id="mRetry" hidden>↻ ${esc(t('mic_retry'))}</button> <button class="btn ghost" id="mBack">← ${esc(t('back'))}</button></div>
-  <p class="small"><a href="#" id="mSkip">${esc(t('mic_skip'))}</a></p></section>`;scrollTo(0,0);
+  <p class="small"><a href="#" id="mSkip">${esc(t('mic_skip'))}</a></p></section>`;speechInfo($('#spInfo'));scrollTo(0,0);
   let iv=null;const stopMeter=()=>{clearInterval(iv)};
   const ask=async()=>{$('#mst').textContent=t('mic_asking');$('#mRetry').hidden=true;
     try{if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomedia');MIC=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
@@ -258,6 +307,10 @@ function scoreQ(q,ans,speech){const a=(ans||RUN.answers)[q.n];
   }
   return {got:0,max:0};
 }
+/* V1 (usulan 02/12/2026): IELTS L/R (score.type 'table') - bagian dikerjakan tapi SEMUA jawaban kosong = band 0 (definisi resmi: tidak menjawab).
+   Jawaban salah tetap memakai tabel (0 benar tapi ada jawaban = band terendah tabel). */
+function isBlankAns(v){if(v==null)return true;if(typeof v==='string')return !v.trim();if(Array.isArray(v))return !v.length;if(typeof v==='object')return !Object.values(v).some(x=>!isBlankAns(x));return false}
+function tableBlank(sec,rows,ans){return !!(sec.score&&sec.score.type==='table'&&rows.length&&rows.every(x=>isBlankAns((ans||{})[x.q.n])))}
 function conv(sec,raw,max){const sc=sec.score;if(!sc)return '';
   if(sc.type==='table'){const v=raw*(sc.base||max)/max;for(const [min,band] of sc.table){if(v>=min)return band}return sc.table[sc.table.length-1][1]}
   if(sc.type==='scale'){return Math.round(sc.min+(sc.max-sc.min)*raw/max)}
@@ -304,11 +357,13 @@ function aiScore(q,a,speech){const txt=String(a||'').trim();const w=toks(txt);
   return {got:r1(got),max,ai:1,fb:`${t('ai_form')} ${r1(form)}/${maxF} · ${t('ai_content')} ${r1(content)}/2 · ${t('ai_grammar')} ${r1(gram)}/2 · ${t('ai_vocab')} ${r1(vocab)}/2 · ${n} ${t('words')} (${lo}-${hi})`}}
 function skillEstOf(sec,rows){let skillEst=null;if(sec.auto&&sec.skill_by_type){skillEst={};const agg={};rows.forEach(x=>{if(!x.s||!x.s.max)return;const k=sec.skill_by_type[x.q.type];if(!k)return;agg[k]=agg[k]||[0,0];agg[k][0]+=x.s.got;agg[k][1]+=x.s.max});Object.entries(agg).forEach(([k,v])=>skillEst[k]=conv(sec,v[0],v[1]))}return skillEst}
 function repOf(f){return Object.assign({},BANK.report||{},f.report||{})}
-function finish(timeout){if(!RUN||RUN.done)return;RUN.done=true;clearFlow();window.onbeforeunload=null;if(mediaRec&&mediaRec.state==='recording')mediaRec.stop();
+function finish(timeout){if(!RUN||RUN.done)return;RUN.done=true;clearFlow();unloadGuard();if(mediaRec&&mediaRec.state==='recording')mediaRec.stop();
   const sec=RUN.sec;let raw=0,max=0;const rows=[];
+  /* RC: tanpa pengenal suara lokal, soal Speaking tanpa transkrip (termasuk yang dilewati) = belum dapat dinilai otomatis (guru menilai), bukan 0 */
+  if(sec.auto&&sec.skill_by_type&&!(SPEECH_LOCAL&&SPEECH_LOCAL.ok)){RUN.speech=RUN.speech||{};RUN.parts.forEach(p=>(p.questions||[]).forEach(q=>{if(q.type!=='speak'||q.kind==='pi')return;const a=RUN.answers[q.n];if(a&&String(a).trim())return;const sp=RUN.speech[q.n]=RUN.speech[q.n]||{};sp.unsupported=true}))}
   RUN.parts.forEach(p=>(p.questions||[]).forEach(q=>{if(!sec.auto){rows.push({q,p});return}const s=scoreQ(q);raw+=s.got;max+=s.max;rows.push({q,p,s})}));
   markSeen(BANK.id,RUN.ids);
-  const est=sec.auto?conv(sec,raw,max):'';
+  const est=sec.auto?(tableBlank(sec,rows,RUN.answers)?0:conv(sec,raw,max)):'';
   const skillEst=skillEstOf(sec,rows);
   const used=Math.min(RUN.limit,(Date.now()-RUN.start)/1000);
   raw=r1(raw);const res={secIdx:RUN.secIdx,sec,raw,max,est,skillEst,used,timeout,rows,parts:RUN.parts,answers:RUN.answers,speech:RUN.speech||{},audio:RUN.audio||{}};
@@ -321,7 +376,7 @@ function interstitial(res){const nx=BANK.sections[FULL.def.sections[FULL.pos]];
   app().innerHTML=header(L(FULL.def.title),'')+`<section class="card inter"><p class="okline">✓ ${esc(L(res.sec.title))} ${esc(t('section_done'))}${res.sec.auto?` · ${res.raw}/${res.max}`:''}</p>
   <p>${esc(t('next_section'))}: <b>${esc(L(nx.title))}</b> · ${nx.minutes} ${esc(t('minutes'))}</p><p class="small">${esc(t('full_break'))}</p>
   <p><button class="btn" id="goNext">${esc(t('start_next'))} →</button> <button class="btn ghost" id="stopFull">${esc(t('stop_full'))}</button></p>
-  <div class="toolrow"><button class="btn ghost" id="saveLater">💾 ${esc(t('save_later'))}</button> <button class="btn ghost" id="sendT">📤 ${esc(t('send_teacher'))}</button><small>${esc(t('save_note'))}</small></div></section>`+footer();
+  <div class="toolrow"><button class="btn ghost" id="saveLater">💾 ${esc(t('save_later'))}</button> <button class="btn ghost" id="sendT">📤 ${esc(t('send_teacher'))}</button><small>${esc(t('save_note'))} ${esc(t('send_teacher_note'))}</small></div></section>`+footer();
   bindLang();scrollTo(0,0);
   $('#goNext').onclick=()=>startSection(FULL.def.sections[FULL.pos],FULL.exam);
   $('#stopFull').onclick=()=>{const f=FULL;FULL=null;dropSave(f.saveId);showReport(f.results,f.def,true,f.rid)};
@@ -338,7 +393,7 @@ function skillValues(results,rep){
     const m=tc&&tc.secs&&tc.secs[ri]&&tc.secs[ri].skills&&tc.secs[ri].skills[id];if(m&&typeof m.v==='number'&&!isNaN(m.v)){o.v=m.v;o.tm=true;o.teacher=false;return}
     if(o.tm)return;
     if(!r.sec.auto){o.teacher=true;return}
-    if(r.skillEst){if(r.skillEst[id]!=null)o.v=+r.skillEst[id];return}
+    if(r.skillEst){if(r.skillEst[id]!=null)o.v=+r.skillEst[id];else if(lay==='pte')o.teacher=true;return}  /* A25 usulan G1: tanpa nilai = belum dinilai */
     if(lay==='pte'||lay==='ielts'){o.v=(typeof r.est==='number'?r.est:parseFloat(r.est))}else{o.raw+=r.raw;o.max+=r.max}})});
   if(!(lay==='pte'||lay==='ielts'))sk.forEach(o=>{if(o.max)o.v=Math.round(o.raw/o.max*(o.full||100))});
   return sk}
@@ -350,8 +405,15 @@ function overallOf(sk,rep){const lay=rep.layout||'generic';const nums=sk.filter(
   if(all&&rep.levels){for(const [min,lab] of rep.levels){if(tot>=min){res=L(lab);break}}if(!res)res=L(rep.fail_label)||t('not_pass')}
   else if(all&&rep.pass!=null){const okSec=sk.every(o=>o.min==null||o.v>=o.min);res=(tot>=rep.pass&&okSec)?(L(rep.pass_label)||t('pass')):(L(rep.fail_label)||t('not_pass'))}
   return {v:tot,max:mx,res,note:all?'':t('partial_overall')}}
+function tcHas(i,id){const tc=REPCTX&&REPCTX.teacher;const m=tc&&tc.secs&&tc.secs[i]&&tc.secs[i].skills&&tc.secs[i].skills[id];return !!(m&&typeof m.v==='number')}
 function buildReport(results,fdef,isFull,rid){
-  const rep=repOf(fdef);const lay=rep.layout||'generic';const sk=skillValues(results,rep);const ov=overallOf(sk,rep);
+  const rep=repOf(fdef);const lay=rep.layout||'generic';const sk=skillValues(results,rep);let ov=overallOf(sk,rep);
+  if(lay==='ielts'){if(!isFull)ov={v:'-',note:t('overall_full_only')};  /* V1: overall band hanya untuk Full Mock */
+    else if(sk.some(o=>typeof o.v!=='number'||isNaN(o.v)))ov={v:'-',note:t('overall_pending')}}  /* V1: tanpa overall final bila komponen wajib belum dinilai */
+  if(lay==='pte'){if(!isFull)ov={v:'-',note:t('pte_total_full_only')};  /* A25 usulan G1: skor total PTE hanya Full Mock */
+    else if(sk.some(o=>typeof o.v!=='number'||isNaN(o.v)))ov={v:'-',note:t('pte_total_pending')}}  /* A25 usulan G1: tanpa skor total bila ada kemampuan belum dinilai */
+  if(results.some(r=>r.estChanged))ov=Object.assign({},ov,{note:[ov.note,t('score_recalc')].filter(Boolean).join(' ')});  /* V1: skor file lama dihitung ulang */
+  if(results.some((r,i)=>r.legacyS&&!tcHas(i,'S')))ov=Object.assign({},ov,{note:[ov.note,t('score_recalc_pte')].filter(Boolean).join(' ')});  /* A25 usulan G3: file PTE lama; tidak ditampilkan bila Speaking sudah dinilai guru */
   const title=isFull?L(fdef.title):(BANK.title+' · '+L(results[0].sec.title));
   let html=reportHTML(results,fdef,isFull,rid,rep,lay,sk,ov);
   const MB=`<div class="mock-badge" role="note">⚠ ${esc(t('mock_badge'))}<br><small>${esc(pnote())}</small></div>`;
@@ -405,7 +467,7 @@ function reportHTML(results,fdef,isFull,rid,rep,lay,sk,ov){
   <p class="rp-off">${esc(t('not_official'))}</p></div>`}
 function reportPTE(results,isFull,rid,rep,sk,ov,dstr,ps){const sc=rep.scale||[10,90];const pc=v=>typeof v==='number'&&!isNaN(v)?Math.max(0,Math.min(100,Math.round((v-sc[0])/(sc[1]-sc[0])*100))):0;
   const nm=esc(REPCTX.name||'-');
-  return `<div class="report lay-pte rp-pte" id="report"><div class="wm" aria-hidden="true"></div>
+  return `<div class="report lay-pte rp-pte${isFull?' rp-full':''}" id="report"><div class="wm" aria-hidden="true"></div>
   <div class="pte-head"><img src="${BASE}logo.png" alt="" onerror="this.remove()"><span>Talented Education Group | PTE Academic <b>Mock Test</b> | ${esc(t('report_title'))}</span></div>
   <div class="pte-code">${esc(t('report_code'))}: <b>${esc(rid)}</b></div>
   <div class="pte-top"><div class="rp-photo" aria-hidden="true">👤</div><div class="pte-id"><div class="pte-name">${nm}</div><p><b>${esc(t('report_no'))}:</b> ${esc(rid)}</p><p><b>${esc(t('test_mode'))}:</b> ${esc(isFull?t('full_test'):t('section_only')+' · '+L(results[0].sec.title))}</p></div>
@@ -484,12 +546,22 @@ function cleanAns(parts,ans){const out={};if(!ans||typeof ans!=='object')return 
       case 'order':if(Array.isArray(a)&&a.length===q.items.length&&a.slice().sort((x,y)=>x-y).every((v,i)=>v===i))out[q.n]=a;break;
       case 'cloze':if(typeof a==='object'&&!Array.isArray(a)){const o={};Object.keys(q.blanks||{}).forEach(k=>{if(typeof a[k]==='string')o[k]=a[k].slice(0,500)});out[q.n]=o}break;
       default:if(typeof a==='string')out[q.n]=a.slice(0,20000)}}));return out}
-function cleanSpeech(sp){const o={};if(!sp||typeof sp!=='object')return o;Object.keys(sp).slice(0,200).forEach(k=>{const x=sp[k];if(!x||typeof x!=='object'||!/^\d+$/.test(k))return;const y={};['t0','secs','conf','pauses','lastAt','done','nomic'].forEach(f=>{const v=+x[f];if(Number.isFinite(v))y[f]=v});if(x.unsupported)y.unsupported=true;o[k]=y});return o}
-function cleanAudio(a){const o={};if(!a||typeof a!=='object')return o;let tot=0;Object.keys(a).slice(0,20).forEach(k=>{const v=a[k];if(/^\d+$/.test(k)&&typeof v==='string'&&/^data:audio\/[\w.+-]+(;[\w=.+-]+)*;base64,[A-Za-z0-9+/=]+$/.test(v)&&v.length<1900000&&tot+v.length<9000000){o[k]=v;tot+=v.length}});return o}
-function packRes(r){return {secIdx:r.secIdx,section:L(r.sec.title),auto:!!r.sec.auto,raw:r.raw,max:r.max,est:r.est,used:Math.round(r.used||0),timeout:!!r.timeout,parts:packParts(r.parts),answers:r.answers,speech:cleanSpeech(r.speech),audio:cleanAudio(r.audio)}}
+function cleanSpeech(sp){const o={};if(!sp||typeof sp!=='object')return o;Object.keys(sp).slice(0,200).forEach(k=>{const x=sp[k];if(!x||typeof x!=='object'||!/^\d+$/.test(k))return;const y={};['t0','secs','conf','pauses','lastAt','done','nomic','big'].forEach(f=>{const v=+x[f];if(Number.isFinite(v))y[f]=v});if(x.unsupported)y.unsupported=true;o[k]=y});return o}
+function cleanAudio(a){const o={};if(!a||typeof a!=='object')return o;let tot=0;Object.keys(a).slice(0,40).forEach(k=>{const v=a[k];if(/^\d+$/.test(k)&&typeof v==='string'&&/^data:audio\/[\w.+-]+(;[\w=.+-]+)*;base64,[A-Za-z0-9+/=]+$/.test(v)&&v.length<1900000&&tot+v.length<9000000){o[k]=v;tot+=v.length}});return o}
+function audioDropped(rs){return (rs||[]).reduce((n,r)=>{if(!r)return n;const a=r.audio||{};const raw=Object.keys(a).filter(k=>/^\d+$/.test(k)).length;return n+Math.max(0,raw-Object.keys(cleanAudio(a)).length)+Object.values(r.speech||{}).filter(x=>x&&x.big).length},0)}  /* A25 usulan G2: rekaman tidak dibuang diam-diam */
+function audioWhy(a,kept){const w={};if(!a||typeof a!=='object')return w;let tot=0,i=0;Object.keys(a).forEach(k=>{if(!/^\d+$/.test(k))return;const v=a[k];i++;if(kept[k]){tot+=v.length;return}
+  w[k]=(typeof v!=='string'||!/^data:audio\/[\w.+-]+(;[\w=.+-]+)*;base64,[A-Za-z0-9+/=]+$/.test(v))?'invalid':(v.length>=1900000?'big':'limit')});return w}  /* RC: alasan per rekaman */
+function recStat(rs){let n=0,k=0;(rs||[]).forEach(r=>{if(!r||!r.parts)return;const a=cleanAudio(r.audio);r.parts.forEach(p=>(p.questions||[]).forEach(q=>{if(q.type!=='speak')return;n++;if(a[q.n])k++}))});return {n,k}}
+function dropNote(rs){const s=recStat(rs);let m=s.n?' 🎙 '+t('rec_count').replace('{k}',s.k).replace('{n}',s.n).replace('{m}',s.n-s.k):'';const d=audioDropped(rs);if(d)m+=' ⚠ '+t('rec_dropped_warn').replace('{n}',d);return m}
+function packRes(r){return {sv:2,secIdx:r.secIdx,section:L(r.sec.title),auto:!!r.sec.auto,raw:r.raw,max:r.max,est:r.est,used:Math.round(r.used||0),timeout:!!r.timeout,parts:packParts(r.parts),answers:r.answers,speech:cleanSpeech(r.speech),audio:cleanAudio(r.audio)}}
 function unpackRes(o){if(!o||!Number.isInteger(o.secIdx))throw bankErr();const sec=BANK.sections[o.secIdx];if(!sec)throw bankErr();const parts=unpackParts(o.secIdx,o.parts);const ans=cleanAns(parts,o.answers);const speech=cleanSpeech(o.speech);
+  /* A25 usulan G3: file PTE lama (tanpa penanda sv:2): Speaking tanpa transkrip tidak dapat diverifikasi (diam vs pengenal suara gagal) -> belum dinilai; file asli tidak diubah */
+  let legacyS=false;if(sec.auto&&sec.skill_by_type)parts.forEach(p=>(p.questions||[]).forEach(q=>{if(q.type!=='speak'||q.kind==='pi')return;const a=ans[q.n];if(a&&String(a).trim())return;const sp=speech[q.n]=speech[q.n]||{};if(!sp.unsupported){sp.unsupported=true;if(o.sv!==2)legacyS=true}}));  /* RC: juga file baru: soal Speaking tanpa transkrip (termasuk yang dilewati) = belum dapat dinilai otomatis, bukan 0 */
   let raw=0,max=0;const rows=[];parts.forEach(p=>(p.questions||[]).forEach(q=>{if(!sec.auto){rows.push({q,p});return}const s=scoreQ(q,ans,speech);raw+=s.got;max+=s.max;rows.push({q,p,s})}));raw=Math.round(raw*10)/10;
-  const lim=(sec.minutes+(sec.review_minutes||0))*60;return {secIdx:o.secIdx,sec,raw,max,est:sec.auto&&max?conv(sec,raw,max):'',skillEst:skillEstOf(sec,rows),speech,used:Math.max(0,Math.min(lim,+o.used||0)),timeout:!!o.timeout,rows,parts,answers:ans,audio:cleanAudio(o.audio)}}
+  const lim=(sec.minutes+(sec.review_minutes||0))*60;const est=sec.auto&&max?(tableBlank(sec,rows,ans)?0:conv(sec,raw,max)):'';
+  const estChanged=!legacyS&&typeof o.est==='number'&&typeof est==='number'&&o.est!==est;const recalc=estChanged||legacyS;  /* file lama: nilai tersimpan berbeda dengan aturan sekarang (file TIDAK ditimpa) */
+  const audio=cleanAudio(o.audio);const why=audioWhy(o.audio,audio);parts.forEach(p=>(p.questions||[]).forEach(q=>{if(q.type!=='speak')return;if(audio[q.n])q._rec=audio[q.n];else{const sp=speech[q.n]||{};q._why=sp.nomic?'nomic':sp.big?'big':(why[q.n]||'none')}}));  /* A25 usulan G2: rekaman di file bisa diputar */
+  return {secIdx:o.secIdx,sec,raw,max,est,recalc,estChanged,legacyS,skillEst:skillEstOf(sec,rows),speech,used:Math.max(0,Math.min(lim,+o.used||0)),timeout:!!o.timeout,rows,parts,answers:ans,audio}}
 function packState(){const st={run:null,full:null};
   if(RUN&&!RUN.done)st.run={secIdx:RUN.secIdx,rid:RUN.rid,parts:packParts(RUN.parts),answers:RUN.answers,exam:!!RUN.exam,elapsed:Math.round(Math.min(RUN.limit,(Date.now()-RUN.start)/1000)),cur:RUN.cur,audioPlayed:RUN.audioPlayed,speech:cleanSpeech(RUN.speech)};
   if(FULL)st.full={k:fullsOf().indexOf(FULL.def),pos:FULL.pos,rid:FULL.rid,exam:!!FULL.exam,results:FULL.results.map(packRes)};
@@ -507,14 +579,14 @@ function restoreState(st,saveId){checkState(st);RUN=null;FULL=null;
   try{history.pushState({mock:'run'},'')}catch(e){}
   if(st.run){const r=st.run;const sec=BANK.sections[r.secIdx];const parts=unpackParts(r.secIdx,r.parts);const lim=secLimit(r.secIdx);const el=Math.max(0,Math.min(lim,+r.elapsed||0));
     RUN={name:CAND,rid:FULL?FULL.rid:String(r.rid||newRid()).slice(0,40),sec,secIdx:r.secIdx,parts,ids:parts.map(p=>p.id),answers:cleanAns(parts,r.answers),exam:r.exam!==false,start:Date.now()-el*1000,limit:lim,cur:Math.max(0,Math.min(parts.length-1,+r.cur||0)),done:false,audioPlayed:(r.audioPlayed&&typeof r.audioPlayed==='object')?r.audioPlayed:{},speech:cleanSpeech(r.speech),saveId};
-    window.onbeforeunload=()=>RUN&&!RUN.done?true:null;const go=()=>{if(!RUN||RUN.done)return;RUN.start=Date.now()-el*1000;renderRun();tick();scrollTo(0,0)};if(hasSpeak(sec))micCheck(go);else go();return}
+    unloadGuard();const go=()=>{if(!RUN||RUN.done)return;RUN.start=Date.now()-el*1000;renderRun();tick();scrollTo(0,0)};if(hasSpeak(sec))micCheck(go);else go();return}
   interstitial(FULL.results[FULL.results.length-1])}
-function leaveRun(){if(RUN)RUN.done=true;clearFlow();window.onbeforeunload=null;try{const au=$('#aud');if(au)au.pause()}catch(e){}if(mediaRec&&mediaRec.state==='recording')mediaRec.stop();RUN=null;FULL=null}
+function leaveRun(){if(RUN)RUN.done=true;SAVE_PENDING=false;clearFlow();unloadGuard();try{const au=$('#aud');if(au)au.pause()}catch(e){}if(mediaRec&&mediaRec.state==='recording')mediaRec.stop();RUN=null;FULL=null}
 function goTestPage(){if(history.state&&history.state.mock==='run'){history.back()}else{testPage();scrollTo(0,0)}}
 function saveLater(){if(!BANK||(!(RUN&&!RUN.done)&&!FULL))return;
   const st=packState();const id=(FULL&&FULL.saveId)||(RUN&&RUN.saveId)||('s'+Date.now().toString(36)+rnd(1296).toString(36));
   const a=getSaves().filter(x=>x.id!==id);a.unshift(makeEntry(st,id));
-  if(!putSaves(a.slice(0,SAVE_MAX))){msgBox(t('save_fail'),true);return}
+  if(!putSaves(a.slice(0,SAVE_MAX))){saveFailBox();return}SAVE_PENDING=false;
   leaveRun();FLASH=t('saved_ok');goTestPage()}
 // ---------- .tegmock files (downloaded / opened by the user; nothing is uploaded) ----------
 function fileBase(kind,name,rid){return {format:'tegmock',fv:FV,app:IDX.version,kind,test:BANK.id,testTitle:BANK.title,lang:LANG,created:new Date().toISOString(),name:String(name||'').slice(0,60),rid:String(rid||'')}}
@@ -523,12 +595,12 @@ function download(o){const slug=(o.name||'candidate').normalize('NFKD').replace(
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn;a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);return fn}
 function sendProgress(){if(!BANK||(!(RUN&&!RUN.done)&&!FULL))return;const st=packState();
   const o=Object.assign(fileBase('progress',(RUN&&RUN.name)||CAND,(FULL&&FULL.rid)||(RUN&&RUN.rid)),{section:L(BANK.sections[st.run?st.run.secIdx:FULL.def.sections[FULL.pos]].title),state:st});
-  const fn=download(o);msgBox(fn+' — '+t('send_teacher_note'))}
+  const fn=download(o);msgBox(fn+' — '+t('send_teacher_note')+dropNote(FULL?FULL.results:[]))}
 function resultFile(x,teacher){return Object.assign(fileBase('result',x.ctx.name,x.rid),{date:new Date(x.ctx.date||Date.now()).toISOString(),full:!!x.isFull,fk:fullsOf().indexOf(x.fdef),results:x.results.map(packRes),teacher:teacher||null})}
-function sendResult(){if(!LAST)return;const fn=download(resultFile(LAST,LAST.ctx.teacher));msgBox(fn+' — '+t('send_teacher_note'))}
+function sendResult(){if(!LAST)return;const fn=download(resultFile(LAST,LAST.ctx.teacher));msgBox(fn+' — '+t('send_teacher_note')+dropNote(LAST.results))}
 function fileBtn(id,label){return `<label class="btn ghost filebtn">${esc(label)}<input type="file" id="${id}" class="vh"></label>`}
 function bindFile(id,cb){const inp=$('#'+id);if(!inp)return;inp.onchange=()=>{const f=inp.files&&inp.files[0];inp.value='';if(!f)return;
-  if(f.size>5e6){msgBox(t('file_err_parse'),true);return}
+  if(f.size>12e6){msgBox(t('file_err_parse'),true);return}
   const rd=new FileReader();rd.onerror=()=>msgBox(t('file_err_parse'),true);
   rd.onload=()=>{let o;try{o=JSON.parse(String(rd.result).replace(/^﻿/,''))}catch(e){msgBox(t('file_err_parse'),true);return}const er=checkFile(o);if(er){msgBox(er,true);return}Promise.resolve(cb(o)).catch(e=>msgBox(fileErr(e),true))};rd.readAsText(f)}}
 function checkFile(o){if(!o||typeof o!=='object'||Array.isArray(o)||o.format!=='tegmock')return t('file_err_type');
@@ -550,18 +622,28 @@ async function openStudentFile(o){
   const id='f'+Date.now().toString(36)+rnd(1296).toString(36);const a=getSaves();a.unshift(makeEntry(o.state,id));
   if(putSaves(a.slice(0,SAVE_MAX))){FLASH=t('file_loaded');testPage();scrollTo(0,0)}
   else{if(!CAND)CAND='-';restoreState(o.state,null)}}
+/* RC (Opsi B penyimpanan): bila simpan ke browser gagal, sesi & rekaman TIDAK dihapus; peringatan saat tutup/refresh tetap aktif
+   sampai penyimpanan berhasil atau tes selesai; tombol unduh file progres (dapat dibuka lagi lewat beranda untuk melanjutkan). */
+let SAVE_PENDING=false;
+function unloadGuard(){window.onbeforeunload=()=>((RUN&&!RUN.done)||(SAVE_PENDING&&(RUN||FULL)))?true:null}
+function saveFailBox(){SAVE_PENDING=true;unloadGuard();let m=$('#msgbox');if(m)m.remove();m=document.createElement('div');m.id='msgbox';m.className='modal';
+  m.innerHTML=`<div class="box err" role="alertdialog" aria-modal="true"><p>⚠️ ${esc(t('save_fail'))}</p><p>${esc(t('save_fail_keep').replace('{open}',t('hv_resume')))}</p><p><button class="btn gold" type="button" id="sfDl">⬇ ${esc(t('dl_progress'))}</button> <button class="btn ghost" type="button" id="sfOk">OK</button></p></div>`;
+  document.body.appendChild(m);$('#sfDl').onclick=()=>{m.remove();sendProgress()};$('#sfOk').onclick=()=>m.remove();try{$('#sfDl').focus()}catch(e){}}
 function msgBox(text,err){let m=$('#msgbox');if(m)m.remove();m=document.createElement('div');m.id='msgbox';m.className='modal';
   m.innerHTML=`<div class="box${err?' err':''}" role="alertdialog" aria-modal="true"><p>${err?'⚠️ ':'✓ '}${esc(text)}</p><button class="btn" type="button">OK</button></div>`;
   document.body.appendChild(m);const b=$('button',m);b.onclick=()=>m.remove();try{b.focus()}catch(e){}}
 
 // ---------- AI marking (Claude + ChatGPT) for sections that are not auto-marked ----------
 const AI_URL=window.MOCK_AI||'https://pricelist.talentededucationgroup.com/api/mock-mark';
+/* PRIVASI (usulan 02/12/2026): AI eksternal hanya bila pemilik mengizinkan (AI_OPTIN=true di rilis yang disetujui)
+   dan hanya setelah siswa mencentang persetujuan lalu menekan tombol. Tidak ada pengiriman otomatis. */
+const AI_OPTIN=false;
 function plainT(h){return String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').trim()}
 function aiNeeded(results,fdef){try{return (repOf(fdef).layout==='ielts')&&results.some(r=>!r.sec.auto)}catch(_){return false}}
-function aiPayload(results){const p={test:BANK.id,lang:LANG,writing:[],speaking:[]};
+function aiPayload(results,withAudio){const p={test:BANK.id,lang:LANG,writing:[],speaking:[]};
   results.forEach(r=>{if(r.sec.auto)return;const sid=r.sec.skill;
     if(sid==='W'){wTasks(r).forEach((q,k)=>p.writing.push({task:/2/.test(String(q.kind||''))?2:(wTasks(r).length>1?k+1:1),prompt:plainT(q.prompt||q.text)+(q.table?'\n\nDATA / DIAGRAM (as shown to the candidate):\n'+plainT(String(q.table).replace(/<\/(tr|li)>/gi,'\n').replace(/<\/t[dh]>/gi,' | ')):''),answer:String((r.answers||{})[q.n]||'')}))}
-    if(sid==='S'){r.parts.forEach(pt=>(pt.questions||[]).filter(q=>q.type==='speak').forEach(q=>{const sp=(r.speech||{})[q.n]||{};p.speaking.push({part:pt.slot||'',question:plainT(q.prompt||q.text),transcript:String((r.answers||{})[q.n]||''),secs:sp.secs||0,conf:sp.conf||0,audio:(r.audio||{})[q.n]||''})}))}});
+    if(sid==='S'){r.parts.forEach(pt=>(pt.questions||[]).filter(q=>q.type==='speak').forEach(q=>{const sp=(r.speech||{})[q.n]||{};p.speaking.push({part:pt.slot||'',question:plainT(q.prompt||q.text),transcript:String((r.answers||{})[q.n]||''),secs:sp.secs||0,conf:sp.conf||0,audio:withAudio?((r.audio||{})[q.n]||''):''})}))}});
   return p}
 function aiTeacher(j,results,fdef){const rep=repOf(fdef);const R=j.result||{};const secs={};
   results.forEach((r,i)=>{if(r.sec.auto)return;const sid=r.sec.skill;
@@ -573,23 +655,34 @@ function aiTeacher(j,results,fdef){const rep=repOf(fdef);const R=j.result||{};co
       else secs[i]={comment:t('ai_no_speech'),skills:{}}}});
   let ov=String(R.overall||'');if(R.spread>=1.5)ov+=(ov?' ':'')+t('ai_spread');
   return {by:'AI · '+(j.markers||['Claude']).join(' + '),at:j.at||new Date().toISOString(),overall:ov,secs}}
-async function aiAuto(results,fdef,isFull,rid){
+function aiOffer(results,fdef,isFull,rid){
   if(MODE==='guru'||!LAST||LAST.results!==results||REPCTX.teacher||!aiNeeded(results,fdef))return;
   const ck='ai:'+BANK.id+':'+rid;const cached=store.get(ck,null);
-  if(cached){const tc=cleanTeacher(cached,results);if(tc){showReport(results,fdef,isFull,rid,Object.assign({},REPCTX,{teacher:tc}));return}}
-  const box=document.createElement('div');box.className='aibox';box.setAttribute('role','status');
-  const sh=document.querySelector('.card.result .share');if(sh)sh.parentNode.insertBefore(box,sh);else return;
-  /* pemilik 25/11/2026: nilai AI langsung keluar tanpa menekan tombol */
-  box.innerHTML='<p>🤖 '+esc(t('ai_running'))+'</p><p class="small">'+esc(t('ai_privacy'))+'</p>';
-  try{const r=await fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(aiPayload(results))});
+  if(cached){const tc=cleanTeacher(cached,results);if(tc){showReport(results,fdef,isFull,rid,Object.assign({},REPCTX,{teacher:tc}));return}}  /* hasil lama di perangkat: tanpa jaringan */
+  if(!AI_OPTIN)return;  /* kebijakan default: tidak ada AI eksternal, penilaian lokal/Mode Guru */
+  const sh=document.querySelector('.card.result .share');if(!sh)return;
+  const box=document.createElement('div');box.className='aibox';
+  const hasAud=results.some(r=>r.sec.skill==='S'&&r.audio&&Object.keys(r.audio).length);
+  box.innerHTML='<p><b>🤖 '+esc(t('ai_optin_title'))+'</b></p><p class="small">'+esc(t('ai_consent_text'))+'</p>'
+    +'<label class="small"><input type="checkbox" class="ai-ok"> '+esc(t('ai_consent_check'))+'</label>'
+    +(hasAud?'<br><label class="small"><input type="checkbox" class="ai-aud"> '+esc(t('ai_consent_audio'))+'</label>':'')
+    +'<p><button class="btn ai-go" type="button" disabled>'+esc(t('ai_btn'))+'</button></p>';
+  sh.parentNode.insertBefore(box,sh);
+  const ok=box.querySelector('.ai-ok'),go=box.querySelector('.ai-go');ok.onchange=()=>{go.disabled=!ok.checked};
+  go.onclick=()=>{if(!ok.checked||box.dataset.busy)return;box.dataset.busy='1';const au=box.querySelector('.ai-aud');aiSend(results,fdef,isFull,rid,box,!!(au&&au.checked))}}
+async function aiSend(results,fdef,isFull,rid,box,withAudio){
+  const ck='ai:'+BANK.id+':'+rid;const ctl=new AbortController();
+  box.setAttribute('role','status');box.innerHTML='<p>🤖 '+esc(t('ai_running'))+'</p><p><button class="btn" type="button">'+esc(t('ai_cancel'))+'</button></p><p class="small">'+esc(t('ai_cancel_note'))+'</p>';
+  box.querySelector('button').onclick=()=>{ctl.abort();box.remove();aiOffer(results,fdef,isFull,rid)};
+  try{const r=await fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(aiPayload(results,withAudio)),signal:ctl.signal});
     let j={};try{j=await r.json()}catch(_){}
     if(!r.ok||!j.ok){const e=new Error(j.error||('HTTP '+r.status));e.code=j.error;throw e}
     (j.transcripts||[]).forEach((tx,k)=>{let c=0;results.forEach(rr=>{if(rr.sec.skill!=='S')return;rr.parts.forEach(pt=>(pt.questions||[]).filter(q=>q.type==='speak').forEach(q=>{if(c++===k&&tx&&!(rr.answers||{})[q.n]){rr.answers=rr.answers||{};rr.answers[q.n]=tx}}))})});
     const tc=aiTeacher(j,results,fdef);try{store.set(ck,tc)}catch(_){}
     if(LAST&&LAST.results===results)showReport(results,fdef,isFull,rid,Object.assign({},REPCTX,{teacher:cleanTeacher(tc,results)}))}
-  catch(e){const off=e.code==='not_configured';box.innerHTML='<p>⚠️ '+esc(off?t('ai_off'):e.code==='rate_limited'?t('ai_limit'):t('ai_fail'))+'</p>'+(off?'':'<button class="btn" type="button">↻ '+esc(t('ai_retry'))+'</button>');
-    const b=box.querySelector('button');if(b)b.onclick=()=>{box.remove();aiAuto(results,fdef,isFull,rid)}}}
-{const _sr=showReport;showReport=function(results,fdef,isFull,rid,ctx){_sr(results,fdef,isFull,rid,ctx);try{aiAuto(results,fdef,isFull,rid)}catch(_){}}}
+  catch(e){if(e.name==='AbortError')return;const off=e.code==='not_configured';box.innerHTML='<p>⚠️ '+esc(off?t('ai_off'):e.code==='rate_limited'?t('ai_limit'):t('ai_fail'))+'</p>'+(off?'':'<button class="btn" type="button">↻ '+esc(t('ai_retry'))+'</button>');
+    const b=box.querySelector('button');if(b)b.onclick=()=>{box.remove();aiOffer(results,fdef,isFull,rid)}}}  /* coba lagi = kembali ke persetujuan */
+{const _sr=showReport;showReport=function(results,fdef,isFull,rid,ctx){_sr(results,fdef,isFull,rid,ctx);try{aiOffer(results,fdef,isFull,rid)}catch(_){}}}
 
 // ---------- teacher marking ----------
 function skLabel(rep,id){const o=(rep.skills||[]).find(x=>x.id===id);return o?L(o.label):id}
@@ -640,13 +733,14 @@ function teacherBody(){const rep=repOf(TF.fdef);const tc=TF.teacher;
       :`${answersBlock(r)}<h3 class="th">${esc(t('rubric'))}</h3>${[].concat(r.sec.skill||r.sec.skills||[]).map(sid=>rubricHTML(rep,r,i,sid,x)).join('')}`;
     return `<section class="card tsec"><h2>${esc(L(r.sec.title))}</h2>${body}<label class="tf"><b>${esc(t('comment'))}</b><textarea data-cm="${i}" rows="3">${esc(x.comment||'')}</textarea></label></section>`}).join('');
   return head+secs+`<section class="card"><label class="tf"><b>${esc(t('overall_comment'))}</b><textarea id="tOv" rows="4">${esc(tc.overall)}</textarea></label>
-  <div class="acts"><button class="btn ghost" id="tPrev">${esc(t('preview_report'))}</button> <button class="btn" id="tDl">💾 ${esc(t('download_marked'))}</button></div><p class="small">${esc(t('marked_hint'))}</p></section><div id="tPrevBox"></div>`}
+  <div class="acts"><button class="btn ghost" id="tPrev">${esc(t('preview_report'))}</button> <button class="btn" id="tDl">💾 ${esc(t('download_marked'))}</button></div><p class="small">${esc(t('marked_hint'))} ${esc(t('send_teacher_note'))}</p></section><div id="tPrevBox"></div>`}
 function answersBlock(r){let spk=false;const out=r.parts.map(p=>`<div class="rvp"><p class="rvh">${esc(L(p.title)||p.slotTitle)}</p>${(p.questions||[]).map(q=>{const a=r.answers[q.n];
   const y0=r.rows.find(z=>z.q===q);const aifb=y0&&y0.s&&y0.s.ai?`<p class="aifb"><b>🤖 ${esc(t('ai_score'))}: ${y0.s.got}/${y0.s.max}</b><br><small>${esc(y0.s.fb||'')}</small></p>`:'';
-  if(q.type==='speak'){spk=true;return `<div class="rv na"><div class="qn">${q.n}</div><div>${q.prompt?`<div class="qp">${q.prompt}</div>`:''}${q._rec?`<p class="recplay"><b>🎧 ${esc(t('your_recording'))}:</b><br><audio controls preload="metadata" src="${q._rec}"></audio> <small>${esc(t('rec_local'))}</small></p>`:''}${a?`<p class="small"><b>${esc(t('ai_heard'))}:</b></p><div class="tans">${esc(a)}</div>`:''}${aifb}</div></div>`}
+  if(q.type==='speak'){spk=true;return `<div class="rv na"><div class="qn">${q.n}</div><div>${q.prompt?`<div class="qp">${q.prompt}</div>`:''}${q._rec?`<p class="recplay"><b>🎧 ${esc(t('your_recording'))}:</b><br><audio controls preload="metadata" src="${q._rec}"></audio> <small>${esc(t('rec_local'))}</small></p>`:`<p class="small warn">🎧 ${esc(t({nomic:'no_mic_rec',big:'rec_why_big',limit:'rec_why_limit',invalid:'rec_why_invalid'}[q._why]||(((r.speech||{})[q.n]||{}).nomic?'no_mic_rec':'rec_not_in_file')))}</p>`}${a?`<p class="small"><b>${esc(t('ai_heard'))}:</b></p><div class="tans">${esc(a)}</div>`:''}${aifb}</div></div>`}
   if(q.type==='essay'){const w=a&&a.trim()?a.trim().split(/\s+/).length:0;return `<div class="rv na"><div class="qn">${q.n}</div><div>${q.prompt?`<details><summary>${esc(t('task'))}</summary><div class="qp">${q.prompt}</div>${q.table||''}</details>`:''}<p class="small"><b>${esc(t('your_answer'))}:</b> ${w} ${esc(t('words'))}${q.min_words?' · min '+q.min_words:''}</p><div class="tans">${a?esc(a):'—'}</div>${aifb}${q.model?`<details><summary>${esc(t('model_answer'))}</summary><div class="model">${q.model}</div></details>`:''}</div></div>`}
   const y=r.rows.find(z=>z.q===q);return reviewRow(q,y&&y.s,r.answers)}).join('')}</div>`).join('');
-  return (spk?`<p class="ins">🎙 ${esc(t('audio_not_in_file'))}</p>`:'')+out}
+  const nS=r.parts.reduce((a,p)=>a+(p.questions||[]).filter(q=>q.type==='speak').length,0),kS=r.parts.reduce((a,p)=>a+(p.questions||[]).filter(q=>q.type==='speak'&&q._rec).length,0);
+  return (spk?`<p class="ins">🎙 ${esc(t('audio_from_file'))} <b>${esc(t('rec_count').replace('{k}',kS).replace('{n}',nS).replace('{m}',nS-kS))}</b></p>`:'')+out}
 function critSel(attr,c,val){return `<label>${esc(t('crit_'+c))} <span class="small">(${c})</span><select ${attr}><option value="">—</option>${[0,1,2,3,4,5,6,7,8,9].map(v=>`<option value="${v}"${val===v?' selected':''}>${v}</option>`).join('')}</select></label>`}
 function isLegacyW(m){return !!(m&&!m.tasks&&m.crit&&Object.keys(m.crit).length&&m.v!=null)}
 function rubricHTML(rep,r,i,sid,x){const rb=rubricOf(rep,sid,r);const m=(x.skills&&x.skills[sid])||{crit:{},v:null};const key=i+'|'+sid;
@@ -675,17 +769,18 @@ function bindTeacher(){const rep=repOf(TF.fdef);const tc=TF.teacher;
     $('#tPrint').onclick=()=>{document.body.classList.add('tprint');window.print();setTimeout(()=>document.body.classList.remove('tprint'),500)};$('#tPrevBox').scrollIntoView({block:'start'})};
   $('#tDl').onclick=()=>{if($$('[data-sw]').some(w=>!w.hidden)){msgBox(t('score_range'),true);return}
     const cl=cleanTeacher(Object.assign({},tc,{at:new Date().toISOString()}),TF.results);if(!cl){msgBox(t('nothing_marked'),true);return}
-    const fn=download(resultFile({ctx:{name:TF.name,date:TF.date},rid:TF.rid,isFull:TF.isFull,fdef:TF.fdef,results:TF.results},cl));msgBox(fn+' — '+t('marked_hint'))}}
+    const fn=download(resultFile({ctx:{name:TF.name,date:TF.date},rid:TF.rid,isFull:TF.isFull,fdef:TF.fdef,results:TF.results},cl));msgBox(fn+' — '+t('marked_hint')+dropNote(TF.results))}}
 // ---------- print: full review (Audit 12 / T12-01) ----------
 // Closed <details> are not printed by current browsers, so open every review section while printing
 // (PDF button and Ctrl+P both fire beforeprint) and restore the student's open/closed state afterwards.
+document.addEventListener('error',e=>{const a=e.target;if(a&&a.tagName==='AUDIO'&&a.closest&&a.closest('.recplay')&&!a.dataset.bad){a.dataset.bad=1;a.insertAdjacentHTML('afterend',` <small class="warn">${esc(t('rec_broken'))}</small>`)}},true);  /* A25 usulan G2: rekaman rusak */
 let PRINT_OPENED=null;
 function printOpen(){if(PRINT_OPENED)return;PRINT_OPENED=[...document.querySelectorAll('.review-wrap details')].filter(d=>!d.open);PRINT_OPENED.forEach(d=>d.open=true)}
 function printRestore(){if(!PRINT_OPENED)return;PRINT_OPENED.forEach(d=>d.open=false);PRINT_OPENED=null}
 window.addEventListener('beforeprint',printOpen);window.addEventListener('afterprint',printRestore);
 // ---------- boot ----------
 window.addEventListener('popstate',()=>{if(!BANK||MODE)return;
-  if(RUN&&!RUN.done){if(!confirm(t('leave_confirm'))){try{history.pushState({mock:'run'},'')}catch(e){}return}RUN.done=true;window.onbeforeunload=null;if(mediaRec&&mediaRec.state==='recording')mediaRec.stop()}
+  if(RUN&&!RUN.done){if(!confirm(t('leave_confirm'))){try{history.pushState({mock:'run'},'')}catch(e){}return}RUN.done=true;unloadGuard();if(mediaRec&&mediaRec.state==='recording')mediaRec.stop()}
   FULL=null;RUN=null;testPage();scrollTo(0,0)});
 (async function(){
   try{UI=await J(BASE+'banks/ui.json?t='+Math.floor(Date.now()/6e5));IDX=await J(BASE+'banks/index.json?t='+Math.floor(Date.now()/6e4));window.MOCK_V=IDX.version||'1';try{const lk=document.createElement('link');lk.rel='stylesheet';lk.href=BASE+'style.css?v='+encodeURIComponent(window.MOCK_V);document.head.appendChild(lk)}catch(_){}}catch(e){app().innerHTML='<p>Load error. Please refresh.</p>';return}

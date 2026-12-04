@@ -6574,21 +6574,21 @@
    ]
   ],
   "note": {
-   "id": "Perkiraan band: Listening & Reading dari jumlah benar soal latihan Talented; Writing & Speaking dinilai AI (Claude & ChatGPT) memakai kriteria IELTS. Bukan hasil resmi IELTS.",
-   "en": "Estimated bands: Listening & Reading from the number correct on Talented practice items; Writing & Speaking marked by AI (Claude & ChatGPT) against IELTS criteria. Not an official IELTS result.",
-   "th": "แบนด์โดยประมาณ: Listening และ Reading จากจำนวนข้อที่ถูก Writing และ Speaking ให้คะแนนโดย AI (Claude และ ChatGPT) ตามเกณฑ์ IELTS ไม่ใช่ผล IELTS อย่างเป็นทางการ",
-   "vi": "Band ước tính: Listening & Reading theo số câu đúng; Writing & Speaking do AI (Claude & ChatGPT) chấm theo tiêu chí IELTS. Không phải kết quả IELTS chính thức.",
-   "zh": "估计分数：听力和阅读按答对题数；写作和口语由 AI（Claude 与 ChatGPT）按 IELTS 标准评分。非 IELTS 正式成绩。",
-   "ja": "推定バンド：リスニングとリーディングは正答数から、ライティングとスピーキングはIELTS基準でAI（ClaudeとChatGPT）が採点。IELTS公式結果ではありません。",
-   "ko": "예상 밴드: 듣기·읽기는 정답 수 기준, 쓰기·말하기는 IELTS 기준으로 AI(Claude 및 ChatGPT)가 채점. 공식 IELTS 결과가 아닙니다.",
-   "km": "Band ប៉ាន់ស្មាន៖ Listening និង Reading តាមចំនួនចម្លើយត្រូវ; Writing និង Speaking ដាក់ពិន្ទុដោយ AI (Claude និង ChatGPT) តាមលក្ខណៈវិនិច្ឆ័យ IELTS។ មិនមែនលទ្ធផល IELTS ផ្លូវការទេ។",
-   "fr": "Bands estimés : Listening et Reading selon le nombre de bonnes réponses ; Writing et Speaking notés par l’IA (Claude et ChatGPT) selon les critères IELTS. Pas un résultat IELTS officiel.",
-   "pt": "Bands estimadas: Listening e Reading pelo número de acertos; Writing e Speaking corrigidos por IA (Claude e ChatGPT) segundo os critérios IELTS. Não é um resultado oficial do IELTS.",
-   "es": "Bandas estimadas: Listening y Reading por número de aciertos; Writing y Speaking calificados por IA (Claude y ChatGPT) con los criterios IELTS. No es un resultado oficial de IELTS.",
-   "de": "Geschätzte Bänder: Listening & Reading nach Anzahl richtiger Antworten; Writing & Speaking von KI (Claude & ChatGPT) nach IELTS-Kriterien bewertet. Kein offizielles IELTS-Ergebnis.",
-   "it": "Band stimate: Listening e Reading dal numero di risposte corrette; Writing e Speaking valutati dall’IA (Claude e ChatGPT) secondo i criteri IELTS. Non è un risultato IELTS ufficiale.",
-   "nl": "Geschatte bands: Listening & Reading op basis van het aantal goede antwoorden; Writing & Speaking beoordeeld door AI (Claude & ChatGPT) volgens IELTS-criteria. Geen officieel IELTS-resultaat.",
-   "ru": "Ориентировочные баллы: Listening и Reading по числу верных ответов; Writing и Speaking оценены ИИ (Claude и ChatGPT) по критериям IELTS. Не официальный результат IELTS."
+   "id": "Perkiraan band: Listening & Reading dari jumlah benar soal latihan Talented; Writing & Speaking dinilai guru memakai kriteria IELTS. Bukan hasil resmi IELTS.",
+   "en": "Estimated bands: Listening & Reading from the number correct on Talented practice items; Writing & Speaking marked by a teacher against IELTS criteria. Not an official IELTS result.",
+   "th": "แบนด์โดยประมาณ: Listening และ Reading จากจำนวนข้อที่ถูก Writing และ Speaking ครูให้คะแนนตามเกณฑ์ IELTS ไม่ใช่ผล IELTS อย่างเป็นทางการ",
+   "vi": "Band ước tính: Listening & Reading theo số câu đúng; Writing & Speaking do giáo viên chấm theo tiêu chí IELTS. Không phải kết quả IELTS chính thức.",
+   "zh": "估计分数：听力和阅读按答对题数；写作和口语由老师按 IELTS 标准评分。非 IELTS 正式成绩。",
+   "ja": "推定バンド：リスニングとリーディングは正答数から、ライティングとスピーキングはIELTS基準で先生が採点。IELTS公式結果ではありません。",
+   "ko": "예상 밴드: 듣기·읽기는 정답 수 기준, 쓰기·말하기는 IELTS 기준으로 교사가 채점. 공식 IELTS 결과가 아닙니다.",
+   "km": "Band ប៉ាន់ស្មាន៖ Listening និង Reading តាមចំនួនចម្លើយត្រូវ; Writing និង Speaking គ្រូដាក់ពិន្ទុតាមលក្ខណៈវិនិច្ឆ័យ IELTS។ មិនមែនលទ្ធផល IELTS ផ្លូវការទេ។",
+   "fr": "Bands estimés : Listening et Reading selon le nombre de bonnes réponses ; Writing et Speaking notés par un enseignant selon les critères IELTS. Pas un résultat IELTS officiel.",
+   "pt": "Bands estimadas: Listening e Reading pelo número de acertos; Writing e Speaking corrigidos pelo professor segundo os critérios IELTS. Não é um resultado oficial do IELTS.",
+   "es": "Bandas estimadas: Listening y Reading por número de aciertos; Writing y Speaking calificados por el profesor con los criterios IELTS. No es un resultado oficial de IELTS.",
+   "de": "Geschätzte Bänder: Listening & Reading nach Anzahl richtiger Antworten; Writing & Speaking von der Lehrkraft nach IELTS-Kriterien bewertet. Kein offizielles IELTS-Ergebnis.",
+   "it": "Band stimate: Listening e Reading dal numero di risposte corrette; Writing e Speaking valutati dal docente secondo i criteri IELTS. Non è un risultato IELTS ufficiale.",
+   "nl": "Geschatte bands: Listening & Reading op basis van het aantal goede antwoorden; Writing & Speaking door de docent beoordeeld volgens IELTS-criteria. Geen officieel IELTS-resultaat.",
+   "ru": "Ориентировочные баллы: Listening и Reading по числу верных ответов; Writing и Speaking оценивает учитель по критериям IELTS. Не официальный результат IELTS."
   }
  },
  "fulls": [

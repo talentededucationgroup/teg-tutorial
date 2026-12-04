@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05T00:06:20+07:00",
+ "version": "2026-12-05T00:11:12+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -171,19 +171,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-12-04:a",
-   "kind": "promo",
-   "date": "2026-12-04",
-   "title": "S1 Kesehatan & Keperawatan di Sydney mulai AUD 42.950/tahun",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Promo%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=University%20of%20Tasmania%20%28UTAS%29",
-   "source": null,
-   "caption": "🔥 S1 Kesehatan & Keperawatan di Sydney mulai AUD 42.950/tahun! Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Promo%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Promo%20Desember%202026%20Reel.mp4"
   },
   {
    "id": "post:2026-12-04-panduan-studi",

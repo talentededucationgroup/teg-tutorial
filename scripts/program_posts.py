@@ -45,7 +45,10 @@ HOLD_SCHOOLS = ('Australian Agribusiness Institute', 'Australian Business Instit
                 'Asia Pacific International College', 'Albright Institute of Business and Language',
                 # QA 29/11/2026 (program:2026-11-27:a TOLAK): MBA AIAT di pricelist AUD 3.750/term (±15.000/tahun) vs resmi
                 # AUD 48.000/2 tahun (±24.000/tahun) - hold sampai harga resmi diterapkan 29/11/2026
-                'Australian Institute of Advanced Technologies')
+                'Australian Institute of Advanced Technologies',
+                # QA 04/12/2026 (program:2026-12-03:a REVISI) + audit AP-06 05/12/2026: CIHE Master di pricelist AUD 3.850-4.125/term
+                # (±15.400-16.500/tahun) vs fee resmi 2026 v1.1 AUD 33.000/kursus 1,5 tahun (±22.000/tahun) - tahan sampai pricelist dikoreksi
+                'CIHE Australia', 'Crown Institute of Higher Education')
 # QA 29/11/2026 (program:2026-11-29:b): ECA CHS Health Management di pricelist AUD 7.800/trimester vs resmi 2026/2027
 # AUD 8.200/trimester (AUD 4.100/unit). Generator membaca pricelist-data.json.gz terbaru, jadi program ini otomatis
 # tampil lagi begitu harga >= batas di bawah diterapkan; sampai itu ditahan. (sekolah, kata di program, tuition minimum)

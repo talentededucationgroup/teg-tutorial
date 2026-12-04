@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05T00:51:37+07:00",
+ "version": "2026-12-05T06:20:17+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-05-225",
+   "kind": "jobs",
+   "date": "2026-12-05",
+   "priority": 1,
+   "title": {
+    "id": "💼 225 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "en": "💼 225 new overseas job listings (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 225 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "vi": "💼 225 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "zh": "💼 225 个新的海外职位 (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "ja": "💼 海外の新着求人 225 件 (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "ko": "💼 새 해외 채용 공고 225건 (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 225 (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "fr": "💼 225 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "pt": "💼 225 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "es": "💼 225 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "de": "💼 225 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "it": "💼 225 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "nl": "💼 225 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)",
+    "ru": "💼 225 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, Switzerland, France, New Zealand, Spain, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-04-197",
    "kind": "jobs",
@@ -2810,45 +2835,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:sg-sim-diploma-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-20",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "en": "🎓 Scholarship open: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "th": "🎓 เปิดรับทุน: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "vi": "🎓 Học bổng đang mở: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "zh": "🎓 奖学金开放申请：SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "ja": "🎓 奨学金募集中：SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "ko": "🎓 장학금 모집 중: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "fr": "🎓 Bourse ouverte : SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "pt": "🎓 Bolsa aberta: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "es": "🎓 Beca abierta: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "de": "🎓 Stipendium offen: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "it": "🎓 Borsa aperta: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "nl": "🎓 Beurs open: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%) (deadline 2026-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIM%20Diploma%20Scholarship%202027%20%28Academic%20Excellence%20100%25%20/%20Merit%2050%25%29",
-   "country": "Singapura",
-   "provider": "Singapore Institute of Management (SIM)",
-   "source": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-global-education-diploma-scholarships",
-   "facts": {
-    "levels": [
-     "Diploma/Vokasi"
-    ],
-    "coverage": "Academic Excellence: 100% total biaya (course fees, student development fee, dan international student induction fee); Merit: 50% dari total biaya yang sama (tanpa biaya hidup)",
-    "amount": "100% / 50% biaya kursus",
-    "eligibility": "Siswa internasional baru yang terdaftar di salah satu dari 5 program Diploma SIM: Accounting, Banking & Finance, International Business, Management Studies, atau Information Technology; nilai SMA/Year 12 sangat baik. Academic Excellence: kepemimpinan, interpersonal dan komunikasi kuat. Merit: kemampuan komunikasi baik. Yang mendaftar keduanya hanya dipertimbangkan untuk Merit.",
-    "english_test": "Sesuai syarat masuk program Diploma SIM",
-    "deadline": "2026-12-31",
-    "notes": "Berlaku selama durasi minimum kursus, tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented. Dokumen (scan, di-zip): ijazah/transkrip/rapor (+ terjemahan Inggris), bukti bahasa Inggris (IELTS/TOEFL/PTE dll.), sertifikat kegiatan/prestasi (bila ada), personal statement, paspor, dan bukti aplikasi Diploma SIM."
-   }
   }
  ]
 }

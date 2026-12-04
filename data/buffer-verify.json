@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-04T17:19:25+00:00",
+ "checked_at": "2026-12-04T17:45:01+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -24,9 +24,9 @@
    "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
   },
   "instagram|feed": {
-   "sentAt": "2026-12-04T03:42:22.110Z",
-   "link": "https://www.instagram.com/p/Dggw5DsDT78/",
-   "text": "Bachelor of Business di Kaplan Business School bis"
+   "sentAt": "2026-12-04T17:00:16.000Z",
+   "link": "https://www.instagram.com/p/DgiMNMqGN-2/",
+   "text": "Advance your academic journey with Talented Educat"
   },
   "instagram|reel": {
    "sentAt": "2026-12-04T00:12:44.983Z",

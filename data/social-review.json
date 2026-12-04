@@ -1739,12 +1739,12 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: halaman kursus UTAS H3O Bachelor of Nursing (3 URL: utas.edu.au/courses/health/..., ?year=2026, /chm/...) gagal dibuka (client_error dari situs utas.edu.au); WebSearch domain utas.edu.au tidak memberi cuplikan biaya -> AUD 10.738/term (± AUD 42.950/tahun) & kampus Sydney belum terverifikasi. | Run 04/12 14.10 WIB: utas.edu.au H3O (dasar, ?year=2026, /chm/?year=2026) & Undergraduate Course Guide 2027 PDF tetap client_error; WebSearch domain utas.edu.au tanpa cuplikan biaya.",
+    "SUMBER_TIDAK_TERBUKA: halaman kursus UTAS H3O Bachelor of Nursing (3 URL: utas.edu.au/courses/health/..., ?year=2026, /chm/...) gagal dibuka (client_error dari situs utas.edu.au); WebSearch domain utas.edu.au tidak memberi cuplikan biaya -> AUD 10.738/term (± AUD 42.950/tahun) & kampus Sydney belum terverifikasi. | Run 04/12 14.10 WIB: utas.edu.au H3O (dasar, ?year=2026, /chm/?year=2026) & Undergraduate Course Guide 2027 PDF tetap client_error; WebSearch domain utas.edu.au tanpa cuplikan biaya. | Run 04/12 18.55 WIB: H3O (health, ?year=2025, /chm/) tetap client_error via WebFetch; WebSearch extended domain utas.edu.au tanpa cuplikan biaya/kampus Sydney. Tetap ditahan.",
     "A (terverifikasi): syarat Inggris Nursing di utas.edu.au/study/apply/admission-requirements/english-language-requirements = IELTS 7.0 (R/L/S 7.0, W 6.5) / PTE 63 (R59 L58 S76 W60) - cocok dengan caption.",
     "A2/D: poster & caption sama (UTAS, Sydney, angka); logo Talented & UTAS jelas; foto expo umum, wajah siswa terlihat."
    ],
    "fix": "Cek ulang biaya 2027 & kampus Sydney di halaman resmi UTAS run berikutnya; bila tetap tertutup, pemilik kirim fee schedule UTAS.",
-   "checked_at": "2026-12-04T14:10:00+07:00",
+   "checked_at": "2026-12-04T18:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.utas.edu.au/study/apply/admission-requirements/english-language-requirements"
   },

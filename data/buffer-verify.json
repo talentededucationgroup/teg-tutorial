@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-03T23:53:17+00:00",
+ "checked_at": "2026-12-04T00:15:41+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-03T03:55:17.931Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1754135063389324",
-   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
+   "sentAt": "2026-12-04T00:12:00.298Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-03T00:22:20.538Z",
-   "link": "https://www.facebook.com/reel/1146132604877057/",
-   "text": "Suasana expo pendidikan bersama Talented 🎪 Banyak "
+   "sentAt": "2026-12-04T00:11:40.204Z",
+   "link": "https://www.facebook.com/reel/1446484113863301/",
+   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   },
   "facebook|story": {
    "sentAt": "2026-12-03T00:22:02.093Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-03T00:22:46.727Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpBZmxQODBuUk5JenF1RnhjMjQ0RS13",
-   "text": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidika"
+   "sentAt": "2026-12-04T00:12:27.483Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpadmFrOTV1dkhqQ2Y4YUdsTkVfYVNn",
+   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
   },
   "instagram|feed": {
    "sentAt": "2026-12-03T23:37:12.018Z",
@@ -29,29 +29,29 @@
    "text": "Tim onshore Talented di Sydney hadir di acara ASTR"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-03T00:23:20.113Z",
-   "link": "https://www.instagram.com/reel/Dgd1QubN7PR/",
-   "text": "Suasana expo pendidikan bersama Talented 🎪 Banyak "
+   "sentAt": "2026-12-04T00:12:44.983Z",
+   "link": "https://www.instagram.com/reel/DggYzegB1Ng/",
+   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   },
   "instagram|story": {
-   "sentAt": "2026-12-03T00:22:59.928Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4043621989867665538",
+   "sentAt": "2026-12-04T00:12:57.356Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4044341718369909329",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-03T08:40:22.437Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534174680933527553",
-   "text": "Our onshore team in Sydney attended the ASTRA Inst"
+   "sentAt": "2026-12-04T00:12:50.580Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534409343027273728",
+   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-03T00:22:22.210Z",
-   "link": "https://tiktok.com/@talented.education/video/7714866146377288961",
-   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
+   "sentAt": "2026-12-04T00:11:53.604Z",
+   "link": "https://tiktok.com/@talented.education/video/7715234669654002945",
+   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   },
   "twitter|feed": {
-   "sentAt": "2026-12-03T03:15:24.628Z",
-   "link": "https://x.com/1511766381762531332/status/2128327211711107556",
-   "text": "Kuis: Skor Pte Untuk Visa Pelajar? https://priceli"
+   "sentAt": "2026-12-04T00:12:40.649Z",
+   "link": "https://x.com/1511766381762531332/status/2128643612871131349",
+   "text": "Beasiswa 15% Charles Sturt University untuk Bachel"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",
@@ -59,9 +59,9 @@
    "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-03T00:21:51.826Z",
-   "link": "https://www.youtube.com/shorts/ajtCFsfl5FY",
-   "text": "Tasmanian Aurora Excellence Scholarship sedang dib"
+   "sentAt": "2026-12-04T00:13:36.233Z",
+   "link": "https://www.youtube.com/shorts/_TcJVBKtGys",
+   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
   }
  },
  "problems": [],

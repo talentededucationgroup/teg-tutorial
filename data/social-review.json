@@ -1661,14 +1661,14 @@
    "verdict": "REVISI",
    "score": 2,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: situs resmi Nurse Training Australia tidak ditemukan lewat WebSearch (hanya courses.com.au/pihak ketiga); AUD 2.288/term & IELTS 6.0 (no band <5.5) belum terverifikasi. | Run 14.10 WIB: WebSearch ulang - tidak ada situs resmi Nurse Training Australia; hasil hanya provider lain (IHNA, TAFE NSW) & StudyAustralia tanpa angka NTA. | Run 19.05 WIB: WebSearch ulang - tetap tidak ada situs resmi Nurse Training Australia (hanya StudyAustralia, TAFE NSW, IHNA, Alana Kaye). | Run 04/12 06.50 WIB: WebSearch ulang 'Nurse Training Australia Certificate IV in Ageing Support' - tetap tidak ada situs resmi NTA (hanya TAFE NSW, IHNA, Alana Kaye, StudyAustralia, hotcourses).",
-    "C/A: judul 'Certificate IV Kesehatan & Keperawatan' untuk Cert IV in Ageing Support (perawatan lansia, bukan keperawatan/nursing) bisa menyesatkan; label bidang dari scripts/program_posts.py.",
-    "D: foto = spanduk Talented buram/terpotong (kualitas rendah)."
+    "Situs resmi ditemukan 04/12 14.10 WIB: nta.edu.au (Care Plus Training Pty Ltd t/a Nurse Training Australia, CRICOS 03575C; kursus CHC43015 CRICOS 094433G, 52 minggu, Burwood NSW). IELTS 6.0 Academic (no band <5.5) COCOK. Biaya TIDAK dipublikasikan ('NTA will decide the course fees based on credit transfer...') -> AUD 2.288/term & ±AUD 9.150/tahun tidak bisa diverifikasi dari sumber publik (butuh brosur/fee schedule).",
+    "C/A: judul 'Certificate IV Kesehatan & Keperawatan' untuk Cert IV in Ageing Support (perawatan lansia, bukan nursing) bisa menyesatkan; label dari scripts/program_posts.py (di luar wewenang QA).",
+    "D: foto spanduk Talented buram/terpotong."
    ],
-   "fix": "Butuh pemilik: link fee/brosur resmi NTA; pertimbangkan headline 'Aged Care / Perawatan Lansia' untuk Ageing Support.",
-   "checked_at": "2026-12-04T06:55:00+07:00",
+   "fix": "Butuh pemilik: fee schedule resmi NTA; ganti label bidang Ageing Support jadi 'Aged Care / Perawatan Lansia'.",
+   "checked_at": "2026-12-04T14:10:00+07:00",
    "model": "claude (QA terjadwal)",
-   "source": null
+   "source": "https://www.nta.edu.au/international-students/chc43015-certificate-iv-in-ageing-support/"
   },
   "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open": {
    "verdict": "REVISI",
@@ -1739,12 +1739,12 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: halaman kursus UTAS H3O Bachelor of Nursing (3 URL: utas.edu.au/courses/health/..., ?year=2026, /chm/...) gagal dibuka (client_error dari situs utas.edu.au); WebSearch domain utas.edu.au tidak memberi cuplikan biaya -> AUD 10.738/term (± AUD 42.950/tahun) & kampus Sydney belum terverifikasi.",
+    "SUMBER_TIDAK_TERBUKA: halaman kursus UTAS H3O Bachelor of Nursing (3 URL: utas.edu.au/courses/health/..., ?year=2026, /chm/...) gagal dibuka (client_error dari situs utas.edu.au); WebSearch domain utas.edu.au tidak memberi cuplikan biaya -> AUD 10.738/term (± AUD 42.950/tahun) & kampus Sydney belum terverifikasi. | Run 04/12 14.10 WIB: utas.edu.au H3O (dasar, ?year=2026, /chm/?year=2026) & Undergraduate Course Guide 2027 PDF tetap client_error; WebSearch domain utas.edu.au tanpa cuplikan biaya.",
     "A (terverifikasi): syarat Inggris Nursing di utas.edu.au/study/apply/admission-requirements/english-language-requirements = IELTS 7.0 (R/L/S 7.0, W 6.5) / PTE 63 (R59 L58 S76 W60) - cocok dengan caption.",
     "A2/D: poster & caption sama (UTAS, Sydney, angka); logo Talented & UTAS jelas; foto expo umum, wajah siswa terlihat."
    ],
    "fix": "Cek ulang biaya 2027 & kampus Sydney di halaman resmi UTAS run berikutnya; bila tetap tertutup, pemilik kirim fee schedule UTAS.",
-   "checked_at": "2026-12-04T06:55:00+07:00",
+   "checked_at": "2026-12-04T14:10:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.utas.edu.au/study/apply/admission-requirements/english-language-requirements"
   },

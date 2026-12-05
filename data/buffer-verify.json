@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-04T23:37:45+00:00",
- "ok": true,
+ "checked_at": "2026-12-05T02:43:30+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-04T17:00:03.000Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1756035706532593",
-   "text": "Advance your academic journey with Talented Educat"
+   "sentAt": "2026-12-05T02:39:50.228Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-04T00:11:40.204Z",
-   "link": "https://www.facebook.com/reel/1446484113863301/",
-   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
+   "sentAt": "2026-12-05T02:39:31.221Z",
+   "link": "https://www.facebook.com/reel/1500429552153650/",
+   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   },
   "facebook|story": {
    "sentAt": "2026-12-04T00:12:00.298Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-04T00:12:27.483Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpadmFrOTV1dkhqQ2Y4YUdsTkVfYVNn",
-   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
+   "sentAt": "2026-12-05T02:40:16.575Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDo2VjFZUGVxOEpvV1NXdWlTVEhPUmln",
+   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
   },
   "instagram|feed": {
    "sentAt": "2026-12-04T17:00:16.000Z",
@@ -29,29 +29,29 @@
    "text": "Advance your academic journey with Talented Educat"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-04T00:12:44.983Z",
-   "link": "https://www.instagram.com/reel/DggYzegB1Ng/",
-   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
+   "sentAt": "2026-12-05T02:42:30.757Z",
+   "link": "https://www.instagram.com/reel/DgjOlQLhu9u/",
+   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   },
   "instagram|story": {
-   "sentAt": "2026-12-04T00:12:57.356Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4044341718369909329",
+   "sentAt": "2026-12-05T02:40:47.013Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4045140894762417227",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-04T00:12:50.580Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534409343027273728",
-   "text": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang "
+   "sentAt": "2026-12-05T02:40:39.243Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534808929768243200",
+   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-04T00:11:53.604Z",
-   "link": "https://www.tiktok.com/@talented.education/video/7715234669654002945?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
+   "sentAt": "2026-12-05T02:40:54.503Z",
+   "link": "https://tiktok.com/@talented.education/video/7715643989000473877",
+   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-04T03:12:17.889Z",
-   "link": "https://x.com/1511766381762531332/status/2128688816303067211",
-   "text": "S1 Business di Kaplan Business School sekitar AUD "
+   "sentAt": "2026-12-05T02:40:29.414Z",
+   "link": "https://x.com/1511766381762531332/status/2129043199402393997",
+   "text": "Kuliah S1 Manajemen di WITT New Plymouth dengan be"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",
@@ -59,11 +59,13 @@
    "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-04T00:13:36.233Z",
-   "link": "https://www.youtube.com/shorts/_TcJVBKtGys",
-   "text": "Dari bandara Soekarno-Hatta sampai tiba di Sydney "
+   "sentAt": "2026-12-05T02:39:23.643Z",
+   "link": "https://www.youtube.com/shorts/L4_BzXsGTt0",
+   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-04T00:12:00.298Z)"
+ ]
 }

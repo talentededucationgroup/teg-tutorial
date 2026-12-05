@@ -73,6 +73,7 @@
 "post:2026-12-02-ahm-oshc-fasilitas|feed|6aff3375ece6dfde5f221ba2",
 "post:2026-12-02-ahm-oshc-fasilitas|feed|6aff3375ece6dfde5f221ba3",
 "post:2026-12-02-ahm-oshc-fasilitas|feed|6aff3375ece6dfde5f221ba4",
+"post:2026-12-04-panduan-studi|feed|6aff3328ece6dfde5f221865",
 "post:2026-w47-ais|feed|6aff3157ece6dfde5f2203ab",
 "post:2026-w47-ais|feed|6aff319cece6dfde5f2206b4",
 "post:2026-w47-ais|feed|6aff32d7ece6dfde5f22151d",
@@ -93,6 +94,8 @@
 "post:2026-w49-2|feed|6aff3157ece6dfde5f2203ab",
 "post:2026-w49-2|feed|6aff319cece6dfde5f2206b4",
 "post:2026-w49-2|feed|6aff3328ece6dfde5f221865",
+"post:2026-w49-3|feed|6aff3157ece6dfde5f2203ab",
+"post:2026-w49-3|feed|6aff319cece6dfde5f2206b4",
 "post:2026-w49-3|feed|6aff3328ece6dfde5f221865",
 "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand|feed|6aff3157ece6dfde5f2203ab",
 "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand|feed|6aff319cece6dfde5f2206b4",
@@ -274,7 +277,7 @@
 "video:vsa-pte-promo:2026-11-30|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-11-30|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-05T02:39:07.311581+00:00",
+"last_run": "2026-12-05T02:57:55.644243+00:00",
 "last_errors": [],
 "daily": {
 "2026-11-28": {
@@ -405,7 +408,9 @@
 "6aff3375ece6dfde5f221ba2|feed": 1,
 "6aff3375ece6dfde5f221ba1|feed": 1,
 "6aff32d7ece6dfde5f22151d|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 1
+"6aff3328ece6dfde5f221865|feed": 2,
+"6aff319cece6dfde5f2206b4|feed": 1,
+"6aff3157ece6dfde5f2203ab|feed": 1
 }
 },
 "waiting_review": [],

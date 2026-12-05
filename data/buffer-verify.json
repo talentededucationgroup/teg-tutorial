@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-05T02:43:30+00:00",
+ "checked_at": "2026-12-05T03:01:27+00:00",
  "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-05T02:39:50.228Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-05T02:58:14.166Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1756499686486195",
+   "text": "Lagi pertimbangkan kuliah di New Zealand? WITT di "
   },
   "facebook|reel": {
    "sentAt": "2026-12-05T02:39:31.221Z",
@@ -24,9 +24,9 @@
    "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-04T17:00:16.000Z",
-   "link": "https://www.instagram.com/p/DgiMNMqGN-2/",
-   "text": "Advance your academic journey with Talented Educat"
+   "sentAt": "2026-12-05T02:58:29.798Z",
+   "link": "https://www.instagram.com/p/DgjQp7CjauA/",
+   "text": "Lagi pertimbangkan kuliah di New Zealand? WITT di "
   },
   "instagram|reel": {
    "sentAt": "2026-12-05T02:42:30.757Z",
@@ -49,9 +49,9 @@
    "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-05T02:40:29.414Z",
-   "link": "https://x.com/1511766381762531332/status/2129043199402393997",
-   "text": "Kuliah S1 Manajemen di WITT New Plymouth dengan be"
+   "sentAt": "2026-12-05T02:58:26.541Z",
+   "link": "https://x.com/1511766381762531332/status/2129047717284397216",
+   "text": "Panduan kuliah ke luar negeri: biaya dalam Rupiah,"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",

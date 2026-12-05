@@ -1829,14 +1829,14 @@
   },
   "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra": {
    "verdict": "LOLOS",
-   "score": 4,
+   "score": 2,
    "reasons": [
     "A: artikel blog (diperbarui 21/11/2026) merujuk Ministerial Direction 115 (Home Affairs, berlaku untuk pengajuan sejak 14/11/2025; 3 prioritas, ambang 80% alokasi) dengan link resmi immi.homeaffairs.gov.au & education.gov.au; MD115 dikonfirmasi lewat WebSearch domain immi.homeaffairs.gov.au 06/12/2026 (halaman langsung tidak terbuka). Perkiraan diberi label 'bukan jaminan'.",
     "D: logo terlihat, judul utuh tidak terpotong, foto kegiatan Talented. B/C/E: tanpa rahasia bisnis/jaminan, link blog resmi Talented, 3 hashtag.",
-    "F: sangat relevan & tepat waktu (jendela pengajuan Nov-Des untuk intake 2027) -> 4."
+    "F: artikel sama sudah tayang 30/11/2026 (mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra, buffer-sent daily_prefix) - berulang dalam 7 hari -> 2 (tidak diposting)."
    ],
-   "fix": "",
-   "checked_at": "2026-12-06T06:55:00+07:00",
+   "fix": "Tayangkan ulang paling cepat 07/12/2026 atau pilih artikel blog lain.",
+   "checked_at": "2026-12-06T07:00:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://immi.homeaffairs.gov.au/support-subsite/files/ministerial-direction-115.pdf"
   },
@@ -1865,6 +1865,20 @@
    "checked_at": "2026-12-06T06:55:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "scholarship:au-csu-international-student-success-2027|open": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: dicek 06/12/2026 ke csu.edu.au: potongan tuition 15% mulai sesi kedua sampai akhir studi, mahasiswa internasional mulai 2027 di program on-campus yang memenuhi syarat (Bachelor/Master/GradDip/GradCert), tanpa aplikasi terpisah, pengecualian (online, partner, exchange, Australia Awards/RTP, lanjutan), penutupan 31 Des 2027 23.59 tetapi FAQ 'until further advice' - caption menyebut keduanya. Cocok.",
+    "D (diperbaiki otomatis): poster lama memotong judul jadi 'Scholarship 202'; nama diganti ke nama resmi 'International Student Success Scholarship' (scholarships.json, 15 bahasa, commit 84629b4); poster render ulang 06:46 WIB kini utuh, logo terlihat, foto kampus CSU (brosur resmi), A2 cocok.",
+    "B/C/E OK: tanpa rahasia bisnis/jaminan, link resmi, 3 hashtag, tanpa nomor telepon.",
+    "F: beasiswa AU otomatis 15%, deadline jauh -> 3."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-06T07:00:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship"
   }
  }
 }

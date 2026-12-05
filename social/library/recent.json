@@ -1,5 +1,8 @@
 {
  "items": [
+  "social/library/talented-umum/seminar-pontianak-082.jpg",
+  "social/library/topic-school/3.jpg",
+  "social/library/talented-umum/seminar.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/library/topic-school/2.jpg",
@@ -21,7 +24,6 @@
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/2da312dd2fad1f59.jpg",
-  "social/library/topic-school/3.jpg",
   "social/library/talented-umum/info-session-singkawang-125.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/library/talented-umum/career-day.jpg",
@@ -51,8 +53,6 @@
   "social/library/talented-umum/seminar-pontianak-085.jpg",
   "social/library/charles-sturt-university/b3.jpg",
   "social/library/talented-umum/bandara-tiba-sydney.jpg",
-  "social/library/talented-umum/seminar-pontianak-082.jpg",
-  "social/library/talented-umum/seminar.jpg",
   "social/photos/a54df837b3ba7db5.jpg",
   "social/library/greenwich-college/b2.jpg",
   "social/photos/f403657f506f5288.jpg",
@@ -118,6 +118,9 @@
   "news:ca-cap-2027-allocations": "social/photos/96dc61e3a951ef67.jpg",
   "post:2026-w49-3": "social/library/witt/1.jpg",
   "program:2026-12-05:a": "social/library/topic-school/5.jpg",
-  "mix:2026-12-05:testi": "social/library/talented-umum/seminar-pontianak-024.jpg"
+  "mix:2026-12-05:testi": "social/library/talented-umum/seminar-pontianak-024.jpg",
+  "site:2026-12-06:site-08": "social/library/talented-umum/seminar.jpg",
+  "trust:2026-12-06": "social/library/topic-school/3.jpg",
+  "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra": "social/library/talented-umum/seminar-pontianak-082.jpg"
  }
 }

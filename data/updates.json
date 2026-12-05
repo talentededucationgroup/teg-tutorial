@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05T21:24:00+07:00",
+ "version": "2026-12-06T06:07:24+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-06-216",
+   "kind": "jobs",
+   "date": "2026-12-06",
+   "priority": 1,
+   "title": {
+    "id": "💼 216 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "en": "💼 216 new overseas job listings (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 216 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "vi": "💼 216 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "zh": "💼 216 个新的海外职位 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "ja": "💼 海外の新着求人 216 件 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 216건 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 216 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "fr": "💼 216 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "pt": "💼 216 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "es": "💼 216 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "de": "💼 216 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "it": "💼 216 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "nl": "💼 216 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)",
+    "ru": "💼 216 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, Singapore, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-05-182",
    "kind": "jobs",
@@ -2794,47 +2819,6 @@
    "country": "Hong Kong",
    "provider": "Pemerintah Hong Kong (HKSAR) / The University of Hong Kong",
    "source": "https://admissions.hku.hk/fees-and-scholarships/scholarships/belt-and-road-scholarship"
-  },
-  {
-   "id": "scholarship:in-iccr-scholarship",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: ICCR Scholarship (Government of India)",
-    "en": "🎓 New scholarship: ICCR Scholarship (Government of India)",
-    "th": "🎓 ทุนใหม่: ICCR Scholarship (Government of India)",
-    "vi": "🎓 Học bổng mới: ICCR Scholarship (Government of India)",
-    "zh": "🎓 新奖学金：ICCR Scholarship (Government of India)",
-    "ja": "🎓 新しい奨学金：ICCR Scholarship (Government of India)",
-    "ko": "🎓 새 장학금: ICCR Scholarship (Government of India)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ ICCR Scholarship (Government of India)",
-    "fr": "🎓 Nouvelle bourse : ICCR Scholarship (Government of India)",
-    "pt": "🎓 Nova bolsa: ICCR Scholarship (Government of India)",
-    "es": "🎓 Nueva beca: ICCR Scholarship (Government of India)",
-    "de": "🎓 Neues Stipendium: ICCR Scholarship (Government of India)",
-    "it": "🎓 Nuova borsa: ICCR Scholarship (Government of India)",
-    "nl": "🎓 Nieuwe beurs: ICCR Scholarship (Government of India)",
-    "ru": "🎓 Новая стипендия: ICCR Scholarship (Government of India)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=ICCR%20Scholarship%20%28Government%20of%20India%29",
-   "country": "India",
-   "provider": "Indian Council for Cultural Relations (ICCR)",
-   "source": "https://a2ascholarships.iccr.gov.in/",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2",
-     "S3"
-    ],
-    "coverage": "Beasiswa pemerintah India (rincian tunjangan di portal A2A ICCR)",
-    "amount": "",
-    "eligibility": "Mahasiswa internasional dari negara yang ditetapkan; mendaftar lewat portal A2A, dipilih Kedutaan India.",
-    "english_test": "Sesuai syarat universitas India",
-    "deadline": "",
-    "notes": "Jadwal 2026-27: portal A2A dibuka 7 Feb - 15 Apr 2026. Jadwal 2027-28 belum diumumkan; secara historis dibuka sekitar Februari. Konfirmasi kuota Indonesia ke Kedutaan India Jakarta."
-   }
   }
  ]
 }

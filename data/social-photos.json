@@ -621,6 +621,60 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "country": "CA",
    "file": "social/photos/96dc61e3a951ef67.jpg"
+  },
+  {
+   "place": "Brussels",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Lemonnier_premetro_station_rails_tunnel_in_Brussels,_BE_(DSCF5655).jpg",
+   "author": "Trougnouf (Benoit Brummer)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "country": "BE",
+   "file": "social/photos/29e32a10e7298dec.jpg"
+  },
+  {
+   "place": "Ghent",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Playing_Drum_of_the_Carillon_of_the_Belfry_of_Ghent.jpg",
+   "author": "Julian Lupyan",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "BE",
+   "file": "social/photos/20c56e9f8557d7d6.jpg"
+  },
+  {
+   "place": "Brussels",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Brussels_Cinquantenaire_R03.jpg",
+   "author": "Marc Ryckaert",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "country": "BE",
+   "file": "social/photos/952f8328e391d6d6.jpg"
+  },
+  {
+   "place": "Ghent",
+   "file_page": "https://commons.wikimedia.org/wiki/File:ACP,_Ghent,_New_York.jpg",
+   "author": "Tyler A. McNeil",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "BE",
+   "file": "social/photos/5863d7de14572284.jpg"
+  },
+  {
+   "place": "Boston skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Boston_skyline_unknown_date.jpg",
+   "author": "Daquella manera",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "country": "US",
+   "file": "social/photos/ab21b005b044053a.jpg"
+  },
+  {
+   "place": "San Francisco skyline",
+   "file_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline-02.jpg",
+   "author": "Hector Sanchez",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "country": "US",
+   "file": "social/photos/7009811ce277f8ca.jpg"
   }
  ]
 }

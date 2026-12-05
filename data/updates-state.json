@@ -41,6 +41,7 @@
 "au-cdu-vcihas|open",
 "au-cihe-deans-list|open",
 "au-cim-academic-scholarship|open",
+"au-csu-international-student-success-2027|open",
 "au-curtin-global-merit|open",
 "au-deakin-vc-international|open",
 "au-destination-australia",
@@ -85,6 +86,7 @@
 "au-vu-sydney-brisbane-welcome-grant-2027|open",
 "au-wsu-international-pg-2027|open",
 "au-wsu-international-ug-2027|open",
+"be-kuleuven-asean-scholarship-2027|open",
 "bn-bdgs",
 "ca-seed-asean",
 "ch-eskas-2027",
@@ -155,6 +157,7 @@
 "uk-great-scholarships-indonesia",
 "us-fulbright-masters-aminef|open",
 "us-fulbright-phd-aminef|open",
+"us-global-ugrad-aminef-2027|open",
 "vn-rmit-international-excellence-2027|open"
 ],
 "promo": [
@@ -7446,9 +7449,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:nl-university-of-twente-scholarship|open",
-"scholarship:nl-leiden-excellence-scholarship|open",
-"scholarship:cn-yenching-academy-pku|open",
 "scholarship:au-torrens-family-scholarship|open",
 "scholarship:ie-lpdp-ucd-scholarship-2027|open",
 "jobs:2026-11-24-180",
@@ -7495,6 +7495,9 @@
 "jobs:2026-12-04-197",
 "jobs:2026-12-05-225",
 "jobs:2026-12-05-182",
-"jobs:2026-12-06-216"
+"jobs:2026-12-06-216",
+"scholarship:be-kuleuven-asean-scholarship-2027|open",
+"scholarship:us-global-ugrad-aminef-2027|open",
+"scholarship:au-csu-international-student-success-2027|open"
 ]
 }

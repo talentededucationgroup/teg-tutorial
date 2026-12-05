@@ -1,5 +1,9 @@
 {
  "items": [
+  "social/library/charles-sturt-university/b1.jpg",
+  "social/library/topic-school/4.jpg",
+  "social/photos/26f4c088b980ba78.jpg",
+  "social/photos/29e32a10e7298dec.jpg",
   "social/library/talented-umum/seminar-pontianak-082.jpg",
   "social/library/topic-school/3.jpg",
   "social/library/talented-umum/seminar.jpg",
@@ -16,7 +20,6 @@
   "social/library/topic-school/6.jpg",
   "social/library/talented-umum/seminar-pontianak-067.jpg",
   "social/photos/96dc61e3a951ef67.jpg",
-  "social/library/topic-school/4.jpg",
   "social/library/talented-umum/expo-gembala-baik-005.jpg",
   "social/library/massey-university/1.jpg",
   "social/library/massey-university/3.jpg",
@@ -56,8 +59,7 @@
   "social/photos/a54df837b3ba7db5.jpg",
   "social/library/greenwich-college/b2.jpg",
   "social/photos/f403657f506f5288.jpg",
-  "social/library/topic-health/ed5614d8c6.jpg",
-  "social/photos/69e6a34e609546a3.jpg"
+  "social/library/topic-health/ed5614d8c6.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -121,6 +123,9 @@
   "mix:2026-12-05:testi": "social/library/talented-umum/seminar-pontianak-024.jpg",
   "site:2026-12-06:site-08": "social/library/talented-umum/seminar.jpg",
   "trust:2026-12-06": "social/library/topic-school/3.jpg",
-  "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra": "social/library/talented-umum/seminar-pontianak-082.jpg"
+  "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra": "social/library/talented-umum/seminar-pontianak-082.jpg",
+  "scholarship:be-kuleuven-asean-scholarship-2027|open": "social/photos/29e32a10e7298dec.jpg",
+  "scholarship:us-global-ugrad-aminef-2027|open": "social/library/topic-school/4.jpg",
+  "scholarship:au-csu-international-student-success-2027|open": "social/library/charles-sturt-university/b1.jpg"
  }
 }

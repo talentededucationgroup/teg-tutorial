@@ -57,7 +57,7 @@ TODAY = _dt.date(2026, 12, 5)
 UT = row(school='University of Tasmania (UTAS)', program='Bachelor of Nursing', level='Bachelor', period='Term', tuition=10737.5, annual=42950, side='Offshore')
 REC = {'id': 'utas', 'provider': 'University of Tasmania (UTAS)', 'program': 'Bachelor of Nursing', 'campuses': ['Sydney'], 'side': 'Offshore',
        'currency': 'AUD', 'amount': 42950, 'billing_period': 'tahun', 'annual_amount': 42950, 'academic_year': 2027, 'price_type': 'official',
-       'source_url': 'https://www.utas.edu.au/courses/h3o', 'verified_at': '2026-12-04', 'valid_from': '2026-12-04', 'valid_to': '2027-12-31', 'status': 'verified'}
+       'source_url': 'https://www.utas.edu.au/courses/h3o', 'source_ref': 'International tab: 2027 annual international student tuition fee', 'official_domains': ['utas.edu.au'], 'verified_at': '2026-12-04', 'valid_from': '2026-12-04', 'valid_to': '2027-12-31', 'status': 'verified'}
 
 
 def rec(**kw):
@@ -71,6 +71,8 @@ def good_texts(pr):
 
 
 def part_b():
+    import os as _o
+    _o.environ.setdefault('TEG_CONFIDENTIAL_TERMS', 'contoh mitra rahasia')
     res = []
     pr = P.pricing_record(UT, TODAY, [REC])
     res.append(('B00 verified official record -> AUD 42.950 per tahun, 2027', pr is not None and pr['amount'] == 42950 and pr['period'] == 'tahun' and pr['year'] == 2027))
@@ -91,15 +93,24 @@ def part_b():
     res.append(('B06 Greenwich special schedule without official record -> HOLD', P.pricing_record(gw, TODAY, [REC]) is None))
     res.append(('B07 missing CTA in caption -> reject', not P.consistent(pr, cap.replace(P.CTA, ''), pr['hero'], pl, UT, ft)))
     res.append(('B07b missing CTA on poster footnote -> reject', not P.consistent(pr, cap, pr['hero'], pl, UT, '*Perkiraan.')))
-    import hashlib
-    fake = hashlib.sha256(b'contoh mitra rahasia').hexdigest()[:16]  # placeholder: real partner names are only stored as hashes
-    saved = set(P.CONFIDENTIAL_HASHES); P.CONFIDENTIAL_HASHES.add(fake)
+    import os as _os
+    saved = _os.environ.get('TEG_CONFIDENTIAL_TERMS')
+    _os.environ['TEG_CONFIDENTIAL_TERMS'] = 'contoh mitra rahasia'  # synthetic test term; real list lives in a private secret
     leak_ok = not P.consistent(pr, cap + ' komisi 30%', pr['hero'], pl, UT, ft) and not P.consistent(pr, cap + ' via Contoh Mitra Rahasia', pr['hero'], pl, UT, ft) and P.consistent(pr, cap, pr['hero'], pl, UT, ft)
-    P.CONFIDENTIAL_HASHES.clear(); P.CONFIDENTIAL_HASHES.update(saved)
-    res.append(('B08 confidential leakage (komisi / hashed partner name) -> reject', leak_ok and len(P.CONFIDENTIAL_HASHES) >= 9))
+    del _os.environ['TEG_CONFIDENTIAL_TERMS']
+    fail_closed = not P.consistent(pr, cap, pr['hero'], pl, UT, ft)  # no private list available -> reject
+    if saved is not None: _os.environ['TEG_CONFIDENTIAL_TERMS'] = saved
+    else: _os.environ['TEG_CONFIDENTIAL_TERMS'] = 'contoh mitra rahasia'
+    res.append(('B08 confidential leakage (komisi / partner name from private list) -> reject; list unavailable -> fail closed', leak_ok and fail_closed))
     res.append(('B09 non-finite / invalid numbers -> HOLD', all(P.pricing_record(dict(UT, tuition=t), TODAY, [REC]) is None for t in (float('nan'), float('inf'), -1, 0, '10737.5', None)) and P.pricing_record(UT, TODAY, [rec(amount=float('nan'))]) is None))
     res.append(('B10 wrong campus (Hobart record, Sydney post) -> HOLD', P.pricing_record(UT, TODAY, [rec(campuses=['Hobart'])]) is None))
     res.append(('B11 onshore record for offshore post -> HOLD', P.pricing_record(UT, TODAY, [rec(side='Onshore')]) is None))
+    res.append(('B12 verified_at not a real date -> HOLD', P.pricing_record(UT, TODAY, [rec(verified_at='2026-13-40')]) is None))
+    res.append(('B13 verified_at in the future -> HOLD', P.pricing_record(UT, TODAY, [rec(verified_at='2026-12-31')]) is None))
+    res.append(('B14 source not on provider official domain -> HOLD', P.pricing_record(UT, TODAY, [rec(source_url='https://www.agent-portal.example/utas')]) is None))
+    res.append(('B15 missing source reference -> HOLD', P.pricing_record(UT, TODAY, [rec(source_ref='')]) is None))
+    res.append(('B16 conflicting fee year (biaya 2026 + 2027) -> reject', not P.consistent(pr, cap + ' biaya kuliah 2026 lebih murah', pr['hero'], pl, UT, ft)))
+    res.append(('B17 confidential term only on poster text -> reject', not P.consistent(pr, cap, pr['hero'], pl, UT, ft, 'S1 NURSING via Contoh Mitra Rahasia')))
     for n, g in res:
         print('PASS' if g else 'FAIL', n)
     return sum(g for _, g in res), len(res)

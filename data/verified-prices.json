@@ -7,7 +7,9 @@
    "provider": "University of Tasmania (UTAS)",
    "program": "Bachelor of Nursing",
    "program_code": "H3O (CRICOS 102253H)",
-   "campuses": ["Sydney"],
+   "campuses": [
+    "Sydney"
+   ],
    "side": "Offshore",
    "currency": "AUD",
    "amount": 42950,
@@ -20,7 +22,10 @@
    "verified_at": "2026-12-04",
    "valid_from": "2026-12-04",
    "valid_to": "2027-12-31",
-   "status": "verified"
+   "status": "verified",
+   "official_domains": [
+    "utas.edu.au"
+   ]
   }
  ]
 }

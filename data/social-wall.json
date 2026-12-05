@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06T06:46:31+07:00",
+ "version": "2026-12-06T06:51:40+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -210,6 +210,19 @@
    "country": "Belgia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:au-csu-international-student-success-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-06",
+   "title": "Beasiswa dibuka: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University%20International%20Student%20Success%20Scholarship%202027",
+   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship",
+   "caption": "Charles Sturt University International Student Success Scholarship sedang dibuka, pendaftaran ditutup 31 Desember 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
   },
   {
    "id": "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%203%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%203%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-11-29:site-04",
-   "kind": "marketing",
-   "date": "2026-11-29",
-   "title": "Free Mock Test Ielts & Pte",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Free%20Mock%20Test%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=mocktest",
-   "source": null,
-   "caption": "Mau tahu perkiraan skor IELTS atau PTE sebelum tes asli? Coba Free Mock Test lewat pricelist Talented. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Free%20Mock%20Test%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Free%20Mock%20Test%20November%202026%20Reel.mp4"
   }
  ]
 }

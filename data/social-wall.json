@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06T06:27:51+07:00",
+ "version": "2026-12-06T06:46:31+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,71 @@
   }
  },
  "items": [
+  {
+   "id": "trust:2026-12-06",
+   "kind": "promo",
+   "date": "2026-12-06",
+   "title": "Kantor Di Australia & Indonesia - Talented Education Group",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com",
+   "source": null,
+   "caption": "📍 Talented punya kantor di Sydney (Level 21, 133 Castlereagh Street) dan di Kalimantan Barat (Pontianak & Singkawang).",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "site:2026-12-06:site-08",
+   "kind": "marketing",
+   "date": "2026-12-06",
+   "title": "Berita Visa Resmi Terbaru",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "source": null,
+   "caption": "Aturan visa pelajar sering berubah. Tab Berita Imigrasi di pricelist Talented hanya memuat info yang sudah dikonfirmasi situs resmi pemerintah. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:us-global-ugrad-aminef-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-06",
+   "title": "Beasiswa dibuka: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Global%20Undergraduate%20Exchange%20Program%20%28Global%20UGRAD%29%202027-2028",
+   "source": "https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/fellowships/global-undergraduate-exchange-program",
+   "caption": "Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 sedang dibuka, pendaftaran ditutup 11 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Amerika Serikat",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:be-kuleuven-asean-scholarship-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-06",
+   "title": "Beasiswa dibuka: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KU%20Leuven%20ASEAN%20Scholarship%202027-2028",
+   "source": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship",
+   "caption": "KU Leuven ASEAN Scholarship 2027-2028 sedang dibuka, pendaftaran ditutup 15 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Belgia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
+   "kind": "marketing",
+   "date": "2026-12-06",
+   "title": "Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202.png",
+   "link": "https://info.talentededucationgroup.com/blog/waktu-terbaik-ajukan-visa-pelajar-australia-2027/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Reel.mp4"
+  },
   {
    "id": "post:2026-w49-3",
    "kind": "marketing",
@@ -405,71 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Free%20Mock%20Test%20November%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Free%20Mock%20Test%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-utas-tasmanian-aurora-excellence|open",
-   "kind": "scholarship",
-   "date": "2026-11-29",
-   "title": "Beasiswa dibuka: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Beasiswa%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Tasmanian%20Aurora%20Excellence%20Scholarship",
-   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "caption": "Tasmanian Aurora Excellence Scholarship sedang dibuka, pendaftaran ditutup 30 November 2026. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Beasiswa%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Beasiswa%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-11-29:a",
-   "kind": "promo",
-   "date": "2026-11-29",
-   "title": "S2 Bisnis & Manajemen di Adelaide mulai AUD 9.000/term",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Torrens%20University%20Australia",
-   "source": null,
-   "caption": "🔥 S2 Bisnis & Manajemen di Adelaide mulai AUD 9.000/term! Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-29:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
-   "kind": "marketing",
-   "date": "2026-11-29",
-   "title": "Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202.png",
-   "link": "https://info.talentededucationgroup.com/blog/waktu-terbaik-ajukan-visa-pelajar-australia-2027/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-29:blog:pte-vs-ielts-visa-pelajar-australia",
-   "kind": "marketing",
-   "date": "2026-11-29",
-   "title": "PTE vs IELTS untuk visa pelajar Australia: skor minimal 2026 & mana yang cocok",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207.png",
-   "link": "https://info.talentededucationgroup.com/blog/pte-vs-ielts-visa-pelajar-australia/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: PTE vs IELTS untuk visa pelajar Australia: skor minimal 2026 & mana yang cocok (Pontianak/Singkawang)",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%207%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-29:blog:free-mock-test-ielts-pte-jlpt-topik-hsk-",
-   "kind": "marketing",
-   "date": "2026-11-29",
-   "title": "Free Mock Test IELTS, PTE, JLPT, TOPIK I & HSK Online Gratis – Unlimited, Tanpa Daftar",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205.png",
-   "link": "https://info.talentededucationgroup.com/blog/free-mock-test-ielts-pte-jlpt-topik-hsk-gratis-unlimited/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Free Mock Test IELTS, PTE, JLPT, TOPIK I & HSK Online Gratis – Unlimited, Tanpa Daftar",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%205%20Reel.mp4"
   }
  ]
 }

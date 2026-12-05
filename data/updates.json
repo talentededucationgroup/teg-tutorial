@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06T06:27:51+07:00",
+ "version": "2026-12-06T06:46:31+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -207,21 +207,21 @@
    "date": "2026-12-06",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "en": "🎓 Scholarship open: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "th": "🎓 เปิดรับทุน: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "vi": "🎓 Học bổng đang mở: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "zh": "🎓 奖学金开放申请：Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "ja": "🎓 奨学金募集中：Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "ko": "🎓 장학금 모집 중: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "fr": "🎓 Bourse ouverte : Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "pt": "🎓 Bolsa aberta: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "es": "🎓 Beca abierta: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "de": "🎓 Stipendium offen: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "it": "🎓 Borsa aperta: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "nl": "🎓 Beurs open: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: Charles Sturt University International Student Success Scholarship 2027 (deadline 2027-12-31)"
+    "id": "🎓 Beasiswa dibuka: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "en": "🎓 Scholarship open: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "th": "🎓 เปิดรับทุน: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "vi": "🎓 Học bổng đang mở: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "zh": "🎓 奖学金开放申请：Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "ja": "🎓 奨学金募集中：Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "ko": "🎓 장학금 모집 중: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "fr": "🎓 Bourse ouverte : Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "pt": "🎓 Bolsa aberta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "es": "🎓 Beca abierta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "de": "🎓 Stipendium offen: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "it": "🎓 Borsa aperta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "nl": "🎓 Beurs open: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
+    "ru": "🎓 Открыт приём на стипендию: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)"
    },
    "tab": "scholarships",
    "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University%20International%20Student%20Success%20Scholarship%202027",

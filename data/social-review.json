@@ -1798,6 +1798,73 @@
    "checked_at": "2026-12-05T06:45:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://info.talentededucationgroup.com/assets/testimoni-pte/pte-85.jpg"
+  },
+  "scholarship:us-global-ugrad-aminef-2027|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: dicek 06/12/2026 ke aminef.or.id: Global UGRAD 2027-2028, deadline 11 Jan 2027 23.59 EST, 1 semester non-gelar di kampus AS (fall 2027/spring 2028), WNI tinggal di Indonesia, >18 th per 1 Agu 2027, S1/D4 penuh waktu min. 1 semester selesai & sisa min. 1 semester; TOEFL ITP 500-523 / iBT 58-70 / IELTS 6.0 / Duolingo 100-115 (maks. 2 th); daftar globalugrad.smapply.us + email portal@aminef.or.id - semua cocok.",
+    "A2/D: poster = caption (Global UGRAD, Amerika, Deadline 11 Jan 2027), logo Talented terlihat, teks tidak terpotong, foto taman kampus. A4 OK (bukan foto 'Study in Australia').",
+    "B/C/E: tanpa rahasia bisnis/jaminan, link resmi, penutup ada, 3 hashtag, tanpa nomor telepon.",
+    "F: beasiswa pemerintah AS untuk mahasiswa S1 Indonesia, deadline ±5 minggu -> 4."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-06T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/fellowships/global-undergraduate-exchange-program"
+  },
+  "scholarship:be-kuleuven-asean-scholarship-2027|open": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: dicek 06/12/2026 ke kuleuven.be: bebas tuition (hanya admin fee EUR 140/th) + tunjangan EUR 4.000 untuk seluruh masa program, 60 ECTS 1 th / 120 ECTS 2 th, 1 penerima, warga & penduduk ASEAN (termasuk Indonesia), tes bahasa Inggris sebelum deadline (hasil boleh menyusul), otomatis ikut Inspiring the Outstanding & Master Mind, deadline 15 Jan 2027 23.59 CET - cocok.",
+    "A2/D: poster = caption (KU Leuven ASEAN Scholarship 2027-2028, 15 Januari 2027), logo terlihat. Catatan: foto terowongan rel kurang sesuai tema kampus & garis lingkaran dekorasi sedikit menimpa teks judul (masih terbaca).",
+    "B/C/E OK: tanpa rahasia bisnis/jaminan, link resmi, 3 hashtag.",
+    "F: S2 Belgia, hanya 1 penerima, negara non-fokus -> 3."
+   ],
+   "fix": "Opsional: foto kampus KU Leuven/Leuven yang lebih relevan.",
+   "checked_at": "2026-12-06T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship"
+  },
+  "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: artikel blog (diperbarui 21/11/2026) merujuk Ministerial Direction 115 (Home Affairs, berlaku untuk pengajuan sejak 14/11/2025; 3 prioritas, ambang 80% alokasi) dengan link resmi immi.homeaffairs.gov.au & education.gov.au; MD115 dikonfirmasi lewat WebSearch domain immi.homeaffairs.gov.au 06/12/2026 (halaman langsung tidak terbuka). Perkiraan diberi label 'bukan jaminan'.",
+    "D: logo terlihat, judul utuh tidak terpotong, foto kegiatan Talented. B/C/E: tanpa rahasia bisnis/jaminan, link blog resmi Talented, 3 hashtag.",
+    "F: sangat relevan & tepat waktu (jendela pengajuan Nov-Des untuk intake 2027) -> 4."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-06T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://immi.homeaffairs.gov.au/support-subsite/files/ministerial-direction-115.pdf"
+  },
+  "trust:2026-12-06": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A: alamat kantor (Sydney Level 21, 133 Castlereagh Street; Pontianak & Singkawang) sesuai data Talented sendiri (scripts/trust_posts.py); tanpa klaim angka/jaminan.",
+    "D: logo terlihat, teks tidak terpotong; foto perpustakaan Szalax generik (sudah dipakai poster lain), tidak menggambarkan kantor.",
+    "F: topik kepercayaan berulang tiap 3 hari, foto generik -> 2 (tidak diposting)."
+   ],
+   "fix": "Pakai foto kantor Sydney/Pontianak asli agar lebih meyakinkan.",
+   "checked_at": "2026-12-06T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "site:2026-12-06:site-08": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A/B/C/E: promo fitur tab Berita Imigrasi pricelist sendiri, tanpa angka/aturan yang perlu sumber; 3 hashtag, penutup ada, tanpa nomor telepon.",
+    "D/A4: logo terlihat, foto booth 'Study in Australia' Talented - boleh untuk konten umum; garis dekorasi sedikit menimpa teks 'Diperbarui setiap hari'.",
+    "F: promo fitur generik -> 2 (tidak diposting)."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-06T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

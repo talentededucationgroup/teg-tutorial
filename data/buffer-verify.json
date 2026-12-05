@@ -1,7 +1,7 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-05T03:35:02+00:00",
- "ok": false,
+ "checked_at": "2026-12-05T06:22:31+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
    "sentAt": "2026-12-05T03:31:53.401Z",
@@ -14,8 +14,8 @@
    "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
   },
   "facebook|story": {
-   "sentAt": "2026-12-04T00:12:00.298Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE3Mzk4NDcyMzQyMDM5NDc=/?view_single=1",
+   "sentAt": "2026-12-05T02:39:50.228Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE0OTQ2NTgwMjkyNzU5OTM=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -65,7 +65,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-04T00:12:00.298Z)"
- ]
+ "stale": []
 }

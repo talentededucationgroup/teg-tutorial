@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-06T02:31:25+00:00",
- "ok": true,
+ "checked_at": "2026-12-06T02:57:00+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-06T02:27:43.350Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-06T02:53:49.903Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1757783246357839",
+   "text": "Charles Sturt University International Student Suc"
   },
   "facebook|reel": {
    "sentAt": "2026-12-06T02:27:23.790Z",
@@ -24,9 +24,9 @@
    "text": "Charles Sturt University International Student Suc"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-05T03:32:01.325Z",
-   "link": "https://www.instagram.com/p/DgjUgXmFAsq/",
-   "text": "Cari program studi ke luar negeri? Mulai dari pand"
+   "sentAt": "2026-12-06T02:54:03.779Z",
+   "link": "https://www.instagram.com/p/Dgl08l1IX9l/",
+   "text": "Charles Sturt University International Student Suc"
   },
   "instagram|reel": {
    "sentAt": "2026-12-06T02:28:19.825Z",
@@ -65,5 +65,7 @@
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-05T02:39:50.228Z)"
+ ]
 }

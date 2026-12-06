@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T06:26:06+07:00",
+ "version": "2026-12-07T06:40:37+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -160,6 +160,71 @@
  },
  "items": [
   {
+   "id": "scholarship:au-uwa-asean-scholarship|open",
+   "kind": "scholarship",
+   "date": "2026-12-07",
+   "title": "Beasiswa dibuka: UWA ASEAN Scholarship",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UWA%20ASEAN%20Scholarship",
+   "source": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/asean-scholarship",
+   "caption": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:au-federation-vc-award-s2-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-07",
+   "title": "Beasiswa dibuka: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Federation%20University%20Vice-Chancellor%27s%20Award%20%28Semester%202%202027%29",
+   "source": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027/",
+   "caption": "Federation University Vice-Chancellor's Award (Semester 2 2027) sedang dibuka, pendaftaran ditutup 3 Mei 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:blog-persiapan-berangkat-kuliah-ke-australia",
+   "kind": "marketing",
+   "date": "2026-12-07",
+   "title": "Persiapan berangkat kuliah ke Australia: checklist sebelum terbang",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203.png",
+   "link": "https://info.talentededucationgroup.com/blog/persiapan-berangkat-kuliah-ke-australia/",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/preparing-to-travel",
+   "caption": "Persiapan berangkat kuliah ke Australia sebaiknya dimulai begitu visa disetujui. Kami rangkum checklist resminya, dari tas kabin sampai minggu pertama. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w50-1",
+   "kind": "marketing",
+   "date": "2026-12-07",
+   "title": "Beasiswa New Zealand dari Massey University: potongan NZD 15.000 untuk S1 mulai 2027",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Massey%20University",
+   "source": "https://www.massey.ac.nz/study/scholarships-and-awards/undergraduate-international-study-grants/",
+   "caption": "Beasiswa New Zealand untuk S1 di Massey University: potongan NZD 15.000 untuk tahun pertama, bagi mahasiswa internasional yang mulai kuliah 2027. Cek syaratnya: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-07:tips",
+   "kind": "marketing",
+   "date": "2026-12-07",
+   "title": "Biaya Hidup Untuk Visa Australia",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "caption": "💡 Untuk visa pelajar Australia, bukti dana biaya hidup yang diminta pemerintah adalah AUD 29.710 per tahun untuk pelajar (belum termasuk tuition, tiket, dan tanggungan). Di pricelist Talented saran saldo rekening koran sudah dihitung otomatis per program.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Reel.mp4"
+  },
+  {
    "id": "trust:2026-12-06",
    "kind": "promo",
    "date": "2026-12-06",
@@ -236,6 +301,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia",
+   "kind": "marketing",
+   "date": "2026-12-06",
+   "title": "Aturan kerja part-time pelajar di Australia & New Zealand 2026: batas jam, upah minimum &",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206.png",
+   "link": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Aturan kerja part-time pelajar di Australia & New Zealand 2026: batas jam, upah minimum & hak kerja",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206%20Reel.mp4"
   },
   {
    "id": "post:2026-w49-3",
@@ -392,84 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Promo%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Promo%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-01:tips",
-   "kind": "marketing",
-   "date": "2026-12-01",
-   "title": "Boleh Kerja Sambil Kuliah?",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
-   "caption": "💡 Pemegang visa pelajar Australia boleh bekerja maksimal 48 jam per dua minggu selama periode kuliah berjalan, dan tanpa batas jam saat libur resmi kampus. Cek kondisi visamu sendiri di VEVO.",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%206%20Reel.mp4"
-  },
-  {
-   "id": "trust:2026-11-30",
-   "kind": "promo",
-   "date": "2026-11-30",
-   "title": "Paham Aturan Perlindungan Pelajar - Talented Education Group",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20November%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com",
-   "source": null,
-   "caption": "📘 Tim Talented menyelesaikan pelatihan ESOS Act & National Code (Agent Academy).",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20November%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20November%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-11-30:n",
-   "kind": "promo",
-   "date": "2026-11-30",
-   "title": "S1 Hospitality, Cookery & Pariwisata di Auckland mulai NZD 40.200/tahun",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Promo%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Auckland%20University%20of%20Technology%20%28AUT%29%20-%20Auckland",
-   "source": null,
-   "caption": "🇳🇿 S1 Hospitality, Cookery & Pariwisata di Auckland mulai NZD 40.200/tahun! Kuliah di New Zealand: kampus aman & ramah, boleh kerja paruh waktu sesuai aturan visa pelajar. Info: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Promo%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Promo%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand",
-   "kind": "marketing",
-   "date": "2026-11-30",
-   "title": "Aturan kerja part-time pelajar Australia & New Zealand 2026",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204.png",
-   "link": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/",
-   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
-   "caption": "Di Australia, pemegang visa pelajar boleh kerja maksimal 48 jam per dua minggu saat kuliah berjalan. Di New Zealand batasnya 25 jam per minggu. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%204%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w49-1",
-   "kind": "marketing",
-   "date": "2026-11-30",
-   "title": "Beasiswa 15% Charles Sturt University untuk Bachelor of Nursing mulai 2027",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University",
-   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship",
-   "caption": "Charles Sturt University memberi potongan 15% tuition untuk mahasiswa internasional yang mulai kuliah 2027, termasuk Bachelor of Nursing. Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Program%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-11-30:info",
-   "kind": "marketing",
-   "date": "2026-11-30",
-   "title": "Info penting minggu ini",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%203.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
-   "caption": "📌 Rangkuman info visa & studi terbaru minggu ini, dari sumber resmi pemerintah:",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%203%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20November%202026%203%20Reel.mp4"
   }
  ]
 }

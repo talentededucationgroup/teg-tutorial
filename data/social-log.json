@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 230,
-   "date": "2026-11-27",
-   "key": "program:2026-11-25:a",
-   "file": "Talented AIBI Higher Education Promo November 2026.png",
-   "provider": "AIBI Higher Education",
-   "layout": "F",
-   "palette": "N3",
-   "format": "Feed 4:5",
-   "layout_name": "Tiket boarding pass",
-   "photo": "Foto: AIBI Higher Education (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: AIBI Higher Education (brosur resmi)",
-   "font": "poppins",
-   "deco": "rings",
-   "cta": "pill",
-   "sig": "2f56aa4ed4a7",
-   "rendered_at": "2026-11-27T23:00:29+07:00"
-  },
-  {
    "no": 231,
    "date": "2026-11-27",
    "key": "mix:2026-11-25:school:nzma",
@@ -5688,6 +5669,25 @@
    "cta": "app",
    "sig": "64edbc809d22",
    "rendered_at": "2026-12-07T05:50:45+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-06",
+   "key": "post:2026-w50-1",
+   "file": "Talented Massey University Program Desember 2026.png",
+   "provider": "Massey University",
+   "layout": "I",
+   "palette": "N10",
+   "format": "Feed 4:5",
+   "layout_name": "Foto lingkaran + blok warna",
+   "photo": "Foto: Massey University",
+   "v": 13,
+   "credit": "Foto: Massey University",
+   "font": "mont",
+   "deco": "blob",
+   "cta": "split",
+   "sig": "943b7a60b2b9",
+   "rendered_at": "2026-12-07T05:57:43+07:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06T17:17:23+07:00",
+ "version": "2026-12-06T18:15:30+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -240,6 +240,31 @@
     "deadline": "2027-12-31",
     "notes": "Beasiswa kuliah di Australia tanpa aplikasi terpisah: dinilai otomatis saat mendaftar program on-campus yang memenuhi syarat. Halaman resmi mencantumkan penutupan 31 Des 2027 pukul 23.59, tetapi FAQ menyebut dibuka sampai ada pemberitahuan lebih lanjut - konfirmasi ke ask@csu.edu.au. Konsultasi gratis pemilihan program dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-06-168",
+   "kind": "jobs",
+   "date": "2026-12-06",
+   "priority": 1,
+   "title": {
+    "id": "💼 168 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "en": "💼 168 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 168 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "vi": "💼 168 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "zh": "💼 168 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ja": "💼 海外の新着求人 168 件 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 168건 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 168 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "fr": "💼 168 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "pt": "💼 168 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "es": "💼 168 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "de": "💼 168 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "it": "💼 168 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "nl": "💼 168 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ru": "💼 168 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-06-216",
@@ -2789,45 +2814,6 @@
     "english_test": "IELTS overall 6.5 (no band <6.0)",
     "deadline": "2027-07-01",
     "notes": "Batas aplikasi beasiswa 1 Juli 2027 untuk intake Oktober 2027. Semua program Master SIM terbuka untuk pra-asesmen langsung. Daftar lewat konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:th-rsu-ric-network-scholarship",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "en": "🎓 New scholarship: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "th": "🎓 ทุนใหม่: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "vi": "🎓 Học bổng mới: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "zh": "🎓 新奖学金：RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "ja": "🎓 新しい奨学金：RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "ko": "🎓 새 장학금: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "fr": "🎓 Nouvelle bourse : RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "pt": "🎓 Nova bolsa: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "es": "🎓 Nueva beca: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "de": "🎓 Neues Stipendium: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "it": "🎓 Nuova borsa: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "nl": "🎓 Nieuwe beurs: RIC International School Network Scholarship (RISNS) - Rangsit University",
-    "ru": "🎓 Новая стипендия: RIC International School Network Scholarship (RISNS) - Rangsit University"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=RIC%20International%20School%20Network%20Scholarship%20%28RISNS%29%20-%20Rangsit%20University",
-   "country": "Thailand",
-   "provider": "Rangsit University International College (RIC)",
-   "source": "https://rsuip.org/admissions/scholarships/",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "50% tuition & academic service fee hingga 4 tahun (siswa membayar 50% sisanya)",
-    "amount": "50% tuition",
-    "eligibility": "Bukan WN Thailand; lulusan baru/kelas akhir SMA, belum mulai kuliah, usia < 23 th; IPK SMA min. 3,0 (atau setara 65%); wajib RIC Ambassador Project, video perkenalan, personal statement; wawancara online.",
-    "english_test": "IELTS 5.5 atau setara",
-    "deadline": "",
-    "notes": "Halaman resmi mencampur pengumuman beberapa tahun; jadwal & syarat terbaru perlu dikonfirmasi ke RIC (rsuip@rsu.ac.th). Pertahankan IPK min. 3,00 agar beasiswa berlanjut. Daftar lewat konsultan Talented."
    }
   }
  ]

@@ -1879,6 +1879,118 @@
    "checked_at": "2026-12-06T07:00:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship"
+  },
+  "post:2026-12-07-abm-cookery": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: abm.edu.au halaman SIT40521 & SIT40721 (dibuka 07/12/2026): 78 minggu (6 term x 10 mgg + 18 mgg libur), work placement 600 jam, kampus 242 Castlereagh St Sydney 2000 + ABM Kitchen Haymarket, lanjut ke SIT50422 Diploma of Hospitality Management - COCOK. Halaman course-entry-requirement: IELTS 6.0 (no band <5.5) atau ABM English Placement Test - COCOK.",
+    "A: klaim 'dual qualification Kitchen Management + Patisserie' & 'intake dibuka tiap term' tidak ada di halaman kursus; brosur ABM_Brochure_2026_final_web.pdf gagal dibuka (client_error) - belum terverifikasi.",
+    "D: kotak logo provider kanan atas tampil HITAM POLOS - assets/providers/abm-further-education.png berupa teks gelap di latar transparan sehingga tidak terbaca di kotak gelap. Tidak bisa diperbaiki dari file data (aset/skrip di luar izin QA).",
+    "B/C/E: tanpa rahasia bisnis/jaminan; 3 hashtag; penutup ada. A2/A4: foto ABM resmi, cocok caption.",
+    "F: 3 - program spesifik, belum tayang 7 hari terakhir."
+   ],
+   "fix": "Ganti logo ABM versi putih/berlatar putih (assets/providers) lalu render ulang; konfirmasi 'dual qualification' & 'intake tiap term' dari brosur ABM 2026 atau hapus kalimat itu.",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.abm.edu.au/cookery-and-hospitality-courses/sit40521-certificate-iv-in-kitchen-management"
+  },
+  "post:blog-persiapan-berangkat-kuliah-ke-australia": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: studyaustralia.gov.au/en/plan-your-move/preparing-to-travel (dibuka 07/12/2026): alamat akomodasi wajib ditulis di incoming passenger card - COCOK. Uang tunai AUD 10.000+ wajib dilaporkan (ABF/AUSTRAC) & lapor alamat ke kampus dalam 7 hari (kondisi visa 8533) tidak ada di halaman itu tetapi dibahas di artikel blog Talented dan sesuai aturan resmi yang berlaku.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi & artikel ada; 3 hashtag; penutup ada.",
+    "D: logo terlihat, teks tidak terpotong; foto 'SYD' agak buram tetapi sesuai tema berangkat ke Australia (A4 ok).",
+    "F: 4 - relevan musim keberangkatan Januari/Februari, spesifik, topik belum tayang 7 hari."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/preparing-to-travel"
+  },
+  "post:2026-w50-1": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: massey.ac.nz Undergraduate International Study Grants (dibuka 07/12/2026 setelah 1x gagal): NZD 15.000 tuition, mulai 2027 intake mana pun, 1 tahun, mahasiswa baru S1, 15 program (Accountancy, Arts, Design, Nursing, dll.), onshore & full-time, tanpa aplikasi terpisah (tercantum di offer) - COCOK.",
+    "A: massey.ac.nz Bachelor of Accountancy: fee internasional 2027 NZD 39.230/tahun (120 kredit), kampus Auckland & Manawatu (Palmerston North) - COCOK poster; hitungan (39.230-15.000)/2 = 12.115 per semester benar & diberi 'sekitar'.",
+    "A2/D: logo Massey + foto Massey, cocok caption; logo Talented terlihat. B/C/E: ok, 'New Zealand' (bukan Selandia Baru), 3 hashtag.",
+    "F: 4 - beasiswa besar dengan angka jelas."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.massey.ac.nz/study/scholarships-and-awards/undergraduate-international-study-grants/"
+  },
+  "mix:2026-12-07:tips": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A3: AUD 29.710 per pelajar - studyaustralia.gov.au (berita resmi perubahan visa 2024, dibuka 07/12/2026): 'set at $29,710 for an individual student', berlaku sejak 10 Mei 2024; sama dengan acuan 'Aturan & Tarif' Talented. Halaman immi.homeaffairs.gov.au tidak memuat angka di versi yang terbaca.",
+    "B/C/E: tanpa rahasia/jaminan; link resmi ada; 3 hashtag.",
+    "D: logo terlihat; foto kegiatan seminar Talented (wajah buram/kecil).",
+    "F: 3 - info berguna, topik bukti dana belum tayang 7 hari."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/id/tools-and-resources/news/student-and-temporary-graduate-visa-changes-2024"
+  },
+  "scholarship:au-uwa-asean-scholarship|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: uwa.edu.au ASEAN Scholarship (dibuka 07/12/2026): potongan 15% tuition seluruh masa studi S1/S2, warga negara ASEAN termasuk Indonesia, mahasiswa internasional visa pelajar, full-time, dinilai otomatis & tercantum di offer, tanggal tutup tidak dicantumkan - COCOK.",
+    "A2/A4/D: poster UWA, logo Talented terlihat, teks tidak terpotong; foto kegiatan Talented tanpa logo sekolah lain.",
+    "B/C/E: ok, 3 hashtag.",
+    "F: 4 - beasiswa nyata untuk WNI, berlaku seluruh studi."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/asean-scholarship"
+  },
+  "scholarship:au-federation-vc-award-s2-2027|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: federation.edu.au (dibuka 07/12/2026): 50% tuition awal 2 semester, Bachelor/Master coursework, warga Asia Selatan/Asia Tenggara/Tiongkok di luar Australia, rata-rata min. 90%, mulai Semester 2 2027, buka 04/08/2026, tutup 03/05/2027, formulir terpisah + wawancara, 1 penerima per wilayah per intake, pengumuman 17/05/2027 - COCOK poster & caption.",
+    "Catatan: judul halaman resmi sempat tertulis 'Semester 1 2027' sementara URL/isi 'Semester 2 2027' - inkonsistensi di situs kampus, isi caption mengikuti isi halaman.",
+    "A2/D: poster Federation, deadline 3 Mei 2027 benar; logo Talented terlihat; foto expo Talented.",
+    "F: 4 - nilai besar, kuota sangat terbatas."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027/"
+  },
+  "scholarship:au-unisq-international-student-support-2027|open": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: unisq.edu.au (dibuka 07/12/2026): potongan 10% tuition seluruh program, S1/S2/riset, mulai 2027, tanpa aplikasi terpisah, tidak untuk non-award/partner offshore-online, tidak digabung beasiswa UniSQ lain, tanpa tanggal tutup & tanpa daftar negara - caption COCOK.",
+    "A2/D: foto poster = banner acara 'Study in Australia Info Session 2026' bertuliskan 'Scholarships up to $5,000' dan logo King's (sekolah lain) - angka & logo bertentangan dengan beasiswa UniSQ 10%, bisa menyesatkan.",
+    "Tidak bisa diperbaiki dari file data (pemilihan foto oleh skrip; skrip/foto di luar izin QA).",
+    "F: 3."
+   ],
+   "fix": "Ganti foto poster UniSQ (bukan banner acara King's/'$5,000') lalu render ulang; caption sudah benar.",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.unisq.edu.au/scholarships/unisqi-international-student-support-scholarship-2027"
+  },
+  "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A: isi sama dengan artikel yang sudah dicek LOLOS 30/11 (48 jam/fortnight AU, 25 jam/minggu NZ).",
+    "B/C/D/E: ok, logo terlihat, 3 hashtag.",
+    "F: 2 - topik sama sudah tayang 30/11 & 01/12 (dalam 7 hari); item 06/12 sudah lewat jam tayang - tidak diposting."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-07T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/"
   }
  }
 }

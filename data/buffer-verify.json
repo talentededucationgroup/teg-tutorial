@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-05T23:54:54+00:00",
+ "checked_at": "2026-12-06T02:31:25+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-05T03:31:53.401Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1756529383149892",
-   "text": "Cari program studi ke luar negeri? Mulai dari pand"
+   "sentAt": "2026-12-06T02:27:43.350Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-05T02:39:31.221Z",
-   "link": "https://www.facebook.com/reel/1500429552153650/",
-   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
+   "sentAt": "2026-12-06T02:27:23.790Z",
+   "link": "https://www.facebook.com/reel/1171983705270528/",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
   },
   "facebook|story": {
    "sentAt": "2026-12-05T02:39:50.228Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-05T02:40:16.575Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDo2VjFZUGVxOEpvV1NXdWlTVEhPUmln",
-   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
+   "sentAt": "2026-12-06T02:28:11.787Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpoY2dYZm44eEgtNy1xbllPeXNfcEtR",
+   "text": "Charles Sturt University International Student Suc"
   },
   "instagram|feed": {
    "sentAt": "2026-12-05T03:32:01.325Z",
@@ -29,29 +29,29 @@
    "text": "Cari program studi ke luar negeri? Mulai dari pand"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-05T02:42:30.757Z",
-   "link": "https://www.instagram.com/reel/DgjOlQLhu9u/",
-   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
+   "sentAt": "2026-12-06T02:28:19.825Z",
+   "link": "https://www.instagram.com/reel/Dglx7G9IimB/",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
   },
   "instagram|story": {
-   "sentAt": "2026-12-05T02:40:47.013Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4045140894762417227",
+   "sentAt": "2026-12-06T02:28:41.120Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4045859758949614180",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-05T02:40:39.243Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7534808929768243200",
-   "text": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B)"
+   "sentAt": "2026-12-06T02:28:36.371Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535168285768830976",
+   "text": "Charles Sturt University International Student Suc"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-05T02:40:54.503Z",
-   "link": "https://tiktok.com/@talented.education/video/7715643989000473877",
-   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
+   "sentAt": "2026-12-06T02:28:47.228Z",
+   "link": "https://tiktok.com/@talented.education/video/7716011916338105606",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-05T02:58:26.541Z",
-   "link": "https://x.com/1511766381762531332/status/2129047717284397216",
-   "text": "Panduan kuliah ke luar negeri: biaya dalam Rupiah,"
+   "sentAt": "2026-12-06T02:28:13.547Z",
+   "link": "https://x.com/1511766381762531332/status/2129402500830650430",
+   "text": "Beasiswa dibuka: Charles Sturt University Internat"
   },
   "youtube|feed": {
    "sentAt": "2026-12-02T00:08:52.889Z",
@@ -59,9 +59,9 @@
    "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-05T02:39:23.643Z",
-   "link": "https://www.youtube.com/shorts/L4_BzXsGTt0",
-   "text": "Intip suasana kelas Victory Scholars Academy 📖 Bel"
+   "sentAt": "2026-12-06T02:27:16.807Z",
+   "link": "https://www.youtube.com/shorts/1gTo04rkW6M",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
   }
  },
  "problems": [],

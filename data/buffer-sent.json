@@ -34,6 +34,12 @@
 "mix:2026-12-03:kuis|feed|6aff3375ece6dfde5f221ba2",
 "mix:2026-12-03:kuis|feed|6aff3375ece6dfde5f221ba3",
 "mix:2026-12-03:kuis|feed|6aff3375ece6dfde5f221ba4",
+"mix:2026-12-05:testi|reel|6aff3157ece6dfde5f2203ab",
+"mix:2026-12-05:testi|reel|6aff319cece6dfde5f2206b4",
+"mix:2026-12-05:testi|reel|6aff31ffece6dfde5f220b47",
+"mix:2026-12-05:testi|reel|6aff3a05ece6dfde5f22802a",
+"mix:2026-12-05:testi|story|6aff3157ece6dfde5f2203ab",
+"mix:2026-12-05:testi|story|6aff319cece6dfde5f2206b4",
 "post:2026-11-25-pathway-2-negara|feed|6aff3157ece6dfde5f2203ab",
 "post:2026-11-25-pathway-2-negara|feed|6aff319cece6dfde5f2206b4",
 "post:2026-11-25-pathway-2-negara|feed|6aff32d7ece6dfde5f22151d",
@@ -142,6 +148,12 @@
 "scholarship:au-aih-next-gen-award|open|feed|6aff3375ece6dfde5f221ba3",
 "scholarship:au-aih-next-gen-award|open|feed|6aff3375ece6dfde5f221ba4",
 "scholarship:au-aih-next-gen-award|open|reel|6aff3a05ece6dfde5f22802a",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff32d7ece6dfde5f22151d",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff3328ece6dfde5f221865",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff3375ece6dfde5f221ba1",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff3375ece6dfde5f221ba2",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff3375ece6dfde5f221ba3",
+"scholarship:au-csu-international-student-success-2027|open|feed|6aff3375ece6dfde5f221ba4",
 "scholarship:au-ecu-kickstart-bursary-2027|open|feed|6aff3157ece6dfde5f2203ab",
 "scholarship:au-ecu-kickstart-bursary-2027|open|feed|6aff319cece6dfde5f2206b4",
 "scholarship:au-uon-vc-international-academic-merit-2027|open|feed|6aff3157ece6dfde5f2203ab",
@@ -279,27 +291,9 @@
 "video:vsa-pte-promo:2026-11-30|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-11-30|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-05T23:51:44.407108+00:00",
+"last_run": "2026-12-06T02:26:50.900860+00:00",
 "last_errors": [],
 "daily": {
-"2026-11-28": {
-"6aff3a05ece6dfde5f22802a|reel": 1,
-"6aff31ffece6dfde5f220b47|reel": 1,
-"6aff319cece6dfde5f2206b4|reel": 1,
-"6aff3157ece6dfde5f2203ab|reel": 1,
-"6b09def98541f09ecbc6f2a1|feed": 1,
-"6b09def98541f09ecbc6f2a0|feed": 1,
-"6aff3375ece6dfde5f221ba4|feed": 1,
-"6aff3375ece6dfde5f221ba3|feed": 1,
-"6aff3375ece6dfde5f221ba2|feed": 1,
-"6aff3375ece6dfde5f221ba1|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 2,
-"6aff32d7ece6dfde5f22151d|feed": 1,
-"6aff319cece6dfde5f2206b4|feed": 2,
-"6aff3157ece6dfde5f2203ab|feed": 2,
-"6aff319cece6dfde5f2206b4|story": 1,
-"6aff3157ece6dfde5f2203ab|story": 1
-},
 "2026-11-29": {
 "6aff3a05ece6dfde5f22802a|reel": 1,
 "6aff31ffece6dfde5f220b47|reel": 1,
@@ -413,28 +407,34 @@
 "6aff3328ece6dfde5f221865|feed": 2,
 "6aff319cece6dfde5f2206b4|feed": 2,
 "6aff3157ece6dfde5f2203ab|feed": 2
+},
+"2026-12-06": {
+"6aff3a05ece6dfde5f22802a|reel": 1,
+"6aff31ffece6dfde5f220b47|reel": 1,
+"6aff319cece6dfde5f2206b4|reel": 1,
+"6aff3157ece6dfde5f2203ab|reel": 1,
+"6aff319cece6dfde5f2206b4|story": 1,
+"6aff3157ece6dfde5f2203ab|story": 1,
+"6aff3375ece6dfde5f221ba4|feed": 1,
+"6aff3375ece6dfde5f221ba3|feed": 1,
+"6aff3375ece6dfde5f221ba2|feed": 1,
+"6aff3375ece6dfde5f221ba1|feed": 1,
+"6aff3328ece6dfde5f221865|feed": 1,
+"6aff32d7ece6dfde5f22151d|feed": 1
 }
 },
 "waiting_review": [],
 "daily_other": {
-"2026-11-28": [],
 "2026-11-29": [],
 "2026-11-30": [],
 "2026-12-01": [],
 "2026-12-02": [],
 "2026-12-03": [],
 "2026-12-04": [],
-"2026-12-05": []
+"2026-12-05": [],
+"2026-12-06": []
 },
 "daily_prefix": {
-"2026-11-28": {
-"scholarship:": [
-"scholarship:nz-vuw-undergraduate-international-scholarship|open"
-],
-"mix:": [
-"mix:2026-11-28:info"
-]
-},
 "2026-11-29": {
 "scholarship:": [
 "scholarship:au-uts-southeast-asia-international|open"
@@ -482,6 +482,14 @@
 "mix:2026-12-03:kuis"
 ],
 "scholarship:": []
+},
+"2026-12-06": {
+"mix:": [
+"mix:2026-12-05:testi"
+],
+"scholarship:": [
+"scholarship:au-csu-international-student-success-2027|open"
+]
 }
 },
 "weekly_prefix": {

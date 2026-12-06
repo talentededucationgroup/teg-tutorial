@@ -1,5 +1,12 @@
 {
  "items": [
+  "social/library/talented-umum/info-session-singkawang-126.jpg",
+  "social/photos/5488e103133fcb35.jpg",
+  "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "social/photos/49ae9196acd9d88e.jpg",
+  "social/photos/bcc575da2a33cafe.jpg",
+  "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "social/photos/26b813c7af766c3f.jpg",
   "social/library/talented-umum/career-day-immanuel-004.jpg",
   "social/library/massey-university/4.jpg",
   "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
@@ -14,14 +21,10 @@
   "social/library/topic-school/3.jpg",
   "social/library/talented-umum/seminar.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
-  "social/photos/5488e103133fcb35.jpg",
   "social/library/topic-school/2.jpg",
-  "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-school/1.jpg",
-  "social/photos/bcc575da2a33cafe.jpg",
   "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/library/topic-school/5.jpg",
-  "social/photos/26b813c7af766c3f.jpg",
   "social/library/witt/1.jpg",
   "social/library/topic-school/6.jpg",
   "social/library/talented-umum/seminar-pontianak-067.jpg",
@@ -48,13 +51,10 @@
   "social/photos/5f2dd1aee28895bb.jpg",
   "social/library/ahm-oshc/ahm-app-di-hp.jpg",
   "social/photos/87c23f7d1d33fab4.jpg",
-  "social/library/talented-umum/info-session-singkawang-126.jpg",
   "social/photos/1070be64af583db2.jpg",
-  "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/9784c3d82b0a335d.jpg",
   "social/photos/99e95a504c1517a3.jpg",
   "social/photos/c8f8b04892f0de33.jpg",
-  "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "social/library/topic-childcare/a5f3c7e6c0.jpg",
   "social/photos/f95852d6a227bb8e.jpg",
   "social/library/charles-sturt-university/b3.jpg",
@@ -132,6 +132,10 @@
   "mix:2026-12-07:tips": "social/library/talented-umum/seminar-pontianak-085.jpg",
   "mix:2026-12-06:blog:tips-skor-pte-academic-per-bagian": "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
   "post:2026-w50-1": "social/library/massey-university/4.jpg",
-  "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia": "social/library/talented-umum/career-day-immanuel-004.jpg"
+  "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia": "social/library/talented-umum/career-day-immanuel-004.jpg",
+  "scholarship:au-uwa-asean-scholarship|open": "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "scholarship:au-uwa-asean-scholarship|open#2": "social/photos/bcc575da2a33cafe.jpg",
+  "scholarship:au-federation-vc-award-s2-2027|open": "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "scholarship:au-unisq-international-student-support-2027|open": "social/library/talented-umum/info-session-singkawang-126.jpg"
  }
 }

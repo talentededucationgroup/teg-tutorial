@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T06:10:07+07:00",
+ "version": "2026-12-07T06:26:06+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,127 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-uwa-asean-scholarship|open",
+   "kind": "scholarship",
+   "date": "2026-12-07",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: UWA ASEAN Scholarship",
+    "en": "🎓 Scholarship open: UWA ASEAN Scholarship",
+    "th": "🎓 เปิดรับทุน: UWA ASEAN Scholarship",
+    "vi": "🎓 Học bổng đang mở: UWA ASEAN Scholarship",
+    "zh": "🎓 奖学金开放申请：UWA ASEAN Scholarship",
+    "ja": "🎓 奨学金募集中：UWA ASEAN Scholarship",
+    "ko": "🎓 장학금 모집 중: UWA ASEAN Scholarship",
+    "km": "🎓 អាហារូបករណ៍បើក៖ UWA ASEAN Scholarship",
+    "fr": "🎓 Bourse ouverte : UWA ASEAN Scholarship",
+    "pt": "🎓 Bolsa aberta: UWA ASEAN Scholarship",
+    "es": "🎓 Beca abierta: UWA ASEAN Scholarship",
+    "de": "🎓 Stipendium offen: UWA ASEAN Scholarship",
+    "it": "🎓 Borsa aperta: UWA ASEAN Scholarship",
+    "nl": "🎓 Beurs open: UWA ASEAN Scholarship",
+    "ru": "🎓 Открыт приём на стипендию: UWA ASEAN Scholarship"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UWA%20ASEAN%20Scholarship",
+   "country": "Australia",
+   "provider": "The University of Western Australia (UWA)",
+   "source": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/asean-scholarship",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "Potongan 15% tuition selama seluruh masa studi S1 atau S2",
+    "amount": "Potongan tuition 15%",
+    "eligibility": "Warga negara Indonesia (termasuk daftar negara ASEAN yang memenuhi syarat) yang mendaftar ke UWA sebagai mahasiswa internasional dengan visa pelajar Australia, di program S1/S2 yang memenuhi syarat, studi penuh waktu.",
+    "english_test": "Sesuai syarat masuk program UWA",
+    "deadline": "",
+    "notes": "Beasiswa kuliah di Australia tanpa aplikasi terpisah: dinilai otomatis saat mendaftar ke UWA; bila memenuhi syarat, beasiswa tercantum di offer letter. Halaman resmi tidak mencantumkan tanggal buka/tutup; baca Terms & Conditions di halaman resmi. Konsultasi gratis pemilihan program dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:au-federation-vc-award-s2-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-07",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "en": "🎓 Scholarship open: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "th": "🎓 เปิดรับทุน: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "vi": "🎓 Học bổng đang mở: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "zh": "🎓 奖学金开放申请：Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "ja": "🎓 奨学金募集中：Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "ko": "🎓 장학금 모집 중: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "fr": "🎓 Bourse ouverte : Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "pt": "🎓 Bolsa aberta: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "es": "🎓 Beca abierta: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "de": "🎓 Stipendium offen: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "it": "🎓 Borsa aperta: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "nl": "🎓 Beurs open: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
+    "ru": "🎓 Открыт приём на стипендию: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Federation%20University%20Vice-Chancellor%27s%20Award%20%28Semester%202%202027%29",
+   "country": "Australia",
+   "provider": "Federation University Australia",
+   "source": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027/",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "Beasiswa 50% tuition, awalnya untuk 2 semester (dihitung dari unit yang diambil)",
+    "amount": "Potongan tuition 50%",
+    "eligibility": "Warga negara Asia Selatan, Asia Tenggara (Indonesia termasuk wilayah ini) atau Tiongkok; rata-rata nilai min. 90% (atau setara) pada studi dasar penerimaan; mulai Bachelor/Master di Semester 2 2027; berdomisili di luar Australia saat mendaftar; memenuhi syarat visa pelajar Australia.",
+    "english_test": "Sesuai syarat masuk program Federation University",
+    "deadline": "2027-05-03",
+    "notes": "Dinilai otomatis saat menerima offer; pendaftar yang memenuhi syarat dikirimi formulir beasiswa terpisah yang wajib dikirim sebelum tenggat, lalu wawancara bagi yang lolos seleksi awal. Kuota sangat terbatas (1 penerima per wilayah per intake). Pengumuman 17 Mei 2027. Ronde Semester 1 2027 sudah ditutup 7 Des 2026. Konsultasi gratis dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:au-unisq-international-student-support-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-07",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: UniSQ International Student Support Scholarship 2027",
+    "en": "🎓 Scholarship open: UniSQ International Student Support Scholarship 2027",
+    "th": "🎓 เปิดรับทุน: UniSQ International Student Support Scholarship 2027",
+    "vi": "🎓 Học bổng đang mở: UniSQ International Student Support Scholarship 2027",
+    "zh": "🎓 奖学金开放申请：UniSQ International Student Support Scholarship 2027",
+    "ja": "🎓 奨学金募集中：UniSQ International Student Support Scholarship 2027",
+    "ko": "🎓 장학금 모집 중: UniSQ International Student Support Scholarship 2027",
+    "km": "🎓 អាហារូបករណ៍បើក៖ UniSQ International Student Support Scholarship 2027",
+    "fr": "🎓 Bourse ouverte : UniSQ International Student Support Scholarship 2027",
+    "pt": "🎓 Bolsa aberta: UniSQ International Student Support Scholarship 2027",
+    "es": "🎓 Beca abierta: UniSQ International Student Support Scholarship 2027",
+    "de": "🎓 Stipendium offen: UniSQ International Student Support Scholarship 2027",
+    "it": "🎓 Borsa aperta: UniSQ International Student Support Scholarship 2027",
+    "nl": "🎓 Beurs open: UniSQ International Student Support Scholarship 2027",
+    "ru": "🎓 Открыт приём на стипендию: UniSQ International Student Support Scholarship 2027"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UniSQ%20International%20Student%20Support%20Scholarship%202027",
+   "country": "Australia",
+   "provider": "University of Southern Queensland (UniSQ)",
+   "source": "https://www.unisq.edu.au/scholarships/unisqi-international-student-support-scholarship-2027",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "coverage": "Potongan 10% tuition, langsung diterapkan ke tuition selama masa studi program",
+    "amount": "Potongan tuition 10%",
+    "eligibility": "Mahasiswa internasional yang menerima offer program bergelar UniSQ yang memenuhi syarat dan dimulai pada tahun ajaran 2027, serta memenuhi syarat akademik & bahasa Inggris; tidak untuk program non-award atau program offshore/online lewat institusi partner; tidak dapat digabung dengan beasiswa tuition UniSQ lain; tidak berlaku bila mulai kuliah ditunda.",
+    "english_test": "Sesuai syarat masuk program UniSQ",
+    "deadline": "",
+    "notes": "Tanpa aplikasi terpisah: dinilai otomatis oleh tim International Admissions saat mendaftar. Dibuka sepanjang periode studi 2027 dan ditutup setelah periode studi terakhir 2027 untuk mahasiswa internasional. Halaman resmi tidak merinci daftar negara - konfirmasi kelayakan WNI ke UniSQ International. Konsultasi gratis dengan Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-07-164",
    "kind": "jobs",
@@ -2683,123 +2804,6 @@
     "english_test": "Sesuai syarat masuk Murdoch University Dubai",
     "deadline": "",
     "notes": "Tidak perlu aplikasi terpisah: dinilai otomatis dari nilai saat mendaftar. Hanya potongan tuition (tidak termasuk biaya hidup, akomodasi, visa). Daftar lewat konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:vn-rmit-international-excellence-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "en": "🎓 Scholarship open: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "th": "🎓 เปิดรับทุน: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "vi": "🎓 Học bổng đang mở: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "zh": "🎓 奖学金开放申请：RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "ja": "🎓 奨学金募集中：RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "ko": "🎓 장학금 모집 중: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "fr": "🎓 Bourse ouverte : RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "pt": "🎓 Bolsa aberta: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "es": "🎓 Beca abierta: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "de": "🎓 Stipendium offen: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "it": "🎓 Borsa aperta: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "nl": "🎓 Beurs open: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)",
-    "ru": "🎓 Открыт приём на стипендию: RMIT Vietnam International Excellence Scholarships 2027 (deadline 2027-01-18)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=RMIT%20Vietnam%20International%20Excellence%20Scholarships%202027",
-   "country": "Vietnam",
-   "provider": "RMIT University Vietnam",
-   "source": "https://www.rmit.edu.vn/study-at-rmit/scholarships/international-student-scholarships/international-excellence-scholarships",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan 50% atau 25% tuition untuk seluruh program (2027: 6 x 50% dan 6 x 25%)",
-    "amount": "25% / 50% tuition",
-    "eligibility": "Bukan warga negara Vietnam (WNI bisa); sudah apply program sarjana & memenuhi syarat masuk; nilai rata-rata kelas akhir SMA min. 80%; bukan mahasiswa S1 RMIT Vietnam.",
-    "english_test": "Sesuai syarat masuk program sarjana RMIT Vietnam",
-    "deadline": "2027-01-18",
-    "notes": "Batas: Sem 1 18 Jan 2027, Sem 2 3 Mei 2027, Sem 3 20 Agu 2027 (17.00 WIB). Sangat kompetitif, diurutkan dari nilai SMA. Daftar lewat konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:ch-eskas-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "en": "🎓 Scholarship open: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "th": "🎓 เปิดรับทุน: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "vi": "🎓 Học bổng đang mở: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "zh": "🎓 奖学金开放申请：Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "ja": "🎓 奨学金募集中：Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "ko": "🎓 장학금 모집 중: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "fr": "🎓 Bourse ouverte : Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "pt": "🎓 Bolsa aberta: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "es": "🎓 Beca abierta: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "de": "🎓 Stipendium offen: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "it": "🎓 Borsa aperta: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "nl": "🎓 Beurs open: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)",
-    "ru": "🎓 Открыт приём на стипендию: Swiss Government Excellence Scholarships 2027-2028 (Research) (deadline 2026-11-30)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Swiss%20Government%20Excellence%20Scholarships%202027-2028%20%28Research%29",
-   "country": "Swiss",
-   "provider": "Pemerintah Swiss (SERI / FCS)",
-   "source": "https://www.sbfi.admin.ch/scholarships_eng",
-   "facts": {
-    "levels": [
-     "S3"
-    ],
-    "coverage": "Tunjangan bulanan CHF 2.450 selama masa beasiswa",
-    "amount": "CHF 2.450/bulan",
-    "eligibility": "Untuk Indonesia: Research Fellowship & PhD. Peneliti muda yang sudah lulus S2 (paling lambat 31 Jul 2027), lahir setelah 31 Des 1991; wajib rencana riset dan surat dukungan supervisor di kampus Swiss.",
-    "english_test": "Sesuai syarat kampus/supervisor di Swiss",
-    "deadline": "2026-11-30",
-    "notes": "Pendaftaran online lewat portal GO ESKAS; batas untuk Indonesia 30 Nov 2026 pukul 23.59 waktu Swiss (daftar negara resmi SERI, Asia, 4 Agu 2026). Cari supervisor sedini mungkin."
-   }
-  },
-  {
-   "id": "scholarship:sg-sim-asean-impact-award|open",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: SIM ASEAN Impact Award",
-    "en": "🎓 Scholarship open: SIM ASEAN Impact Award",
-    "th": "🎓 เปิดรับทุน: SIM ASEAN Impact Award",
-    "vi": "🎓 Học bổng đang mở: SIM ASEAN Impact Award",
-    "zh": "🎓 奖学金开放申请：SIM ASEAN Impact Award",
-    "ja": "🎓 奨学金募集中：SIM ASEAN Impact Award",
-    "ko": "🎓 장학금 모집 중: SIM ASEAN Impact Award",
-    "km": "🎓 អាហារូបករណ៍បើក៖ SIM ASEAN Impact Award",
-    "fr": "🎓 Bourse ouverte : SIM ASEAN Impact Award",
-    "pt": "🎓 Bolsa aberta: SIM ASEAN Impact Award",
-    "es": "🎓 Beca abierta: SIM ASEAN Impact Award",
-    "de": "🎓 Stipendium offen: SIM ASEAN Impact Award",
-    "it": "🎓 Borsa aperta: SIM ASEAN Impact Award",
-    "nl": "🎓 Beurs open: SIM ASEAN Impact Award",
-    "ru": "🎓 Открыт приём на стипендию: SIM ASEAN Impact Award"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIM%20ASEAN%20Impact%20Award",
-   "country": "Singapura",
-   "provider": "Singapore Institute of Management (SIM)",
-   "source": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Bantuan dana S$3.000 untuk mahasiswa sarjana baru dari negara ASEAN (selain Singapura)",
-    "amount": "S$3.000",
-    "eligibility": "Mahasiswa baru S1 di SIM dari Brunei, Myanmar, Kamboja, Indonesia, Laos, Malaysia, Filipina, Thailand atau Vietnam; sudah terdaftar dan mulai kuliah; nilai SMA/ujian nasional baik; pengalaman/kualitas kepemimpinan.",
-    "english_test": "Sesuai syarat masuk program sarjana SIM",
-    "deadline": "",
-    "notes": "Tidak perlu mendaftar beasiswa: seleksi berdasarkan prestasi akademik, kandidat terpilih diundang wawancara. Daftar program sarjana SIM lewat konsultan Talented."
    }
   }
  ]

@@ -48,6 +48,7 @@
 "au-ecu-asean-international-2027|open",
 "au-ecu-kickstart-bursary-2027|open",
 "au-ecu-phd-breast-cancer-supportive-care-2027|open",
+"au-federation-vc-award-s2-2027|open",
 "au-greenwich-elicos-vet-package-voucher-2027|open",
 "au-griffith-international-academic-merit|open",
 "au-kbs-excellence-indonesia-2027|open",
@@ -71,6 +72,7 @@
 "au-unisc-bright-future|open",
 "au-unisc-global-future|open",
 "au-unisc-international-welcome-grant|open",
+"au-unisq-international-student-support-2027|open",
 "au-unsw-international-scientia-coursework",
 "au-uon-global-access-grant-2027|open",
 "au-uon-international-excellence-2027|open",
@@ -82,6 +84,7 @@
 "au-utas-tasmanian-international-scholarship|open",
 "au-uts-academic-excellence-international|open",
 "au-uts-southeast-asia-international|open",
+"au-uwa-asean-scholarship|open",
 "au-uwa-global-excellence|open",
 "au-vu-sydney-brisbane-welcome-grant-2027|open",
 "au-wsu-international-pg-2027|open",
@@ -7781,9 +7784,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-11-24-180",
-"jobs:2026-11-25-235",
-"scholarship:id-beasiswa-garuda-sarjana|open",
 "scholarship:nz-vuw-undergraduate-international-scholarship|open",
 "scholarship:nz-vuw-postgraduate-international-scholarship|open",
 "jobs:2026-11-25-243",
@@ -7830,6 +7830,9 @@
 "scholarship:us-global-ugrad-aminef-2027|open",
 "scholarship:au-csu-international-student-success-2027|open",
 "jobs:2026-12-06-168",
-"jobs:2026-12-07-164"
+"jobs:2026-12-07-164",
+"scholarship:au-uwa-asean-scholarship|open",
+"scholarship:au-federation-vc-award-s2-2027|open",
+"scholarship:au-unisq-international-student-support-2027|open"
 ]
 }

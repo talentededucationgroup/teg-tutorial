@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 231,
-   "date": "2026-11-27",
-   "key": "mix:2026-11-25:school:nzma",
-   "file": "Talented NZMA Program November 2026.png",
-   "provider": "NZMA",
-   "layout": "C",
-   "palette": "N10",
-   "format": "Feed 4:5",
-   "layout_name": "Foto atas diagonal",
-   "photo": "Foto: NZMA (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: NZMA (brosur resmi)",
-   "font": "mont",
-   "deco": "plus",
-   "cta": "app",
-   "sig": "1374dcf1be52",
-   "rendered_at": "2026-11-27T19:08:53+07:00"
-  },
-  {
    "no": 232,
    "date": "2026-11-27",
    "key": "scholarship:nz-vuw-undergraduate-international-scholarship|open",
@@ -5688,6 +5669,25 @@
    "cta": "split",
    "sig": "943b7a60b2b9",
    "rendered_at": "2026-12-07T05:57:43+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-06",
+   "key": "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia",
+   "file": "Talented Australia Program Desember 2026 6.png",
+   "provider": "-",
+   "layout": "E",
+   "palette": "N12",
+   "format": "Feed 4:5",
+   "layout_name": "Majalah/editorial",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "anton",
+   "deco": "none",
+   "cta": "sticker",
+   "sig": "bca4bce9d159",
+   "rendered_at": "2026-12-07T06:10:11+07:00"
   }
  ]
 }

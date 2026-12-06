@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T05:57:38+07:00",
+ "version": "2026-12-07T06:10:07+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-07-164",
+   "kind": "jobs",
+   "date": "2026-12-07",
+   "priority": 1,
+   "title": {
+    "id": "💼 164 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "en": "💼 164 new overseas job listings (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 164 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "vi": "💼 164 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "zh": "💼 164 个新的海外职位 (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "ja": "💼 海外の新着求人 164 件 (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "ko": "💼 새 해외 채용 공고 164건 (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 164 (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "fr": "💼 164 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "pt": "💼 164 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "es": "💼 164 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "de": "💼 164 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "it": "💼 164 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "nl": "💼 164 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)",
+    "ru": "💼 164 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, Switzerland, France, Spain, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:be-kuleuven-asean-scholarship-2027|open",
    "kind": "scholarship",
@@ -2775,45 +2800,6 @@
     "english_test": "Sesuai syarat masuk program sarjana SIM",
     "deadline": "",
     "notes": "Tidak perlu mendaftar beasiswa: seleksi berdasarkan prestasi akademik, kandidat terpilih diundang wawancara. Daftar program sarjana SIM lewat konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:sg-sim-uob-msc-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "en": "🎓 Scholarship open: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "th": "🎓 เปิดรับทุน: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "vi": "🎓 Học bổng đang mở: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "zh": "🎓 奖学金开放申请：SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "ja": "🎓 奨学金募集中：SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "ko": "🎓 장학금 모집 중: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "fr": "🎓 Bourse ouverte : SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "pt": "🎓 Bolsa aberta: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "es": "🎓 Beca abierta: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "de": "🎓 Stipendium offen: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "it": "🎓 Borsa aperta: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "nl": "🎓 Beurs open: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)",
-    "ru": "🎓 Открыт приём на стипендию: SIM-University of Birmingham MSc Scholarship 2027 (deadline 2027-07-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIM-University%20of%20Birmingham%20MSc%20Scholarship%202027",
-   "country": "Singapura",
-   "provider": "Singapore Institute of Management (SIM)",
-   "source": "https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/master-of-science-international-business",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Beasiswa SGD 5.500 untuk mahasiswa baru MSc University of Birmingham di SIM tahun akademik 2027-2028",
-    "amount": "SGD 5.500",
-    "eligibility": "Pelamar baru MSc University of Birmingham yang sudah mendapat tempat di SIM; S1 bidang apa pun dengan predikat First Class atau Upper Second-Class Honours (atau setara). Disarankan ikut pra-asesmen dengan Academic Director sebelum mendaftar.",
-    "english_test": "IELTS overall 6.5 (no band <6.0)",
-    "deadline": "2027-07-01",
-    "notes": "Batas aplikasi beasiswa 1 Juli 2027 untuk intake Oktober 2027. Semua program Master SIM terbuka untuk pra-asesmen langsung. Daftar lewat konsultan Talented."
    }
   }
  ]

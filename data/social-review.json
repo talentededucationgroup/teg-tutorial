@@ -1991,6 +1991,49 @@
    "checked_at": "2026-12-07T06:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/"
+  },
+  "site:2026-12-08:site-06": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: data/accommodation.json memuat price_period 'per minggu' dengan kisaran harga (mis. AUD 429-779 Brisbane, 2027 Sem 1) + panduan bond/anti-penipuan - klaim caption COCOK.",
+    "A4: foto booth Talented 'Study in Australia' - konten umum AU/NZ, boleh. A2: tanpa sekolah tertentu.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link linktree (bukan nomor WA); 3 hashtag; penutup ada. D: logo Talented terlihat, teks tidak terpotong (judul 'AKOMODASI' agak berulang, minor).",
+    "F: 3 - promo fitur, tetapi relevan menjelang intake Feb 2027 dan beda topik dari promo fitur 06/12 (Berita Visa)."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-08T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
+  },
+  "mix:2026-12-08:blog:tips-skor-pte-academic-per-bagian": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: pearsonpte.com 'PTE Academic updates 2025' & 'PTE changes 2025' (hasil pencarian domain resmi, 08/12/2026) mengonfirmasi format baru berlaku 7 Agustus 2025 dengan tipe soal Speaking baru - caption & artikel blog (blog/tips-skor-pte-academic-per-bagian/index.html ada) COCOK.",
+    "A2/A4: foto konsultasi booth Talented, cocok untuk konten umum; tanpa sekolah lain.",
+    "B/C: tanpa rahasia bisnis, tanpa jaminan skor (dicek grep 'dijamin/pasti' di artikel). E: link blog + linktree, 3 hashtag, penutup ada. D: logo terlihat, judul panjang tapi tidak terpotong.",
+    "F: 4 - spesifik & bermanfaat (persiapan tes), lokal Pontianak/Singkawang."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-08T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.pearsonpte.com/pte-updates-2025/"
+  },
+  "scholarship:au-cqu-indonesia-student-scholarship|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: cqu.edu.au (dibuka 08/12/2026): potongan 50% tuition selama durasi kursus, WNI, syarat akademik & bahasa Inggris CQU, daftar dari luar Australia, berbasis prestasi, tanpa aplikasi terpisah (iStart/email), kuota terbatas, 'Open Now' tanpa tanggal tutup - caption COCOK.",
+    "A: jenjang 'Diploma/Vokasi, S1, S2' TIDAK dirinci di halaman resmi - diperbaiki otomatis: kalimat 'Jenjang/program yang memenuhi syarat tidak dirinci di halaman resmi - konfirmasi ke konsultan Talented.' ditambahkan ke eligibility (ID + 14 bahasa) di data/scholarships.json; field levels dibiarkan (kosakata filter website).",
+    "A2/D: foto polaroid = banner 'Study in Australia Info Session 2026' bertuliskan 'Scholarships up to $5,000' + logo King's (sekolah lain) - bertentangan dengan beasiswa CQU 50%. Masalah SAMA dengan UniSQ 07/12: skrip memilih foto 'Talented Umum' untuk beasiswa AU; tidak bisa diperbaiki dari file data (foto/skrip di luar izin QA).",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi ada; 3 hashtag; penutup ada.",
+    "F: 4 - beasiswa besar khusus WNI."
+   ],
+   "fix": "Keluarkan foto banner Info Session King's/'$5,000' dari pustaka 'Talented Umum' untuk beasiswa/promo (atau pakai foto topik/kartu tipografi), lalu render ulang CQU & UniSQ.",
+   "checked_at": "2026-12-08T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1273751/indonesia-student-scholarship"
   }
  }
 }

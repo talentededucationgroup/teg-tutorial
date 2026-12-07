@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T06:30:48+07:00",
+ "version": "2026-12-08T06:39:12+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "site:2026-12-08:site-06",
+   "kind": "marketing",
+   "date": "2026-12-08",
+   "title": "Cari Akomodasi Pelajar",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=accommodation",
+   "source": null,
+   "caption": "Cari tempat tinggal dekat kampus? Tab Akomodasi di pricelist Talented punya pilihan resmi dengan kisaran harga per minggu. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-08:blog:tips-skor-pte-academic-per-bagian",
+   "kind": "marketing",
+   "date": "2026-12-08",
+   "title": "Tips Skor PTE Academic per Bagian (Format Terbaru 2025): Speaking, Writing, Reading,",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207.png",
+   "link": "https://info.talentededucationgroup.com/blog/tips-skor-pte-academic-per-bagian/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Tips Skor PTE Academic per Bagian (Format Terbaru 2025): Speaking, Writing, Reading, Listening – Les PTE Pontianak/Singkawang",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207%20Reel.mp4"
+  },
   {
    "id": "scholarship:au-uwa-asean-scholarship|open",
    "kind": "scholarship",
@@ -444,32 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-01:site-02",
-   "kind": "marketing",
-   "date": "2026-12-01",
-   "title": "Hitung Dana Awal & Rekening Koran",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "Mau tahu berapa saldo rekening koran yang disarankan untuk visa pelajar? Pricelist Talented menghitungnya otomatis. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20November%202026%20Reel.mp4"
-  },
-  {
-   "id": "program:2026-12-01:b",
-   "kind": "promo",
-   "date": "2026-12-01",
-   "title": "S1 Pendidikan & Mengajar di Sydney mulai AUD 8.531/term",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Promo%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id&q=Western%20Sydney%20University",
-   "source": null,
-   "caption": "🇦🇺 Jurusan yang dibutuhkan di Australia: Pendidikan & Mengajar.\nMenurut Jobs and Skills Australia (Occupation Shortage List 2025), bidang kesehatan, pendidikan, konstruksi & trades termasuk yang masih kekurangan tenaga kerja. Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Promo%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Promo%20Desember%202026%20Reel.mp4"
   }
  ]
 }

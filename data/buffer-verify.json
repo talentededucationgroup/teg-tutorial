@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-06T23:43:44+00:00",
- "ok": true,
+ "checked_at": "2026-12-07T02:36:44+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-06T02:53:49.903Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1757783246357839",
-   "text": "Charles Sturt University International Student Suc"
+   "sentAt": "2026-12-07T02:33:04.325Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-06T02:27:23.790Z",
-   "link": "https://www.facebook.com/reel/1171983705270528/",
-   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
+   "sentAt": "2026-12-07T02:32:44.645Z",
+   "link": "https://www.facebook.com/reel/2094712767903932/",
+   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "facebook|story": {
    "sentAt": "2026-12-06T02:27:43.350Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-06T02:28:11.787Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpoY2dYZm44eEgtNy1xbllPeXNfcEtR",
-   "text": "Charles Sturt University International Student Suc"
+   "sentAt": "2026-12-07T02:33:29.887Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpuWGktcFRmUDdzUFU5T0szSXU4WF93",
+   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "instagram|feed": {
    "sentAt": "2026-12-06T02:54:03.779Z",
@@ -29,41 +29,38 @@
    "text": "Charles Sturt University International Student Suc"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-06T02:28:19.825Z",
-   "link": "https://www.instagram.com/reel/Dglx7G9IimB/",
-   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
+   "sentAt": "2026-12-07T02:33:43.968Z",
+   "link": "https://www.instagram.com/reel/DgoXVOlOwGM/",
+   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "instagram|story": {
-   "sentAt": "2026-12-06T02:28:41.120Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4045859758949614180",
+   "sentAt": "2026-12-07T02:33:59.552Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4046587043756094281",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-06T02:28:36.371Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535168285768830976",
-   "text": "Charles Sturt University International Student Suc"
+   "sentAt": "2026-12-07T02:33:55.828Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535532013555216384",
+   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-06T02:28:47.228Z",
-   "link": "https://tiktok.com/@talented.education/video/7716011916338105606",
-   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
+   "sentAt": "2026-12-07T02:36:07.308Z",
+   "link": "https://tiktok.com/@talented.education/video/7716384380540718357",
+   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "twitter|feed": {
-   "sentAt": "2026-12-06T02:28:13.547Z",
-   "link": "https://x.com/1511766381762531332/status/2129402500830650430",
-   "text": "Beasiswa dibuka: Charles Sturt University Internat"
-  },
-  "youtube|feed": {
-   "sentAt": "2026-12-02T00:08:52.889Z",
-   "link": "https://www.youtube.com/watch?v=fsnxcW_DQDQ",
-   "text": "Visa pelajar granted 🎉 Dengar cerita langsung dari"
+   "sentAt": "2026-12-07T02:33:32.544Z",
+   "link": "https://x.com/1511766381762531332/status/2129766226826060281",
+   "text": "Biaya Hidup Untuk Visa Australia https://pricelist"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-06T02:27:16.807Z",
-   "link": "https://www.youtube.com/shorts/1gTo04rkW6M",
-   "text": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic"
+   "sentAt": "2026-12-07T02:32:35.853Z",
+   "link": "https://www.youtube.com/shorts/UgLo3dDPoso",
+   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-06T02:27:43.350Z)"
+ ]
 }

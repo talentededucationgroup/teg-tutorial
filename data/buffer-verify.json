@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-07T02:36:44+00:00",
+ "checked_at": "2026-12-07T03:02:57+00:00",
  "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-07T02:33:04.325Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-07T02:59:43.127Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1759081196228044",
+   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "facebook|reel": {
    "sentAt": "2026-12-07T02:32:44.645Z",
@@ -24,9 +24,9 @@
    "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-06T02:54:03.779Z",
-   "link": "https://www.instagram.com/p/Dgl08l1IX9l/",
-   "text": "Charles Sturt University International Student Suc"
+   "sentAt": "2026-12-07T02:59:55.309Z",
+   "link": "https://www.instagram.com/p/DgoaapkAEgp/",
+   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "instagram|reel": {
    "sentAt": "2026-12-07T02:33:43.968Z",
@@ -49,9 +49,9 @@
    "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "twitter|feed": {
-   "sentAt": "2026-12-07T02:33:32.544Z",
-   "link": "https://x.com/1511766381762531332/status/2129766226826060281",
-   "text": "Biaya Hidup Untuk Visa Australia https://pricelist"
+   "sentAt": "2026-12-07T02:59:56.032Z",
+   "link": "https://x.com/1511766381762531332/status/2129772868242117099",
+   "text": "Beasiswa dibuka: Federation University Vice-Chance"
   },
   "youtube|reel": {
    "sentAt": "2026-12-07T02:32:35.853Z",

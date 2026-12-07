@@ -1,10 +1,10 @@
 {
- "version": "2026-12-07",
- "updated_at": "2026-12-07T06:40:00+07:00",
+ "version": "2026-12-08",
+ "updated_at": "2026-12-08T06:24:16+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 132,
+ "count": 133,
  "counts": {
-  "Buka": 77,
+  "Buka": 78,
   "Tahunan - jadwal berikutnya belum diumumkan": 50,
   "Segera dibuka": 5
  },
@@ -5101,7 +5101,7 @@
    "deadline": "",
    "intake": "September 2027 (2027/28)",
    "url": "https://stipendiumhungaricum.hu/apply/",
-   "source_checked": "2026-12-07",
+   "source_checked": "2026-12-08",
    "partner": false,
    "notes": "Pengumuman resmi 26 Nov 2026: pendaftaran Stipendium Hungaricum 2027/2028 akan segera dibuka; tanggal buka & tutup belum diumumkan (periode lalu: dibuka Nov 2025, tutup 15 Jan 2026). Hanya satu tenggat per tahun - siapkan dokumen dari sekarang.",
    "i18n": {
@@ -5334,7 +5334,7 @@
    "deadline": "2027-02-22",
    "intake": "",
    "url": "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship/indonesia",
-   "source_checked": "2026-12-07",
+   "source_checked": "2026-12-08",
    "partner": false,
    "notes": "Halaman resmi MOE (diperbarui 18 Nov 2026): jendela aplikasi 2027 untuk Indonesia Senin 4 Jan - Senin 22 Feb 2027 (TENTATIF), dibuka Januari 2027. Tanggal bisa berubah - cek halaman resmi sebelum mendaftar. Bisa daftar mailing list MOE untuk notifikasi.",
    "i18n": {
@@ -8893,7 +8893,7 @@
    "deadline": "2027-04-30",
    "intake": "Semester 2 2027",
    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "source_checked": "2026-12-07",
+   "source_checked": "2026-12-08",
    "partner": true,
    "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
    "i18n": {
@@ -13733,6 +13733,202 @@
      "english_test": "Согласно требованиям к поступлению на программу UniSQ",
      "intake": "Все учебные периоды 2027 г.",
      "notes": "Отдельная заявка не нужна: команда International Admissions рассматривает автоматически при поступлении. Действует во все учебные периоды 2027 г. и закрывается после последнего периода 2027 г., доступного иностранным студентам. Список стран на официальной странице не указан - уточните право граждан Индонезии в UniSQ International. Бесплатная консультация в Talented."
+    }
+   }
+  },
+  {
+   "id": "au-cqu-indonesia-student-scholarship",
+   "name": "CQUniversity Indonesia Student Scholarship",
+   "provider": "CQUniversity Australia",
+   "type": "Kampus / Sekolah",
+   "country": "Australia",
+   "levels": [
+    "Diploma/Vokasi",
+    "S1",
+    "S2"
+   ],
+   "fields": "Semua bidang (daftar program yang memenuhi syarat tidak dirinci di halaman resmi)",
+   "funding": "Sebagian",
+   "coverage": "Potongan 50% tuition selama masa studi (sesuai durasi kursus)",
+   "amount": "Potongan tuition 50%",
+   "eligibility": "Warga negara Indonesia; memenuhi syarat akademik dan bahasa Inggris CQUniversity; mendaftar dari luar Australia (offshore); dipilih berdasarkan prestasi akademik kuat atau kemampuan bahasa Inggris. Kuota terbatas.",
+   "english_test": "Sesuai syarat masuk program CQUniversity",
+   "status": "Buka",
+   "open_date": "",
+   "deadline": "",
+   "intake": "Intake CQUniversity yang sedang dibuka",
+   "url": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1273751/indonesia-student-scholarship",
+   "source_checked": "2026-12-08",
+   "partner": false,
+   "notes": "Beasiswa kuliah di Australia khusus WNI: tanpa formulir terpisah, dinilai otomatis saat mendaftar kuliah di CQUniversity; status & hasil dipantau lewat portal iStart dan diberitahu lewat email. Siapkan salinan tersertifikasi ijazah & transkrip (terjemahan bahasa Inggris tersertifikasi bila perlu). Halaman resmi berstatus 'Open Now' tanpa tanggal tutup; Study Australia mencantumkan penutupan 7 Okt 2027 - konfirmasi ke CQUniversity. Jenjang/program yang memenuhi syarat tidak dirinci - konfirmasi lewat konsultan Talented (konsultasi gratis).",
+   "i18n": {
+    "en": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australia",
+     "fields": "All fields (eligible programs not itemised on the official page)",
+     "coverage": "50% off tuition fees for the duration of the course",
+     "amount": "50% tuition reduction",
+     "eligibility": "Indonesian citizens; meet CQUniversity academic and English requirements; apply from outside Australia (offshore); selected on strong academic results or English proficiency. Limited places.",
+     "english_test": "As per CQUniversity program entry requirements",
+     "intake": "Current CQUniversity intakes",
+     "notes": "Scholarship to study in Australia for Indonesian citizens: no separate form, assessed automatically when you apply to CQUniversity; track status and outcome in the iStart portal, notified by email. Prepare certified copies of certificates & transcripts (certified English translations if needed). Official page shows 'Open Now' with no closing date; Study Australia lists closing 7 Oct 2027 - confirm with CQUniversity. Eligible levels/programs not itemised - confirm via a Talented consultant (free consultation)."
+    },
+    "th": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "ออสเตรเลีย",
+     "fields": "ทุกสาขา (หน้าเว็บทางการไม่ได้ระบุรายชื่อหลักสูตรที่มีสิทธิ์)",
+     "coverage": "ลดค่าเล่าเรียน 50% ตลอดระยะเวลาหลักสูตร",
+     "amount": "ลดค่าเล่าเรียน 50%",
+     "eligibility": "พลเมืองอินโดนีเซีย; ผ่านเกณฑ์วิชาการและภาษาอังกฤษของ CQUniversity; สมัครจากนอกออสเตรเลีย (offshore); คัดเลือกจากผลการเรียนดีหรือความสามารถภาษาอังกฤษ จำนวนจำกัด",
+     "english_test": "ตามเกณฑ์รับเข้าหลักสูตรของ CQUniversity",
+     "intake": "รอบรับสมัครปัจจุบันของ CQUniversity",
+     "notes": "ทุนเรียนต่อออสเตรเลียสำหรับพลเมืองอินโดนีเซีย: ไม่ต้องกรอกแบบฟอร์มแยก พิจารณาอัตโนมัติเมื่อสมัครเรียน ติดตามสถานะในพอร์ทัล iStart และแจ้งผลทางอีเมล หน้าเว็บทางการระบุ 'Open Now' โดยไม่มีวันปิด; Study Australia ระบุปิด 7 ต.ค. 2027 - โปรดยืนยันกับ CQUniversity ปรึกษาที่ปรึกษา Talented ฟรี"
+    },
+    "vi": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Úc",
+     "fields": "Mọi ngành (trang chính thức không liệt kê chương trình đủ điều kiện)",
+     "coverage": "Giảm 50% học phí trong suốt khóa học",
+     "amount": "Giảm 50% học phí",
+     "eligibility": "Công dân Indonesia; đáp ứng yêu cầu học thuật và tiếng Anh của CQUniversity; nộp hồ sơ từ ngoài Úc (offshore); xét theo thành tích học tập tốt hoặc năng lực tiếng Anh. Số suất có hạn.",
+     "english_test": "Theo yêu cầu đầu vào của chương trình CQUniversity",
+     "intake": "Các kỳ nhập học hiện tại của CQUniversity",
+     "notes": "Học bổng du học Úc cho công dân Indonesia: không cần đơn riêng, xét tự động khi nộp hồ sơ vào CQUniversity; theo dõi kết quả trên cổng iStart và qua email. Trang chính thức ghi 'Open Now', không có hạn chót; Study Australia ghi hạn 7/10/2027 - hãy xác nhận với CQUniversity. Tư vấn miễn phí với Talented."
+    },
+    "zh": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "澳大利亚",
+     "fields": "所有领域（官方页面未列出符合条件的课程）",
+     "coverage": "课程期间学费减免50%",
+     "amount": "学费减免50%",
+     "eligibility": "印度尼西亚公民；符合CQUniversity学术和英语要求；在澳大利亚境外（offshore）申请；依据优异学业成绩或英语能力选拔。名额有限。",
+     "english_test": "按CQUniversity课程入学要求",
+     "intake": "CQUniversity当前开放的入学批次",
+     "notes": "面向印尼公民的澳大利亚留学奖学金：无需单独申请，申请CQUniversity时自动评估；可在iStart门户查看状态，结果以电子邮件通知。官方页面显示“Open Now”，未列截止日期；Study Australia列出截止日期为2027年10月7日——请向CQUniversity确认。可向Talented顾问免费咨询。"
+    },
+    "ja": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "オーストラリア",
+     "fields": "全分野（対象プログラムは公式ページに明記なし）",
+     "coverage": "コース期間中の授業料50%減額",
+     "amount": "授業料50%減額",
+     "eligibility": "インドネシア国籍；CQUniversityの学業・英語要件を満たすこと；オーストラリア国外（offshore）から出願；優れた学業成績または英語力で選考。枠に限りあり。",
+     "english_test": "CQUniversityのプログラム入学要件による",
+     "intake": "CQUniversityの現在募集中の入学期",
+     "notes": "インドネシア国籍者向けオーストラリア留学奨学金：別途申請不要、CQUniversity出願時に自動審査。iStartポータルで状況確認、結果はメールで通知。公式ページは「Open Now」で締切記載なし；Study Australiaでは2027年10月7日締切 - CQUniversityに要確認。Talentedで無料相談可。"
+    },
+    "ko": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "호주",
+     "fields": "전 분야 (공식 페이지에 대상 과정 목록 없음)",
+     "coverage": "과정 기간 동안 등록금 50% 감면",
+     "amount": "등록금 50% 감면",
+     "eligibility": "인도네시아 국민; CQUniversity 학업 및 영어 요건 충족; 호주 국외(offshore)에서 지원; 우수한 학업 성적 또는 영어 능력으로 선발. 인원 제한.",
+     "english_test": "CQUniversity 과정 입학 요건에 따름",
+     "intake": "CQUniversity 현재 모집 중인 입학 시기",
+     "notes": "인도네시아 국민 대상 호주 유학 장학금: 별도 신청서 없이 CQUniversity 지원 시 자동 심사; iStart 포털에서 상태 확인, 결과는 이메일로 통보. 공식 페이지는 'Open Now'이며 마감일 미기재; Study Australia에는 2027년 10월 7일 마감으로 표시 - CQUniversity에 확인 필요. Talented 무료 상담."
+    },
+    "km": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "អូស្ត្រាលី",
+     "fields": "គ្រប់ជំនាញ (ទំព័រផ្លូវការមិនបានរាយកម្មវិធីដែលមានសិទ្ធិ)",
+     "coverage": "បញ្ចុះថ្លៃសិក្សា 50% ពេញរយៈពេលវគ្គសិក្សា",
+     "amount": "បញ្ចុះថ្លៃសិក្សា 50%",
+     "eligibility": "ពលរដ្ឋឥណ្ឌូណេស៊ី; បំពេញលក្ខខណ្ឌសិក្សា និងភាសាអង់គ្លេសរបស់ CQUniversity; ដាក់ពាក្យពីក្រៅប្រទេសអូស្ត្រាលី (offshore); ជ្រើសរើសតាមលទ្ធផលសិក្សាល្អ ឬសមត្ថភាពភាសាអង់គ្លេស។ ចំនួនមានកំណត់។",
+     "english_test": "តាមលក្ខខណ្ឌចូលរៀនរបស់កម្មវិធី CQUniversity",
+     "intake": "វគ្គចូលរៀនបច្ចុប្បន្នរបស់ CQUniversity",
+     "notes": "អាហារូបករណ៍សិក្សានៅអូស្ត្រាលីសម្រាប់ពលរដ្ឋឥណ្ឌូណេស៊ី៖ មិនចាំបាច់ដាក់ពាក្យដាច់ដោយឡែក វាយតម្លៃដោយស្វ័យប្រវត្តិពេលដាក់ពាក្យចូលរៀន; តាមដានស្ថានភាពក្នុង iStart និងជូនដំណឹងតាមអ៊ីមែល។ ទំព័រផ្លូវការបង្ហាញ 'Open Now' គ្មានថ្ងៃផុតកំណត់; Study Australia បង្ហាញថ្ងៃបិទ 7 តុលា 2027 - សូមបញ្ជាក់ជាមួយ CQUniversity។ ពិគ្រោះឥតគិតថ្លៃជាមួយ Talented។"
+    },
+    "fr": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australie",
+     "fields": "Tous domaines (programmes éligibles non détaillés sur la page officielle)",
+     "coverage": "Réduction de 50 % des frais de scolarité pendant toute la formation",
+     "amount": "Réduction de 50 % des frais de scolarité",
+     "eligibility": "Citoyens indonésiens ; conditions académiques et d'anglais de CQUniversity ; candidature depuis l'extérieur de l'Australie (offshore) ; sélection sur excellents résultats ou niveau d'anglais. Places limitées.",
+     "english_test": "Selon les conditions d'admission du programme CQUniversity",
+     "intake": "Rentrées CQUniversity en cours",
+     "notes": "Bourse pour étudier en Australie destinée aux Indonésiens : pas de formulaire séparé, évaluation automatique lors de la candidature ; suivi dans le portail iStart, résultat par e-mail. La page officielle indique « Open Now » sans date limite ; Study Australia indique une clôture le 7 oct. 2027 - à confirmer auprès de CQUniversity. Consultation gratuite avec Talented."
+    },
+    "pt": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Austrália",
+     "fields": "Todas as áreas (programas elegíveis não detalhados na página oficial)",
+     "coverage": "Desconto de 50% na mensalidade durante todo o curso",
+     "amount": "Desconto de 50% na mensalidade",
+     "eligibility": "Cidadãos indonésios; cumprir requisitos acadêmicos e de inglês da CQUniversity; candidatar-se de fora da Austrália (offshore); seleção por ótimo desempenho acadêmico ou proficiência em inglês. Vagas limitadas.",
+     "english_test": "Conforme requisitos de admissão do programa da CQUniversity",
+     "intake": "Ingressos atuais da CQUniversity",
+     "notes": "Bolsa para estudar na Austrália para cidadãos indonésios: sem formulário separado, avaliação automática na candidatura; acompanhe pelo portal iStart, resultado por e-mail. A página oficial indica 'Open Now' sem prazo; o Study Australia indica encerramento em 7 out 2027 - confirme com a CQUniversity. Consultoria gratuita com a Talented."
+    },
+    "es": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australia",
+     "fields": "Todas las áreas (programas elegibles no detallados en la página oficial)",
+     "coverage": "Descuento del 50 % en la matrícula durante todo el curso",
+     "amount": "Descuento del 50 % en la matrícula",
+     "eligibility": "Ciudadanos indonesios; cumplir requisitos académicos y de inglés de CQUniversity; solicitar desde fuera de Australia (offshore); selección por excelente rendimiento académico o dominio del inglés. Plazas limitadas.",
+     "english_test": "Según los requisitos de admisión del programa de CQUniversity",
+     "intake": "Convocatorias actuales de CQUniversity",
+     "notes": "Beca para estudiar en Australia para ciudadanos indonesios: sin formulario aparte, evaluación automática al postular; seguimiento en el portal iStart y resultado por correo. La página oficial indica 'Open Now' sin fecha de cierre; Study Australia indica cierre el 7 oct 2027 - confirme con CQUniversity. Asesoría gratuita con Talented."
+    },
+    "de": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australien",
+     "fields": "Alle Fachrichtungen (förderfähige Programme auf der offiziellen Seite nicht aufgeführt)",
+     "coverage": "50 % Ermäßigung der Studiengebühren für die gesamte Kursdauer",
+     "amount": "50 % Studiengebührenermäßigung",
+     "eligibility": "Indonesische Staatsangehörige; akademische und Englisch-Voraussetzungen der CQUniversity erfüllen; Bewerbung von außerhalb Australiens (offshore); Auswahl nach starken Studienleistungen oder Englischkenntnissen. Begrenzte Plätze.",
+     "english_test": "Gemäß Zulassungsvoraussetzungen des CQUniversity-Programms",
+     "intake": "Aktuelle Studienstarts der CQUniversity",
+     "notes": "Stipendium für ein Studium in Australien für indonesische Staatsangehörige: kein separates Formular, automatische Prüfung bei der Bewerbung; Status im iStart-Portal, Ergebnis per E-Mail. Offizielle Seite zeigt 'Open Now' ohne Frist; Study Australia nennt Bewerbungsschluss 7. Okt. 2027 - bei CQUniversity bestätigen. Kostenlose Beratung bei Talented."
+    },
+    "it": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australia",
+     "fields": "Tutti i settori (programmi idonei non elencati nella pagina ufficiale)",
+     "coverage": "Riduzione del 50% delle tasse universitarie per tutta la durata del corso",
+     "amount": "Riduzione tasse del 50%",
+     "eligibility": "Cittadini indonesiani; requisiti accademici e di inglese di CQUniversity; candidatura dall'estero (offshore); selezione per ottimi risultati accademici o conoscenza dell'inglese. Posti limitati.",
+     "english_test": "Secondo i requisiti di ammissione del programma CQUniversity",
+     "intake": "Sessioni di ingresso CQUniversity in corso",
+     "notes": "Borsa per studiare in Australia per cittadini indonesiani: nessun modulo separato, valutazione automatica alla candidatura; stato nel portale iStart, esito via e-mail. La pagina ufficiale indica 'Open Now' senza scadenza; Study Australia indica chiusura il 7 ott 2027 - confermare con CQUniversity. Consulenza gratuita con Talented."
+    },
+    "nl": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Australië",
+     "fields": "Alle vakgebieden (in aanmerking komende programma's niet vermeld op de officiële pagina)",
+     "coverage": "50% korting op collegegeld gedurende de hele opleiding",
+     "amount": "50% korting op collegegeld",
+     "eligibility": "Indonesische staatsburgers; voldoen aan academische en Engelse eisen van CQUniversity; aanmelden van buiten Australië (offshore); selectie op sterke studieresultaten of Engelse taalvaardigheid. Beperkt aantal plaatsen.",
+     "english_test": "Volgens toelatingseisen van het CQUniversity-programma",
+     "intake": "Huidige instroommomenten van CQUniversity",
+     "notes": "Beurs om in Australië te studeren voor Indonesische staatsburgers: geen apart formulier, automatische beoordeling bij aanmelding; status in het iStart-portaal, uitslag per e-mail. Officiële pagina toont 'Open Now' zonder deadline; Study Australia vermeldt sluiting 7 okt 2027 - bevestig bij CQUniversity. Gratis advies bij Talented."
+    },
+    "ru": {
+     "name": "CQUniversity Indonesia Student Scholarship",
+     "provider": "CQUniversity Australia",
+     "country": "Австралия",
+     "fields": "Все направления (список программ на официальной странице не приведён)",
+     "coverage": "Скидка 50% на обучение на весь срок курса",
+     "amount": "Скидка на обучение 50%",
+     "eligibility": "Граждане Индонезии; соответствие академическим и языковым требованиям CQUniversity; подача из-за пределов Австралии (offshore); отбор по высокой успеваемости или уровню английского. Количество мест ограничено.",
+     "english_test": "Согласно требованиям программы CQUniversity",
+     "intake": "Текущие наборы CQUniversity",
+     "notes": "Стипендия на учёбу в Австралии для граждан Индонезии: отдельная заявка не нужна, оценка автоматически при поступлении; статус в портале iStart, результат по e-mail. На официальной странице указано 'Open Now' без срока; Study Australia указывает закрытие 7 окт. 2027 - уточните в CQUniversity. Бесплатная консультация в Talented."
     }
    }
   }

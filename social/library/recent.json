@@ -1,12 +1,15 @@
 {
  "items": [
+  "social/photos/bcc575da2a33cafe.jpg",
+  "social/library/talented-umum/info-session-singkawang-125.jpg",
+  "social/photos/26b813c7af766c3f.jpg",
+  "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "social/library/talented-umum/career-day.jpg",
   "social/library/talented-umum/info-session-singkawang-126.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/49ae9196acd9d88e.jpg",
-  "social/photos/bcc575da2a33cafe.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
-  "social/photos/26b813c7af766c3f.jpg",
   "social/library/talented-umum/career-day-immanuel-004.jpg",
   "social/library/massey-university/4.jpg",
   "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
@@ -36,9 +39,6 @@
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/2da312dd2fad1f59.jpg",
-  "social/library/talented-umum/info-session-singkawang-125.jpg",
-  "social/library/talented-umum/career-day-immanuel-009.jpg",
-  "social/library/talented-umum/career-day.jpg",
   "social/library/kaplan-business-school/b1.jpg",
   "social/library/kaplan-business-school/b2.jpg",
   "social/library/massey-university/2.jpg",
@@ -136,6 +136,10 @@
   "scholarship:au-uwa-asean-scholarship|open": "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "scholarship:au-uwa-asean-scholarship|open#2": "social/photos/bcc575da2a33cafe.jpg",
   "scholarship:au-federation-vc-award-s2-2027|open": "social/library/talented-umum/career-day-immanuel-006.jpg",
-  "scholarship:au-unisq-international-student-support-2027|open": "social/library/talented-umum/info-session-singkawang-126.jpg"
+  "scholarship:au-unisq-international-student-support-2027|open": "social/library/talented-umum/info-session-singkawang-126.jpg",
+  "site:2026-12-08:site-06": "social/library/talented-umum/career-day.jpg",
+  "mix:2026-12-08:blog:tips-skor-pte-academic-per-bagian": "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "scholarship:au-cqu-indonesia-student-scholarship|open": "social/library/talented-umum/info-session-singkawang-125.jpg",
+  "scholarship:au-cqu-indonesia-student-scholarship|open#2": "social/photos/bcc575da2a33cafe.jpg"
  }
 }

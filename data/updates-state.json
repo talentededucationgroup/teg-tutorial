@@ -41,6 +41,7 @@
 "au-cdu-vcihas|open",
 "au-cihe-deans-list|open",
 "au-cim-academic-scholarship|open",
+"au-cqu-indonesia-student-scholarship|open",
 "au-csu-international-student-success-2027|open",
 "au-curtin-global-merit|open",
 "au-deakin-vc-international|open",
@@ -7952,7 +7953,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:nz-vuw-postgraduate-international-scholarship|open",
 "jobs:2026-11-25-243",
 "jobs:2026-11-26-247",
 "scholarship:au-ecu-asean-international-2027|open",
@@ -8001,6 +8001,7 @@
 "scholarship:au-uwa-asean-scholarship|open",
 "scholarship:au-federation-vc-award-s2-2027|open",
 "scholarship:au-unisq-international-student-support-2027|open",
-"jobs:2026-12-07-168"
+"jobs:2026-12-07-168",
+"scholarship:au-cqu-indonesia-student-scholarship|open"
 ]
 }

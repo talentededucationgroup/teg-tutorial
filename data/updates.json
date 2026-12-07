@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T17:42:08+07:00",
+ "version": "2026-12-07T18:28:06+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -243,6 +243,31 @@
     "deadline": "",
     "notes": "Tanpa aplikasi terpisah: dinilai otomatis oleh tim International Admissions saat mendaftar. Dibuka sepanjang periode studi 2027 dan ditutup setelah periode studi terakhir 2027 untuk mahasiswa internasional. Halaman resmi tidak merinci daftar negara - konfirmasi kelayakan WNI ke UniSQ International. Konsultasi gratis dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-07-168",
+   "kind": "jobs",
+   "date": "2026-12-07",
+   "priority": 1,
+   "title": {
+    "id": "💼 168 lowongan kerja luar negeri baru (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "en": "💼 168 new overseas job listings (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 168 ตำแหน่ง (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "vi": "💼 168 tin tuyển dụng nước ngoài mới (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "zh": "💼 168 个新的海外职位 (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 168 件 (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 168건 (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 168 (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "fr": "💼 168 nouvelles offres d'emploi à l'étranger (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "pt": "💼 168 novas vagas no exterior (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "es": "💼 168 nuevas ofertas de empleo en el extranjero (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "de": "💼 168 neue Stellenangebote im Ausland (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "it": "💼 168 nuove offerte di lavoro all'estero (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "nl": "💼 168 nieuwe vacatures in het buitenland (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)",
+    "ru": "💼 168 новых вакансий за рубежом (Germany, Canada, United Kingdom, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-07-164",
@@ -2764,47 +2789,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:ae-murdoch-dubai-academic-merit|open",
-   "kind": "scholarship",
-   "date": "2026-11-21",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Murdoch University Dubai Academic Merit Scholarships",
-    "en": "🎓 Scholarship open: Murdoch University Dubai Academic Merit Scholarships",
-    "th": "🎓 เปิดรับทุน: Murdoch University Dubai Academic Merit Scholarships",
-    "vi": "🎓 Học bổng đang mở: Murdoch University Dubai Academic Merit Scholarships",
-    "zh": "🎓 奖学金开放申请：Murdoch University Dubai Academic Merit Scholarships",
-    "ja": "🎓 奨学金募集中：Murdoch University Dubai Academic Merit Scholarships",
-    "ko": "🎓 장학금 모집 중: Murdoch University Dubai Academic Merit Scholarships",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Murdoch University Dubai Academic Merit Scholarships",
-    "fr": "🎓 Bourse ouverte : Murdoch University Dubai Academic Merit Scholarships",
-    "pt": "🎓 Bolsa aberta: Murdoch University Dubai Academic Merit Scholarships",
-    "es": "🎓 Beca abierta: Murdoch University Dubai Academic Merit Scholarships",
-    "de": "🎓 Stipendium offen: Murdoch University Dubai Academic Merit Scholarships",
-    "it": "🎓 Borsa aperta: Murdoch University Dubai Academic Merit Scholarships",
-    "nl": "🎓 Beurs open: Murdoch University Dubai Academic Merit Scholarships",
-    "ru": "🎓 Открыт приём на стипендию: Murdoch University Dubai Academic Merit Scholarships"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Murdoch%20University%20Dubai%20Academic%20Merit%20Scholarships",
-   "country": "Uni Emirat Arab",
-   "provider": "Murdoch University Dubai",
-   "source": "https://www.murdochuniversitydubai.com/study/scholarships/academic-merit-scholarships/",
-   "facts": {
-    "levels": [
-     "Diploma/Vokasi",
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan tuition 15%/25%/35%/40% sesuai nilai sebelumnya (Foundation 50%, Diploma 25%, MBA 20%); bisa digabung Early Bird 5%",
-    "amount": "15% - 40% tuition",
-    "eligibility": "Mahasiswa baru (termasuk internasional) berdasarkan nilai akademik sebelumnya; mulai kuliah di trimester. Dinilai ulang tiap trimester (semua unit harus lulus).",
-    "english_test": "Sesuai syarat masuk Murdoch University Dubai",
-    "deadline": "",
-    "notes": "Tidak perlu aplikasi terpisah: dinilai otomatis dari nilai saat mendaftar. Hanya potongan tuition (tidak termasuk biaya hidup, akomodasi, visa). Daftar lewat konsultan Talented."
-   }
   }
  ]
 }

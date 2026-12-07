@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-07T03:02:57+00:00",
- "ok": false,
+ "checked_at": "2026-12-07T06:45:44+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-07T02:59:43.127Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1759081196228044",
-   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
+   "sentAt": "2026-12-07T06:42:34.969Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1759258532876977",
+   "text": "Federation University Vice-Chancellor's Award (Sem"
   },
   "facebook|reel": {
    "sentAt": "2026-12-07T02:32:44.645Z",
@@ -14,8 +14,8 @@
    "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "facebook|story": {
-   "sentAt": "2026-12-06T02:27:43.350Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE0NzUzNTA5ODEzNjYzNzI=/?view_single=1",
+   "sentAt": "2026-12-07T02:33:04.325Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE1MDY4ODg1MTQ2NDcwOTI=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,9 +24,9 @@
    "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-07T02:59:55.309Z",
-   "link": "https://www.instagram.com/p/DgoaapkAEgp/",
-   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
+   "sentAt": "2026-12-07T06:42:44.267Z",
+   "link": "https://www.instagram.com/p/Dgoz655FqvL/",
+   "text": "Federation University Vice-Chancellor's Award (Sem"
   },
   "instagram|reel": {
    "sentAt": "2026-12-07T02:33:43.968Z",
@@ -60,7 +60,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-06T02:27:43.350Z)"
- ]
+ "stale": []
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T06:25:43+07:00",
+ "version": "2026-12-08T06:30:48+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -163,6 +163,31 @@
     "deadline": "",
     "notes": "Beasiswa kuliah di Australia khusus WNI: tanpa formulir terpisah, dinilai otomatis saat mendaftar kuliah di CQUniversity; status & hasil dipantau lewat portal iStart dan diberitahu lewat email. Siapkan salinan tersertifikasi ijazah & transkrip (terjemahan bahasa Inggris tersertifikasi bila perlu). Halaman resmi berstatus 'Open Now' tanpa tanggal tutup; Study Australia mencantumkan penutupan 7 Okt 2027 - konfirmasi ke CQUniversity. Jenjang/program yang memenuhi syarat tidak dirinci - konfirmasi lewat konsultan Talented (konsultasi gratis)."
    }
+  },
+  {
+   "id": "jobs:2026-12-08-170",
+   "kind": "jobs",
+   "date": "2026-12-08",
+   "priority": 1,
+   "title": {
+    "id": "💼 170 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "en": "💼 170 new overseas job listings (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 170 ตำแหน่ง (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "vi": "💼 170 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "zh": "💼 170 个新的海外职位 (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "ja": "💼 海外の新着求人 170 件 (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "ko": "💼 새 해외 채용 공고 170건 (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 170 (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "fr": "💼 170 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "pt": "💼 170 novas vagas no exterior (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "es": "💼 170 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "de": "💼 170 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "it": "💼 170 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "nl": "💼 170 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)",
+    "ru": "💼 170 новых вакансий за рубежом (Germany, United Kingdom, Australia, France, Switzerland, Canada, Spain, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:au-uwa-asean-scholarship|open",
@@ -2780,31 +2805,6 @@
     "deadline": "2027-01-31",
     "notes": "Tenggat beasiswa 31 Jan 2027 (halaman beasiswa HKU). Pendaftaran admisi internasional HKU untuk masuk 2027 dibuka 23 Sep 2026 (main round 25 Nov 2026, penutupan akhir 25 Agu 2027); pilih beasiswa ini di formulir online admisi. Dokumen: tulisan 1 halaman, CV + sertifikat, 4 paragraf singkat sesuai ketentuan."
    }
-  },
-  {
-   "id": "jobs:2026-11-22-140",
-   "kind": "jobs",
-   "date": "2026-11-22",
-   "priority": 1,
-   "title": {
-    "id": "💼 140 lowongan kerja baru (Australia, Canada, Germany, New Zealand)",
-    "en": "💼 140 new part-time/student jobs (Australia, Canada, Germany, New Zealand)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนใหม่ 140 ตำแหน่ง (Australia, Canada, Germany, New Zealand)",
-    "vi": "💼 140 việc làm bán thời gian/sinh viên mới (Australia, Canada, Germany, New Zealand)",
-    "zh": "💼 140 个新的兼职/学生工作 (Australia, Canada, Germany, New Zealand)",
-    "ja": "💼 新しいアルバイト・学生向け求人 140 件 (Australia, Canada, Germany, New Zealand)",
-    "ko": "💼 새 파트타임/학생 일자리 140개 (Australia, Canada, Germany, New Zealand)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សថ្មី 140 (Australia, Canada, Germany, New Zealand)",
-    "fr": "💼 140 nouveaux jobs étudiants/temps partiel (Australia, Canada, Germany, New Zealand)",
-    "pt": "💼 140 novas vagas meio período/estudante (Australia, Canada, Germany, New Zealand)",
-    "es": "💼 140 nuevos empleos de medio tiempo/estudiante (Australia, Canada, Germany, New Zealand)",
-    "de": "💼 140 neue Teilzeit-/Studentenjobs (Australia, Canada, Germany, New Zealand)",
-    "it": "💼 140 nuovi lavori part-time/studenti (Australia, Canada, Germany, New Zealand)",
-    "nl": "💼 140 nieuwe bijbaantjes/studentenbanen (Australia, Canada, Germany, New Zealand)",
-    "ru": "💼 140 новых вакансий с частичной занятостью (Australia, Canada, Germany, New Zealand)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

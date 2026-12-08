@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T06:30:04+07:00",
+ "version": "2026-12-09T06:37:56+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -198,7 +198,7 @@
     ],
     "coverage": "Kontribusi biaya kuliah AUD 50.000 (beasiswa 1 tahun, dikreditkan ke akun tuition setelah census date)",
     "amount": "AUD 50.000",
-    "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 (PhD mulai setelah 1 Jan 2027) di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
+    "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
     "english_test": "Sesuai syarat universitas tujuan",
     "deadline": "2027-03-19",
     "notes": "Beasiswa kuliah di Australia dari Pemerintah WA: hanya 10 beasiswa per tahun (2 per universitas). Ronde Semester 1 2027 dibuka 30 Nov 2026 dan ditutup 19 Mar 2027 pukul 15.00 AWST; penerima ditentukan Mei 2027. Daftar langsung ke universitas tujuan (tautan di wa.gov.au/WAPUS); dokumen ditentukan tiap universitas, kandidat terpilih bisa diminta menjawab pertanyaan tertulis/wawancara. Tidak bisa digabung dengan beasiswa Pemerintah WA lain. Tanggal dapat berubah (pedoman resmi 2027)."

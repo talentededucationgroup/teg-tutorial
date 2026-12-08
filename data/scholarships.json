@@ -1,11 +1,11 @@
 {
- "version": "2026-12-08",
- "updated_at": "2026-12-08T06:24:16+07:00",
+ "version": "2026-12-09",
+ "updated_at": "2026-12-09T06:23:12+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 133,
+ "count": 134,
  "counts": {
-  "Buka": 78,
-  "Tahunan - jadwal berikutnya belum diumumkan": 50,
+  "Buka": 80,
+  "Tahunan - jadwal berikutnya belum diumumkan": 49,
   "Segera dibuka": 5
  },
  "ui": {
@@ -2606,16 +2606,16 @@
    "funding": "Penuh",
    "coverage": "Tuition penuh (Offer 1) atau AUD 20.000/tahun (Offer 2) selama durasi minimum program",
    "amount": "Tuition penuh atau AUD 20.000/tahun",
-   "eligibility": "Mahasiswa internasional dengan offer UNSW Term 1 2027; seleksi berdasarkan prestasi akademik, kepemimpinan, dan motivasi.",
+   "eligibility": "Mahasiswa internasional (termasuk WNI) yang mulai S1/S2 coursework penuh waktu di UNSW Term 2 2027 (bukan UNSW Online/Canberra); wajib memegang offer UNSW Term 2 2027 paling lambat 26 Feb 2027 (unconditional, atau conditional yang syarat tersisanya bukan Genuine Student/bahasa Inggris, atau paket UEEC); seleksi prestasi akademik, kepemimpinan, ekstrakurikuler, dan alasan memilih UNSW.",
    "english_test": "",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
-   "intake": "",
-   "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1988",
-   "source_checked": "2026-12-07",
+   "status": "Buka",
+   "open_date": "2026-12-01",
+   "deadline": "2027-02-26",
+   "intake": "Term 2 2027",
+   "url": "https://www.scholarships.unsw.edu.au/scholarships/id/2017",
+   "source_checked": "2026-12-09",
    "partner": false,
-   "notes": "Ronde terakhir (Term 1 2027) dibuka 6 Juli 2026 dan tutup 30 Oktober 2026; belum ada pengumuman ronde berikutnya. Beasiswa otomatis UNSW (mis. Australia's Global University Award AUD 10.000) tetap dinilai dari offer.",
+   "notes": "Beasiswa kuliah di Australia: ronde Term 2 2027 (aplikasi PUCA1029) DIBUKA 1 Des 2026 - 26 Feb 2027 pukul 23.59 AEST lewat portal Scholarship Application Online UNSW. Aplikasi yang sama juga untuk UNSW Business School International Scholarship (AUD 5.000/tahun, S2 Business tertentu). Klaim tanpa dokumen pendukung tidak dinilai; aplikasi terlambat tidak diterima. Beasiswa otomatis (Australia's Global University Award AUD 10.000, International Student Award 20%) dinilai dari offer.",
    "i18n": {
     "en": {
      "name": "UNSW International Scientia Coursework Scholarship",
@@ -2624,9 +2624,9 @@
      "fields": "All fields",
      "coverage": "Full tuition (Offer 1) or AUD 20,000/year (Offer 2) for the minimum programme duration",
      "amount": "Full tuition or AUD 20,000/year",
-     "eligibility": "International students with a UNSW Term 1 2027 offer; selected on academic merit, leadership and motivation.",
-     "intake": "",
-     "notes": "The last round (Term 1 2027) opened 6 July 2026 and closed 30 October 2026; no next round announced yet. UNSW automatic scholarships (e.g. Australia's Global University Award AUD 10,000) are still assessed from your offer."
+     "eligibility": "International students (including Indonesians) commencing full-time UNSW undergraduate/postgraduate coursework in Term 2 2027 (not UNSW Online/Canberra); must hold a UNSW Term 2 2027 offer by 26 Feb 2027 (unconditional, or conditional with only conditions other than Genuine Student/English, or a UEEC package); selected on academic merit, leadership, extracurricular activities and reasons for choosing UNSW.",
+     "intake": "Term 2 2027",
+     "notes": "Term 2 2027 round (application PUCA1029) is OPEN 1 Dec 2026 - 26 Feb 2027, 11:59 pm AEST via the UNSW Scholarship Application Online portal. The same application also covers the UNSW Business School International Scholarship (AUD 5,000/year, selected postgraduate Business degrees). Claims without supporting documents are not assessed; late applications are not accepted. Automatic awards (Australia's Global University Award AUD 10,000, International Student Award 20%) are assessed from your offer."
     }
    }
   },
@@ -13929,6 +13929,202 @@
      "english_test": "Согласно требованиям программы CQUniversity",
      "intake": "Текущие наборы CQUniversity",
      "notes": "Стипендия на учёбу в Австралии для граждан Индонезии: отдельная заявка не нужна, оценка автоматически при поступлении; статус в портале iStart, результат по e-mail. На официальной странице указано 'Open Now' без срока; Study Australia указывает закрытие 7 окт. 2027 - уточните в CQUniversity. Бесплатная консультация в Talented."
+    }
+   }
+  },
+  {
+   "id": "au-wa-premiers-university-scholarship-2027",
+   "name": "Western Australian Premier's University Scholarship 2027",
+   "provider": "Pemerintah Negara Bagian Western Australia (Department of Energy and Economic Diversification)",
+   "type": "Pemerintah negara tujuan",
+   "country": "Australia",
+   "levels": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "fields": "Semua bidang (jenjang yang dibuka ditentukan tiap universitas)",
+   "funding": "Sebagian",
+   "coverage": "Kontribusi biaya kuliah AUD 50.000 (beasiswa 1 tahun, dikreditkan ke akun tuition setelah census date)",
+   "amount": "AUD 50.000",
+   "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 (PhD mulai setelah 1 Jan 2027) di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
+   "english_test": "Sesuai syarat universitas tujuan",
+   "status": "Buka",
+   "open_date": "2026-11-30",
+   "deadline": "2027-03-19",
+   "intake": "Semester 1 2027 (ronde Semester 2 2027: 10 Mei-10 Sep 2027)",
+   "url": "https://www.wa.gov.au/organisation/department-of-energy-and-economic-diversification/international-education-western-australian-premiers-university-scholarship-program",
+   "source_checked": "2026-12-09",
+   "partner": false,
+   "notes": "Beasiswa kuliah di Australia dari Pemerintah WA: hanya 10 beasiswa per tahun (2 per universitas). Ronde Semester 1 2027 dibuka 30 Nov 2026 dan ditutup 19 Mar 2027 pukul 15.00 AWST; penerima ditentukan Mei 2027. Daftar langsung ke universitas tujuan (tautan di wa.gov.au/WAPUS); dokumen ditentukan tiap universitas, kandidat terpilih bisa diminta menjawab pertanyaan tertulis/wawancara. Tidak bisa digabung dengan beasiswa Pemerintah WA lain. Tanggal dapat berubah (pedoman resmi 2027).",
+   "i18n": {
+    "en": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Government of Western Australia (Department of Energy and Economic Diversification)",
+     "country": "Australia",
+     "fields": "All fields (eligible study levels set by each university)",
+     "coverage": "AUD 50,000 fee contribution (one-year scholarship, credited to the tuition account after census date)",
+     "amount": "AUD 50,000",
+     "eligibility": "Indonesian citizens (Indonesia is one of 21 eligible countries); new international students entering an undergraduate/postgraduate program directly (PhD starting after 1 Jan 2027) at Curtin, ECU, Murdoch, Notre Dame Australia or UWA - not via packaged pathway/foundation/English courses; full-time study of at least 2 years; meet Student visa (subclass 500) criteria; high academic achievement as assessed by the university.",
+     "english_test": "As required by the chosen university",
+     "intake": "Semester 1 2027 (Semester 2 2027 round: 10 May-10 Sep 2027)",
+     "notes": "Western Australian Government scholarship: only 10 awards per year (2 per university). Semester 1 2027 round opened 30 Nov 2026 and closes 19 Mar 2027 at 3:00 pm AWST; recipients determined May 2027. Apply directly to your chosen university (link at wa.gov.au/WAPUS); each university sets required documents and shortlisted applicants may answer written questions or attend an interview. Cannot be combined with another WA Government scholarship. Dates may change (official 2027 guidelines)."
+    },
+    "th": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "รัฐบาลรัฐเวสเทิร์นออสเตรเลีย (Department of Energy and Economic Diversification)",
+     "country": "ออสเตรเลีย",
+     "fields": "ทุกสาขา (ระดับที่เปิดรับกำหนดโดยแต่ละมหาวิทยาลัย)",
+     "coverage": "สนับสนุนค่าเล่าเรียน AUD 50,000 (ทุน 1 ปี เข้าบัญชีค่าเล่าเรียนหลัง census date)",
+     "amount": "AUD 50,000",
+     "eligibility": "พลเมืองอินโดนีเซีย (อินโดนีเซียเป็น 1 ใน 21 ประเทศที่มีสิทธิ์); นักศึกษาต่างชาติใหม่ที่เข้าหลักสูตรปริญญาตรี/โทโดยตรง (PhD เริ่มหลัง 1 ม.ค. 2027) ที่ Curtin, ECU, Murdoch, Notre Dame Australia หรือ UWA - ไม่ผ่านแพ็กเกจ pathway/foundation/หลักสูตรภาษาอังกฤษ; เรียนเต็มเวลาอย่างน้อย 2 ปี; ผ่านเกณฑ์วีซ่านักเรียน 500; ผลการเรียนดีเยี่ยมตามที่มหาวิทยาลัยประเมิน",
+     "english_test": "ตามข้อกำหนดของมหาวิทยาลัย",
+     "intake": "Semester 1 2027 (รอบ Semester 2 2027: 10 พ.ค.-10 ก.ย. 2027)",
+     "notes": "ทุนรัฐบาล WA: เพียง 10 ทุนต่อปี (มหาวิทยาลัยละ 2 ทุน) รอบ Semester 1 2027 เปิด 30 พ.ย. 2026 ปิด 19 มี.ค. 2027 เวลา 15.00 น. AWST ประกาศผู้ได้รับทุน พ.ค. 2027 สมัครตรงกับมหาวิทยาลัย (ลิงก์ที่ wa.gov.au/WAPUS) ใช้ร่วมกับทุนรัฐบาล WA อื่นไม่ได้ วันที่อาจเปลี่ยนแปลง (ฉบับภาษาอังกฤษเป็นฉบับที่ใช้บังคับ)"
+    },
+    "vi": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Chính quyền bang Tây Úc (Department of Energy and Economic Diversification)",
+     "country": "Úc",
+     "fields": "Mọi ngành (bậc học do từng trường quy định)",
+     "coverage": "Hỗ trợ học phí AUD 50.000 (học bổng 1 năm, ghi có vào tài khoản học phí sau census date)",
+     "amount": "AUD 50.000",
+     "eligibility": "Công dân Indonesia (Indonesia thuộc 21 quốc gia đủ điều kiện); sinh viên quốc tế mới vào thẳng chương trình cử nhân/sau đại học (PhD bắt đầu sau 1/1/2027) tại Curtin, ECU, Murdoch, Notre Dame Australia hoặc UWA - không qua gói pathway/dự bị/khóa tiếng Anh; học toàn thời gian tối thiểu 2 năm; đáp ứng điều kiện visa du học 500; thành tích học tập cao theo đánh giá của trường.",
+     "english_test": "Theo yêu cầu của trường",
+     "intake": "Semester 1 2027 (đợt Semester 2 2027: 10/5-10/9/2027)",
+     "notes": "Học bổng của Chính phủ WA: chỉ 10 suất mỗi năm (2 suất/trường). Đợt Semester 1 2027 mở 30/11/2026, đóng 19/3/2027 lúc 15:00 AWST; xét chọn tháng 5/2027. Nộp trực tiếp cho trường (liên kết tại wa.gov.au/WAPUS). Không kết hợp với học bổng khác của Chính phủ WA. Ngày có thể thay đổi (bản tiếng Anh là bản có hiệu lực)."
+    },
+    "zh": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "西澳大利亚州政府（Department of Energy and Economic Diversification）",
+     "country": "澳大利亚",
+     "fields": "所有领域（开放层次由各大学决定）",
+     "coverage": "学费资助 AUD 50,000（一年期奖学金，census date 后计入学费账户）",
+     "amount": "AUD 50,000",
+     "eligibility": "印度尼西亚公民（印尼属21个合格国家之一）；直接入读 Curtin、ECU、Murdoch、Notre Dame Australia 或 UWA 本科/研究生课程的新国际学生（PhD 须于2027年1月1日后开学），不经 pathway/预科/英语课程套餐；全日制学习至少2年；符合500学生签证条件；学业成绩优异（由大学评定）。",
+     "english_test": "按所选大学要求",
+     "intake": "2027年第1学期（2027年第2学期轮次：2027年5月10日-9月10日）",
+     "notes": "西澳政府奖学金：每年仅10个名额（每所大学2个）。2027年第1学期轮次于2026年11月30日开放，2027年3月19日AWST下午3点截止；2027年5月确定获奖者。直接向所选大学申请（链接见 wa.gov.au/WAPUS）。不可与其他西澳政府奖学金同时获得。日期可能变更（以英文版本为准）。"
+    },
+    "ja": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "西オーストラリア州政府（Department of Energy and Economic Diversification）",
+     "country": "オーストラリア",
+     "fields": "全分野（対象課程は各大学が決定）",
+     "coverage": "学費補助 AUD 50,000（1年間の奨学金、census date 後に授業料口座へ充当）",
+     "amount": "AUD 50,000",
+     "eligibility": "インドネシア国籍（インドネシアは対象21か国の一つ）。Curtin、ECU、Murdoch、Notre Dame Australia、UWA の学部・大学院課程に直接入学する新規留学生（PhD は2027年1月1日以降開始）。パスウェイ/ファウンデーション/英語コースのパッケージ経由は不可。2年以上のフルタイム就学、学生ビザ（500）要件を満たすこと、大学が認める高い学業成績。",
+     "english_test": "志望大学の要件による",
+     "intake": "2027年第1学期（第2学期ラウンド：2027年5月10日～9月10日）",
+     "notes": "西オーストラリア州政府の奨学金：年間10名のみ（各大学2名）。2027年第1学期ラウンドは2026年11月30日開始、2027年3月19日午後3時（AWST）締切、2027年5月に受給者決定。志望大学へ直接申請（リンクは wa.gov.au/WAPUS）。他の西豪州政府奨学金との併用不可。日程は変更の可能性あり（英語版が正式）。"
+    },
+    "ko": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "서호주 주정부 (Department of Energy and Economic Diversification)",
+     "country": "호주",
+     "fields": "전 분야 (지원 가능 과정은 각 대학이 결정)",
+     "coverage": "학비 지원 AUD 50,000 (1년 장학금, census date 이후 학비 계정에 적립)",
+     "amount": "AUD 50,000",
+     "eligibility": "인도네시아 국적자(인도네시아는 21개 대상국 중 하나); Curtin, ECU, Murdoch, Notre Dame Australia 또는 UWA 학부/대학원 과정에 직접 입학하는 신규 유학생(PhD는 2027년 1월 1일 이후 시작) - pathway/파운데이션/영어 과정 패키지 제외; 최소 2년 풀타임 학업; 학생비자(500) 요건 충족; 대학이 평가하는 우수한 학업 성적.",
+     "english_test": "지원 대학 요건에 따름",
+     "intake": "2027년 1학기 (2학기 라운드: 2027년 5월 10일-9월 10일)",
+     "notes": "서호주 정부 장학금: 연 10명만 선발(대학당 2명). 2027년 1학기 라운드는 2026년 11월 30일 개시, 2027년 3월 19일 오후 3시(AWST) 마감, 2027년 5월 수혜자 결정. 지원 대학에 직접 신청(링크: wa.gov.au/WAPUS). 다른 서호주 정부 장학금과 중복 불가. 일정은 변경될 수 있음(영문판이 우선)."
+    },
+    "km": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "រដ្ឋាភិបាលរដ្ឋ Western Australia (Department of Energy and Economic Diversification)",
+     "country": "អូស្ត្រាលី",
+     "fields": "គ្រប់ជំនាញ (កម្រិតសិក្សាកំណត់ដោយសាកលវិទ្យាល័យនីមួយៗ)",
+     "coverage": "ជំនួយថ្លៃសិក្សា AUD 50,000 (អាហារូបករណ៍ 1 ឆ្នាំ បញ្ចូលក្នុងគណនីថ្លៃសិក្សាក្រោយ census date)",
+     "amount": "AUD 50,000",
+     "eligibility": "ពលរដ្ឋឥណ្ឌូនេស៊ី (ឥណ្ឌូនេស៊ីជាប្រទេសមួយក្នុងចំណោម 21 ប្រទេសមានសិទ្ធិ); និស្សិតអន្តរជាតិថ្មីដែលចូលរៀនថ្នាក់បរិញ្ញាបត្រ/ក្រោយបរិញ្ញាបត្រដោយផ្ទាល់ (PhD ចាប់ផ្តើមក្រោយ 1 មករា 2027) នៅ Curtin, ECU, Murdoch, Notre Dame Australia ឬ UWA - មិនតាមកញ្ចប់ pathway/foundation/វគ្គភាសាអង់គ្លេស; សិក្សាពេញម៉ោងយ៉ាងតិច 2 ឆ្នាំ; បំពេញលក្ខខណ្ឌទិដ្ឋាការសិស្ស 500; លទ្ធផលសិក្សាខ្ពស់។",
+     "english_test": "តាមតម្រូវការសាកលវិទ្យាល័យ",
+     "intake": "Semester 1 2027 (ជុំ Semester 2 2027: 10 ឧសភា-10 កញ្ញា 2027)",
+     "notes": "អាហារូបករណ៍រដ្ឋាភិបាល WA: មានតែ 10 កន្លែងក្នុងមួយឆ្នាំ (2 ក្នុងមួយសាកលវិទ្យាល័យ)។ ជុំ Semester 1 2027 បើក 30 វិច្ឆិកា 2026 បិទ 19 មីនា 2027 ម៉ោង 15:00 AWST។ ដាក់ពាក្យផ្ទាល់ទៅសាកលវិទ្យាល័យ (តំណនៅ wa.gov.au/WAPUS)។ កាលបរិច្ឆេទអាចផ្លាស់ប្តូរ (កំណែភាសាអង់គ្លេសជាកំណែផ្លូវការ)។"
+    },
+    "fr": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Gouvernement de l'Australie-Occidentale (Department of Energy and Economic Diversification)",
+     "country": "Australie",
+     "fields": "Tous domaines (niveaux ouverts fixés par chaque université)",
+     "coverage": "Contribution aux frais de scolarité de 50 000 AUD (bourse d'un an, créditée sur le compte de scolarité après la census date)",
+     "amount": "50 000 AUD",
+     "eligibility": "Citoyens indonésiens (l'Indonésie fait partie des 21 pays éligibles) ; nouveaux étudiants internationaux entrant directement en licence/master (doctorat débutant après le 1er janv. 2027) à Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - hors parcours pathway/foundation/cours d'anglais ; études à temps plein d'au moins 2 ans ; critères du visa étudiant 500 ; excellents résultats académiques selon l'université.",
+     "english_test": "Selon les exigences de l'université choisie",
+     "intake": "Semestre 1 2027 (session du semestre 2 2027 : 10 mai-10 sept. 2027)",
+     "notes": "Bourse du gouvernement d'Australie-Occidentale : seulement 10 bourses par an (2 par université). Session du semestre 1 2027 ouverte le 30 nov. 2026, clôture le 19 mars 2027 à 15 h AWST ; lauréats désignés en mai 2027. Candidature directe auprès de l'université (lien sur wa.gov.au/WAPUS). Non cumulable avec une autre bourse du gouvernement WA. Dates susceptibles de changer (la version anglaise fait foi)."
+    },
+    "pt": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Governo da Austrália Ocidental (Department of Energy and Economic Diversification)",
+     "country": "Austrália",
+     "fields": "Todas as áreas (níveis definidos por cada universidade)",
+     "coverage": "Contribuição de AUD 50.000 para a mensalidade (bolsa de 1 ano, creditada na conta de mensalidade após a census date)",
+     "amount": "AUD 50.000",
+     "eligibility": "Cidadãos indonésios (a Indonésia é um dos 21 países elegíveis); novos estudantes internacionais que ingressam diretamente em graduação/pós-graduação (PhD com início após 1º jan. 2027) na Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - não via pacote pathway/foundation/curso de inglês; estudo em tempo integral de no mínimo 2 anos; atender aos critérios do visto de estudante 500; alto desempenho acadêmico avaliado pela universidade.",
+     "english_test": "Conforme exigência da universidade escolhida",
+     "intake": "Semestre 1 de 2027 (rodada do Semestre 2 de 2027: 10 mai.-10 set. 2027)",
+     "notes": "Bolsa do governo da Austrália Ocidental: apenas 10 bolsas por ano (2 por universidade). Rodada do Semestre 1 de 2027 aberta em 30 nov. 2026, encerra em 19 mar. 2027 às 15h AWST; contemplados definidos em maio de 2027. Inscrição direta na universidade (link em wa.gov.au/WAPUS). Não cumulativa com outra bolsa do governo WA. Datas podem mudar (vale a versão em inglês)."
+    },
+    "es": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Gobierno de Australia Occidental (Department of Energy and Economic Diversification)",
+     "country": "Australia",
+     "fields": "Todas las áreas (niveles definidos por cada universidad)",
+     "coverage": "Contribución de AUD 50.000 a la matrícula (beca de 1 año, abonada a la cuenta de matrícula tras la census date)",
+     "amount": "AUD 50.000",
+     "eligibility": "Ciudadanos indonesios (Indonesia es uno de los 21 países elegibles); nuevos estudiantes internacionales que ingresan directamente a grado/posgrado (doctorado con inicio después del 1 ene. 2027) en Curtin, ECU, Murdoch, Notre Dame Australia o UWA - no mediante paquetes pathway/foundation/cursos de inglés; estudio a tiempo completo de al menos 2 años; cumplir los criterios del visado de estudiante 500; alto rendimiento académico según la universidad.",
+     "english_test": "Según los requisitos de la universidad elegida",
+     "intake": "Semestre 1 de 2027 (ronda del Semestre 2 de 2027: 10 may.-10 sep. 2027)",
+     "notes": "Beca del Gobierno de Australia Occidental: solo 10 becas al año (2 por universidad). La ronda del Semestre 1 de 2027 abrió el 30 nov. 2026 y cierra el 19 mar. 2027 a las 15:00 AWST; adjudicación en mayo de 2027. Solicitud directa a la universidad (enlace en wa.gov.au/WAPUS). No acumulable con otra beca del Gobierno de WA. Las fechas pueden cambiar (prevalece la versión en inglés)."
+    },
+    "de": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Regierung von Western Australia (Department of Energy and Economic Diversification)",
+     "country": "Australien",
+     "fields": "Alle Fachrichtungen (Studienstufen legt jede Universität fest)",
+     "coverage": "Studiengebührenzuschuss AUD 50.000 (einjähriges Stipendium, nach dem Census Date dem Studiengebührenkonto gutgeschrieben)",
+     "amount": "AUD 50.000",
+     "eligibility": "Indonesische Staatsangehörige (Indonesien ist eines von 21 berechtigten Ländern); neue internationale Studierende, die direkt in ein Bachelor-/Masterprogramm (PhD mit Beginn nach dem 1. Jan. 2027) an Curtin, ECU, Murdoch, Notre Dame Australia oder UWA eintreten - nicht über Pathway-/Foundation-/Englischkurs-Pakete; Vollzeitstudium von mindestens 2 Jahren; Erfüllung der Kriterien für das Studentenvisum 500; hohe akademische Leistung laut Universität.",
+     "english_test": "Gemäß Anforderungen der gewählten Universität",
+     "intake": "Semester 1 2027 (Runde Semester 2 2027: 10. Mai-10. Sep. 2027)",
+     "notes": "Stipendium der Regierung von Western Australia: nur 10 Stipendien pro Jahr (2 pro Universität). Runde Semester 1 2027 seit 30. Nov. 2026 offen, Schluss 19. März 2027 um 15:00 Uhr AWST; Vergabe im Mai 2027. Bewerbung direkt bei der Universität (Link unter wa.gov.au/WAPUS). Nicht mit einem anderen WA-Regierungsstipendium kombinierbar. Termine können sich ändern (die englische Fassung ist maßgeblich)."
+    },
+    "it": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Governo dell'Australia Occidentale (Department of Energy and Economic Diversification)",
+     "country": "Australia",
+     "fields": "Tutti i settori (livelli stabiliti da ciascuna università)",
+     "coverage": "Contributo di AUD 50.000 alle tasse universitarie (borsa di 1 anno, accreditata sul conto tasse dopo la census date)",
+     "amount": "AUD 50.000",
+     "eligibility": "Cittadini indonesiani (l'Indonesia è tra i 21 paesi ammessi); nuovi studenti internazionali che accedono direttamente a corsi triennali/magistrali (dottorato con inizio dopo il 1° gen. 2027) presso Curtin, ECU, Murdoch, Notre Dame Australia o UWA - non tramite pacchetti pathway/foundation/corsi di inglese; studio a tempo pieno di almeno 2 anni; requisiti del visto studentesco 500; alto rendimento accademico valutato dall'università.",
+     "english_test": "Secondo i requisiti dell'università scelta",
+     "intake": "Semestre 1 2027 (sessione Semestre 2 2027: 10 mag.-10 set. 2027)",
+     "notes": "Borsa del Governo dell'Australia Occidentale: solo 10 borse all'anno (2 per università). Sessione Semestre 1 2027 aperta dal 30 nov. 2026, chiusura il 19 mar. 2027 alle 15:00 AWST; assegnazione a maggio 2027. Candidatura diretta all'università (link su wa.gov.au/WAPUS). Non cumulabile con altre borse del Governo WA. Le date possono cambiare (fa fede la versione inglese)."
+    },
+    "nl": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Regering van West-Australië (Department of Energy and Economic Diversification)",
+     "country": "Australië",
+     "fields": "Alle richtingen (niveaus bepaald door elke universiteit)",
+     "coverage": "Bijdrage in het collegegeld van AUD 50.000 (beurs van 1 jaar, na de census date op de collegegeldrekening bijgeschreven)",
+     "amount": "AUD 50.000",
+     "eligibility": "Indonesische staatsburgers (Indonesië is een van de 21 in aanmerking komende landen); nieuwe internationale studenten die direct instromen in een bachelor-/masteropleiding (PhD met start na 1 jan. 2027) aan Curtin, ECU, Murdoch, Notre Dame Australia of UWA - niet via pathway-/foundation-/Engelse-cursuspakketten; voltijdstudie van minimaal 2 jaar; voldoen aan de criteria van het studentenvisum 500; hoge studieresultaten volgens de universiteit.",
+     "english_test": "Volgens de eisen van de gekozen universiteit",
+     "intake": "Semester 1 2027 (ronde semester 2 2027: 10 mei-10 sep. 2027)",
+     "notes": "Beurs van de regering van West-Australië: slechts 10 beurzen per jaar (2 per universiteit). Ronde semester 1 2027 geopend op 30 nov. 2026, sluit 19 maart 2027 om 15.00 uur AWST; toekenning in mei 2027. Rechtstreeks aanvragen bij de universiteit (link op wa.gov.au/WAPUS). Niet combineerbaar met een andere WA-overheidsbeurs. Data kunnen wijzigen (de Engelse versie is leidend)."
+    },
+    "ru": {
+     "name": "Western Australian Premier's University Scholarship 2027",
+     "provider": "Правительство Западной Австралии (Department of Energy and Economic Diversification)",
+     "country": "Австралия",
+     "fields": "Все направления (уровни обучения определяет каждый университет)",
+     "coverage": "Взнос в оплату обучения AUD 50 000 (стипендия на 1 год, зачисляется на счёт оплаты обучения после census date)",
+     "amount": "AUD 50 000",
+     "eligibility": "Граждане Индонезии (Индонезия входит в 21 страну-участницу); новые иностранные студенты, поступающие напрямую на бакалавриат/магистратуру (PhD с началом после 1 янв. 2027) в Curtin, ECU, Murdoch, Notre Dame Australia или UWA - не через пакеты pathway/foundation/курсы английского; очное обучение не менее 2 лет; соответствие требованиям студенческой визы 500; высокая успеваемость по оценке университета.",
+     "english_test": "По требованиям выбранного университета",
+     "intake": "Семестр 1 2027 (раунд семестра 2 2027: 10 мая-10 сен. 2027)",
+     "notes": "Стипендия правительства Западной Австралии: всего 10 стипендий в год (по 2 на университет). Раунд семестра 1 2027 открыт с 30 нояб. 2026, закрывается 19 марта 2027 в 15:00 AWST; решение в мае 2027. Подача напрямую в университет (ссылка на wa.gov.au/WAPUS). Нельзя совмещать с другой стипендией правительства WA. Даты могут измениться (действует версия на английском языке)."
     }
    }
   }

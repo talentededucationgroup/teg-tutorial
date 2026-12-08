@@ -1,7 +1,7 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-08T03:01:09+00:00",
- "ok": false,
+ "checked_at": "2026-12-08T06:25:51+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
    "sentAt": "2026-12-08T02:57:59.067Z",
@@ -14,8 +14,8 @@
    "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
   },
   "facebook|story": {
-   "sentAt": "2026-12-07T02:33:04.325Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE1MDY4ODg1MTQ2NDcwOTI=/?view_single=1",
+   "sentAt": "2026-12-08T02:35:18.126Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI3NzA0MDUwOTY3MDgyMTc=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -60,7 +60,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-07T02:33:04.325Z)"
- ]
+ "stale": []
 }

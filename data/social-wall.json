@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T06:37:56+07:00",
+ "version": "2026-12-09T06:43:20+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,58 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-wa-premiers-university-scholarship-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-09",
+   "title": "Beasiswa dibuka: Western Australian Premier's University Scholarship 2027 (deadline 2027-03-19)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Western%20Australian%20Premier%27s%20University%20Scholarship%202027",
+   "source": "https://www.wa.gov.au/organisation/department-of-energy-and-economic-diversification/international-education-western-australian-premiers-university-scholarship-program",
+   "caption": "Western Australian Premier's University Scholarship 2027 sedang dibuka, pendaftaran ditutup 19 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:au-unsw-international-scientia-coursework|open",
+   "kind": "scholarship",
+   "date": "2026-12-09",
+   "title": "Beasiswa dibuka: UNSW International Scientia Coursework Scholarship (deadline 2027-02-26)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UNSW%20International%20Scientia%20Coursework%20Scholarship",
+   "source": "https://www.scholarships.unsw.edu.au/scholarships/id/2017",
+   "caption": "UNSW International Scientia Coursework Scholarship sedang dibuka, pendaftaran ditutup 26 Februari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-09-oa10-wsu-bed",
+   "kind": "marketing",
+   "date": "2026-12-09",
+   "title": "Bachelor of Education (Primary) di Western Sydney University: AUD 34.125/tahun",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?q=Western%20Sydney%20University",
+   "source": null,
+   "caption": "Mau jadi guru SD di Australia? Bachelor of Education (Primary) di Western Sydney University, kampus Bankstown (Sydney): tuition AUD 34.125 per tahun (biaya resmi WSU untuk 2027), lama studi 4 tahun.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-09:tips",
+   "kind": "marketing",
+   "date": "2026-12-09",
+   "title": "Asuransi Wajib Pelajar Australia",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
+   "caption": "💡 Pelajar internasional di Australia wajib punya Overseas Student Health Cover (OSHC) selama masa visa. Di pricelist Talented kamu bisa membandingkan tarif ahm, Allianz Care, Bupa, Medibank dan nib per bulan.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-08:site-06",
    "kind": "marketing",
@@ -418,58 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
-   "kind": "news",
-   "date": "2026-12-03",
-   "title": "Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "source": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
-   "caption": "Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut. Ringkasan dan link sumber resminya ada di https://linktr.ee/talentededucationgroup",
-   "country": "GB",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-03:kuis",
-   "kind": "marketing",
-   "date": "2026-12-03",
-   "title": "Kuis: Skor Pte Untuk Visa Pelajar?",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/student-visa",
-   "caption": "🤔 Kuis: Skor Pte Untuk Visa Pelajar?\nA) PTE 42  B) PTE 47  C) PTE 58",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:tw-icdf-higher-education|open",
-   "kind": "scholarship",
-   "date": "2026-12-02",
-   "title": "Beasiswa dibuka: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=TaiwanICDF%20International%20Higher%20Education%20Scholarship%20Program",
-   "source": "https://www.icdf.org.tw/wSite/np?ctNode=31566&CtUnit=368&BaseDSD=7&mp=2",
-   "caption": "TaiwanICDF International Higher Education Scholarship Program sedang dibuka, pendaftaran ditutup 15 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Taiwan",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Taiwan%20International%20Cooperation%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-02-ahm-oshc-fasilitas",
-   "kind": "marketing",
-   "date": "2026-12-02",
-   "title": "Fasilitas tambahan untuk pengguna ahm OSHC: dokter online 24/7, direct billing, Student Rewards",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": "https://www.ahmoshc.com.au/oshc-support/member-benefits/",
-   "caption": "Sudah pakai ahm OSHC? Ada fasilitas tambahan yang sering tidak dipakai mahasiswa, padahal sudah termasuk. Info & konsultasi gratis: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20ahm%20OSHC%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

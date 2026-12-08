@@ -2034,6 +2034,78 @@
    "checked_at": "2026-12-08T07:12:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1273751/indonesia-student-scholarship"
+  },
+  "post:2026-12-09-oa10-wsu-bed": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: westernsydney.edu.au ug-intl-fees-2027.pdf (dibuka 09/12/2026): Bachelor of Education (Primary) AUD 34.125/tahun, 4 tahun, kampus Bankstown City - COCOK dengan poster & caption.",
+    "A2/A4/D: nama program, kota Sydney & angka poster = caption; foto kegiatan Talented (umum), logo Talented jelas, teks tidak terpotong (angka AUD 34.125 tampil 2x - kosmetik).",
+    "B/C/E: tanpa rahasia bisnis/jaminan; 'harga perkiraan, final offer letter'; 3 hashtag; penutup ada.",
+    "F: 4 - program spesifik bidang dibutuhkan, biaya resmi 2027."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-09T06:42:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/ug-intl-fees-2027.pdf"
+  },
+  "trust:2026-12-09": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: klaim 4.664+ program / 168+ sekolah AU & NZ dari data pricelist Talented (internal, bukan klaim pihak ketiga); tanpa jaminan.",
+    "A4/D: foto poster = kampus musim gugur di Eugene, AS (Rick Obst, Wikimedia CC BY 2.0) di bawah judul '168+ SEKOLAH AUSTRALIA & NEW ZEALAND' - bukan Australia/NZ, bisa menyesatkan (preseden REVISI program:2026-11-30:a). Pemilihan foto oleh skrip/pustaka foto (social/library) - di luar izin QA, tidak bisa diperbaiki dari file data.",
+    "B/C/E: tanpa rahasia bisnis; 3 hashtag; penutup ada.",
+    "F: 3 - postingan kepercayaan, cukup."
+   ],
+   "fix": "Keluarkan foto Rick Obst (Eugene, AS) dari pustaka topic-school/topic-policy untuk konten AU/NZ, ganti foto kampus Australia/NZ, lalu render ulang.",
+   "checked_at": "2026-12-09T06:42:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "mix:2026-12-09:tips": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: studyaustralia.gov.au halaman Student visa (subclass 500) (dibuka 09/12/2026): wajib 'arrange' dan 'maintain Overseas Student Health Cover (OSHC) for the required period' - COCOK dengan 'wajib selama masa visa'. privatehealth.gov.au (link di caption) tidak terbuka (izin tidak dijawab); judul hasil pencarian domain resmi cocok.",
+    "A3: tanpa angka biaya pemerintah.",
+    "D: foto koridor buram (kurang menarik) tetapi tidak menyesatkan; logo Talented jelas, teks rapi.",
+    "B/C/E: tanpa rahasia/jaminan; link resmi ada; 3 hashtag; penutup ada.",
+    "F: 3 - tips umum bermanfaat."
+   ],
+   "fix": "Opsional: foto lebih tajam/tematik untuk kartu tips OSHC.",
+   "checked_at": "2026-12-09T06:42:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en_in/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+  },
+  "scholarship:au-unsw-international-scientia-coursework|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: scholarships.unsw.edu.au id/2017 (dibuka 09/12/2026): ronde Term 2 2027 (PUCA1029) buka 1 Des 2026 - tutup 26 Feb 2027 23.59 AEST; Scientia Coursework Offer 1 tuition penuh / Offer 2 $20.000 per tahun selama durasi minimum; S1 & S2 coursework; bukan UNSW Online/Canberra; offer paling lambat 26 Feb 2027 (conditional Genuine Student/bahasa Inggris tidak memenuhi); Business School $5.000 - COCOK.",
+    "A2/A4/D: poster kalender 26 Februari 2027 + nama beasiswa = caption; foto booth pameran Talented; logo jelas; teks rapi.",
+    "B/C/E: partner=false, tanpa rahasia/jaminan; link resmi; 3 hashtag; penutup ada.",
+    "F: 4 - beasiswa besar kampus top, deadline jelas."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-09T06:42:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.scholarships.unsw.edu.au/scholarships/id/2017"
+  },
+  "scholarship:au-wa-premiers-university-scholarship-2027|open": {
+   "verdict": "LOLOS",
+   "score": 5,
+   "reasons": [
+    "A: wa.gov.au (WAPUS, salinan 07/12/2026): $50.000, 10 beasiswa/tahun (2 per universitas), tutup 19 Mar 2027 15.00 AWST, daftar langsung ke universitas - COCOK. murdoch.edu.au & uwa.edu.au (dibuka 09/12/2026): buka 30/11/2026, Indonesia termasuk negara yang memenuhi syarat, S1/S2 + PhD, bukan lewat paket pathway/foundation/ELICOS, studi penuh waktu min. 2 tahun, hasil Mei 2027 - COCOK.",
+    "A: diperbaiki otomatis (commit 767ece3): syarat 'PhD mulai setelah 1 Jan 2027' dihapus dari eligibility (15 bahasa) karena sumber universitas berbeda (Murdoch: setelah 1 Jul 2027); caption baru dicek 09/12.",
+    "A2/A4/D: poster 'Western Australian Premier's University Scholarship 2027 · Deadline 19 Mar 2027' = caption; foto kegiatan Talented (tanpa banner King's/$5,000 - OA-27 tidak berlaku); logo jelas; teks rapi.",
+    "B/C/E: partner=false, tanpa rahasia/jaminan; link resmi wa.gov.au; 3 hashtag; penutup ada.",
+    "F: 5 - beasiswa pemerintah AUD 50.000, WNI eligible, baru dibuka."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-09T06:42:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.wa.gov.au/organisation/department-of-energy-and-economic-diversification/international-education-western-australian-premiers-university-scholarship-program"
   }
  }
 }

@@ -75,6 +75,7 @@
 "au-unisc-international-welcome-grant|open",
 "au-unisq-international-student-support-2027|open",
 "au-unsw-international-scientia-coursework",
+"au-unsw-international-scientia-coursework|open",
 "au-uon-global-access-grant-2027|open",
 "au-uon-international-excellence-2027|open",
 "au-uon-vc-international-academic-merit-2027|open",
@@ -88,6 +89,7 @@
 "au-uwa-asean-scholarship|open",
 "au-uwa-global-excellence|open",
 "au-vu-sydney-brisbane-welcome-grant-2027|open",
+"au-wa-premiers-university-scholarship-2027|open",
 "au-wsu-international-pg-2027|open",
 "au-wsu-international-ug-2027|open",
 "be-kuleuven-asean-scholarship-2027|open",
@@ -8322,8 +8324,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:au-ecu-asean-international-2027|open",
-"scholarship:au-uts-southeast-asia-international|open",
 "scholarship:au-monash-vc-asean-award|open",
 "scholarship:nz-waikato-vcies-sea-2027|open",
 "scholarship:au-vu-sydney-brisbane-welcome-grant-2027|open",
@@ -8371,6 +8371,8 @@
 "jobs:2026-12-07-168",
 "scholarship:au-cqu-indonesia-student-scholarship|open",
 "jobs:2026-12-08-170",
-"jobs:2026-12-08-199"
+"jobs:2026-12-08-199",
+"scholarship:au-unsw-international-scientia-coursework|open",
+"scholarship:au-wa-premiers-university-scholarship-2027|open"
 ]
 }

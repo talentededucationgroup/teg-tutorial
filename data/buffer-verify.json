@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-07T23:53:43+00:00",
- "ok": true,
+ "checked_at": "2026-12-08T02:38:41+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-07T06:42:34.969Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1759258532876977",
-   "text": "Federation University Vice-Chancellor's Award (Sem"
+   "sentAt": "2026-12-08T02:35:18.126Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-12-07T02:32:44.645Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-07T02:33:29.887Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpuWGktcFRmUDdzUFU5T0szSXU4WF93",
-   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
+   "sentAt": "2026-12-08T02:34:38.537Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDp0alpWN2F1ZUlUdE5kU1hDbW1pcGhB",
+   "text": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-07T06:42:44.267Z",
-   "link": "https://www.instagram.com/p/Dgoz655FqvL/",
-   "text": "Federation University Vice-Chancellor's Award (Sem"
+   "sentAt": "2026-12-08T02:35:06.729Z",
+   "link": "https://www.instagram.com/p/Dgq8X_HkZPG/",
+   "text": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi"
   },
   "instagram|reel": {
    "sentAt": "2026-12-07T02:33:43.968Z",
@@ -34,31 +34,33 @@
    "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
   },
   "instagram|story": {
-   "sentAt": "2026-12-07T02:33:59.552Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4046587043756094281",
+   "sentAt": "2026-12-08T02:36:13.722Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4047312944571740829",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-07T02:33:55.828Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535532013555216384",
-   "text": "💡 Untuk visa pelajar Australia, bukti dana biaya h"
+   "sentAt": "2026-12-08T02:35:02.990Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535894682476716033",
+   "text": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-07T02:36:07.308Z",
-   "link": "https://www.tiktok.com/@talented.education/video/7716384380540718357?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
+   "sentAt": "2026-12-08T02:36:11.579Z",
+   "link": "https://tiktok.com/@talented.education/video/7716756220719435026",
+   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-07T02:59:56.032Z",
-   "link": "https://x.com/1511766381762531332/status/2129772868242117099",
-   "text": "Beasiswa dibuka: Federation University Vice-Chance"
+   "sentAt": "2026-12-08T02:34:40.902Z",
+   "link": "https://x.com/1511766381762531332/status/2130128901321961737",
+   "text": "Beasiswa dibuka: UWA ASEAN Scholarship https://pri"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-07T02:32:35.853Z",
-   "link": "https://www.youtube.com/shorts/UgLo3dDPoso",
-   "text": "Ini tempat persiapan kuliah luar negerimu dimulai "
+   "sentAt": "2026-12-08T02:35:41.768Z",
+   "link": "https://www.youtube.com/shorts/A8eNEYADN4I",
+   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-07T02:33:04.325Z)"
+ ]
 }

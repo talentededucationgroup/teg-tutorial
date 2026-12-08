@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T06:25:06+07:00",
+ "version": "2026-12-09T06:30:04+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -203,6 +203,31 @@
     "deadline": "2027-03-19",
     "notes": "Beasiswa kuliah di Australia dari Pemerintah WA: hanya 10 beasiswa per tahun (2 per universitas). Ronde Semester 1 2027 dibuka 30 Nov 2026 dan ditutup 19 Mar 2027 pukul 15.00 AWST; penerima ditentukan Mei 2027. Daftar langsung ke universitas tujuan (tautan di wa.gov.au/WAPUS); dokumen ditentukan tiap universitas, kandidat terpilih bisa diminta menjawab pertanyaan tertulis/wawancara. Tidak bisa digabung dengan beasiswa Pemerintah WA lain. Tanggal dapat berubah (pedoman resmi 2027)."
    }
+  },
+  {
+   "id": "jobs:2026-12-09-192",
+   "kind": "jobs",
+   "date": "2026-12-09",
+   "priority": 1,
+   "title": {
+    "id": "💼 192 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "en": "💼 192 new overseas job listings (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 192 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "vi": "💼 192 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "zh": "💼 192 个新的海外职位 (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "ja": "💼 海外の新着求人 192 件 (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 192건 (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 192 (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "fr": "💼 192 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "pt": "💼 192 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "es": "💼 192 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "de": "💼 192 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "it": "💼 192 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "nl": "💼 192 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)",
+    "ru": "💼 192 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, Spain, Singapore, Switzerland, France, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:au-cqu-indonesia-student-scholarship|open",
@@ -2781,46 +2806,6 @@
     "english_test": "Bahasa Jepang lancar (lamaran ditulis dalam bahasa Jepang)",
     "deadline": "",
     "notes": "Beasiswa 2027: pendaftaran online 1-30 September 2026 (17.00 JST) lewat My Page, sudah ditutup; sekitar 10 penerima; seleksi dokumen lalu wawancara. Jadwal beasiswa 2028 belum diumumkan (pedoman 2027 terbit 3/8/2026). Pedoman hanya dalam bahasa Jepang. Buku JASSO 2026-2027: boleh melamar sebelum diterima universitas."
-   }
-  },
-  {
-   "id": "scholarship:au-ecu-kickstart-bursary-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-23",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "en": "🎓 Scholarship open: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "th": "🎓 เปิดรับทุน: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "vi": "🎓 Học bổng đang mở: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "zh": "🎓 奖学金开放申请：2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "ja": "🎓 奨学金募集中：2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "ko": "🎓 장학금 모집 중: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "fr": "🎓 Bourse ouverte : 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "pt": "🎓 Bolsa aberta: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "es": "🎓 Beca abierta: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "de": "🎓 Stipendium offen: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "it": "🎓 Borsa aperta: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "nl": "🎓 Beurs open: 2027 ECU Kickstart Bursary (deadline 2028-08-01)",
-    "ru": "🎓 Открыт приём на стипендию: 2027 ECU Kickstart Bursary (deadline 2028-08-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=2027%20ECU%20Kickstart%20Bursary",
-   "country": "Australia",
-   "provider": "Edith Cowan University (ECU)",
-   "source": "https://www.ecu.edu.au/scholarships/details/2027-ecu-kickstart-bursary",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Bursary tunai AUD 5.000 untuk biaya hidup, dibayar 2 x AUD 2.500 (akhir semester 1 & 2 tahun pertama)",
-    "amount": "AUD 5.000",
-    "eligibility": "Mahasiswa internasional baru (termasuk WNI) yang mulai S1/S2 coursework tahun 2027 lewat direct entry (bukan paket pathway); tanpa credit transfer/advanced standing/RPL; bukan program kuota (mis. Nursing C33, Master of Nursing J46); full-time & on-campus, bukan penerima beasiswa pemerintah/sponsor.",
-    "english_test": "Sesuai syarat masuk program ECU",
-    "deadline": "2028-08-01",
-    "notes": "Tidak perlu daftar terpisah: dinilai otomatis saat apply program ECU. Menurut ECU, bisa digabung ASEAN International Scholarship 20% (contoh: Bachelor of Communication tahun 1 AUD 39.600 -> AUD 26.680, hemat AUD 12.920). Dibayar ke rekening bank Australia. Daftar lewat konsultan Talented."
    }
   }
  ]

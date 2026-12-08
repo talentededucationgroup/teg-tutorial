@@ -265,7 +265,8 @@ def main():
     print(f"new entries: {len(new)}; feed size: {len(items)}; pending push: {len(state.get('pending', []))}")
 
 
-CLOSING = ("Talented Education Group | PT. Pilar Pendidikan Internasional\n"
+CLOSING = ("Download app Talented: pricelist.talentededucationgroup.com\n"
+           "Talented Education Group | PT. Pilar Pendidikan Internasional\n"
            "Guiding Futures, Creating Opportunities.\n"
            "talentededucationgroup.com · S&K berlaku.\n"
            "IG/FB/YouTube @talented.e.g · TikTok @talented.education · X @group_talented\n"

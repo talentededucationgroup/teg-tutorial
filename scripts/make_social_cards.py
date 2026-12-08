@@ -139,7 +139,7 @@ def cta_band(canvas, top=740, bottom=916):
     x0, x1 = (W - 960) // 2, (W + 960) // 2
     if k == 'pill':
         _rr(d, [x0, top + 22, x1, bottom - 10], 72, fill=ACC)
-        t1, t2 = 'CEK BIAYA KULIAH DALAM 1 MENIT', 'pricelist.talentededucationgroup.com'
+        t1, t2 = 'DOWNLOAD APP TALENTED:', 'pricelist.talentededucationgroup.com'  # CTA wajib persis (audit MS5 OA-10)
         f1 = fit_font(d, t1, lambda s_: mont(s_, 'ExtraBold'), 860, 44, 24); f2 = mont(28, 'Bold')
         draw_t(d, ((W - tw(d, t1, f1)) // 2, top + 46), t1, f1, GREEN)
         draw_t(d, ((W - tw(d, t2, f2)) // 2, top + 46 + th(d, t1, f1) + 16), t2, f2, GREEN)
@@ -150,21 +150,21 @@ def cta_band(canvas, top=740, bottom=916):
         f1 = fit_font(d, 'KONSULTASI GRATIS', anton, 460, 64, 30)
         draw_t(d, (x0 + 30, top + 24 + (152 - th(d, 'KONSULTASI GRATIS', f1)) // 2), 'KONSULTASI GRATIS', f1, (255, 255, 255))
         f2 = mont(30, 'ExtraBold'); f3 = mont(22, 'Bold')
-        draw_t(d, (mid + 28, top + 56), 'Scan QR di bawah', f2, GREEN)
-        draw_t(d, (mid + 28, top + 104), 'atau klik link di bio', f3, GREEN)
+        draw_t(d, (mid + 28, top + 52), 'Download app Talented:', fit_font(d, 'Download app Talented:', lambda s_: mont(s_, 'ExtraBold'), x1 - mid - 48, 30, 18), GREEN)
+        draw_t(d, (mid + 28, top + 100), 'pricelist.talentededucationgroup.com', fit_font(d, 'pricelist.talentededucationgroup.com', lambda s_: mont(s_, 'Bold'), x1 - mid - 48, 22, 12), GREEN)
     elif k == 'ticket':
         _rr(d, [x0, top + 22, x1, bottom - 8], 26, fill=(255, 255, 255))
         cut = x1 - 250
         for yy in range(top + 40, bottom - 20, 18):
             d.line([(cut, yy), (cut, yy + 8)], fill=GREEN, width=3)
-        f1 = fit_font(d, 'DOWNLOAD APP TALENTED', anton, cut - x0 - 60, 60, 28)
-        draw_t(d, (x0 + 34, top + 44), 'DOWNLOAD APP TALENTED', f1, GREEN)
-        draw_t(d, (x0 + 34, top + 50 + th(d, 'DOWNLOAD', f1) + 14), 'pricelist.talentededucationgroup.com', mont(26, 'Bold'), _mix(GREEN, (128, 128, 128), 0.3))
+        f1 = fit_font(d, 'DOWNLOAD APP TALENTED:', anton, cut - x0 - 60, 60, 28)
+        draw_t(d, (x0 + 34, top + 44), 'DOWNLOAD APP TALENTED:', f1, GREEN)
+        draw_t(d, (x0 + 34, top + 50 + th(d, 'DOWNLOAD', f1) + 14), 'pricelist.talentededucationgroup.com', fit_font(d, 'pricelist.talentededucationgroup.com', lambda s_: mont(s_, 'Bold'), cut - x0 - 60, 26, 16), _mix(GREEN, (128, 128, 128), 0.3))
         fg = fit_font(d, 'GRATIS', anton, 200, 66, 30)
         _rr(d, [cut + 24, top + 50, x1 - 24, bottom - 34], 18, fill=ACC)
         draw_t(d, (cut + 24 + (x1 - cut - 48 - tw(d, 'GRATIS', fg)) // 2, top + 50 + (bottom - 84 - top - th(d, 'GRATIS', fg)) // 2), 'GRATIS', fg, GREEN)
     elif k == 'sticker':
-        f1 = mont(34, 'ExtraBold'); t1 = 'Cek harga kuliah di app Talented'
+        f1 = mont(34, 'ExtraBold'); t1 = 'Download app Talented:'
         draw_t(d, (x0 + 10, top + 52), t1, fit_font(d, t1, lambda s_: mont(s_, 'ExtraBold'), 600, 34, 22), _mix(GREEN, (255, 255, 255), 0) if sum(PAL_BG[0]) > 380 else (255, 255, 255))
         draw_t(d, (x0 + 10, top + 104), 'pricelist.talentededucationgroup.com', mont(24, 'Bold'), ACC if sum(PAL_BG[0]) < 380 else GREEN)
         st = stamp('GRATIS', 'KONSULTASI', ACC, GREEN, angle=-8, size=70)

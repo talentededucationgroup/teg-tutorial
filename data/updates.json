@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T17:53:50+07:00",
+ "version": "2026-12-08T18:20:05+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -163,6 +163,31 @@
     "deadline": "",
     "notes": "Beasiswa kuliah di Australia khusus WNI: tanpa formulir terpisah, dinilai otomatis saat mendaftar kuliah di CQUniversity; status & hasil dipantau lewat portal iStart dan diberitahu lewat email. Siapkan salinan tersertifikasi ijazah & transkrip (terjemahan bahasa Inggris tersertifikasi bila perlu). Halaman resmi berstatus 'Open Now' tanpa tanggal tutup; Study Australia mencantumkan penutupan 7 Okt 2027 - konfirmasi ke CQUniversity. Jenjang/program yang memenuhi syarat tidak dirinci - konfirmasi lewat konsultan Talented (konsultasi gratis)."
    }
+  },
+  {
+   "id": "jobs:2026-12-08-199",
+   "kind": "jobs",
+   "date": "2026-12-08",
+   "priority": 1,
+   "title": {
+    "id": "💼 199 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 199 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 199 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 199 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 199 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 199 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 199건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 199 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 199 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 199 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 199 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 199 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 199 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 199 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 199 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-08-170",
@@ -2766,45 +2791,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:hk-belt-and-road-scholarship-hku|open",
-   "kind": "scholarship",
-   "date": "2026-11-22",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "en": "🎓 Scholarship open: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "th": "🎓 เปิดรับทุน: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "vi": "🎓 Học bổng đang mở: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "zh": "🎓 奖学金开放申请：Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "ja": "🎓 奨学金募集中：Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "ko": "🎓 장학금 모집 중: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "fr": "🎓 Bourse ouverte : Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "pt": "🎓 Bolsa aberta: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "es": "🎓 Beca abierta: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "de": "🎓 Stipendium offen: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "it": "🎓 Borsa aperta: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "nl": "🎓 Beurs open: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)",
-    "ru": "🎓 Открыт приём на стипендию: Belt and Road Scholarship (HKSAR Government Scholarship Fund) - HKU (deadline 2027-01-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Belt%20and%20Road%20Scholarship%20%28HKSAR%20Government%20Scholarship%20Fund%29%20-%20HKU",
-   "country": "Hong Kong",
-   "provider": "Pemerintah Hong Kong (HKSAR) / The University of Hong Kong",
-   "source": "https://admissions.hku.hk/fees-and-scholarships/scholarships/belt-and-road-scholarship",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Beasiswa masuk setara seluruh tuition untuk mahasiswa non-lokal",
-    "amount": "Tuition penuh",
-    "eligibility": "Warga negara Belt and Road yang berpartisipasi (Indonesia termasuk); mendaftar program HKU dan memilih beasiswa ini di formulir online.",
-    "english_test": "Sesuai syarat masuk program HKU",
-    "deadline": "2027-01-31",
-    "notes": "Tenggat beasiswa 31 Jan 2027 (halaman beasiswa HKU). Pendaftaran admisi internasional HKU untuk masuk 2027 dibuka 23 Sep 2026 (main round 25 Nov 2026, penutupan akhir 25 Agu 2027); pilih beasiswa ini di formulir online admisi. Dokumen: tulisan 1 halaman, CV + sertifikat, 4 paragraf singkat sesuai ketentuan."
-   }
   }
  ]
 }

@@ -81,7 +81,7 @@ def entry_of(provider, wl):
 def eligible_category(provider, wl, today):
     """kategori provider yang BOLEH diposting hari ini, atau None (fail closed).
     Aturan pemilik 10/12/2026 01:13: status partnership TERPISAH dari status agreement. Agreement kedaluwarsa
-    ("Agreement Expired - Renewal Pending") TIDAK mengubah kategori/kelayakan; field agreement_* tidak dibaca di sini.
+    (penanda renewal pending) TIDAK mengubah kategori/kelayakan; field agreement_* tidak dibaca di sini.
     Yang menahan provider hanya: provider_hold (masalah registrasi / larangan menerima siswa) dan identity_pending.
     Kategori tidak pernah dipindah otomatis (HE_DIRECT tidak jadi HIGH_DEMAND)."""
     it = entry_of(provider, wl)

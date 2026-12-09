@@ -11,7 +11,7 @@ WIB = AP.WIB
 WL = {"items": [
     {"name": "Example Institute of Higher Education (EIHE)", "category": "HE_DIRECT", "agreement_valid_to": "2027-12-31"},
     {"name": "Expired Institute of Higher Education", "category": "HE_DIRECT", "agreement_valid_to": "2026-11-30",
-     "agreement_status": "Agreement Expired - Renewal Pending"},
+     "agreement_status": "expired-flag"},
     {"name": "Unknown Agreement University", "category": "HE_DIRECT", "agreement_valid_to": None},
     {"name": "Registration Problem College", "category": "COLLEGE_STUDENTS", "students": True, "provider_hold": "registrasi bermasalah"},
     {"name": "Pending Identity College (PIC)", "category": "COLLEGE_STUDENTS", "students": True, "identity_pending": True},
@@ -151,7 +151,7 @@ def expired_agreement_keeps_partner_status_and_eligibility():
             it['agreement_valid_to'] = '2027-12-31'
     for it in wl_exp['items']:
         if it['name'].startswith('Example Institute'):
-            it['agreement_valid_to'] = '2026-01-31'; it['agreement_status'] = 'Agreement Expired - Renewal Pending'
+            it['agreement_valid_to'] = '2026-01-31'; it["agreement_status"] = "expired-flag"
     for d in (MON, MON + datetime.timedelta(days=400)):
         a = AP.eligible_category('EIHE', wl_active, d)
         b = AP.eligible_category('EIHE', wl_exp, d)

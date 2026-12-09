@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-09T15:13:14+00:00",
+ "checked_at": "2026-12-09T18:11:51+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -34,9 +34,9 @@
    "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   },
   "instagram|story": {
-   "sentAt": "2026-12-09T02:34:40.276Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4048037163189938028",
-   "text": ""
+   "sentAt": "2026-12-09T14:45:30.000Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4048405148472755150",
+   "text": "Tes PTE Academic diskon 10% s.d. 31 Desember 2026,"
   },
   "linkedin|feed": {
    "sentAt": "2026-12-09T02:33:57.848Z",

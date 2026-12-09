@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T18:07:24+07:00",
+ "version": "2026-12-09T18:59:32+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -203,6 +203,31 @@
     "deadline": "2027-03-19",
     "notes": "Beasiswa kuliah di Australia dari Pemerintah WA: hanya 10 beasiswa per tahun (2 per universitas). Ronde Semester 1 2027 dibuka 30 Nov 2026 dan ditutup 19 Mar 2027 pukul 15.00 AWST; penerima ditentukan Mei 2027. Daftar langsung ke universitas tujuan (tautan di wa.gov.au/WAPUS); dokumen ditentukan tiap universitas, kandidat terpilih bisa diminta menjawab pertanyaan tertulis/wawancara. Tidak bisa digabung dengan beasiswa Pemerintah WA lain. Tanggal dapat berubah (pedoman resmi 2027)."
    }
+  },
+  {
+   "id": "jobs:2026-12-09-207",
+   "kind": "jobs",
+   "date": "2026-12-09",
+   "priority": 1,
+   "title": {
+    "id": "💼 207 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 207 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 207 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 207 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 207 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 207 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 207건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 207 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 207 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 207 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 207 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 207 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 207 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 207 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 207 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-09-192",
@@ -2766,46 +2791,6 @@
     "english_test": "Lihat Application Guidelines FRF",
     "deadline": "",
     "notes": "Siklus 2026: pendaftaran online 1 Juli - 1 September 2026 (08.00 JST), wawancara di Jakarta Oktober 2026, keputusan akhir s.d. 13/11/2026 (sudah lewat). Sekitar 10 penerima per tahun. Jadwal siklus 2027 belum diumumkan; secara historis dibuka 1 Juli. Pertanyaan lewat Inquiry Form di situs yayasan. Buku JASSO 2026-2027."
-   }
-  },
-  {
-   "id": "scholarship:jp-nomura-foundation-scholarship",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: NOMURA FOUNDATION Scholarship for International Students",
-    "en": "🎓 New scholarship: NOMURA FOUNDATION Scholarship for International Students",
-    "th": "🎓 ทุนใหม่: NOMURA FOUNDATION Scholarship for International Students",
-    "vi": "🎓 Học bổng mới: NOMURA FOUNDATION Scholarship for International Students",
-    "zh": "🎓 新奖学金：NOMURA FOUNDATION Scholarship for International Students",
-    "ja": "🎓 新しい奨学金：NOMURA FOUNDATION Scholarship for International Students",
-    "ko": "🎓 새 장학금: NOMURA FOUNDATION Scholarship for International Students",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ NOMURA FOUNDATION Scholarship for International Students",
-    "fr": "🎓 Nouvelle bourse : NOMURA FOUNDATION Scholarship for International Students",
-    "pt": "🎓 Nova bolsa: NOMURA FOUNDATION Scholarship for International Students",
-    "es": "🎓 Nueva beca: NOMURA FOUNDATION Scholarship for International Students",
-    "de": "🎓 Neues Stipendium: NOMURA FOUNDATION Scholarship for International Students",
-    "it": "🎓 Nuova borsa: NOMURA FOUNDATION Scholarship for International Students",
-    "nl": "🎓 Nieuwe beurs: NOMURA FOUNDATION Scholarship for International Students",
-    "ru": "🎓 Новая стипендия: NOMURA FOUNDATION Scholarship for International Students"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=NOMURA%20FOUNDATION%20Scholarship%20for%20International%20Students",
-   "country": "Jepang",
-   "provider": "Nomura Foundation",
-   "source": "https://www.nomurafoundation.or.jp/scholar/guideline.html",
-   "facts": {
-    "levels": [
-     "S2",
-     "S3"
-    ],
-    "coverage": "Tunjangan bulanan selama 2 tahun (transfer ke rekening atas nama penerima)",
-    "amount": "JPY 200.000/bulan",
-    "eligibility": "Semua kewarganegaraan, usia maks. 35 tahun per 1 April tahun beasiswa, kuliah/akan kuliah pascasarjana di salah satu dari 6 universitas tersebut dengan status Student (alamat Jepang boleh yang direncanakan), lancar berbahasa Jepang, prestasi akademik baik & butuh dukungan biaya; bukan penerima beasiswa pemerintah Jepang atau beasiswa lain di atas JPY 50.000/bulan.",
-    "english_test": "Bahasa Jepang lancar (lamaran ditulis dalam bahasa Jepang)",
-    "deadline": "",
-    "notes": "Beasiswa 2027: pendaftaran online 1-30 September 2026 (17.00 JST) lewat My Page, sudah ditutup; sekitar 10 penerima; seleksi dokumen lalu wawancara. Jadwal beasiswa 2028 belum diumumkan (pedoman 2027 terbit 3/8/2026). Pedoman hanya dalam bahasa Jepang. Buku JASSO 2026-2027: boleh melamar sebelum diterima universitas."
    }
   }
  ]

@@ -1,6 +1,35 @@
 {
  "note": "Pengaturan posting otomatis ke Buffer (dibaca scripts/post_to_buffer.py). mode 'draft' = masuk Buffer > Drafts untuk disetujui pemilik; 'queue' = langsung masuk antrean & tayang sesuai jadwal Buffer.",
  "enabled": true,
+ "weekly_policy": {
+  "enabled": true,
+  "max_posts_per_week": 5,
+  "target_per_week": "4-5",
+  "max_posts_per_day": 1,
+  "post_days": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "post_days_note": "0=Senin ... 6=Minggu (WIB): Senin, Rabu, Jumat, Sabtu, Minggu.",
+  "lead_prefixes": [
+   "program:",
+   "promo:"
+  ],
+  "post_prefix_whitelisted": true,
+  "cta_patterns": [
+   "pricelist.talentededucationgroup.com",
+   "linktr.ee/talentededucationgroup"
+  ],
+  "whitelist_file": "data/autopost-whitelist.json",
+  "note": "Pemilik 10/12/2026 00:56 WIB: 'Buat autopost hanya pick yang bisa lead atau dapat market aja dengan jumlah yang tidak berlebihan, mungkin seminggu hanya 4 atau 5 postingan, tapi yang promo ke sekolah HE yang kita kerja sama saja termasuk beberapa college yang kita sudah ada student sama mereka.' Ditegakkan di scripts/post_to_buffer.py lewat scripts/autopost_policy.py (dihitung dari data/buffer-sent.json 'weekly_posts', minggu Senin-Minggu WIB).",
+  "count_note": "Satu postingan = satu KONTEN (guid) yang dikirim ke beberapa channel sekaligus (IG, FB, X, LinkedIn, Google, TikTok, YouTube). Dihitung per konten, bukan per channel: pemilik menghitung 'postingan' sebagai materi promo yang dilihat audiens, dan semua channel menampilkan materi yang sama pada hari yang sama. Story/Reel dari konten yang sama ikut kuota konten itu (tidak menambah kuota terpisah) - keputusan pemilik bila ingin berbeda.",
+  "allowed_note": "Hanya jenis lead: promo jurusan (program:) & promo sekolah (promo:) untuk sekolah whitelist, plus post: dari data/social-posts.json bila sekolahnya di whitelist; wajib ada CTA pricelist/linktree TEG. DIMATIKAN dari autopost: news: (berita imigrasi), scholarship: (beasiswa umum), trust:, mix:, site:, video:, jobs:, post: umum. Prioritas: manual pemilik > HE partner > college dengan siswa.",
+  "manual_note": "Item manual pemilik (owner_manual: true di data/social-posts.json atau owner_manual_guids) selalu boleh pada tanggalnya, bebas kuota mingguan & hari tayang, tetap maks. 1 konten per hari (yang lain ditunda ke hari berikutnya, maks. max_age_days); hari yang dipesan item manual tidak dipakai autopost lead. Dihitung dalam total minggu itu."
+ },
+ "owner_manual_guids": [],
  "mode": "auto_reviewed",
  "stories": true,
  "reels": true,

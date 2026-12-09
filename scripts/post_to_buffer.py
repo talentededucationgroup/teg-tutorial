@@ -216,6 +216,25 @@ def main():
         return 0
     sent = load(SENT_P, {"note": "Postingan yang sudah dikirim ke Buffer (guid|kind|channel).", "sent": []})
     done = set(sent['sent'])
+    # KEBIJAKAN MINGGUAN (pemilik 10/12/2026): maks. 5 konten/minggu (Sen-Min WIB), maks. 1/hari, hanya promo lead
+    # sekolah whitelist + item manual pemilik. Ditegakkan di sini (scripts/autopost_policy.py), bukan hanya di konfigurasi.
+    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+    import autopost_policy as AP
+    pol = cfg.get('weekly_policy') or {}
+    wl = AP.load_whitelist()
+    sp_items = load(os.path.join(ROOT, 'data', 'social-posts.json'), {})
+    manual = AP.manual_guids(cfg, sp_items)
+    meta = {x['id']: x.get('provider') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', []) if x.get('provider')}
+    meta.update({'post:' + p['id']: p.get('provider') for p in sp_items.get('items', []) if p.get('id') and p.get('provider')})
+    reserved = AP.reserved_dates(manual, sp_items, sent, NOW, int(cfg.get('max_age_days', 4)))
+    skipped = {}
+    if pol.get('enabled'):
+        d_ = AP.wib_date(NOW)
+        print(f"kebijakan mingguan: minggu {AP.week_key(d_)} terpakai {AP.week_count(sent, d_)}/{pol.get('max_posts_per_week', 5)}, "
+              f"hari ini {AP.day_count(sent, d_)}/{pol.get('max_posts_per_day', 1)}; whitelist {len(wl.get('items', []))} sekolah; "
+              f"manual pemilik {len(manual)}; hari dipesan manual {sorted(reserved)}")
+        if str(wl.get('review_by') or '9999') < d_.isoformat():
+            print('PERINGATAN: data/autopost-whitelist.json melewati review_by', wl.get('review_by'), '- perbarui whitelist (agreement/siswa).')
     try:
         orgs = gql("query { account { organizations { id name } } }")['account']['organizations']
         chans = []
@@ -335,7 +354,10 @@ def main():
             if f and kind in ('feed', 'reel') and kind != f and not i['guid'].startswith('video:'):
                 continue
             cands.append((score(kind, i), kinds_order[kind], kind, i))
-    cands.sort(key=lambda c: (-c[0][0], -c[0][1], c[1]))
+    if pol.get('enabled'):  # manual pemilik dulu, lalu HE partner, lalu college dengan siswa
+        cands.sort(key=lambda c: (AP.sort_key(c[3], manual, wl, meta), -c[0][0], -c[0][1], c[1]))
+    else:
+        cands.sort(key=lambda c: (-c[0][0], -c[0][1], c[1]))
     queued = queued_counts(orgs)
     if queued is None:
         print('antrean Buffer tidak terbaca: hanya batas harian yang dipakai')
@@ -354,6 +376,11 @@ def main():
             # immigration news: only post while fresh (announced today or yesterday) - owner 20/11/2026
             if i['guid'].startswith('news:') and (NOW - i['pub']).days > int(cfg.get('news_max_age_days', 1)):
                 continue
+            if pol.get('enabled'):
+                ok_, why_ = AP.gate(i, sent, NOW, pol, wl, manual, meta, reserved)
+                if not ok_:
+                    skipped[why_] = skipped.get(why_, 0) + 1
+                    continue
             if kind == 'story' and i['media'].endswith('%20Story.png'):
                 alt = i['media'][:-len('%20Story.png')] + '%20Reel.mp4'
                 i['story_video'] = alt if alt in ready else None
@@ -430,6 +457,7 @@ def main():
                     if r.get('message'):
                         raise RuntimeError(r['message'])
                     done.add(k); n += 1
+                    AP.record(sent, i['guid'], NOW, manual=i['guid'] in manual)  # 1 konten = 1 kuota, berapa pun channel-nya
                     if other(i) and i['guid'] not in oth_day:
                         oth_day.append(i['guid'])
                     if pfx and i['guid'] not in pday:
@@ -449,6 +477,10 @@ def main():
     sent['daily_prefix'] = {d: v for d, v in sent.get('daily_prefix', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
     sent['daily'] = {d: v for d, v in sent.get('daily', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
     sent['last_run'] = NOW.isoformat()
+    AP.prune(sent, NOW)
+    sent['policy_skipped'] = skipped
+    if skipped:
+        print('ditahan kebijakan mingguan:', skipped)
     sent['last_errors'] = errors[-20:]
     sent['waiting_review'] = sorted(waiting)
     json.dump(sent, open(SENT_P, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

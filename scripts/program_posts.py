@@ -1,4 +1,5 @@
-"""Promo jurusan otomatis untuk autopost (pemilik 23/11/2026): kurangi beasiswa, perbanyak promo jurusan
+"""Promo jurusan otomatis untuk autopost (pemilik 23/11/2026; 10/12/2026: HANYA sekolah whitelist - HE partner dulu,
+lalu college yang sudah ada siswa TEG - lihat data/autopost-whitelist.json & scripts/autopost_policy.py): kurangi beasiswa, perbanyak promo jurusan
 Bachelor & Master Australia, kadang VET, dan jurusan yang dibutuhkan di Australia.
 Data: pricelist publik https://pricelist.talentededucationgroup.com/pricelist-data.json.gz (harga siswa, tanpa data internal).
 Rotasi deterministik per tanggal (tidak mengulang sekolah dalam 14 hari)."""
@@ -59,6 +60,21 @@ HEALTH_MGMT = _re.compile(r'\bhealth\s+(services?\s+)?(management|administration
 CITIES = ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide', 'Canberra', 'Gold Coast', 'Hobart', 'Darwin']
 
 
+def whitelist_filter(rows, wl=None):
+    """Pemilik 10/12/2026: hanya sekolah di data/autopost-whitelist.json (HE yang kerja sama + college yang sudah ada
+    siswa TEG). Menambahkan 'wl_cat' (HE/college) untuk prioritas. Tanpa whitelist = tidak ada baris (fail closed)."""
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import autopost_policy as AP
+    wl = wl if wl is not None else AP.load_whitelist()
+    out = []
+    for r in rows:
+        c = AP.category_of(r.get('school'), wl)
+        if c:
+            out.append(dict(r, wl_cat=c))
+    return out
+
+
 def load():
     req = urllib.request.Request(SRC, headers={'User-Agent': 'TalentedAutopost/1.0'})
     raw = urllib.request.urlopen(req, timeout=60).read()
@@ -101,7 +117,7 @@ def load():
         if per0 in ('Kursus', 'Course') and (r.get('durationMonths') or 12) < 12:
             r = dict(r, annual=r.get('totalTuition') or r['tuition'], programTotal=r.get('totalTuition') or r['tuition'])
         out.append(r)
-    return out
+    return whitelist_filter(out)
 
 
 import re as _re
@@ -130,16 +146,18 @@ def slots(day):
     return plan
 
 
-def pick(rows, level, field, city, used):
+def pick(rows, level, field, city, used, ok=None):
+    """ok: predikat tambahan (mis. harga resmi terverifikasi) supaya slot tidak kosong karena baris pertama ditahan.
+    Prioritas (pemilik 10/12/2026): sekolah HE partner dulu, lalu college dengan siswa, lalu termurah."""
     vet = NZ_VET + VET if city in NZ_CITIES else VET
     lv = (lambda r: r['level'] in vet) if level == 'VET' else (lambda r: r['level'] == level)
     cities = NZ_CITIES if city in NZ_CITIES else CITIES
     for c in [city] + [x for x in cities if x != city]:
-        cand = [r for r in rows if lv(r) and r['field'] == field and r['city'] == c and r['school'] not in used]
+        cand = [r for r in rows if lv(r) and r['field'] == field and r['city'] == c and r['school'] not in used and (ok is None or ok(r))]
         if cand:
             promo = [r for r in cand if 'promo' in str(r.get('note', '')).lower() or (r.get('scholarship') or {}).get('type') not in (None, 'Tidak ada')]
             pool = promo if promo and min(x['annual'] for x in promo) <= 1.3 * min(x['annual'] for x in cand) else cand
-            return sorted(pool, key=lambda r: (r['annual'], r['school']))[0]
+            return sorted(pool, key=lambda r: ({'HE': 0, 'college': 1}.get(r.get('wl_cat'), 2), r['annual'], r['school']))[0]
     return None
 
 
@@ -303,6 +321,7 @@ def consistent(pr, cap, hero, per_line, r, footnote='', poster_text=''):
 
 def posts(now, closing, back_days=3):
     rows = load()
+    recs = load_verified()
     out = []
     # sekolah yang dipakai 14 hari terakhir (dihitung ulang secara deterministik)
     hist = {}
@@ -317,7 +336,7 @@ def posts(now, closing, back_days=3):
             pool_f = (SHORTAGE if slot == 'b' else FIELDS)
             r = None
             for f2 in [field] + [x for x in pool_f[pool_f.index(field) + 1:] + pool_f[:pool_f.index(field)]]:
-                r = pick(rows, level, f2, city, ex)
+                r = pick(rows, level, f2, city, ex, ok=lambda r_, d_=day: pricing_record(r_, d_, recs) is not None)
                 if r:
                     field = f2
                     break
@@ -331,7 +350,7 @@ def posts(now, closing, back_days=3):
             if (day, slot) not in hist:
                 continue
             level, field, r = hist[(day, slot)]
-            pr = pricing_record(r, day)
+            pr = pricing_record(r, day, recs)
             if not pr:  # AP-07: harga tidak bisa dinyatakan dengan yakin -> postingan TIDAK dibuat (fail closed)
                 continue
             per, r = pr['period'], dict(r, tuition=pr['amount'])

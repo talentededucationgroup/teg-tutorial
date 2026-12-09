@@ -551,5 +551,9 @@
 "jobs:2026-11-27-231"
 ]
 }
-}
+},
+"weekly_legacy": {
+"2026-W50": 9
+},
+"weekly_legacy_note": "Kebijakan mingguan mulai 10/12/2026: minggu 2026-W50 (7-13/12) sudah memakai >=9 konten sebelum kebijakan (perkiraan dari batas harian IG 7-9/12: 2 feed + 1 Reel per hari), jadi kuota 5/minggu sudah habis; autopost lead mulai lagi Senin 14/12/2026. Item manual pemilik tetap tayang (maks. 1/hari)."
 }

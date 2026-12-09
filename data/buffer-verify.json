@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-08T23:46:27+00:00",
- "ok": true,
+ "checked_at": "2026-12-09T02:37:37+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-08T02:57:59.067Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1760467762756054",
-   "text": "Beasiswa New Zealand untuk S1 di Massey University"
+   "sentAt": "2026-12-09T02:34:16.262Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-12-08T02:57:40.971Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-08T02:34:38.537Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDp0alpWN2F1ZUlUdE5kU1hDbW1pcGhB",
-   "text": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi"
+   "sentAt": "2026-12-09T02:33:33.254Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpvbXl5dkRoVVFIMTExRGtnNG11eHp3",
+   "text": "Western Australian Premier's University Scholarshi"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-08T02:58:09.284Z",
-   "link": "https://www.instagram.com/p/Dgq_ArXlbH6/",
-   "text": "Beasiswa New Zealand untuk S1 di Massey University"
+   "sentAt": "2026-12-09T02:34:02.240Z",
+   "link": "https://www.instagram.com/p/DgthDDWlZUb/",
+   "text": "Western Australian Premier's University Scholarshi"
   },
   "instagram|reel": {
    "sentAt": "2026-12-08T02:58:39.278Z",
@@ -34,31 +34,33 @@
    "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
   },
   "instagram|story": {
-   "sentAt": "2026-12-08T02:36:13.722Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4047312944571740829",
+   "sentAt": "2026-12-09T02:34:40.276Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4048037163189938028",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-08T02:35:02.990Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7535894682476716033",
-   "text": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi"
+   "sentAt": "2026-12-09T02:33:57.848Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7536256797725130752",
+   "text": "Western Australian Premier's University Scholarshi"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-08T02:36:11.579Z",
-   "link": "https://tiktok.com/@talented.education/video/7716756220719435026",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-09T02:36:09.249Z",
+   "link": "https://tiktok.com/@talented.education/video/7717127082689432850",
+   "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-08T02:57:53.043Z",
-   "link": "https://x.com/1511766381762531332/status/2130134740304855402",
-   "text": "Beasiswa New Zealand dari Massey University: poton"
+   "sentAt": "2026-12-09T02:33:34.985Z",
+   "link": "https://x.com/1511766381762531332/status/2130491012619403319",
+   "text": "Beasiswa dibuka: Western Australian Premier's Univ"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-08T02:35:41.768Z",
-   "link": "https://www.youtube.com/shorts/A8eNEYADN4I",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-09T02:34:37.039Z",
+   "link": "https://www.youtube.com/shorts/NWj0boBkUzI",
+   "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-08T02:35:18.126Z)"
+ ]
 }

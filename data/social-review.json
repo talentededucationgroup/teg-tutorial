@@ -2106,6 +2106,68 @@
    "checked_at": "2026-12-09T06:42:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.wa.gov.au/organisation/department-of-energy-and-economic-diversification/international-education-western-australian-premiers-university-scholarship-program"
+  },
+  "post:2026-12-10-oa10-cdu-ess": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: cdu.edu.au WESS02 (dibuka 10/12/2026): 'annual tuition fee for full time study in 2027 is AUD $35,584', 3 tahun full-time. Versi awal salah label 'biaya resmi CDU 2026; harga 2027 dikonfirmasi' -> DIPERBAIKI OTOMATIS (commit 72a8269) jadi biaya resmi 2027 + link sumber.",
+    "A2/A4: poster render ulang 06:39 WIB: logo CDU, AUD 35.584/tahun, 'Biaya resmi CDU 2027 · 3 tahun', footnote sumber - cocok caption; foto booth 'Study in Australia' sesuai konten AU.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; CTA download app duplikat di caption dihapus (penutup standar sudah memuatnya); 3 hashtag. Owner_manual (disetujui pemilik 08/12/2026)."
+   ],
+   "fix": "",
+   "source": "https://www.cdu.edu.au/study/course/bachelor-exercise-sport-science-wess02",
+   "checked_at": "2026-12-10T06:41:12+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "post:2026-12-10-promo-pte-10": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: pearsonpte.com Help Center PTE Academic FAQ (10/12/2026): hasil 'typically within 48 hours' - cocok. Klaim 'latihan resmi gratis Official AI Practice dan Scored Practice Tests' SALAH (Scored Practice Tests berbayar; gratis = Smart Prep) -> DIPERBAIKI OTOMATIS (commit 72a8269).",
+    "A: detail promo 10% s.d. 31/12/2026 & 8 test centre dari email Pearson ke mitra 27/11/2026 yang diteruskan pemilik (source_note) - tidak publik; kode promo tidak ditampilkan sesuai permintaan pemilik.",
+    "D: poster khusus rapi (10% OFF, s.d. 31 Des 2026, badge Pearson Partner 2026, logo Talented & VSA). F: skor 3 - topik promo PTE 10% sudah tayang 27/11 dan story IG 09/12."
+   ],
+   "fix": "",
+   "source": "https://www.pearsonpte.com/help-center/general-faqs/pte-academic/",
+   "checked_at": "2026-12-10T06:41:12+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "mix:2026-12-10:testi": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: skor cocok dengan poster resmi VSA assets/testimoni-pte/pte-79.jpg (Overall 79, Speaking 84, Reading 72; nama/ID disensor, tes 21 Mei 2026).",
+    "B/C/D: ada 'Hasil tiap siswa berbeda', tanpa data pribadi/jaminan skor; logo Talented & VSA jelas; foto booth VSA tanpa wajah jelas. F: skor 3 - pilar testimoni terakhir 05/12."
+   ],
+   "fix": "",
+   "source": null,
+   "checked_at": "2026-12-10T06:41:12+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "post:2026-12-10-abm-hospitality": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: abm.edu.au (10/12/2026): Diploma SIT50422 78 minggu; halaman industry placement: Diploma 285 jam (Term 5-6, Food & Beverage), Adv. Diploma tanpa placement; Adv. Diploma 130 minggu (halaman ABM /kr). Klaim 'membuat cocktail' & 'Adv. Diploma jalur Management 78 minggu untuk lulusan Cert IV Kitchen Mgmt + Diploma' tidak ada di sumber (brosur PDF gagal dibuka, client_error) -> DIHAPUS OTOMATIS; footnote 'brosur resmi' diganti 'abm.edu.au (dicek 10/12/2026)' (commit 72a8269).",
+    "D: kotak logo ABM di kanan atas tampil HITAM KOSONG (logo hitam transparan assets/providers/abm-further-education.png ditaruh di plate gelap oleh logo_provider) - tidak bisa diperbaiki dari data; butuh perbaikan aset/script."
+   ],
+   "fix": "Ganti aset logo ABM dengan versi latar putih / perbaiki deteksi warna plate di make_social_cards.py, render ulang, lalu QA ulang.",
+   "source": "https://abm.edu.au/industry-placement-hospitality-management/",
+   "checked_at": "2026-12-10T06:41:12+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "post:2026-w50-2": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: WebFetch halaman program manukau.ac.nz 2x ditolak (izin URL tidak terjawab di run otomatis); WebSearch allowed_domains manukau.ac.nz hanya memberi judul tanpa isi biaya. NZD 26.780/120 kredit 2027, 3 tahun, intake Feb & Jul 2027 belum terverifikasi dari sumber resmi (hanya cocok dengan data pricelist internal).",
+    "A2/D: poster rapi, logo MIT jelas, NZD 13.390/semester = 26.780/2 benar & ada footnote; foto acara Talented."
+   ],
+   "fix": "Cek ulang run berikutnya; bila tetap gagal, pemilik bisa izinkan domain manukau.ac.nz untuk WebFetch.",
+   "source": "https://www.manukau.ac.nz/programme/bachelor-of-digital-technologies-level-7-with-majors-in-networking-or-software-and-web-development/",
+   "checked_at": "2026-12-10T06:41:12+07:00",
+   "model": "claude (QA terjadwal)"
   }
  }
 }

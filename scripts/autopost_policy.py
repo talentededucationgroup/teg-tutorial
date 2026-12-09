@@ -4,9 +4,10 @@ Aktif hanya bila data/social-autopost.json weekly_policy.enabled == true DAN mod
 Sampai itu post_to_buffer.py & program_posts.py berperilaku seperti sebelum 10/12/2026 (kecuali emergency_pause).
 
 Aturan:
-- Kategori provider (whitelist PRIVAT, tidak ada salinan publik): HE_DIRECT (HE, agreement aktif: agreement_valid_to >=
-  hari ini), COLLEGE_STUDENTS (college yang sudah ada siswa TEG), HIGH_DEMAND (provider populer; hanya bila
-  application_route_verified == true). Kategori konten COMPARISON (perbandingan/pathway/pengalaman siswa nyata).
+- Kategori provider (whitelist PRIVAT, tidak ada salinan publik): HE_DIRECT (HE dengan riwayat kerja sama
+  direct/indirect; status agreement TIDAK memengaruhi kelayakan - aturan pemilik 01:13), COLLEGE_STUDENTS (college yang
+  sudah ada siswa TEG), HIGH_DEMAND (provider populer; hanya bila application_route_verified == true). Penahan hanya:
+  provider_hold, identity_pending, program_holds (per program, mis. BSB80120). Kategori konten COMPARISON (perbandingan/pathway/pengalaman siswa nyata).
   Whitelist dibaca dari secret TEG_AUTOPOST_WHITELIST (JSON) atau TEG_AUTOPOST_WHITELIST_FILE; tanpa itu = fail closed.
 - Maks. 5 konten/minggu (Senin-Minggu WIB), maks. 1/hari; 1 konten di banyak channel/format = 1 (Story/Reel ikut).
   Boleh kurang dari target bila materi tidak lolos.
@@ -78,14 +79,19 @@ def entry_of(provider, wl):
 
 
 def eligible_category(provider, wl, today):
-    """kategori provider yang BOLEH diposting hari ini, atau None (fail closed)"""
+    """kategori provider yang BOLEH diposting hari ini, atau None (fail closed).
+    Aturan pemilik 10/12/2026 01:13: status partnership TERPISAH dari status agreement. Agreement kedaluwarsa
+    ("Agreement Expired - Renewal Pending") TIDAK mengubah kategori/kelayakan; field agreement_* tidak dibaca di sini.
+    Yang menahan provider hanya: provider_hold (masalah registrasi / larangan menerima siswa) dan identity_pending.
+    Kategori tidak pernah dipindah otomatis (HE_DIRECT tidak jadi HIGH_DEMAND)."""
     it = entry_of(provider, wl)
     if not it:
         return None
+    if it.get('identity_pending') or it.get('provider_hold'):
+        return None
     c = it.get('category')
     if c == 'HE_DIRECT':
-        vt = str(it.get('agreement_valid_to') or '')
-        return c if vt and vt >= today.isoformat() else None
+        return c
     if c == 'COLLEGE_STUDENTS':
         return c if it.get('students') is True else None
     if c == 'HIGH_DEMAND':
@@ -184,6 +190,16 @@ def content_category(item, pol, wl, today, meta):
     return eligible_category(provider_of(item, meta), wl, today)
 
 
+def program_held(item, wl):
+    """program ditangguhkan/dibatalkan (mis. BSB80120): hanya konten yang memuat program itu yang ditahan"""
+    t = ' '.join(str(item.get(k) or '') for k in ('text', 'program', 'title')) + ' ' + ' '.join(map(str, item.get('slides') or []))
+    for h in (wl or {}).get('program_holds', []):
+        code = str(h.get('code') if isinstance(h, dict) else h)
+        if code and re.search(r'(?<![A-Za-z0-9])' + re.escape(code) + r'(?![A-Za-z0-9])', t, re.I):
+            return code
+    return None
+
+
 def content_issues(item, cat, pol):
     """masalah isi (list kode). Kosong = lolos."""
     t = item.get('text') or ''
@@ -252,6 +268,9 @@ def gate(item, sent, now, pol, wl, manual, meta, reserved=(), approvals=None):
             return False, 'bukan-lead'
         if not cat:
             return False, 'bukan-whitelist'
+    held = program_held(item, wl)
+    if held:
+        return False, 'program-ditahan:' + held
     issues = content_issues(item, cat, pol)
     if issues:
         return False, 'isi:' + issues[0]

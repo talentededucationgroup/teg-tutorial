@@ -10,11 +10,15 @@ import program_posts as P
 WIB = AP.WIB
 WL = {"items": [
     {"name": "Example Institute of Higher Education (EIHE)", "category": "HE_DIRECT", "agreement_valid_to": "2027-12-31"},
-    {"name": "Expired Institute of Higher Education", "category": "HE_DIRECT", "agreement_valid_to": "2026-11-30"},
+    {"name": "Expired Institute of Higher Education", "category": "HE_DIRECT", "agreement_valid_to": "2026-11-30",
+     "agreement_status": "Agreement Expired - Renewal Pending"},
     {"name": "Unknown Agreement University", "category": "HE_DIRECT", "agreement_valid_to": None},
+    {"name": "Registration Problem College", "category": "COLLEGE_STUDENTS", "students": True, "provider_hold": "registrasi bermasalah"},
+    {"name": "Pending Identity College (PIC)", "category": "COLLEGE_STUDENTS", "students": True, "identity_pending": True},
     {"name": "Sample College Sydney", "category": "COLLEGE_STUDENTS", "students": True},
     {"name": "Popular TAFE Verified", "category": "HIGH_DEMAND", "seed": True, "evidence": [], "application_route_verified": True},
-    {"name": "Popular TAFE Unverified", "category": "HIGH_DEMAND", "seed": True, "evidence": [], "application_route_verified": False}]}
+    {"name": "Popular TAFE Unverified", "category": "HIGH_DEMAND", "seed": True, "evidence": [], "application_route_verified": False}],
+      "program_holds": [{"code": "BSB80120", "reason": "registrasi CRICOS ditangguhkan/dibatalkan"}]}
 POL = dict(AP.DEFAULT, enabled=True, mode='enforce')
 CTA = '\n\n' + AP.CTA
 MON = datetime.date(2026, 12, 14)  # Senin 2026-W51
@@ -118,8 +122,10 @@ def categories_eligibility():
     today = MON
     assert AP.eligible_category('Example Institute of Higher Education (EIHE)', WL, today) == 'HE_DIRECT'
     assert AP.eligible_category('EIHE', WL, today) == 'HE_DIRECT'
-    assert AP.eligible_category('Expired Institute of Higher Education', WL, today) is None, 'agreement lewat'
-    assert AP.eligible_category('Unknown Agreement University', WL, today) is None, 'agreement tidak tercatat'
+    assert AP.eligible_category('Expired Institute of Higher Education', WL, today) == 'HE_DIRECT', 'agreement lewat != partner putus'
+    assert AP.eligible_category('Unknown Agreement University', WL, today) == 'HE_DIRECT', 'agreement belum tercatat tetap partner'
+    assert AP.eligible_category('Registration Problem College', WL, today) is None, 'provider_hold menahan'
+    assert AP.eligible_category('Pending Identity College (PIC)', WL, today) is None, 'identity_pending keluar sementara'
     assert AP.eligible_category('Sample College Sydney', WL, today) == 'COLLEGE_STUDENTS'
     assert AP.eligible_category('Popular TAFE Verified', WL, today) == 'HIGH_DEMAND'
     assert AP.eligible_category('Popular TAFE Unverified', WL, today) is None, 'application_route_verified=false'
@@ -129,9 +135,53 @@ def categories_eligibility():
 
 @t
 def non_whitelist_rejected():
-    for s in ('Kampus Lain', 'Popular TAFE Unverified', 'Expired Institute of Higher Education'):
+    for s in ('Kampus Lain', 'Popular TAFE Unverified', 'Registration Problem College', 'PIC'):
         ok, why = g(prog(1, school=s))
         assert not ok and why == 'bukan-whitelist', (s, why)
+
+
+@t
+def expired_agreement_keeps_partner_status_and_eligibility():
+    """aturan pemilik 01:13: agreement kedaluwarsa -> status partner, kategori & kelayakan TETAP"""
+    import copy
+    wl_active = copy.deepcopy(WL)
+    wl_exp = copy.deepcopy(WL)
+    for it in wl_active['items'] + wl_exp['items']:
+        if it['name'].startswith('Example Institute'):
+            it['agreement_valid_to'] = '2027-12-31'
+    for it in wl_exp['items']:
+        if it['name'].startswith('Example Institute'):
+            it['agreement_valid_to'] = '2026-01-31'; it['agreement_status'] = 'Agreement Expired - Renewal Pending'
+    for d in (MON, MON + datetime.timedelta(days=400)):
+        a = AP.eligible_category('EIHE', wl_active, d)
+        b = AP.eligible_category('EIHE', wl_exp, d)
+        assert a == b == 'HE_DIRECT', (d, a, b)
+    ra = AP.gate(prog(1), {}, at(MON, 8), POL, wl_active, set(), {}, (), {})
+    rb = AP.gate(prog(1), {}, at(MON, 8), POL, wl_exp, set(), {}, (), {})
+    assert ra == rb and ra[0], (ra, rb)
+    assert 'agreement' not in json.dumps(AP.content_issues(prog(1), 'HE_DIRECT', POL))
+
+
+@t
+def no_auto_move_he_direct_to_high_demand():
+    for d in (MON, MON + datetime.timedelta(days=800)):
+        for n in ('EIHE', 'Expired Institute of Higher Education', 'Unknown Agreement University'):
+            assert AP.eligible_category(n, WL, d) == 'HE_DIRECT', (n, d)
+    import inspect
+    src = inspect.getsource(AP)
+    assert "'HIGH_DEMAND'" not in inspect.getsource(AP.eligible_category).split("if c == 'HIGH_DEMAND'")[0], 'tidak ada pemetaan ke HIGH_DEMAND'
+    assert 'category\'] = \'HIGH_DEMAND' not in src and "['category'] = 'HIGH_DEMAND'" not in src
+
+
+@t
+def program_suspension_holds_only_that_program():
+    held = prog(1, program='Graduate Diploma of Management (Learning) BSB80120')
+    ok, why = g(held)
+    assert not ok and why == 'program-ditahan:BSB80120', why
+    other = prog(2, program='Diploma of Leadership and Management BSB50420')
+    ok, why = g(other)
+    assert ok, ('program lain provider yang sama tetap boleh', why)
+    assert AP.eligible_category('EIHE', WL, MON) == 'HE_DIRECT', 'status partner tidak dihapus'
 
 
 @t

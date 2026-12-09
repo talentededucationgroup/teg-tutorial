@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-09T02:37:37+00:00",
+ "checked_at": "2026-12-09T03:14:03+00:00",
  "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-09T02:34:16.262Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-09T03:10:52.157Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1761720969297400",
+   "text": "💡 Pelajar internasional di Australia wajib punya O"
   },
   "facebook|reel": {
-   "sentAt": "2026-12-08T02:57:40.971Z",
-   "link": "https://www.facebook.com/reel/1467320202251769/",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-09T03:10:34.278Z",
+   "link": "https://www.facebook.com/reel/2134591710513787/",
+   "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   },
   "facebook|story": {
    "sentAt": "2026-12-08T02:35:18.126Z",
@@ -24,14 +24,14 @@
    "text": "Western Australian Premier's University Scholarshi"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-09T02:34:02.240Z",
-   "link": "https://www.instagram.com/p/DgthDDWlZUb/",
-   "text": "Western Australian Premier's University Scholarshi"
+   "sentAt": "2026-12-09T03:11:04.520Z",
+   "link": "https://www.instagram.com/p/DgtlSAQgBfA/",
+   "text": "💡 Pelajar internasional di Australia wajib punya O"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-08T02:58:39.278Z",
-   "link": "https://www.instagram.com/reel/Dgq_BYhhiij/",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-09T03:11:36.910Z",
+   "link": "https://www.instagram.com/reel/DgtlQZDCwkz/",
+   "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   },
   "instagram|story": {
    "sentAt": "2026-12-09T02:34:40.276Z",
@@ -49,9 +49,9 @@
    "text": "Bingung urutan mengurus kuliah & visa pelajar? 📋 D"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-09T02:33:34.985Z",
-   "link": "https://x.com/1511766381762531332/status/2130491012619403319",
-   "text": "Beasiswa dibuka: Western Australian Premier's Univ"
+   "sentAt": "2026-12-09T03:10:47.415Z",
+   "link": "https://x.com/1511766381762531332/status/2130500376310743098",
+   "text": "Asuransi Wajib Pelajar Australia https://pricelist"
   },
   "youtube|reel": {
    "sentAt": "2026-12-09T02:34:37.039Z",

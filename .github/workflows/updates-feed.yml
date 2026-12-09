@@ -17,7 +17,6 @@ on:
       - 'scripts/program_posts.py'
       - 'scripts/trust_posts.py'
       - 'scripts/autopost_policy.py'
-      - 'data/autopost-whitelist.json'
   workflow_run:
     workflows: ["Update lowongan kerja (2x sehari)"]
     types: [completed]

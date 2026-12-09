@@ -214,27 +214,33 @@ def main():
     if not cfg.get('enabled', True):
         print('autopost disabled in data/social-autopost.json')
         return 0
+    if cfg.get('emergency_pause'):
+        # MKT-17 (pemilik 10/12/2026): tombol darurat - tidak ada kiriman ke Buffer sama sekali sampai false lagi
+        print('EMERGENCY PAUSE aktif (data/social-autopost.json emergency_pause=true): tidak ada kiriman.')
+        return 0
     sent = load(SENT_P, {"note": "Postingan yang sudah dikirim ke Buffer (guid|kind|channel).", "sent": []})
     done = set(sent['sent'])
-    # KEBIJAKAN MINGGUAN (pemilik 10/12/2026): maks. 5 konten/minggu (Sen-Min WIB), maks. 1/hari, hanya promo lead
-    # sekolah whitelist + item manual pemilik. Ditegakkan di sini (scripts/autopost_policy.py), bukan hanya di konfigurasi.
+    # KEBIJAKAN MINGGUAN (pemilik 10/12/2026 00:56 + revisi 01:05/01:08): STAGING. Hanya ditegakkan bila
+    # weekly_policy.enabled == true DAN mode == "enforce" (setelah audit AQ-040 + persetujuan pemilik). Selain itu perilaku lama.
     sys.path.insert(0, os.path.join(ROOT, 'scripts'))
     import autopost_policy as AP
-    pol = cfg.get('weekly_policy') or {}
-    wl = AP.load_whitelist()
+    pol = dict(cfg.get('weekly_policy') or {})
+    pol['enabled'] = bool(pol.get('enabled')) and pol.get('mode') == 'enforce'
+    wl = AP.load_whitelist() if pol['enabled'] else {"items": []}
+    approvals = (load(os.path.join(ROOT, 'data', 'social-approvals.json'), {}) or {}).get('approved', {}) if pol['enabled'] else {}
     sp_items = load(os.path.join(ROOT, 'data', 'social-posts.json'), {})
     manual = AP.manual_guids(cfg, sp_items)
     meta = {x['id']: x.get('provider') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', []) if x.get('provider')}
     meta.update({'post:' + p['id']: p.get('provider') for p in sp_items.get('items', []) if p.get('id') and p.get('provider')})
     reserved = AP.reserved_dates(manual, sp_items, sent, NOW, int(cfg.get('max_age_days', 4)))
-    skipped = {}
+    skipped, audited = {}, set()
     if pol.get('enabled'):
         d_ = AP.wib_date(NOW)
         print(f"kebijakan mingguan: minggu {AP.week_key(d_)} terpakai {AP.week_count(sent, d_)}/{pol.get('max_posts_per_week', 5)}, "
-              f"hari ini {AP.day_count(sent, d_)}/{pol.get('max_posts_per_day', 1)}; whitelist {len(wl.get('items', []))} sekolah; "
+              f"hari ini {AP.day_count(sent, d_)}/{pol.get('max_posts_per_day', 1)}; whitelist privat {len(wl.get('items', []))} provider; "
               f"manual pemilik {len(manual)}; hari dipesan manual {sorted(reserved)}")
-        if str(wl.get('review_by') or '9999') < d_.isoformat():
-            print('PERINGATAN: data/autopost-whitelist.json melewati review_by', wl.get('review_by'), '- perbarui whitelist (agreement/siswa).')
+        if not wl.get('items'):
+            print('PERINGATAN: whitelist privat (secret TEG_AUTOPOST_WHITELIST) kosong: hanya item manual pemilik yang bisa tayang.')
     try:
         orgs = gql("query { account { organizations { id name } } }")['account']['organizations']
         chans = []
@@ -355,7 +361,7 @@ def main():
                 continue
             cands.append((score(kind, i), kinds_order[kind], kind, i))
     if pol.get('enabled'):  # manual pemilik dulu, lalu HE partner, lalu college dengan siswa
-        cands.sort(key=lambda c: (AP.sort_key(c[3], manual, wl, meta), -c[0][0], -c[0][1], c[1]))
+        cands.sort(key=lambda c: (AP.sort_key(c[3], manual, wl, meta, sent, NOW, pol), -c[0][0], -c[0][1], c[1]))
     else:
         cands.sort(key=lambda c: (-c[0][0], -c[0][1], c[1]))
     queued = queued_counts(orgs)
@@ -377,8 +383,10 @@ def main():
             if i['guid'].startswith('news:') and (NOW - i['pub']).days > int(cfg.get('news_max_age_days', 1)):
                 continue
             if pol.get('enabled'):
-                ok_, why_ = AP.gate(i, sent, NOW, pol, wl, manual, meta, reserved)
+                ok_, why_ = AP.gate(i, sent, NOW, pol, wl, manual, meta, reserved, approvals)
                 if not ok_:
+                    if i['guid'] not in audited:
+                        audited.add(i['guid']); AP.audit(sent, NOW, i['guid'], 'tahan', why_, kind)
                     skipped[why_] = skipped.get(why_, 0) + 1
                     continue
             if kind == 'story' and i['media'].endswith('%20Story.png'):
@@ -457,7 +465,10 @@ def main():
                     if r.get('message'):
                         raise RuntimeError(r['message'])
                     done.add(k); n += 1
-                    AP.record(sent, i['guid'], NOW, manual=i['guid'] in manual)  # 1 konten = 1 kuota, berapa pun channel-nya
+                    if pol.get('enabled'):  # 1 konten = 1 kuota, berapa pun channel-nya; + audit log per kiriman
+                        AP.record(sent, i, NOW, manual=i['guid'] in manual,
+                                  cat=AP.content_category(i, dict(AP.DEFAULT, **pol), wl, AP.wib_date(NOW), meta), meta=meta)
+                        AP.audit(sent, NOW, i['guid'], 'kirim', why_, kind, sv)
                     if other(i) and i['guid'] not in oth_day:
                         oth_day.append(i['guid'])
                     if pfx and i['guid'] not in pday:
@@ -477,8 +488,9 @@ def main():
     sent['daily_prefix'] = {d: v for d, v in sent.get('daily_prefix', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
     sent['daily'] = {d: v for d, v in sent.get('daily', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
     sent['last_run'] = NOW.isoformat()
-    AP.prune(sent, NOW)
-    sent['policy_skipped'] = skipped
+    if pol.get('enabled'):
+        AP.prune(sent, NOW)
+        sent['policy_skipped'] = skipped
     if skipped:
         print('ditahan kebijakan mingguan:', skipped)
     sent['last_errors'] = errors[-20:]

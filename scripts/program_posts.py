@@ -1,5 +1,5 @@
-"""Promo jurusan otomatis untuk autopost (pemilik 23/11/2026; 10/12/2026: HANYA sekolah whitelist - HE partner dulu,
-lalu college yang sudah ada siswa TEG - lihat data/autopost-whitelist.json & scripts/autopost_policy.py): kurangi beasiswa, perbanyak promo jurusan
+"""Promo jurusan otomatis untuk autopost (pemilik 23/11/2026; 10/12/2026 STAGING: di mode enforce HANYA provider
+whitelist privat - HE_DIRECT, COLLEGE_STUDENTS, HIGH_DEMAND terverifikasi - lihat scripts/autopost_policy.py): kurangi beasiswa, perbanyak promo jurusan
 Bachelor & Master Australia, kadang VET, dan jurusan yang dibutuhkan di Australia.
 Data: pricelist publik https://pricelist.talentededucationgroup.com/pricelist-data.json.gz (harga siswa, tanpa data internal).
 Rotasi deterministik per tanggal (tidak mengulang sekolah dalam 14 hari)."""
@@ -60,19 +60,33 @@ HEALTH_MGMT = _re.compile(r'\bhealth\s+(services?\s+)?(management|administration
 CITIES = ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide', 'Canberra', 'Gold Coast', 'Hobart', 'Darwin']
 
 
-def whitelist_filter(rows, wl=None):
-    """Pemilik 10/12/2026: hanya sekolah di data/autopost-whitelist.json (HE yang kerja sama + college yang sudah ada
-    siswa TEG). Menambahkan 'wl_cat' (HE/college) untuk prioritas. Tanpa whitelist = tidak ada baris (fail closed)."""
+def _policy():
     import os, sys
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import autopost_policy as AP
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'social-autopost.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        cfg = {}
+    return AP, AP.policy_enforced(cfg)
+
+
+def whitelist_filter(rows, wl=None, today=None):
+    """Pemilik 10/12/2026 (STAGING, aktif hanya di mode enforce): hanya provider yang eligible di whitelist PRIVAT
+    (secret TEG_AUTOPOST_WHITELIST): HE_DIRECT / COLLEGE_STUDENTS / HIGH_DEMAND (jalur aplikasi terverifikasi).
+    Menambahkan 'wl_cat' untuk prioritas. Tanpa whitelist = tidak ada baris (fail closed)."""
+    AP, _ = _policy()
     wl = wl if wl is not None else AP.load_whitelist()
+    today = today or datetime.date.today()
     out = []
     for r in rows:
-        c = AP.category_of(r.get('school'), wl)
+        c = AP.eligible_category(r.get('school'), wl, today)
         if c:
             out.append(dict(r, wl_cat=c))
     return out
+
+
+WL_RANK = {'HE_DIRECT': 0, 'COLLEGE_STUDENTS': 1, 'HIGH_DEMAND': 2}
 
 
 def load():
@@ -117,7 +131,7 @@ def load():
         if per0 in ('Kursus', 'Course') and (r.get('durationMonths') or 12) < 12:
             r = dict(r, annual=r.get('totalTuition') or r['tuition'], programTotal=r.get('totalTuition') or r['tuition'])
         out.append(r)
-    return whitelist_filter(out)
+    return whitelist_filter(out) if _policy()[1] else out
 
 
 import re as _re
@@ -157,7 +171,7 @@ def pick(rows, level, field, city, used, ok=None):
         if cand:
             promo = [r for r in cand if 'promo' in str(r.get('note', '')).lower() or (r.get('scholarship') or {}).get('type') not in (None, 'Tidak ada')]
             pool = promo if promo and min(x['annual'] for x in promo) <= 1.3 * min(x['annual'] for x in cand) else cand
-            return sorted(pool, key=lambda r: ({'HE': 0, 'college': 1}.get(r.get('wl_cat'), 2), r['annual'], r['school']))[0]
+            return sorted(pool, key=lambda r: (WL_RANK.get(r.get('wl_cat'), 3), r['annual'], r['school']))[0]
     return None
 
 
@@ -322,6 +336,7 @@ def consistent(pr, cap, hero, per_line, r, footnote='', poster_text=''):
 def posts(now, closing, back_days=3):
     rows = load()
     recs = load_verified()
+    enforce = _policy()[1]  # staging: slot memilih baris berharga resmi hanya di mode enforce (perilaku lama tetap)
     out = []
     # sekolah yang dipakai 14 hari terakhir (dihitung ulang secara deterministik)
     hist = {}
@@ -336,7 +351,7 @@ def posts(now, closing, back_days=3):
             pool_f = (SHORTAGE if slot == 'b' else FIELDS)
             r = None
             for f2 in [field] + [x for x in pool_f[pool_f.index(field) + 1:] + pool_f[:pool_f.index(field)]]:
-                r = pick(rows, level, f2, city, ex, ok=lambda r_, d_=day: pricing_record(r_, d_, recs) is not None)
+                r = pick(rows, level, f2, city, ex, ok=(lambda r_, d_=day: pricing_record(r_, d_, recs) is not None) if enforce else None)
                 if r:
                     field = f2
                     break

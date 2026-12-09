@@ -1,8 +1,12 @@
 {
  "note": "Pengaturan posting otomatis ke Buffer (dibaca scripts/post_to_buffer.py). mode 'draft' = masuk Buffer > Drafts untuk disetujui pemilik; 'queue' = langsung masuk antrean & tayang sesuai jadwal Buffer.",
  "enabled": true,
+ "emergency_pause": false,
+ "emergency_pause_note": "MKT-17: true = STOP semua kiriman ke Buffer (berlaku di production, apa pun mode kebijakan).",
  "weekly_policy": {
-  "enabled": true,
+  "enabled": false,
+  "mode": "staging",
+  "mode_note": "STAGING (pemilik 10/12/2026 01:05): kebijakan baru TIDAK aktif di production. Aktif hanya bila enabled=true DAN mode='enforce', setelah audit independen AQ-040 + persetujuan pemilik. Sampai itu post_to_buffer.py & program_posts.py memakai perilaku lama.",
   "max_posts_per_week": 5,
   "target_per_week": "4-5",
   "max_posts_per_day": 1,
@@ -18,16 +22,32 @@
    "program:",
    "promo:"
   ],
-  "post_prefix_whitelisted": true,
-  "cta_patterns": [
-   "pricelist.talentededucationgroup.com",
-   "linktr.ee/talentededucationgroup"
+  "comparison_prefixes": [
+   "compare:",
+   "pathway:"
   ],
-  "whitelist_file": "data/autopost-whitelist.json",
-  "note": "Pemilik 10/12/2026 00:56 WIB: 'Buat autopost hanya pick yang bisa lead atau dapat market aja dengan jumlah yang tidak berlebihan, mungkin seminggu hanya 4 atau 5 postingan, tapi yang promo ke sekolah HE yang kita kerja sama saja termasuk beberapa college yang kita sudah ada student sama mereka.' Ditegakkan di scripts/post_to_buffer.py lewat scripts/autopost_policy.py (dihitung dari data/buffer-sent.json 'weekly_posts', minggu Senin-Minggu WIB).",
+  "post_prefix_whitelisted": true,
+  "repeat_days": 28,
+  "monthly_mix": {
+   "HE_DIRECT": 0.4,
+   "COLLEGE_STUDENTS": 0.25,
+   "HIGH_DEMAND": 0.25,
+   "COMPARISON": 0.1
+  },
+  "monthly_mix_note": "Target fleksibel: hanya urutan prioritas (kategori paling kurang dari target didahulukan), bukan kuota keras; boleh disesuaikan dari hasil aktual.",
+  "approval_required_prefixes": [
+   "promo:"
+  ],
+  "approval_required_categories": [
+   "HIGH_DEMAND",
+   "COMPARISON"
+  ],
+  "approvals_file": "data/social-approvals.json",
+  "whitelist_source": "secret TEG_AUTOPOST_WHITELIST (JSON privat dari teg-internal; TIDAK ada salinan publik - kategori provider bersifat internal).",
   "count_note": "Satu postingan = satu KONTEN (guid) yang dikirim ke beberapa channel sekaligus (IG, FB, X, LinkedIn, Google, TikTok, YouTube). Dihitung per konten, bukan per channel: pemilik menghitung 'postingan' sebagai materi promo yang dilihat audiens, dan semua channel menampilkan materi yang sama pada hari yang sama. Story/Reel dari konten yang sama ikut kuota konten itu (tidak menambah kuota terpisah) - keputusan pemilik bila ingin berbeda.",
-  "allowed_note": "Hanya jenis lead: promo jurusan (program:) & promo sekolah (promo:) untuk sekolah whitelist, plus post: dari data/social-posts.json bila sekolahnya di whitelist; wajib ada CTA pricelist/linktree TEG. DIMATIKAN dari autopost: news: (berita imigrasi), scholarship: (beasiswa umum), trust:, mix:, site:, video:, jobs:, post: umum. Prioritas: manual pemilik > HE partner > college dengan siswa.",
-  "manual_note": "Item manual pemilik (owner_manual: true di data/social-posts.json atau owner_manual_guids) selalu boleh pada tanggalnya, bebas kuota mingguan & hari tayang, tetap maks. 1 konten per hari (yang lain ditunda ke hari berikutnya, maks. max_age_days); hari yang dipesan item manual tidak dipakai autopost lead. Dihitung dalam total minggu itu."
+  "allowed_note": "Di mode enforce hanya konten lead: program:/promo:/post: untuk provider eligible (HE_DIRECT agreement aktif, COLLEGE_STUDENTS ada siswa, HIGH_DEMAND application_route_verified=true) dan COMPARISON (compare:/pathway:). Tidak dikirim: news:, scholarship: umum, trust:, mix:, site:, video:, jobs:, post: umum. Cek isi: CTA baku (carousel: slide terakhir), campaign ID unik, larangan 'official partner/mitra resmi' untuk non-HE_DIRECT, janji visa/kerja/PR/beasiswa, testimoni karangan, gambar AI realistis; hash caption/poster identik ditolak; ulang 28 hari ditolak (pengecualian HIGH_DEMAND beda program & sudut); promo/konten berisiko butuh persetujuan manajer.",
+  "manual_note": "Item manual pemilik (owner_manual: true di data/social-posts.json atau owner_manual_guids) selalu boleh pada tanggalnya, bebas kuota mingguan & hari tayang, tetap maks. 1 konten per hari (yang lain ditunda ke hari berikutnya, maks. max_age_days); hari yang dipesan item manual tidak dipakai autopost lead. Dihitung dalam total minggu itu.",
+  "note": "Pemilik 10/12/2026 00:56 WIB: 'Buat autopost hanya pick yang bisa lead atau dapat market aja dengan jumlah yang tidak berlebihan, mungkin seminggu hanya 4 atau 5 postingan, tapi yang promo ke sekolah HE yang kita kerja sama saja termasuk beberapa college yang kita sudah ada student sama mereka.' Ditegakkan di scripts/post_to_buffer.py lewat scripts/autopost_policy.py (dihitung dari data/buffer-sent.json 'weekly_posts', minggu Senin-Minggu WIB)."
  },
  "owner_manual_guids": [],
  "mode": "auto_reviewed",

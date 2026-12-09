@@ -1,0 +1,4 @@
+{
+ "note": "MKT-16: persetujuan manajer untuk promo baru & konten berisiko tinggi (dibaca post_to_buffer.py hanya di mode enforce). Format: approved: {guid: {by: 'peran, bukan nama pribadi', at: ISO, ref: 'referensi persetujuan'}}.",
+ "approved": {}
+}

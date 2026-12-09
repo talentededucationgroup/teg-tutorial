@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10T01:18:20+07:00",
+ "version": "2026-12-10T06:35:09+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-10-182",
+   "kind": "jobs",
+   "date": "2026-12-10",
+   "priority": 1,
+   "title": {
+    "id": "💼 182 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "en": "💼 182 new overseas job listings (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 182 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "vi": "💼 182 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "zh": "💼 182 个新的海外职位 (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "ja": "💼 海外の新着求人 182 件 (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 182건 (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 182 (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "fr": "💼 182 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "pt": "💼 182 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "es": "💼 182 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "de": "💼 182 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "it": "💼 182 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "nl": "💼 182 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)",
+    "ru": "💼 182 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, Switzerland, France, Singapore, Spain, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:au-unsw-international-scientia-coursework|open",
    "kind": "scholarship",
@@ -2752,45 +2777,6 @@
     "english_test": "Lihat Application Guidelines INPEX",
     "deadline": "",
     "notes": "Beasiswa 2027 sudah ditutup (pengumuman yayasan 31/10/2026); pedoman & formulir 2027 terbit 1/7/2026. Kuota Indonesia maks. 4 orang. Jadwal beasiswa 2028 belum diumumkan. Buku JASSO 2026-2027 mencatat periode lamaran 1 Agustus - 31 Oktober, langsung ke yayasan; hubungi calon profesor pembimbing lebih dulu."
-   }
-  },
-  {
-   "id": "scholarship:jp-frf-scholarship-indonesia",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: FRF Scholarship for Studying in Japan (Indonesia)",
-    "en": "🎓 New scholarship: FRF Scholarship for Studying in Japan (Indonesia)",
-    "th": "🎓 ทุนใหม่: FRF Scholarship for Studying in Japan (Indonesia)",
-    "vi": "🎓 Học bổng mới: FRF Scholarship for Studying in Japan (Indonesia)",
-    "zh": "🎓 新奖学金：FRF Scholarship for Studying in Japan (Indonesia)",
-    "ja": "🎓 新しい奨学金：FRF Scholarship for Studying in Japan (Indonesia)",
-    "ko": "🎓 새 장학금: FRF Scholarship for Studying in Japan (Indonesia)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ FRF Scholarship for Studying in Japan (Indonesia)",
-    "fr": "🎓 Nouvelle bourse : FRF Scholarship for Studying in Japan (Indonesia)",
-    "pt": "🎓 Nova bolsa: FRF Scholarship for Studying in Japan (Indonesia)",
-    "es": "🎓 Nueva beca: FRF Scholarship for Studying in Japan (Indonesia)",
-    "de": "🎓 Neues Stipendium: FRF Scholarship for Studying in Japan (Indonesia)",
-    "it": "🎓 Nuova borsa: FRF Scholarship for Studying in Japan (Indonesia)",
-    "nl": "🎓 Nieuwe beurs: FRF Scholarship for Studying in Japan (Indonesia)",
-    "ru": "🎓 Новая стипендия: FRF Scholarship for Studying in Japan (Indonesia)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=FRF%20Scholarship%20for%20Studying%20in%20Japan%20%28Indonesia%29",
-   "country": "Jepang",
-   "provider": "Fast Retailing Foundation",
-   "source": "https://www.fastretailing-foundation.or.jp/eng/scholarships/indonesia.html",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Biaya ujian, masuk, kuliah & premi asuransi; dukungan persiapan JPY 200.000; tunjangan bulanan JPY 144.000-160.000; dibayar sampai lulus (di luar masa cuti)",
-    "amount": "Maks. JPY 4.500.000/tahun",
-    "eligibility": "Pelajar Indonesia yang ingin kuliah S1 di universitas Jepang yang ditunjuk FRF (program ini khusus Vietnam, Indonesia & Filipina); syarat usia, nilai & dokumen lihat Application Guidelines.",
-    "english_test": "Lihat Application Guidelines FRF",
-    "deadline": "",
-    "notes": "Siklus 2026: pendaftaran online 1 Juli - 1 September 2026 (08.00 JST), wawancara di Jakarta Oktober 2026, keputusan akhir s.d. 13/11/2026 (sudah lewat). Sekitar 10 penerima per tahun. Jadwal siklus 2027 belum diumumkan; secara historis dibuka 1 Juli. Pertanyaan lewat Inquiry Form di situs yayasan. Buku JASSO 2026-2027."
    }
   }
  ]

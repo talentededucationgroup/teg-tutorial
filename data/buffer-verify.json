@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-09T18:11:51+00:00",
+ "checked_at": "2026-12-09T18:17:01+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {

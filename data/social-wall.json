@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10T06:39:33+07:00",
+ "version": "2026-12-10T06:44:27+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,45 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-12-10-promo-pte-10",
+   "kind": "marketing",
+   "date": "2026-12-10",
+   "title": "Promo PTE Academic diskon 10% di Indonesia s.d. 31 Desember 2026",
+   "image": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026.png",
+   "link": "https://linktr.ee/talentededucationgroup",
+   "source": "https://www.pearsonpte.com/",
+   "caption": "Tes PTE Academic di Indonesia sekarang bisa lebih hemat 10% sampai 31 Desember 2026. Kode promonya bisa diminta gratis ke konsultan TEG: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-10-oa10-cdu-ess",
+   "kind": "marketing",
+   "date": "2026-12-10",
+   "title": "Bachelor of Exercise and Sport Science di CDU: AUD 35.584/tahun (2027)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?q=Charles%20Darwin%20University",
+   "source": "https://www.cdu.edu.au/study/course/bachelor-exercise-sport-science-wess02",
+   "caption": "Suka olahraga dan kesehatan? Bachelor of Exercise and Sport Science di Charles Darwin University: tuition AUD 35.584 per tahun untuk kuliah full-time 2027 (biaya resmi CDU), 3 tahun.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-10:testi",
+   "kind": "marketing",
+   "date": "2026-12-10",
+   "title": "Hasil asli siswa VSA",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203.png",
+   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
+   "source": null,
+   "caption": "🎉 Hasil asli Siswa VSA: Overall 79 di PTE Academic (Speaking 84 · Reading 72).",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Reel.mp4"
+  },
   {
    "id": "scholarship:au-wa-premiers-university-scholarship-2027|open",
    "kind": "scholarship",
@@ -431,45 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-04-panduan-studi",
-   "kind": "marketing",
-   "date": "2026-12-04",
-   "title": "Panduan kuliah ke luar negeri: biaya dalam Rupiah, visa, rekening koran, IELTS/PTE",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/panduan-studi/",
-   "source": null,
-   "caption": "Cari program studi ke luar negeri? Mulai dari panduan gratis ini: https://pricelist.talentededucationgroup.com/panduan-studi/",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-04:kami",
-   "kind": "marketing",
-   "date": "2026-12-04",
-   "title": "Semua info Talented di satu tempat",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "📲 Semua info Talented di satu tempat: cek biaya kuliah 1 menit di pricelist (bisa dipasang jadi app gratis), beasiswa aktif, berita visa resmi, lowongan & akomodasi pelajar, sampai free mock test IELTS/PTE.",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w49-2",
-   "kind": "marketing",
-   "date": "2026-12-03",
-   "title": "S1 Business di Kaplan Business School sekitar AUD 7.248 per trimester dengan beasiswa 10%",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Kaplan%20Business%20School",
-   "source": "https://www.kbs.edu.au/documents/asia-international-student-scholarship",
-   "caption": "Bachelor of Business di Kaplan Business School bisa sekitar AUD 7.248 per trimester lewat beasiswa Southeast Asia 2027. Cek detailnya: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Kaplan%20Business%20School%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

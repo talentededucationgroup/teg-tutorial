@@ -5607,11 +5607,11 @@
    "photo": "Foto: ABM Further Education (materi marketing resmi)",
    "v": 13,
    "credit": "Foto: ABM Further Education (materi marketing resmi)",
-   "font": "anton",
-   "deco": "arc",
+   "font": "mont",
+   "deco": "grid",
    "cta": "app",
-   "sig": "05f154632df6",
-   "rendered_at": "2026-12-10T01:08:25+07:00"
+   "sig": "334b56a2e53a",
+   "rendered_at": "2026-12-10T06:39:40+07:00"
   },
   {
    "no": 301,
@@ -5646,10 +5646,10 @@
    "v": 13,
    "credit": null,
    "font": "mont",
-   "deco": "plus",
-   "cta": "pill",
-   "sig": "f3470162864f",
-   "rendered_at": "2026-12-10T01:08:34+07:00"
+   "deco": "grid",
+   "cta": "app",
+   "sig": "838022000086",
+   "rendered_at": "2026-12-10T06:39:46+07:00"
   },
   {
    "no": 301,

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10T10:44:20+07:00",
+ "version": "2026-12-10T13:56:50+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-w50-2",
+   "kind": "marketing",
+   "date": "2026-12-10",
+   "title": "Kuliah S1 IT di Auckland: Manukau Institute of Technology sekitar NZD 13.390 per semester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Manukau%20Institute%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=Manukau%20Institute%20of%20Technology",
+   "source": "https://www.manukau.ac.nz/programme/bachelor-of-digital-technologies-level-7-with-majors-in-networking-or-software-and-web-development/",
+   "caption": "Biaya kuliah di New Zealand untuk S1 IT bisa sekitar NZD 13.390 per semester di Manukau Institute of Technology, Auckland. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Manukau%20Institute%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Manukau%20Institute%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "post:2026-12-10-promo-pte-10",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-04:site-03",
-   "kind": "marketing",
-   "date": "2026-12-04",
-   "title": "Beasiswa Aktif Di Satu Tempat",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships",
-   "source": null,
-   "caption": "Daftar beasiswa luar negeri yang masih buka, lengkap dengan deadline, ada di tab Beasiswa pricelist Talented. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Beasiswa%20Aktif%20Di%20Desember%202026%20Reel.mp4"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10T13:56:50+07:00",
+ "version": "2026-12-10T17:36:27+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -457,6 +457,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-04-panduan-studi",
+   "kind": "marketing",
+   "date": "2026-12-04",
+   "title": "Panduan kuliah ke luar negeri: biaya dalam Rupiah, visa, rekening koran, IELTS/PTE",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/panduan-studi/",
+   "source": null,
+   "caption": "Cari program studi ke luar negeri? Mulai dari panduan gratis ini: https://pricelist.talentededucationgroup.com/panduan-studi/",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

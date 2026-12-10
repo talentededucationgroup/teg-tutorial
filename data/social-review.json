@@ -937,17 +937,13 @@
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },
   "scholarship:nz-waikato-vcies-sea-2027|open": {
-   "verdict": "LOLOS",
-   "score": 5,
+   "verdict": "TOLAK",
    "reasons": [
-    "Cek ulang 27/11/2026 22.58 WIB (caption berubah di commit 2311b2d/903fb94 dan/atau poster dirender ulang 22.37 WIB): hanya catatan tenggat yang tidak lagi terpotong.",
-    "A: halaman resmi waikato.ac.nz VCIES South-East Asia (WebFetch 27/11/2026): s.d. NZD 15.000, daftar lewat MyWaikato tab Scholarships, tenggat A 30 Nov, B 31 Mei, C 31 Agu, H/X 31 Okt - cocok; aturan 4 minggu & B+ dari PDF regulasi VCIES-2027-SEA (dicek 26/11/2026). Catatan: halaman juga menyebut 'reviewed monthly', tidak mengubah tenggat A.",
-    "F: skor 5 - beasiswa NZ, tenggat 3 hari lagi. Poster tidak berubah (sudah dicek 19.37 WIB)."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "",
-   "checked_at": "2026-11-27T22:58:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "https://www.waikato.ac.nz/int/study/scholarships/find-a-scholarship/vice-chancellors-international-excellence-scholarship-for-south-east-asia/"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   },
   "program:2026-11-26:a": {
    "verdict": "LOLOS",
@@ -1226,17 +1222,13 @@
    "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship"
   },
   "program:2026-11-29:a": {
-   "verdict": "LOLOS",
-   "score": 3,
+   "verdict": "TOLAK",
    "reasons": [
-    "Cek ulang setelah render ulang 29/11 07:22: slot kini Torrens University Australia Master of Business Administration, Adelaide, AUD 9.000/term, ±AUD 36.000/tahun, 1,5 tahun.",
-    "A: register resmi CRICOS 095353M (snapshot 2 Nov 2026): MBA Torrens Adelaide AUD 54.000 / 87 minggu = ±AUD 36.000/tahun - cocok. 'per term' = konvensi pricelist (tahunan/4); Torrens menagih per trimester.",
-    "A2/D: poster sekolah, kota & angka = caption; foto tim Talented di sesi info; logo jelas. IELTS 6.5/PTE 58 wajar. B/C/E OK."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "Opsional: label periode 'per trimester' (AUD 12.000) lebih tepat untuk Torrens.",
-   "checked_at": "2026-11-29T14:20:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "CRICOS 095353M (data/cricos/03389E.json)"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   },
   "program:2026-11-29:b": {
    "verdict": "REVISI",
@@ -1671,18 +1663,13 @@
    "source": "https://www.nta.edu.au/international-students/chc43015-certificate-iv-in-ageing-support/"
   },
   "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open": {
-   "verdict": "REVISI",
-   "score": 4,
+   "verdict": "TOLAK",
    "reasons": [
-    "A: halaman resmi ECU dibuka 03/12/2026: tutup 25-01-2027 (buka 23-11-2026), sponsor tuition hingga 4 tahun, stipend $37,500/tahun hingga 3 tahun dibayar 2 mingguan, penggantian sebagian biaya visa & OSHC single, 1 beasiswa untuk mulai 2027, internasional full-time, riset Honours/Master - semua cocok dengan caption & poster.",
-    "B/C/E: tanpa master agent/komisi/jaminan; link resmi ada; 3 hashtag; penutup Talented ada.",
-    "D: teks kuning di poster terpotong di tengah kata ('...and Supportive C') - nama program tidak utuh. Penyebab di renderer (wrap/judul dipotong 2 baris tanpa '…') - di luar file yang boleh diubah QA; nama resmi beasiswa tidak boleh disingkat di data.",
-    "A4: foto banner 'Study in Australia' - sesuai (konten AU)."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "Butuh perbaikan scripts/make_social_cards.py (sesi pemilik): nama program panjang dibungkus 3 baris atau diperkecil/diakhiri '…', lalu render ulang; setelah itu LOLOS.",
-   "checked_at": "2026-12-03T14:10:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   },
   "news:gb-bnu-sponsor-licence-revoked-2026-12-03": {
    "verdict": "LOLOS",
@@ -1966,18 +1953,13 @@
    "source": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027/"
   },
   "scholarship:au-unisq-international-student-support-2027|open": {
-   "verdict": "REVISI",
-   "score": 3,
+   "verdict": "TOLAK",
    "reasons": [
-    "A: unisq.edu.au (dibuka 07/12/2026): potongan 10% tuition seluruh program, S1/S2/riset, mulai 2027, tanpa aplikasi terpisah, tidak untuk non-award/partner offshore-online, tidak digabung beasiswa UniSQ lain, tanpa tanggal tutup & tanpa daftar negara - caption COCOK.",
-    "A2/D: foto poster = banner acara 'Study in Australia Info Session 2026' bertuliskan 'Scholarships up to $5,000' dan logo King's (sekolah lain) - angka & logo bertentangan dengan beasiswa UniSQ 10%, bisa menyesatkan.",
-    "Tidak bisa diperbaiki dari file data (pemilihan foto oleh skrip; skrip/foto di luar izin QA).",
-    "F: 3."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "Ganti foto poster UniSQ (bukan banner acara King's/'$5,000') lalu render ulang; caption sudah benar.",
-   "checked_at": "2026-12-07T06:58:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "https://www.unisq.edu.au/scholarships/unisqi-international-student-support-scholarship-2027"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   },
   "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia": {
    "verdict": "LOLOS",
@@ -2021,19 +2003,13 @@
    "source": "https://www.pearsonpte.com/pte-updates-2025/"
   },
   "scholarship:au-cqu-indonesia-student-scholarship|open": {
-   "verdict": "REVISI",
-   "score": 4,
+   "verdict": "TOLAK",
    "reasons": [
-    "A: cqu.edu.au (dibuka 08/12/2026): potongan 50% tuition selama durasi kursus, WNI, syarat akademik & bahasa Inggris CQU, daftar dari luar Australia, berbasis prestasi, tanpa aplikasi terpisah (iStart/email), kuota terbatas, 'Open Now' tanpa tanggal tutup - caption COCOK.",
-    "A: jenjang 'Diploma/Vokasi, S1, S2' TIDAK dirinci di halaman resmi - diperbaiki otomatis (commit 799483a + 2e50299): eligibility diringkas & diberi 'Jenjang/program tidak dirinci di sumber resmi - konfirmasi.' (caption baru dicek 08/12 07:12, tidak terpotong); 14 terjemahan diberi catatan sama. Field levels dibiarkan (kosakata filter website).",
-    "A2/D: foto polaroid = banner 'Study in Australia Info Session 2026' bertuliskan 'Scholarships up to $5,000' + logo King's (sekolah lain) - bertentangan dengan beasiswa CQU 50%. Masalah SAMA dengan UniSQ 07/12: skrip memilih foto 'Talented Umum' untuk beasiswa AU; tidak bisa diperbaiki dari file data (foto/skrip di luar izin QA).",
-    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi ada; 3 hashtag; penutup ada.",
-    "F: 4 - beasiswa besar khusus WNI."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "Keluarkan foto banner Info Session King's/'$5,000' dari pustaka 'Talented Umum' untuk beasiswa/promo (atau pakai foto topik/kartu tipografi), lalu render ulang CQU & UniSQ.",
-   "checked_at": "2026-12-08T07:12:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1273751/indonesia-student-scholarship"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   },
   "post:2026-12-09-oa10-wsu-bed": {
    "verdict": "LOLOS",
@@ -2158,16 +2134,13 @@
    "model": "claude (QA terjadwal)"
   },
   "post:2026-w50-2": {
-   "verdict": "LOLOS",
-   "score": 3,
+   "verdict": "TOLAK",
    "reasons": [
-    "Cek ulang SUMBER_TIDAK_TERBUKA berhasil (WebFetch 10/12/2026 13:58 WIB, manukau.ac.nz): 'International fees NZD $26,780 (approx) per 120 credits', indikatif 2027, belum termasuk SSF; 3 tahun full-time 360 kredit; start dates February, July - cocok dengan caption.",
-    "NZD 13.390/semester = 26.780/2 berlabel 'sekitar' + footnote; poster rapi, logo MIT & Talented jelas (cek pagi). Tanpa rahasia bisnis/klaim jaminan."
+    "Foto memuat pimpinan King's Own Institute - tidak boleh dipakai untuk sekolah lain (pemilik 10/12/2026 17:22-17:24: segera hapus)"
    ],
-   "fix": "",
-   "checked_at": "2026-12-10T13:59:00+07:00",
-   "model": "claude (QA terjadwal)",
-   "source": "https://www.manukau.ac.nz/programme/bachelor-of-digital-technologies-level-7-with-majors-in-networking-or-software-and-web-development/"
+   "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
+   "checked_at": "2026-12-10T17:34:01+07:00",
+   "model": "claude (sesi pemilik)"
   }
  }
 }

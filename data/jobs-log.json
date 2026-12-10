@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "time": "2026-12-10T18:58:14+07:00",
+   "result": "berhasil",
+   "published": 271,
+   "held": 0,
+   "failed": [
+    {
+     "city": "London",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    },
+    {
+     "city": "Birmingham",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    },
+    {
+     "city": "Leeds",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    },
+    {
+     "city": "Edinburgh",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    },
+    {
+     "city": "München",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    }
+   ],
+   "added": 150,
+   "removed": 143
+  },
+  {
    "time": "2026-12-10T06:30:13+07:00",
    "result": "berhasil",
    "published": 264,

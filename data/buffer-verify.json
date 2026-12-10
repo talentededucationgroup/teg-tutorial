@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-10T03:14:13+00:00",
+ "checked_at": "2026-12-10T03:47:56+00:00",
  "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-10T03:10:31.567Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-10T03:44:46.017Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1762994225836741",
+   "text": "Persiapan berangkat kuliah ke Australia sebaiknya "
   },
   "facebook|reel": {
    "sentAt": "2026-12-10T03:11:02.121Z",
@@ -24,9 +24,9 @@
    "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-09T03:11:04.520Z",
-   "link": "https://www.instagram.com/p/DgtlSAQgBfA/",
-   "text": "💡 Pelajar internasional di Australia wajib punya O"
+   "sentAt": "2026-12-10T03:44:58.252Z",
+   "link": "https://www.instagram.com/p/DgwN9IjjNQa/",
+   "text": "Persiapan berangkat kuliah ke Australia sebaiknya "
   },
   "instagram|reel": {
    "sentAt": "2026-12-10T03:12:00.119Z",
@@ -34,9 +34,9 @@
    "text": "Testimoni asli siswa Talented ✈️ Persiapan kuliah "
   },
   "instagram|story": {
-   "sentAt": "2026-12-09T14:45:30.000Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4048405148472755150",
-   "text": "Tes PTE Academic diskon 10% s.d. 31 Desember 2026,"
+   "sentAt": "2026-12-10T03:15:56.202Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4048780339371186474",
+   "text": ""
   },
   "linkedin|feed": {
    "sentAt": "2026-12-10T03:10:31.517Z",
@@ -49,9 +49,9 @@
    "text": "Federation University Vice-Chancellor's Award (Sem"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-10T03:10:09.374Z",
-   "link": "https://x.com/1511766381762531332/status/2130862604570513678",
-   "text": "Tips Skor PTE Academic per Bagian (Format Terbaru "
+   "sentAt": "2026-12-10T03:44:40.179Z",
+   "link": "https://x.com/1511766381762531332/status/2130871289149530189",
+   "text": "Persiapan berangkat kuliah ke Australia: checklist"
   },
   "youtube|reel": {
    "sentAt": "2026-12-10T03:10:53.462Z",
@@ -61,7 +61,6 @@
  },
  "problems": [],
  "stale": [
-  "instagram feed: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-09T03:11:04.520Z)",
   "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-09T02:34:16.262Z)"
  ]
 }

@@ -133,6 +133,9 @@
 "post:2026-w50-1|feed|6aff3328ece6dfde5f221865",
 "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand|feed|6aff3157ece6dfde5f2203ab",
 "post:blog-aturan-kerja-part-time-pelajar-australia-new-zealand|feed|6aff319cece6dfde5f2206b4",
+"post:blog-persiapan-berangkat-kuliah-ke-australia|feed|6aff3157ece6dfde5f2203ab",
+"post:blog-persiapan-berangkat-kuliah-ke-australia|feed|6aff319cece6dfde5f2206b4",
+"post:blog-persiapan-berangkat-kuliah-ke-australia|feed|6aff3328ece6dfde5f221865",
 "program:2026-11-22:a|reel|6aff3157ece6dfde5f2203ab",
 "program:2026-11-22:a|reel|6aff319cece6dfde5f2206b4",
 "program:2026-11-22:a|reel|6aff31ffece6dfde5f220b47",
@@ -356,7 +359,7 @@
 "video:vsa-pte-promo:2026-11-30|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-11-30|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-10T03:09:45.939646+00:00",
+"last_run": "2026-12-10T03:44:23.704267+00:00",
 "last_errors": [],
 "daily": {
 "2026-12-03": {
@@ -476,14 +479,16 @@
 "6aff3375ece6dfde5f221ba3|feed": 1,
 "6aff3375ece6dfde5f221ba2|feed": 1,
 "6aff3375ece6dfde5f221ba1|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 1,
+"6aff3328ece6dfde5f221865|feed": 2,
 "6aff32d7ece6dfde5f22151d|feed": 1,
 "6aff319cece6dfde5f2206b4|story": 1,
 "6aff3157ece6dfde5f2203ab|story": 1,
 "6aff3a05ece6dfde5f22802a|reel": 1,
 "6aff31ffece6dfde5f220b47|reel": 1,
 "6aff319cece6dfde5f2206b4|reel": 1,
-"6aff3157ece6dfde5f2203ab|reel": 1
+"6aff3157ece6dfde5f2203ab|reel": 1,
+"6aff319cece6dfde5f2206b4|feed": 1,
+"6aff3157ece6dfde5f2203ab|feed": 1
 }
 },
 "waiting_review": [],

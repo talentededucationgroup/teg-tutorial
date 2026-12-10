@@ -2158,16 +2158,16 @@
    "model": "claude (QA terjadwal)"
   },
   "post:2026-w50-2": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 3,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: WebFetch halaman program manukau.ac.nz 2x ditolak (izin URL tidak terjawab di run otomatis); WebSearch allowed_domains manukau.ac.nz hanya memberi judul tanpa isi biaya. NZD 26.780/120 kredit 2027, 3 tahun, intake Feb & Jul 2027 belum terverifikasi dari sumber resmi (hanya cocok dengan data pricelist internal).",
-    "A2/D: poster rapi, logo MIT jelas, NZD 13.390/semester = 26.780/2 benar & ada footnote; foto acara Talented."
+    "Cek ulang SUMBER_TIDAK_TERBUKA berhasil (WebFetch 10/12/2026 13:58 WIB, manukau.ac.nz): 'International fees NZD $26,780 (approx) per 120 credits', indikatif 2027, belum termasuk SSF; 3 tahun full-time 360 kredit; start dates February, July - cocok dengan caption.",
+    "NZD 13.390/semester = 26.780/2 berlabel 'sekitar' + footnote; poster rapi, logo MIT & Talented jelas (cek pagi). Tanpa rahasia bisnis/klaim jaminan."
    ],
-   "fix": "Cek ulang run berikutnya; bila tetap gagal, pemilik bisa izinkan domain manukau.ac.nz untuk WebFetch.",
-   "source": "https://www.manukau.ac.nz/programme/bachelor-of-digital-technologies-level-7-with-majors-in-networking-or-software-and-web-development/",
-   "checked_at": "2026-12-10T06:41:12+07:00",
-   "model": "claude (QA terjadwal)"
+   "fix": "",
+   "checked_at": "2026-12-10T13:59:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.manukau.ac.nz/programme/bachelor-of-digital-technologies-level-7-with-majors-in-networking-or-software-and-web-development/"
   }
  }
 }

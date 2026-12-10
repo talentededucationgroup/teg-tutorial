@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10T17:36:27+07:00",
+ "version": "2026-12-10T19:05:47+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-10-150",
+   "kind": "jobs",
+   "date": "2026-12-10",
+   "priority": 1,
+   "title": {
+    "id": "💼 150 lowongan kerja luar negeri baru (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "en": "💼 150 new overseas job listings (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 150 ตำแหน่ง (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "vi": "💼 150 tin tuyển dụng nước ngoài mới (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "zh": "💼 150 个新的海外职位 (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 150 件 (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 150건 (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 150 (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "fr": "💼 150 nouvelles offres d'emploi à l'étranger (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "pt": "💼 150 novas vagas no exterior (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "es": "💼 150 nuevas ofertas de empleo en el extranjero (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "de": "💼 150 neue Stellenangebote im Ausland (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "it": "💼 150 nuove offerte di lavoro all'estero (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "nl": "💼 150 nieuwe vacatures in het buitenland (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)",
+    "ru": "💼 150 новых вакансий за рубежом (Germany, Canada, Australia, United Kingdom, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-10-182",
    "kind": "jobs",
@@ -2738,45 +2763,6 @@
     "english_test": "Sesuai syarat kampus Jepang",
     "deadline": "",
     "notes": "Tidak bisa dilamar perorangan ke JASSO: kampus Jepang yang mengajukan, seleksi oleh kampus. Tanyakan ke kantor urusan internasional kampus asal di Indonesia apakah punya perjanjian pertukaran dengan kampus Jepang. Buku JASSO 2026-2027."
-   }
-  },
-  {
-   "id": "scholarship:jp-inpex-scholarship-indonesia",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: INPEX Scholarship (Indonesia)",
-    "en": "🎓 New scholarship: INPEX Scholarship (Indonesia)",
-    "th": "🎓 ทุนใหม่: INPEX Scholarship (Indonesia)",
-    "vi": "🎓 Học bổng mới: INPEX Scholarship (Indonesia)",
-    "zh": "🎓 新奖学金：INPEX Scholarship (Indonesia)",
-    "ja": "🎓 新しい奨学金：INPEX Scholarship (Indonesia)",
-    "ko": "🎓 새 장학금: INPEX Scholarship (Indonesia)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ INPEX Scholarship (Indonesia)",
-    "fr": "🎓 Nouvelle bourse : INPEX Scholarship (Indonesia)",
-    "pt": "🎓 Nova bolsa: INPEX Scholarship (Indonesia)",
-    "es": "🎓 Nueva beca: INPEX Scholarship (Indonesia)",
-    "de": "🎓 Neues Stipendium: INPEX Scholarship (Indonesia)",
-    "it": "🎓 Nuova borsa: INPEX Scholarship (Indonesia)",
-    "nl": "🎓 Nieuwe beurs: INPEX Scholarship (Indonesia)",
-    "ru": "🎓 Новая стипендия: INPEX Scholarship (Indonesia)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=INPEX%20Scholarship%20%28Indonesia%29",
-   "country": "Jepang",
-   "provider": "INPEX Scholarship Foundation",
-   "source": "https://www.inpex-s.com/en/scholarship-program/index.php",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Biaya ujian, masuk & kuliah penuh, tunjangan bulanan, tiket PP Indonesia-Jepang, uang kedatangan JPY 60.000, biaya belajar bahasa Jepang sebelum berangkat",
-    "amount": "JPY 160.000/bulan",
-    "eligibility": "WNI, usia di bawah 30 tahun, lulusan fakultas STEM universitas besar di Indonesia dengan IPK min. 3,0, ingin S2 bidang STEM di pascasarjana Jepang; wajib Letter of Acceptance (LOA) dari calon profesor pembimbing.",
-    "english_test": "Lihat Application Guidelines INPEX",
-    "deadline": "",
-    "notes": "Beasiswa 2027 sudah ditutup (pengumuman yayasan 31/10/2026); pedoman & formulir 2027 terbit 1/7/2026. Kuota Indonesia maks. 4 orang. Jadwal beasiswa 2028 belum diumumkan. Buku JASSO 2026-2027 mencatat periode lamaran 1 Agustus - 31 Oktober, langsung ke yayasan; hubungi calon profesor pembimbing lebih dulu."
    }
   }
  ]

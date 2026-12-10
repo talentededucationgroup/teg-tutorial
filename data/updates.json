@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T04:01:06+07:00",
+ "version": "2026-12-11T06:24:09+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,43 @@
   }
  },
  "items": [
+  {
+   "id": "news:gb-hc791-settlement-10-years-2027-01-27",
+   "kind": "news",
+   "date": "2026-12-10",
+   "priority": 2,
+   "title": {
+    "id": "📰 Inggris: masa menuju settlement (ILR) jadi 10 tahun mulai 27 Jan 2027, penting untuk kerja setelah lulus",
+    "en": "📰 UK: standard qualifying period for settlement (ILR) rises to 10 years from 27 Jan 2027, key for post-study work plans",
+    "th": "📰 สหราชอาณาจักร: ระยะเวลาขอ settlement (ILR) เพิ่มเป็น 10 ปี ตั้งแต่ 27 ม.ค. 2027 สำคัญต่อแผนทำงานหลังเรียนจบ",
+    "vi": "📰 Anh: thời gian tiêu chuẩn để xin settlement (ILR) tăng lên 10 năm từ 27/1/2027, quan trọng với kế hoạch làm việc sau tốt nghiệp",
+    "zh": "📰 英国：自2027年1月27日起，申请 settlement（ILR）的标准年限增至10年，影响毕业后工作规划",
+    "ja": "📰 英国：2027年1月27日から settlement（ILR）の標準要件期間が10年に、卒業後の就労計画に影響",
+    "ko": "📰 영국: 2027년 1월 27일부터 settlement(ILR) 기본 요건 기간 10년으로 연장, 졸업 후 취업 계획에 중요",
+    "km": "📰 ចក្រភពអង់គ្លេស៖ រយៈពេលស្តង់ដារសម្រាប់ settlement (ILR) កើនដល់ 10 ឆ្នាំ ចាប់ពី 27 មករា 2027 សំខាន់សម្រាប់ផែនការការងារក្រោយបញ្ចប់ការសិក្សា",
+    "fr": "📰 Royaume-Uni : la durée standard pour le settlement (ILR) passe à 10 ans dès le 27 janv. 2027, important pour travailler après les études",
+    "pt": "📰 Reino Unido: prazo padrão para settlement (ILR) sobe para 10 anos a partir de 27/1/2027, importante para planos de trabalho pós-estudo",
+    "es": "📰 Reino Unido: el plazo estándar para el settlement (ILR) sube a 10 años desde el 27/1/2027, clave para trabajar tras los estudios",
+    "de": "📰 Großbritannien: Regelfrist für Settlement (ILR) steigt ab 27.1.2027 auf 10 Jahre – wichtig für Arbeitspläne nach dem Studium",
+    "it": "📰 Regno Unito: il periodo standard per il settlement (ILR) sale a 10 anni dal 27/1/2027, importante per lavorare dopo gli studi",
+    "nl": "📰 VK: standaardtermijn voor settlement (ILR) wordt 10 jaar vanaf 27-1-2027, belangrijk voor werkplannen na de studie",
+    "ru": "📰 Великобритания: стандартный срок для settlement (ILR) с 27.01.2027 увеличивается до 10 лет — важно для планов работы после учёбы"
+   },
+   "tab": "news",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "country": "GB",
+   "source": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
+   "category": "policy",
+   "effective": "2027-01-27",
+   "fee_checked": "2026-12-11",
+   "card": {
+    "headline": "SETTLEMENT INGGRIS JADI 10 TAHUN",
+    "hero": "10 tahun"
+   },
+   "facts": {
+    "summary": "Kerja di Inggris setelah lulus kini perlu rencana lebih panjang: Statement of Changes HC 791 yang diajukan ke Parlemen pada 10 Des 2026 menaikkan masa standar menuju settlement (ILR) dari 5 menjadi 10 tahun mulai 27 Jan 2027, dan Skilled Worker umumnya berada di jalur 10 tahun. Jalur 5 tahun masih tersedia untuk Skilled Worker bergaji minimal GBP 50.271 dari sponsor atau posisi layanan publik tertentu (RQF 6 ke atas), dan permohonan wajib diajukan dalam 28 hari setelah 5 tahun terpenuhi. HC 791 tidak mengubah syarat visa Student maupun Graduate; rincian bisa berubah, jadi cek GOV.UK sebelum membuat rencana."
+   }
+  },
   {
    "id": "jobs:2026-12-10-150",
    "kind": "jobs",
@@ -2720,49 +2757,6 @@
     "english_test": "Japanese Studies: kemampuan bahasa Jepang. Teacher Training: bahasa Inggris atau Jepang",
     "deadline": "",
     "notes": "Japanese Studies s.d. 1 tahun; Teacher Training 1,5 tahun (termasuk 6 bulan bahasa Jepang). Halaman Teacher Training: id.emb-japan.go.jp/sch_tt.html. Buku JASSO 2026-2027: rekrutmen jalur Kedubes sekitar Desember, tiba September/Oktober tahun berikutnya. Halaman Kedubes (dicek 24/11/2026) baru memuat siklus 2024 (registrasi 27 Desember 2023 - 22 Januari 2024); jadwal siklus berikutnya belum diumumkan."
-   }
-  },
-  {
-   "id": "scholarship:jp-jasso-student-exchange-support",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "en": "🎓 New scholarship: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "th": "🎓 ทุนใหม่: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "vi": "🎓 Học bổng mới: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "zh": "🎓 新奖学金：JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "ja": "🎓 新しい奨学金：JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "ko": "🎓 새 장학금: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "fr": "🎓 Nouvelle bourse : JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "pt": "🎓 Nova bolsa: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "es": "🎓 Nueva beca: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "de": "🎓 Neues Stipendium: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "it": "🎓 Nuova borsa: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "nl": "🎓 Nieuwe beurs: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
-    "ru": "🎓 Новая стипендия: JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=JASSO%20Student%20Exchange%20Support%20Program%20%28Scholarship%20for%20Study%20in%20Japan%20under%20Agreement%29",
-   "country": "Jepang",
-   "provider": "JASSO (Japan Student Services Organization)",
-   "source": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/ukeire.html",
-   "facts": {
-    "levels": [
-     "Diploma/Vokasi",
-     "S1",
-     "S2",
-     "S3",
-     "Short course/Non-gelar"
-    ],
-    "coverage": "Tunjangan bulanan selama program pertukaran 8 hari s.d. 1 tahun",
-    "amount": "JPY 80.000/bulan",
-    "eligibility": "Mahasiswa aktif kampus asal (termasuk Indonesia; semua negara yang punya hubungan diplomatik dengan Jepang) yang diterima kampus Jepang lewat perjanjian pertukaran; prestasi akademik & pribadi baik, butuh dukungan biaya, kembali dan menyelesaikan studi di kampus asal; tidak menerima beasiswa lain di atas JPY 80.000/bulan.",
-    "english_test": "Sesuai syarat kampus Jepang",
-    "deadline": "",
-    "notes": "Tidak bisa dilamar perorangan ke JASSO: kampus Jepang yang mengajukan, seleksi oleh kampus. Tanyakan ke kantor urusan internasional kampus asal di Indonesia apakah punya perjanjian pertukaran dengan kampus Jepang. Buku JASSO 2026-2027."
    }
   }
  ]

@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 251,
-   "date": "2026-11-27",
-   "key": "trust:2026-11-27",
-   "file": "Talented Australia Promo November 2026.png",
-   "provider": "-",
-   "layout": "K",
-   "palette": "N10",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + harga besar di bawah",
-   "photo": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "v": 13,
-   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "font": "mont",
-   "deco": "stripes",
-   "cta": "split",
-   "sig": "9613fefe3cc6",
-   "rendered_at": "2026-11-27T19:08:00+07:00"
-  },
-  {
    "no": 252,
    "date": "2026-11-27",
    "key": "mix:2026-11-27:kami",
@@ -5707,6 +5688,25 @@
    "cta": "ticket",
    "sig": "30242deb5000",
    "rendered_at": "2026-12-11T04:01:19+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-10",
+   "key": "news:gb-hc791-settlement-10-years-2027-01-27",
+   "file": "Talented Inggris Info Visa Desember 2026 2.png",
+   "provider": "-",
+   "layout": "E",
+   "palette": "N5",
+   "format": "Feed 4:5",
+   "layout_name": "Majalah/editorial",
+   "photo": "Foto: Scottish Government / Wikimedia Commons, CC BY 2.0",
+   "v": 13,
+   "credit": "Foto: Scottish Government / Wikimedia Commons, CC BY 2.0",
+   "font": "mont",
+   "deco": "blob",
+   "cta": "pill",
+   "sig": "281c08b5f319",
+   "rendered_at": "2026-12-11T06:24:18+07:00"
   }
  ]
 }

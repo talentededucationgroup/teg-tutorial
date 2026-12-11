@@ -1,6 +1,6 @@
 {
- "version": "2026-12-11",
- "updated_at": "2026-12-11T06:50:00+07:00",
+ "version": "2026-12-12",
+ "updated_at": "2026-12-12T06:45:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -374,6 +374,63 @@
  ],
  "rules": "Hanya berita dengan link sumber resmi pemerintah/sekolah (official=true) yang boleh menjadi sumber utama; link media hanya pelengkap. BOLEH memuat usulan, konsultasi publik, rencana pemerintah yang terbukti dari dokumen/halaman resmi (status consultation/proposed) - wajib tampil label status & tanggal tutup (deadline) bila ada; jangan ditulis seolah sudah berlaku. Field: date = tanggal terbit/pengumuman, effective_date = tanggal berlaku (bila ada), deadline = tanggal tutup konsultasi. Urut tanggal terbaru. Arsipkan item > 12 bulan kecuali masih relevan. Semua teks 15 bahasa (id,en,th,vi,zh,ja,ko,km,fr,pt,es,de,it,nl,ru); cadangan en. Jangan memuat nama master agent atau info internal.",
  "items": [
+  {
+   "id": "au-ie-skills-framework-transfer-visa-2026-12-10",
+   "date": "2026-12-10",
+   "effective": null,
+   "effective_date": null,
+   "deadline": null,
+   "country": "AU",
+   "category": "policy",
+   "status": "announced",
+   "social": false,
+   "title": {
+    "id": "Australia: kerangka pendidikan internasional terbit, visa khusus pindah sekolah mulai pertengahan 2027",
+    "en": "Australia: international education framework released, dedicated student transfer visa stream from mid-2027",
+    "th": "ออสเตรเลีย: เผยแพร่กรอบยุทธศาสตร์การศึกษานานาชาติ วีซ่าเฉพาะสำหรับย้ายสถานศึกษาเริ่มกลางปี 2027",
+    "vi": "Úc: công bố khung chiến lược giáo dục quốc tế, luồng visa chuyển trường riêng từ giữa năm 2027",
+    "zh": "澳大利亚：发布国际教育战略框架，2027年年中起设立专门的学生转校签证类别",
+    "ja": "オーストラリア：国際教育戦略フレームワーク公表、2027年半ばから転校専用の学生ビザ区分を導入へ",
+    "ko": "호주: 국제교육 전략 프레임워크 발표, 2027년 중반부터 전학 전용 학생비자 스트림 도입",
+    "km": "អូស្ត្រាលី៖ ចេញក្របខ័ណ្ឌយុទ្ធសាស្ត្រអប់រំអន្តរជាតិ ស្ទ្រីមទិដ្ឋាការសម្រាប់ផ្លាស់សាលាចាប់ពីពាក់កណ្តាលឆ្នាំ 2027",
+    "fr": "Australie : cadre stratégique de l'éducation internationale publié, volet de visa dédié aux transferts d'établissement dès mi-2027",
+    "pt": "Austrália: publicado quadro estratégico de educação internacional, fluxo de visto para transferência de escola a partir de meados de 2027",
+    "es": "Australia: publicado el marco estratégico de educación internacional, vía de visado para cambio de centro desde mediados de 2027",
+    "de": "Australien: Strategierahmen für internationale Bildung veröffentlicht, eigener Visumstrang für Schulwechsel ab Mitte 2027",
+    "it": "Australia: pubblicato il quadro strategico per l'istruzione internazionale, flusso di visto per il cambio di istituto da metà 2027",
+    "nl": "Australië: strategisch kader internationaal onderwijs gepubliceerd, aparte visumstroom voor schoolwissel vanaf medio 2027",
+    "ru": "Австралия: опубликована стратегическая рамка международного образования, отдельный поток визы для смены учебного заведения с середины 2027 года"
+   },
+   "summary": {
+    "id": "Pemerintah Australia merilis International Education and Skills Strategic Framework pada 10 Des 2026, yang menyebut aliran visa pelajar Australia khusus untuk pindah sekolah (student transfer visa stream) akan diperkenalkan mulai pertengahan 2027 untuk mengatur perpindahan provider di dalam Australia. Pemerintah juga akan menjajaki insentif bagi pelajar dan lulusan internasional yang belajar dan bekerja di daerah regional yang kekurangan tenaga kerja, dimulai dari Northern Territory dan Tasmania; diskon biaya visa untuk Northern Territory baru berupa usulan Charles Darwin University, belum keputusan pemerintah. Rincian dan tanggal berlaku belum diumumkan, BELUM berlaku dan bisa berubah.",
+    "en": "The Australian Government released the International Education and Skills Strategic Framework on 10 Dec 2026, stating that a dedicated student transfer visa stream will be introduced from mid-2027 to regulate onshore provider transfers. The government will also explore incentives for international students and graduates to study and work in regional skills-shortage areas, starting with the Northern Territory and Tasmania; a discounted visa fee for the Northern Territory is only a proposal from Charles Darwin University, not a government decision. Details and start dates have not been announced; this is NOT yet in force and may change.",
+    "th": "รัฐบาลออสเตรเลียเผยแพร่ International Education and Skills Strategic Framework เมื่อ 10 ธ.ค. 2026 ระบุว่าจะมี student transfer visa stream สำหรับการย้ายสถานศึกษาภายในออสเตรเลียตั้งแต่กลางปี 2027 รัฐบาลจะศึกษามาตรการจูงใจให้นักเรียนและผู้สำเร็จการศึกษานานาชาติเรียนและทำงานในพื้นที่ภูมิภาคที่ขาดแคลนแรงงาน เริ่มจาก Northern Territory และ Tasmania ส่วนส่วนลดค่าวีซ่าสำหรับ Northern Territory เป็นเพียงข้อเสนอของ Charles Darwin University ยังไม่ใช่การตัดสินใจของรัฐบาล รายละเอียดและวันเริ่มต้นยังไม่ประกาศ ยังไม่มีผลบังคับใช้และอาจเปลี่ยนแปลง",
+    "vi": "Chính phủ Úc công bố International Education and Skills Strategic Framework ngày 10/12/2026, cho biết một student transfer visa stream riêng sẽ được áp dụng từ giữa năm 2027 để quản lý việc chuyển trường trong nước Úc. Chính phủ cũng sẽ nghiên cứu ưu đãi để sinh viên và người tốt nghiệp quốc tế học tập, làm việc tại vùng thiếu hụt lao động, bắt đầu với Northern Territory và Tasmania; giảm phí visa cho Northern Territory mới chỉ là đề xuất của Charles Darwin University, chưa phải quyết định của chính phủ. Chi tiết và ngày áp dụng chưa được công bố; CHƯA có hiệu lực và có thể thay đổi.",
+    "zh": "澳大利亚政府于2026年12月10日发布 International Education and Skills Strategic Framework，表示将自2027年年中起设立专门的 student transfer visa stream，以规范在澳境内更换教育机构。政府还将研究激励措施，鼓励国际学生和毕业生到技能短缺的地区学习和工作，首先从 Northern Territory 和 Tasmania 开始；Northern Territory 签证费折扣目前仅是 Charles Darwin University 的提议，并非政府决定。细节和生效日期尚未公布，目前尚未生效且可能变化。",
+    "ja": "オーストラリア政府は2026年12月10日に International Education and Skills Strategic Framework を公表し、豪州国内での教育機関変更を管理するため、2027年半ばから専用の student transfer visa stream を導入するとしました。政府は、留学生・卒業生が人材不足の地方で学び働くための優遇策を Northern Territory と Tasmania から検討します。Northern Territory 向けのビザ料金割引は Charles Darwin University の提案にすぎず、政府決定ではありません。詳細と開始日は未発表で、まだ施行されておらず変更の可能性があります。",
+    "ko": "호주 정부는 2026년 12월 10일 International Education and Skills Strategic Framework를 발표하고, 호주 내 교육기관 이동을 관리하기 위해 2027년 중반부터 전용 student transfer visa stream을 도입한다고 밝혔습니다. 정부는 또 유학생과 졸업생이 인력이 부족한 지방에서 공부하고 일하도록 하는 인센티브를 Northern Territory와 Tasmania부터 검토합니다. Northern Territory 비자 수수료 할인은 Charles Darwin University의 제안일 뿐 정부 결정이 아닙니다. 세부 내용과 시행일은 발표되지 않았으며 아직 시행 전이고 변경될 수 있습니다.",
+    "km": "រដ្ឋាភិបាលអូស្ត្រាលីបានចេញ International Education and Skills Strategic Framework នៅថ្ងៃទី 10 ធ្នូ 2026 ដោយបញ្ជាក់ថា student transfer visa stream ដាច់ដោយឡែកនឹងត្រូវដាក់ឱ្យប្រើចាប់ពីពាក់កណ្តាលឆ្នាំ 2027 ដើម្បីគ្រប់គ្រងការផ្លាស់ប្តូរគ្រឹះស្ថានសិក្សាក្នុងប្រទេសអូស្ត្រាលី។ រដ្ឋាភិបាលក៏នឹងសិក្សាការលើកទឹកចិត្តសម្រាប់និស្សិត និងអ្នកបញ្ចប់ការសិក្សាអន្តរជាតិ ឱ្យសិក្សា និងធ្វើការនៅតំបន់ខ្វះកម្លាំងពលកម្ម ចាប់ផ្តើមពី Northern Territory និង Tasmania; ការបញ្ចុះតម្លៃថ្លៃទិដ្ឋាការសម្រាប់ Northern Territory គ្រាន់តែជាសំណើរបស់ Charles Darwin University មិនមែនជាការសម្រេចរបស់រដ្ឋាភិបាលទេ។ ព័ត៌មានលម្អិត និងកាលបរិច្ឆេទចាប់ផ្តើមមិនទាន់ប្រកាស មិនទាន់មានប្រសិទ្ធភាព ហើយអាចផ្លាស់ប្តូរ។",
+    "fr": "Le gouvernement australien a publié l'International Education and Skills Strategic Framework le 10 déc. 2026, indiquant qu'un student transfer visa stream dédié sera introduit dès mi-2027 pour encadrer les changements d'établissement en Australie. Le gouvernement étudiera aussi des incitations pour que les étudiants et diplômés internationaux étudient et travaillent dans les régions en pénurie de main-d'œuvre, en commençant par le Northern Territory et la Tasmanie ; une réduction des frais de visa pour le Northern Territory n'est qu'une proposition de Charles Darwin University, pas une décision gouvernementale. Les détails et dates ne sont pas annoncés ; ce n'est PAS encore en vigueur et cela peut changer.",
+    "pt": "O governo australiano publicou o International Education and Skills Strategic Framework em 10/12/2026, informando que um student transfer visa stream dedicado será introduzido a partir de meados de 2027 para regular transferências de instituição dentro da Austrália. O governo também vai estudar incentivos para estudantes e graduados internacionais estudarem e trabalharem em regiões com falta de mão de obra, começando pelo Northern Territory e pela Tasmânia; o desconto na taxa de visto para o Northern Territory é apenas uma proposta da Charles Darwin University, não uma decisão do governo. Detalhes e datas ainda não foram anunciados; AINDA não está em vigor e pode mudar.",
+    "es": "El Gobierno australiano publicó el International Education and Skills Strategic Framework el 10/12/2026, indicando que se introducirá un student transfer visa stream específico desde mediados de 2027 para regular los cambios de institución dentro de Australia. El Gobierno también estudiará incentivos para que estudiantes y graduados internacionales estudien y trabajen en regiones con escasez de mano de obra, empezando por el Northern Territory y Tasmania; el descuento en la tasa de visado para el Northern Territory es solo una propuesta de Charles Darwin University, no una decisión del Gobierno. Los detalles y fechas no se han anunciado; AÚN no está en vigor y puede cambiar.",
+    "de": "Die australische Regierung hat am 10.12.2026 das International Education and Skills Strategic Framework veröffentlicht; demnach wird ab Mitte 2027 ein eigener student transfer visa stream eingeführt, um Wechsel der Bildungseinrichtung innerhalb Australiens zu regeln. Zudem will die Regierung Anreize prüfen, damit internationale Studierende und Absolventen in regionalen Gebieten mit Fachkräftemangel studieren und arbeiten, beginnend mit dem Northern Territory und Tasmanien; eine ermäßigte Visumgebühr für das Northern Territory ist nur ein Vorschlag der Charles Darwin University, keine Regierungsentscheidung. Details und Starttermine sind noch nicht bekannt; die Regelung gilt NOCH NICHT und kann sich ändern.",
+    "it": "Il governo australiano ha pubblicato l'International Education and Skills Strategic Framework il 10/12/2026, indicando che da metà 2027 sarà introdotto uno student transfer visa stream dedicato per regolare i cambi di istituto all'interno dell'Australia. Il governo valuterà anche incentivi affinché studenti e laureati internazionali studino e lavorino nelle aree regionali con carenza di manodopera, a partire dal Northern Territory e dalla Tasmania; lo sconto sulla tassa del visto per il Northern Territory è solo una proposta della Charles Darwin University, non una decisione del governo. Dettagli e date non sono stati annunciati; NON è ancora in vigore e può cambiare.",
+    "nl": "De Australische overheid publiceerde op 10-12-2026 het International Education and Skills Strategic Framework, waarin staat dat vanaf medio 2027 een aparte student transfer visa stream wordt ingevoerd om overstappen naar een andere instelling binnen Australië te reguleren. De overheid onderzoekt ook stimulansen voor internationale studenten en afgestudeerden om te studeren en werken in regionale gebieden met personeelstekorten, te beginnen met het Northern Territory en Tasmanië; korting op de visumkosten voor het Northern Territory is alleen een voorstel van Charles Darwin University, geen overheidsbesluit. Details en ingangsdata zijn nog niet bekend; dit geldt NOG NIET en kan veranderen.",
+    "ru": "Правительство Австралии 10.12.2026 опубликовало International Education and Skills Strategic Framework, где говорится, что с середины 2027 года будет введён отдельный student transfer visa stream для регулирования перехода в другое учебное заведение внутри Австралии. Правительство также изучит стимулы для иностранных студентов и выпускников учиться и работать в регионах с дефицитом кадров, начиная с Northern Territory и Тасмании; скидка на визовый сбор для Northern Territory — лишь предложение Charles Darwin University, а не решение правительства. Детали и сроки не объявлены; мера ЕЩЁ НЕ действует и может измениться."
+   },
+   "links": [
+    {
+     "label": "Department of Education - International Education and Skills Strategic Framework (10 Dec 2026)",
+     "url": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework",
+     "official": true
+    },
+    {
+     "label": "Department of Education - Framework document (PDF), hlm. 15 & 27",
+     "url": "https://www.education.gov.au/download/20999/international-education-and-skills-strategic-framework-document/46665/document/pdf",
+     "official": true
+    }
+   ]
+  },
   {
    "id": "gb-hc791-settlement-10-years-2027-01-27",
    "date": "2026-12-10",
@@ -1644,7 +1701,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

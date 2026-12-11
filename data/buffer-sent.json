@@ -109,12 +109,15 @@
 "post:2026-12-04-panduan-studi|feed|6aff3328ece6dfde5f221865",
 "post:2026-12-09-oa10-wsu-bed|feed|6aff3157ece6dfde5f2203ab",
 "post:2026-12-09-oa10-wsu-bed|feed|6aff319cece6dfde5f2206b4",
+"post:2026-12-10-oa10-cdu-ess|feed|6aff3157ece6dfde5f2203ab",
+"post:2026-12-10-oa10-cdu-ess|feed|6aff319cece6dfde5f2206b4",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff32d7ece6dfde5f22151d",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff3328ece6dfde5f221865",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff3375ece6dfde5f221ba1",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff3375ece6dfde5f221ba2",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff3375ece6dfde5f221ba3",
 "post:2026-12-10-oa10-cdu-ess|feed|6aff3375ece6dfde5f221ba4",
+"post:2026-12-10-promo-pte-10|feed|6aff3328ece6dfde5f221865",
 "post:2026-w47-ais|feed|6aff3157ece6dfde5f2203ab",
 "post:2026-w47-ais|feed|6aff319cece6dfde5f2206b4",
 "post:2026-w47-ais|feed|6aff32d7ece6dfde5f22151d",
@@ -373,11 +376,8 @@
 "video:vsa-pte-promo:2026-11-30|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-11-30|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-11T00:03:15.149667+00:00",
-"last_errors": [
-"story/facebook/video:kings-pakkapong:2026-12-09: Invalid post: Video must be no longer than 1m 30s for Facebook Stories.",
-"story/instagram/video:kings-pakkapong:2026-12-09: Invalid post: Video must be no longer than 1m 1s for Instagram Stories."
-],
+"last_run": "2026-12-11T00:09:26.552358+00:00",
+"last_errors": [],
 "daily": {
 "2026-12-04": {
 "6aff3a05ece6dfde5f22802a|reel": 1,
@@ -502,8 +502,10 @@
 "6aff3375ece6dfde5f221ba3|feed": 1,
 "6aff3375ece6dfde5f221ba2|feed": 1,
 "6aff3375ece6dfde5f221ba1|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 1,
-"6aff32d7ece6dfde5f22151d|feed": 1
+"6aff3328ece6dfde5f221865|feed": 2,
+"6aff32d7ece6dfde5f22151d|feed": 1,
+"6aff319cece6dfde5f2206b4|feed": 1,
+"6aff3157ece6dfde5f2203ab|feed": 1
 }
 },
 "waiting_review": [

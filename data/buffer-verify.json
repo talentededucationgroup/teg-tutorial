@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-11T00:07:57+00:00",
+ "checked_at": "2026-12-11T00:12:55+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-11T00:04:16.902Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-11T00:09:43.643Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1764046689064828",
+   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "facebook|reel": {
    "sentAt": "2026-12-11T00:03:55.757Z",
@@ -24,14 +24,14 @@
    "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "instagram|feed": {
-   "sentAt": "2026-12-10T06:57:16.911Z",
-   "link": "https://www.instagram.com/p/Dgwj9tcEakR/",
-   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
+   "sentAt": "2026-12-11T00:09:52.607Z",
+   "link": "https://www.instagram.com/p/DgyaI5tjkH7/",
+   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "instagram|reel": {
-   "sentAt": "2026-12-10T03:12:00.119Z",
-   "link": "https://www.instagram.com/reel/DgwKGR7BGC8/",
-   "text": "Testimoni asli siswa Talented ✈️ Persiapan kuliah "
+   "sentAt": "2026-12-11T00:08:06.459Z",
+   "link": "https://www.instagram.com/reel/DgyZx59MCOW/",
+   "text": "Pakkapong dari Thailand berbagi pengalaman jadi si"
   },
   "instagram|story": {
    "sentAt": "2026-12-11T00:07:57.157Z",
@@ -49,9 +49,9 @@
    "text": "Western Australian Premier's University Scholarshi"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-11T00:04:46.846Z",
-   "link": "https://x.com/1511766381762531332/status/2131178341067563044",
-   "text": "Bachelor of Exercise and Sport Science di CDU: AUD"
+   "sentAt": "2026-12-11T00:09:54.592Z",
+   "link": "https://x.com/1511766381762531332/status/2131179631768158254",
+   "text": "Promo PTE Academic diskon 10% di Indonesia s.d. 31"
   },
   "youtube|reel": {
    "sentAt": "2026-12-11T00:03:42.381Z",

@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-10T23:29:56+00:00",
+ "checked_at": "2026-12-11T00:07:57+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-10T06:57:04.481Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1763137642489066",
-   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
+   "sentAt": "2026-12-11T00:04:16.902Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-10T03:11:02.121Z",
-   "link": "https://www.facebook.com/reel/1863348094796899/",
-   "text": "Testimoni asli siswa Talented ✈️ Persiapan kuliah "
+   "sentAt": "2026-12-11T00:03:55.757Z",
+   "link": "https://www.facebook.com/reel/1817466629512863/",
+   "text": "Pakkapong dari Thailand berbagi pengalaman jadi si"
   },
   "facebook|story": {
    "sentAt": "2026-12-10T03:10:31.567Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-10T03:10:07.259Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpKTHZueFlRNF8xdFBsV0xVNjd2cXJ3",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-11T00:04:44.496Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDp6RFgycHE5TTBSNU1XelZmYTQzUmh3",
+   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "instagram|feed": {
    "sentAt": "2026-12-10T06:57:16.911Z",
@@ -34,29 +34,29 @@
    "text": "Testimoni asli siswa Talented ✈️ Persiapan kuliah "
   },
   "instagram|story": {
-   "sentAt": "2026-12-10T03:15:56.202Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4048780339371186474",
+   "sentAt": "2026-12-11T00:07:57.157Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4049412483435662614",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-10T03:10:31.517Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7536628386429972481",
-   "text": "📝 Dari blog Talented: Tips Skor PTE Academic per B"
+   "sentAt": "2026-12-11T00:05:09.063Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7536944123400876033",
+   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-10T03:11:23.615Z",
-   "link": "https://tiktok.com/@talented.education/video/7717507510789328180",
-   "text": "Federation University Vice-Chancellor's Award (Sem"
+   "sentAt": "2026-12-11T00:05:01.023Z",
+   "link": "https://tiktok.com/@talented.education/video/7717830432892488961",
+   "text": "Western Australian Premier's University Scholarshi"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-10T03:44:40.179Z",
-   "link": "https://x.com/1511766381762531332/status/2130871289149530189",
-   "text": "Persiapan berangkat kuliah ke Australia: checklist"
+   "sentAt": "2026-12-11T00:04:46.846Z",
+   "link": "https://x.com/1511766381762531332/status/2131178341067563044",
+   "text": "Bachelor of Exercise and Sport Science di CDU: AUD"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-10T03:10:53.462Z",
-   "link": "https://www.youtube.com/shorts/Y1TYKVOVn2Q",
-   "text": "Federation University Vice-Chancellor's Award (Sem"
+   "sentAt": "2026-12-11T00:03:42.381Z",
+   "link": "https://www.youtube.com/shorts/pVt3cChcg-0",
+   "text": "Western Australian Premier's University Scholarshi"
   }
  },
  "problems": [],

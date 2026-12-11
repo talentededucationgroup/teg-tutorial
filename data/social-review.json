@@ -2169,6 +2169,33 @@
    "checked_at": "2026-12-11T07:20:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "post:2026-12-11-oa10-torrens-mba": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: torrens.edu.au halaman MBA (dibuka 11/12/2026): 1,5 tahun full time, kampus termasuk Adelaide, 'Course fees can be paid across three study periods', merujuk 2026 International Fee Schedule (halaman tuition-fees hanya menautkan jadwal 2026). PDF fee schedule (cdn.intelligencebank.com) tidak terbuka (izin tidak dijawab) -> dicek dari salinan resmi Torrens INT 2026 Fee Schedule Sept26 V24 (teg-internal/sources): MBA CRICOS 095353M, Adelaide, 1,5 th, 12 subject x AUD 4.500, annual AUD 36.000, total AUD 54.000 - cocok.",
+    "AUTO-KOREKSI: caption & footnote poster diberi label biaya 2026 + 'Torrens bisa menaikkan biaya tiap tahun kalender' + link Ketentuan resmi (commit e210d01); poster baru 07:03 dicek: label 'Biaya 2026' tampil, foto booth Talented 'Study in Australia' sesuai konten AU.",
+    "B/C: tanpa rahasia/klaim jaminan. E: 3 hashtag; baris 'Download app Talented' muncul 2x (CTA arahan pemilik + footer) - kosmetik.",
+    "F: 3 - harga resmi jelas, pengganti OA-10 yang disetujui pemilik."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-11T07:12:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.torrens.edu.au/courses/business/master-of-business-administration-mba"
+  },
+  "site:2026-12-11:site-07": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "AUTO-KOREKSI: footnote '*Gratis.' membingungkan di bawah hero 'GRATIS*' -> diganti '*Syarat gratis berbeda tiap kampus.' (data/site-promo.json, commit e210d01); poster baru 07:03 dicek, teks tidak terpotong.",
+    "A/B/C: tanpa angka; klaim 'banyak kampus jemput gratis' diberi syarat; tanpa rahasia.",
+    "F: 2 - promo fitur website generik."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-11T07:12:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

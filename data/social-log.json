@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 255,
-   "date": "2026-11-27",
-   "key": "program:2026-11-26:a",
-   "file": "Talented CIM Promo November 2026.png",
-   "provider": "CIM",
-   "layout": "D",
-   "palette": "N11",
-   "format": "Feed 4:5",
-   "layout_name": "Tipografi + foto miring",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "poppins",
-   "deco": "dots",
-   "cta": "pill",
-   "sig": "a94aaa542dbd",
-   "rendered_at": "2026-11-27T23:00:23+07:00"
-  },
-  {
    "no": 256,
    "date": "2026-11-27",
    "key": "program:2026-11-26:n",
@@ -5707,6 +5688,25 @@
    "cta": "pill",
    "sig": "4241b5b434c2",
    "rendered_at": "2026-12-12T06:24:56+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-11",
+   "key": "scholarship:se-kth-scholarship-2027|open",
+   "file": "Talented KTH Royal Institute Beasiswa Desember 2026.png",
+   "provider": "KTH Royal Institute",
+   "layout": "I",
+   "palette": "N6",
+   "format": "Feed 4:5",
+   "layout_name": "Foto lingkaran + blok warna",
+   "photo": "Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0",
+   "v": 13,
+   "credit": "Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0",
+   "font": "mont",
+   "deco": "blob",
+   "cta": "split",
+   "sig": "419d94d0e13d",
+   "rendered_at": "2026-12-12T06:29:45+07:00"
   }
  ]
 }

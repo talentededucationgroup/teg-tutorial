@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T06:24:50+07:00",
+ "version": "2026-12-12T06:29:39+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:se-kth-scholarship-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-12",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "en": "🎓 Scholarship open: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "th": "🎓 เปิดรับทุน: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "vi": "🎓 Học bổng đang mở: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "zh": "🎓 奖学金开放申请：KTH Scholarship 2027 (deadline 2027-01-15)",
+    "ja": "🎓 奨学金募集中：KTH Scholarship 2027 (deadline 2027-01-15)",
+    "ko": "🎓 장학금 모집 중: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ KTH Scholarship 2027 (deadline 2027-01-15)",
+    "fr": "🎓 Bourse ouverte : KTH Scholarship 2027 (deadline 2027-01-15)",
+    "pt": "🎓 Bolsa aberta: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "es": "🎓 Beca abierta: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "de": "🎓 Stipendium offen: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "it": "🎓 Borsa aperta: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "nl": "🎓 Beurs open: KTH Scholarship 2027 (deadline 2027-01-15)",
+    "ru": "🎓 Открыт приём на стипендию: KTH Scholarship 2027 (deadline 2027-01-15)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KTH%20Scholarship%202027",
+   "country": "Swedia",
+   "provider": "KTH Royal Institute of Technology",
+   "source": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Seluruh biaya kuliah (tuition) program magister 1 atau 2 tahun; tahun kedua dilanjutkan bila hasil studi tahun pertama memuaskan. Tidak menanggung biaya hidup.",
+    "amount": "100% tuition",
+    "eligibility": "Pelamar yang wajib membayar tuition fee (termasuk WNI) dan mendaftar program magister KTH yang memenuhi syarat sebagai pilihan PERTAMA lewat universityadmissions.se, sudah membayar biaya pendaftaran, dan memenuhi syarat masuk program. Tidak berlaku untuk pilihan kedua, ketiga atau keempat.",
+    "english_test": "Sesuai syarat bahasa Inggris program magister KTH",
+    "deadline": "2027-01-15",
+    "notes": "Formulir beasiswa dibuka 1 Des 2026 dan ditutup 15 Jan 2027 (isi setelah mendaftar program di universityadmissions.se dan membayar biaya pendaftaran; tanpa dokumen tambahan). Dokumen pendaftaran program paling lambat 1 Feb 2027; hasil diumumkan 1 Apr 2027. Tahun 2026: 65 dari 718 pelamar yang diterima (9%) dinominasikan. Konsultasikan pilihan program dengan Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-11-191",
    "kind": "jobs",
@@ -310,7 +349,7 @@
     ],
     "coverage": "Kontribusi biaya kuliah AUD 50.000 (beasiswa 1 tahun, dikreditkan ke akun tuition setelah census date)",
     "amount": "AUD 50.000",
-    "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
+    "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 (PhD mulai setelah 1 Jan 2027) di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
     "english_test": "Sesuai syarat universitas tujuan",
     "deadline": "2027-03-19",
     "notes": "Beasiswa kuliah di Australia dari Pemerintah WA: hanya 10 beasiswa per tahun (2 per universitas). Ronde Semester 1 2027 dibuka 30 Nov 2026 dan ditutup 19 Mar 2027 pukul 15.00 AWST; penerima ditentukan Mei 2027. Daftar langsung ke universitas tujuan (tautan di wa.gov.au/WAPUS); dokumen ditentukan tiap universitas, kandidat terpilih bisa diminta menjawab pertanyaan tertulis/wawancara. Tidak bisa digabung dengan beasiswa Pemerintah WA lain. Tanggal dapat berubah (pedoman resmi 2027)."
@@ -2719,31 +2758,6 @@
     "deadline": "2027-04-30",
     "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
    }
-  },
-  {
-   "id": "jobs:2026-11-24-189",
-   "kind": "jobs",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "💼 189 lowongan kerja baru (Australia, Canada, France, Germany)",
-    "en": "💼 189 new part-time/student jobs (Australia, Canada, France, Germany)",
-    "th": "💼 งานพาร์ทไทม์/นักเรียนใหม่ 189 ตำแหน่ง (Australia, Canada, France, Germany)",
-    "vi": "💼 189 việc làm bán thời gian/sinh viên mới (Australia, Canada, France, Germany)",
-    "zh": "💼 189 个新的兼职/学生工作 (Australia, Canada, France, Germany)",
-    "ja": "💼 新しいアルバイト・学生向け求人 189 件 (Australia, Canada, France, Germany)",
-    "ko": "💼 새 파트타임/학생 일자리 189개 (Australia, Canada, France, Germany)",
-    "km": "💼 ការងារក្រៅម៉ោង/សិស្សថ្មី 189 (Australia, Canada, France, Germany)",
-    "fr": "💼 189 nouveaux jobs étudiants/temps partiel (Australia, Canada, France, Germany)",
-    "pt": "💼 189 novas vagas meio período/estudante (Australia, Canada, France, Germany)",
-    "es": "💼 189 nuevos empleos de medio tiempo/estudiante (Australia, Canada, France, Germany)",
-    "de": "💼 189 neue Teilzeit-/Studentenjobs (Australia, Canada, France, Germany)",
-    "it": "💼 189 nuovi lavori part-time/studenti (Australia, Canada, France, Germany)",
-    "nl": "💼 189 nieuwe bijbaantjes/studentenbanen (Australia, Canada, France, Germany)",
-    "ru": "💼 189 новых вакансий с частичной занятостью (Australia, Canada, France, Germany)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

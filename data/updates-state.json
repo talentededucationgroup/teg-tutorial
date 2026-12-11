@@ -145,6 +145,7 @@
 "nz-vuw-postgraduate-international-scholarship|open",
 "nz-vuw-undergraduate-international-scholarship|open",
 "nz-waikato-vcies-sea-2027|open",
+"se-kth-scholarship-2027|open",
 "se-si-scholarship-global-professionals",
 "sg-astar-singa",
 "sg-astar-singa|open",
@@ -9247,7 +9248,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-11-27-231",
 "jobs:2026-11-28-228",
 "jobs:2026-11-28-183",
 "jobs:2026-11-29-189",
@@ -9296,6 +9296,7 @@
 "jobs:2026-12-10-182",
 "jobs:2026-12-10-150",
 "news:gb-hc791-settlement-10-years-2027-01-27",
-"jobs:2026-12-11-191"
+"jobs:2026-12-11-191",
+"scholarship:se-kth-scholarship-2027|open"
 ]
 }

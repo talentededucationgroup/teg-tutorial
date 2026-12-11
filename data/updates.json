@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T10:46:20+07:00",
+ "version": "2026-12-11T18:41:59+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-11-191",
+   "kind": "jobs",
+   "date": "2026-12-11",
+   "priority": 1,
+   "title": {
+    "id": "💼 191 lowongan kerja luar negeri baru (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "en": "💼 191 new overseas job listings (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 191 ตำแหน่ง (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "vi": "💼 191 tin tuyển dụng nước ngoài mới (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "zh": "💼 191 个新的海外职位 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 191 件 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 191건 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 191 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "fr": "💼 191 nouvelles offres d'emploi à l'étranger (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "pt": "💼 191 novas vagas no exterior (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "es": "💼 191 nuevas ofertas de empleo en el extranjero (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "de": "💼 191 neue Stellenangebote im Ausland (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "it": "💼 191 nuove offerte di lavoro all'estero (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "nl": "💼 191 nieuwe vacatures in het buitenland (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ru": "💼 191 новых вакансий за рубежом (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "news:gb-hc791-settlement-10-years-2027-01-27",
    "kind": "news",
@@ -2719,45 +2744,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:jp-mext-japanese-studies-teacher-training",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Beasiswa Pemerintah Jepang (MEXT) - Japanese Studies & Teacher Training (rekomendasi Kedutaan)",
-    "en": "🎓 New scholarship: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "th": "🎓 ทุนใหม่: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "vi": "🎓 Học bổng mới: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "zh": "🎓 新奖学金：Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "ja": "🎓 新しい奨学金：Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "ko": "🎓 새 장학금: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "fr": "🎓 Nouvelle bourse : Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "pt": "🎓 Nova bolsa: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "es": "🎓 Nueva beca: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "de": "🎓 Neues Stipendium: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "it": "🎓 Nuova borsa: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "nl": "🎓 Nieuwe beurs: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)",
-    "ru": "🎓 Новая стипендия: Japanese Government (MEXT) Scholarship - Japanese Studies & Teacher Training (Embassy recommendation)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Pemerintah%20Jepang%20%28MEXT%29%20-%20Japanese%20Studies%20%26%20Teacher%20Training%20%28rekomendasi%20Kedutaan%29",
-   "country": "Jepang",
-   "provider": "Pemerintah Jepang (MEXT) via Kedutaan Besar Jepang di Indonesia",
-   "source": "https://www.id.emb-japan.go.jp/sch_js.html",
-   "facts": {
-    "levels": [
-     "Short course/Non-gelar"
-    ],
-    "coverage": "Tuition penuh, tunjangan bulanan, tiket pesawat PP Indonesia-Jepang, bebas biaya visa pelajar",
-    "amount": "Japanese Studies JPY 117.000/bulan; Teacher Training JPY 143.000/bulan",
-    "eligibility": "Japanese Studies: mahasiswa aktif S1/D4 jurusan bahasa/sastra/budaya/pendidikan Jepang min. semester 3, usia maks. 29 tahun, direkomendasikan kampus. Teacher Training: guru aktif SD/SMP/SMA/SLB, lulusan D4/S1, pengalaman mengajar min. 5 tahun, usia di bawah 35 tahun. Wajib kembali ke Indonesia setelah program.",
-    "english_test": "Japanese Studies: kemampuan bahasa Jepang. Teacher Training: bahasa Inggris atau Jepang",
-    "deadline": "",
-    "notes": "Japanese Studies s.d. 1 tahun; Teacher Training 1,5 tahun (termasuk 6 bulan bahasa Jepang). Halaman Teacher Training: id.emb-japan.go.jp/sch_tt.html. Buku JASSO 2026-2027: rekrutmen jalur Kedubes sekitar Desember, tiba September/Oktober tahun berikutnya. Halaman Kedubes (dicek 24/11/2026) baru memuat siklus 2024 (registrasi 27 Desember 2023 - 22 Januari 2024); jadwal siklus berikutnya belum diumumkan."
-   }
   }
  ]
 }

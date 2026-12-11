@@ -2141,6 +2141,34 @@
    "fix": "Render ulang dengan foto lain; foto KOI kini eksklusif di social/library/kings-own-institute",
    "checked_at": "2026-12-10T17:34:01+07:00",
    "model": "claude (sesi pemilik)"
+  },
+  "news:gb-hc791-settlement-10-years-2027-01-27": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: GOV.UK HC 791 (terbit 10/12/2026) + Explanatory Memorandum (dibuka 11/12/2026, salinan 10/12 14:17 UTC): para 5.2-5.3 settlement 5->10 tahun, Skilled Worker umumnya 10 tahun; 5.4 GBP 50.271; 5.5 RQF 6 'or above'; 5.12 apply dalam 28 hari; 5.14/6.7 berlaku 27/01/2027; perubahan Student hanya Child Student/Erasmus+ (5.47-5.48) - klaim 'tidak mengubah syarat Student/Graduate' sesuai.",
+    "A3: berita baru, 'Diumumkan 10 Des 2026' benar.",
+    "B/C/E: tanpa rahasia/klaim jaminan; link sumber resmi ada; 3 hashtag.",
+    "D: hero '10 tahun' mengulang headline (kosmetik, tidak menyesatkan); foto CC BY 2.0 dengan kredit, bukan banner AU.",
+    "F: 4 - kebijakan resmi baru, relevan untuk rencana kerja setelah lulus di UK."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-11T07:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://assets.publishing.service.gov.uk/media/6b1a797a9155be4b7811ed0a/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Web_Accessible_.pdf"
+  },
+  "mix:2026-12-11:kami": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A/B/C: tanpa angka/klaim faktual baru; tanpa rahasia; 'gratis' sesuai fitur publik pricelist.",
+    "D: logo Talented terlihat, teks tidak terpotong.",
+    "F: 2 - promo fitur generik, topik mirip (ajakan pakai pricelist/app) sering tayang dalam 7 hari."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-11T07:20:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

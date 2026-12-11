@@ -2153,7 +2153,7 @@
     "F: 4 - kebijakan resmi baru, relevan untuk rencana kerja setelah lulus di UK."
    ],
    "fix": "",
-   "checked_at": "2026-12-11T07:20:00+07:00",
+   "checked_at": "2026-12-11T06:59:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://assets.publishing.service.gov.uk/media/6b1a797a9155be4b7811ed0a/E03741972__HC_791__-_EXPLANATORY_MEMORANDUM__Web_Accessible_.pdf"
   },
@@ -2166,7 +2166,7 @@
     "F: 2 - promo fitur generik, topik mirip (ajakan pakai pricelist/app) sering tayang dalam 7 hari."
    ],
    "fix": "",
-   "checked_at": "2026-12-11T07:20:00+07:00",
+   "checked_at": "2026-12-11T06:59:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   },
@@ -2180,7 +2180,7 @@
     "F: 3 - harga resmi jelas, pengganti OA-10 yang disetujui pemilik."
    ],
    "fix": "",
-   "checked_at": "2026-12-11T07:12:00+07:00",
+   "checked_at": "2026-12-11T07:05:30+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.torrens.edu.au/courses/business/master-of-business-administration-mba"
   },
@@ -2193,7 +2193,7 @@
     "F: 2 - promo fitur website generik."
    ],
    "fix": "",
-   "checked_at": "2026-12-11T07:12:00+07:00",
+   "checked_at": "2026-12-11T07:05:30+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   }

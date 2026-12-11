@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-11T00:12:55+00:00",
+ "checked_at": "2026-12-11T03:49:55+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-11T00:09:43.643Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1764046689064828",
-   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
+   "sentAt": "2026-12-11T03:46:43.859Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1764236389045858",
+   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
   },
   "facebook|reel": {
    "sentAt": "2026-12-11T00:03:55.757Z",
@@ -14,8 +14,8 @@
    "text": "Pakkapong dari Thailand berbagi pengalaman jadi si"
   },
   "facebook|story": {
-   "sentAt": "2026-12-10T03:10:31.567Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI2NzI0MjU3MDMyMDc3NzA=/?view_single=1",
+   "sentAt": "2026-12-11T00:04:16.902Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE4MjY2MTIzMDg2NzAzMTQ=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,9 +24,9 @@
    "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
   },
   "instagram|feed": {
-   "sentAt": "2026-12-11T00:09:52.607Z",
-   "link": "https://www.instagram.com/p/DgyaI5tjkH7/",
-   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
+   "sentAt": "2026-12-11T03:46:55.199Z",
+   "link": "https://www.instagram.com/p/Dgyy-b_joTy/",
+   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
   },
   "instagram|reel": {
    "sentAt": "2026-12-11T00:08:06.459Z",

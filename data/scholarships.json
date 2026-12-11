@@ -1,10 +1,10 @@
 {
- "version": "2026-12-09",
- "updated_at": "2026-12-09T06:23:12+07:00",
+ "version": "2026-12-12",
+ "updated_at": "2026-12-12T07:00:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 134,
+ "count": 135,
  "counts": {
-  "Buka": 80,
+  "Buka": 81,
   "Tahunan - jadwal berikutnya belum diumumkan": 49,
   "Segera dibuka": 5
  },
@@ -13947,7 +13947,7 @@
    "funding": "Sebagian",
    "coverage": "Kontribusi biaya kuliah AUD 50.000 (beasiswa 1 tahun, dikreditkan ke akun tuition setelah census date)",
    "amount": "AUD 50.000",
-   "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
+   "eligibility": "WNI (Indonesia termasuk 21 negara yang memenuhi syarat); mahasiswa internasional baru yang langsung masuk program S1/S2 (PhD mulai setelah 1 Jan 2027) di Curtin, ECU, Murdoch, Notre Dame Australia atau UWA - bukan lewat paket pathway/foundation/kursus bahasa Inggris; studi penuh waktu min. 2 tahun; memenuhi syarat visa pelajar 500; prestasi akademik tinggi menurut universitas.",
    "english_test": "Sesuai syarat universitas tujuan",
    "status": "Buka",
    "open_date": "2026-11-30",
@@ -13965,7 +13965,7 @@
      "fields": "All fields (eligible study levels set by each university)",
      "coverage": "AUD 50,000 fee contribution (one-year scholarship, credited to the tuition account after census date)",
      "amount": "AUD 50,000",
-     "eligibility": "Indonesian citizens (Indonesia is one of 21 eligible countries); new international students entering an undergraduate/postgraduate program directly at Curtin, ECU, Murdoch, Notre Dame Australia or UWA - not via packaged pathway/foundation/English courses; full-time study of at least 2 years; meet Student visa (subclass 500) criteria; high academic achievement as assessed by the university.",
+     "eligibility": "Indonesian citizens (Indonesia is one of 21 eligible countries); new international students entering an undergraduate/postgraduate program directly (PhD starting after 1 Jan 2027) at Curtin, ECU, Murdoch, Notre Dame Australia or UWA - not via packaged pathway/foundation/English courses; full-time study of at least 2 years; meet Student visa (subclass 500) criteria; high academic achievement as assessed by the university.",
      "english_test": "As required by the chosen university",
      "intake": "Semester 1 2027 (Semester 2 2027 round: 10 May-10 Sep 2027)",
      "notes": "Western Australian Government scholarship: only 10 awards per year (2 per university). Semester 1 2027 round opened 30 Nov 2026 and closes 19 Mar 2027 at 3:00 pm AWST; recipients determined May 2027. Apply directly to your chosen university (link at wa.gov.au/WAPUS); each university sets required documents and shortlisted applicants may answer written questions or attend an interview. Cannot be combined with another WA Government scholarship. Dates may change (official 2027 guidelines)."
@@ -13977,7 +13977,7 @@
      "fields": "ทุกสาขา (ระดับที่เปิดรับกำหนดโดยแต่ละมหาวิทยาลัย)",
      "coverage": "สนับสนุนค่าเล่าเรียน AUD 50,000 (ทุน 1 ปี เข้าบัญชีค่าเล่าเรียนหลัง census date)",
      "amount": "AUD 50,000",
-     "eligibility": "พลเมืองอินโดนีเซีย (อินโดนีเซียเป็น 1 ใน 21 ประเทศที่มีสิทธิ์); นักศึกษาต่างชาติใหม่ที่เข้าหลักสูตรปริญญาตรี/โทโดยตรง ที่ Curtin, ECU, Murdoch, Notre Dame Australia หรือ UWA - ไม่ผ่านแพ็กเกจ pathway/foundation/หลักสูตรภาษาอังกฤษ; เรียนเต็มเวลาอย่างน้อย 2 ปี; ผ่านเกณฑ์วีซ่านักเรียน 500; ผลการเรียนดีเยี่ยมตามที่มหาวิทยาลัยประเมิน",
+     "eligibility": "พลเมืองอินโดนีเซีย (อินโดนีเซียเป็น 1 ใน 21 ประเทศที่มีสิทธิ์); นักศึกษาต่างชาติใหม่ที่เข้าหลักสูตรปริญญาตรี/โทโดยตรง (PhD เริ่มหลัง 1 ม.ค. 2027) ที่ Curtin, ECU, Murdoch, Notre Dame Australia หรือ UWA - ไม่ผ่านแพ็กเกจ pathway/foundation/หลักสูตรภาษาอังกฤษ; เรียนเต็มเวลาอย่างน้อย 2 ปี; ผ่านเกณฑ์วีซ่านักเรียน 500; ผลการเรียนดีเยี่ยมตามที่มหาวิทยาลัยประเมิน",
      "english_test": "ตามข้อกำหนดของมหาวิทยาลัย",
      "intake": "Semester 1 2027 (รอบ Semester 2 2027: 10 พ.ค.-10 ก.ย. 2027)",
      "notes": "ทุนรัฐบาล WA: เพียง 10 ทุนต่อปี (มหาวิทยาลัยละ 2 ทุน) รอบ Semester 1 2027 เปิด 30 พ.ย. 2026 ปิด 19 มี.ค. 2027 เวลา 15.00 น. AWST ประกาศผู้ได้รับทุน พ.ค. 2027 สมัครตรงกับมหาวิทยาลัย (ลิงก์ที่ wa.gov.au/WAPUS) ใช้ร่วมกับทุนรัฐบาล WA อื่นไม่ได้ วันที่อาจเปลี่ยนแปลง (ฉบับภาษาอังกฤษเป็นฉบับที่ใช้บังคับ)"
@@ -13989,7 +13989,7 @@
      "fields": "Mọi ngành (bậc học do từng trường quy định)",
      "coverage": "Hỗ trợ học phí AUD 50.000 (học bổng 1 năm, ghi có vào tài khoản học phí sau census date)",
      "amount": "AUD 50.000",
-     "eligibility": "Công dân Indonesia (Indonesia thuộc 21 quốc gia đủ điều kiện); sinh viên quốc tế mới vào thẳng chương trình cử nhân/sau đại học tại Curtin, ECU, Murdoch, Notre Dame Australia hoặc UWA - không qua gói pathway/dự bị/khóa tiếng Anh; học toàn thời gian tối thiểu 2 năm; đáp ứng điều kiện visa du học 500; thành tích học tập cao theo đánh giá của trường.",
+     "eligibility": "Công dân Indonesia (Indonesia thuộc 21 quốc gia đủ điều kiện); sinh viên quốc tế mới vào thẳng chương trình cử nhân/sau đại học (PhD bắt đầu sau 1/1/2027) tại Curtin, ECU, Murdoch, Notre Dame Australia hoặc UWA - không qua gói pathway/dự bị/khóa tiếng Anh; học toàn thời gian tối thiểu 2 năm; đáp ứng điều kiện visa du học 500; thành tích học tập cao theo đánh giá của trường.",
      "english_test": "Theo yêu cầu của trường",
      "intake": "Semester 1 2027 (đợt Semester 2 2027: 10/5-10/9/2027)",
      "notes": "Học bổng của Chính phủ WA: chỉ 10 suất mỗi năm (2 suất/trường). Đợt Semester 1 2027 mở 30/11/2026, đóng 19/3/2027 lúc 15:00 AWST; xét chọn tháng 5/2027. Nộp trực tiếp cho trường (liên kết tại wa.gov.au/WAPUS). Không kết hợp với học bổng khác của Chính phủ WA. Ngày có thể thay đổi (bản tiếng Anh là bản có hiệu lực)."
@@ -14001,7 +14001,7 @@
      "fields": "所有领域（开放层次由各大学决定）",
      "coverage": "学费资助 AUD 50,000（一年期奖学金，census date 后计入学费账户）",
      "amount": "AUD 50,000",
-     "eligibility": "印度尼西亚公民（印尼属21个合格国家之一）；直接入读 Curtin、ECU、Murdoch、Notre Dame Australia 或 UWA 本科/研究生课程的新国际学生，不经 pathway/预科/英语课程套餐；全日制学习至少2年；符合500学生签证条件；学业成绩优异（由大学评定）。",
+     "eligibility": "印度尼西亚公民（印尼属21个合格国家之一）；直接入读 Curtin、ECU、Murdoch、Notre Dame Australia 或 UWA 本科/研究生课程的新国际学生（PhD 须于2027年1月1日后开学），不经 pathway/预科/英语课程套餐；全日制学习至少2年；符合500学生签证条件；学业成绩优异（由大学评定）。",
      "english_test": "按所选大学要求",
      "intake": "2027年第1学期（2027年第2学期轮次：2027年5月10日-9月10日）",
      "notes": "西澳政府奖学金：每年仅10个名额（每所大学2个）。2027年第1学期轮次于2026年11月30日开放，2027年3月19日AWST下午3点截止；2027年5月确定获奖者。直接向所选大学申请（链接见 wa.gov.au/WAPUS）。不可与其他西澳政府奖学金同时获得。日期可能变更（以英文版本为准）。"
@@ -14013,7 +14013,7 @@
      "fields": "全分野（対象課程は各大学が決定）",
      "coverage": "学費補助 AUD 50,000（1年間の奨学金、census date 後に授業料口座へ充当）",
      "amount": "AUD 50,000",
-     "eligibility": "インドネシア国籍（インドネシアは対象21か国の一つ）。Curtin、ECU、Murdoch、Notre Dame Australia、UWA の学部・大学院課程に直接入学する新規留学生。パスウェイ/ファウンデーション/英語コースのパッケージ経由は不可。2年以上のフルタイム就学、学生ビザ（500）要件を満たすこと、大学が認める高い学業成績。",
+     "eligibility": "インドネシア国籍（インドネシアは対象21か国の一つ）。Curtin、ECU、Murdoch、Notre Dame Australia、UWA の学部・大学院課程に直接入学する新規留学生（PhD は2027年1月1日以降開始）。パスウェイ/ファウンデーション/英語コースのパッケージ経由は不可。2年以上のフルタイム就学、学生ビザ（500）要件を満たすこと、大学が認める高い学業成績。",
      "english_test": "志望大学の要件による",
      "intake": "2027年第1学期（第2学期ラウンド：2027年5月10日～9月10日）",
      "notes": "西オーストラリア州政府の奨学金：年間10名のみ（各大学2名）。2027年第1学期ラウンドは2026年11月30日開始、2027年3月19日午後3時（AWST）締切、2027年5月に受給者決定。志望大学へ直接申請（リンクは wa.gov.au/WAPUS）。他の西豪州政府奨学金との併用不可。日程は変更の可能性あり（英語版が正式）。"
@@ -14025,7 +14025,7 @@
      "fields": "전 분야 (지원 가능 과정은 각 대학이 결정)",
      "coverage": "학비 지원 AUD 50,000 (1년 장학금, census date 이후 학비 계정에 적립)",
      "amount": "AUD 50,000",
-     "eligibility": "인도네시아 국적자(인도네시아는 21개 대상국 중 하나); Curtin, ECU, Murdoch, Notre Dame Australia 또는 UWA 학부/대학원 과정에 직접 입학하는 신규 유학생 - pathway/파운데이션/영어 과정 패키지 제외; 최소 2년 풀타임 학업; 학생비자(500) 요건 충족; 대학이 평가하는 우수한 학업 성적.",
+     "eligibility": "인도네시아 국적자(인도네시아는 21개 대상국 중 하나); Curtin, ECU, Murdoch, Notre Dame Australia 또는 UWA 학부/대학원 과정에 직접 입학하는 신규 유학생(PhD는 2027년 1월 1일 이후 시작) - pathway/파운데이션/영어 과정 패키지 제외; 최소 2년 풀타임 학업; 학생비자(500) 요건 충족; 대학이 평가하는 우수한 학업 성적.",
      "english_test": "지원 대학 요건에 따름",
      "intake": "2027년 1학기 (2학기 라운드: 2027년 5월 10일-9월 10일)",
      "notes": "서호주 정부 장학금: 연 10명만 선발(대학당 2명). 2027년 1학기 라운드는 2026년 11월 30일 개시, 2027년 3월 19일 오후 3시(AWST) 마감, 2027년 5월 수혜자 결정. 지원 대학에 직접 신청(링크: wa.gov.au/WAPUS). 다른 서호주 정부 장학금과 중복 불가. 일정은 변경될 수 있음(영문판이 우선)."
@@ -14037,7 +14037,7 @@
      "fields": "គ្រប់ជំនាញ (កម្រិតសិក្សាកំណត់ដោយសាកលវិទ្យាល័យនីមួយៗ)",
      "coverage": "ជំនួយថ្លៃសិក្សា AUD 50,000 (អាហារូបករណ៍ 1 ឆ្នាំ បញ្ចូលក្នុងគណនីថ្លៃសិក្សាក្រោយ census date)",
      "amount": "AUD 50,000",
-     "eligibility": "ពលរដ្ឋឥណ្ឌូនេស៊ី (ឥណ្ឌូនេស៊ីជាប្រទេសមួយក្នុងចំណោម 21 ប្រទេសមានសិទ្ធិ); និស្សិតអន្តរជាតិថ្មីដែលចូលរៀនថ្នាក់បរិញ្ញាបត្រ/ក្រោយបរិញ្ញាបត្រដោយផ្ទាល់ នៅ Curtin, ECU, Murdoch, Notre Dame Australia ឬ UWA - មិនតាមកញ្ចប់ pathway/foundation/វគ្គភាសាអង់គ្លេស; សិក្សាពេញម៉ោងយ៉ាងតិច 2 ឆ្នាំ; បំពេញលក្ខខណ្ឌទិដ្ឋាការសិស្ស 500; លទ្ធផលសិក្សាខ្ពស់។",
+     "eligibility": "ពលរដ្ឋឥណ្ឌូនេស៊ី (ឥណ្ឌូនេស៊ីជាប្រទេសមួយក្នុងចំណោម 21 ប្រទេសមានសិទ្ធិ); និស្សិតអន្តរជាតិថ្មីដែលចូលរៀនថ្នាក់បរិញ្ញាបត្រ/ក្រោយបរិញ្ញាបត្រដោយផ្ទាល់ (PhD ចាប់ផ្តើមក្រោយ 1 មករា 2027) នៅ Curtin, ECU, Murdoch, Notre Dame Australia ឬ UWA - មិនតាមកញ្ចប់ pathway/foundation/វគ្គភាសាអង់គ្លេស; សិក្សាពេញម៉ោងយ៉ាងតិច 2 ឆ្នាំ; បំពេញលក្ខខណ្ឌទិដ្ឋាការសិស្ស 500; លទ្ធផលសិក្សាខ្ពស់។",
      "english_test": "តាមតម្រូវការសាកលវិទ្យាល័យ",
      "intake": "Semester 1 2027 (ជុំ Semester 2 2027: 10 ឧសភា-10 កញ្ញា 2027)",
      "notes": "អាហារូបករណ៍រដ្ឋាភិបាល WA: មានតែ 10 កន្លែងក្នុងមួយឆ្នាំ (2 ក្នុងមួយសាកលវិទ្យាល័យ)។ ជុំ Semester 1 2027 បើក 30 វិច្ឆិកា 2026 បិទ 19 មីនា 2027 ម៉ោង 15:00 AWST។ ដាក់ពាក្យផ្ទាល់ទៅសាកលវិទ្យាល័យ (តំណនៅ wa.gov.au/WAPUS)។ កាលបរិច្ឆេទអាចផ្លាស់ប្តូរ (កំណែភាសាអង់គ្លេសជាកំណែផ្លូវការ)។"
@@ -14049,7 +14049,7 @@
      "fields": "Tous domaines (niveaux ouverts fixés par chaque université)",
      "coverage": "Contribution aux frais de scolarité de 50 000 AUD (bourse d'un an, créditée sur le compte de scolarité après la census date)",
      "amount": "50 000 AUD",
-     "eligibility": "Citoyens indonésiens (l'Indonésie fait partie des 21 pays éligibles) ; nouveaux étudiants internationaux entrant directement en licence/master à Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - hors parcours pathway/foundation/cours d'anglais ; études à temps plein d'au moins 2 ans ; critères du visa étudiant 500 ; excellents résultats académiques selon l'université.",
+     "eligibility": "Citoyens indonésiens (l'Indonésie fait partie des 21 pays éligibles) ; nouveaux étudiants internationaux entrant directement en licence/master (doctorat débutant après le 1er janv. 2027) à Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - hors parcours pathway/foundation/cours d'anglais ; études à temps plein d'au moins 2 ans ; critères du visa étudiant 500 ; excellents résultats académiques selon l'université.",
      "english_test": "Selon les exigences de l'université choisie",
      "intake": "Semestre 1 2027 (session du semestre 2 2027 : 10 mai-10 sept. 2027)",
      "notes": "Bourse du gouvernement d'Australie-Occidentale : seulement 10 bourses par an (2 par université). Session du semestre 1 2027 ouverte le 30 nov. 2026, clôture le 19 mars 2027 à 15 h AWST ; lauréats désignés en mai 2027. Candidature directe auprès de l'université (lien sur wa.gov.au/WAPUS). Non cumulable avec une autre bourse du gouvernement WA. Dates susceptibles de changer (la version anglaise fait foi)."
@@ -14061,7 +14061,7 @@
      "fields": "Todas as áreas (níveis definidos por cada universidade)",
      "coverage": "Contribuição de AUD 50.000 para a mensalidade (bolsa de 1 ano, creditada na conta de mensalidade após a census date)",
      "amount": "AUD 50.000",
-     "eligibility": "Cidadãos indonésios (a Indonésia é um dos 21 países elegíveis); novos estudantes internacionais que ingressam diretamente em graduação/pós-graduação na Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - não via pacote pathway/foundation/curso de inglês; estudo em tempo integral de no mínimo 2 anos; atender aos critérios do visto de estudante 500; alto desempenho acadêmico avaliado pela universidade.",
+     "eligibility": "Cidadãos indonésios (a Indonésia é um dos 21 países elegíveis); novos estudantes internacionais que ingressam diretamente em graduação/pós-graduação (PhD com início após 1º jan. 2027) na Curtin, ECU, Murdoch, Notre Dame Australia ou UWA - não via pacote pathway/foundation/curso de inglês; estudo em tempo integral de no mínimo 2 anos; atender aos critérios do visto de estudante 500; alto desempenho acadêmico avaliado pela universidade.",
      "english_test": "Conforme exigência da universidade escolhida",
      "intake": "Semestre 1 de 2027 (rodada do Semestre 2 de 2027: 10 mai.-10 set. 2027)",
      "notes": "Bolsa do governo da Austrália Ocidental: apenas 10 bolsas por ano (2 por universidade). Rodada do Semestre 1 de 2027 aberta em 30 nov. 2026, encerra em 19 mar. 2027 às 15h AWST; contemplados definidos em maio de 2027. Inscrição direta na universidade (link em wa.gov.au/WAPUS). Não cumulativa com outra bolsa do governo WA. Datas podem mudar (vale a versão em inglês)."
@@ -14073,7 +14073,7 @@
      "fields": "Todas las áreas (niveles definidos por cada universidad)",
      "coverage": "Contribución de AUD 50.000 a la matrícula (beca de 1 año, abonada a la cuenta de matrícula tras la census date)",
      "amount": "AUD 50.000",
-     "eligibility": "Ciudadanos indonesios (Indonesia es uno de los 21 países elegibles); nuevos estudiantes internacionales que ingresan directamente a grado/posgrado en Curtin, ECU, Murdoch, Notre Dame Australia o UWA - no mediante paquetes pathway/foundation/cursos de inglés; estudio a tiempo completo de al menos 2 años; cumplir los criterios del visado de estudiante 500; alto rendimiento académico según la universidad.",
+     "eligibility": "Ciudadanos indonesios (Indonesia es uno de los 21 países elegibles); nuevos estudiantes internacionales que ingresan directamente a grado/posgrado (doctorado con inicio después del 1 ene. 2027) en Curtin, ECU, Murdoch, Notre Dame Australia o UWA - no mediante paquetes pathway/foundation/cursos de inglés; estudio a tiempo completo de al menos 2 años; cumplir los criterios del visado de estudiante 500; alto rendimiento académico según la universidad.",
      "english_test": "Según los requisitos de la universidad elegida",
      "intake": "Semestre 1 de 2027 (ronda del Semestre 2 de 2027: 10 may.-10 sep. 2027)",
      "notes": "Beca del Gobierno de Australia Occidental: solo 10 becas al año (2 por universidad). La ronda del Semestre 1 de 2027 abrió el 30 nov. 2026 y cierra el 19 mar. 2027 a las 15:00 AWST; adjudicación en mayo de 2027. Solicitud directa a la universidad (enlace en wa.gov.au/WAPUS). No acumulable con otra beca del Gobierno de WA. Las fechas pueden cambiar (prevalece la versión en inglés)."
@@ -14085,7 +14085,7 @@
      "fields": "Alle Fachrichtungen (Studienstufen legt jede Universität fest)",
      "coverage": "Studiengebührenzuschuss AUD 50.000 (einjähriges Stipendium, nach dem Census Date dem Studiengebührenkonto gutgeschrieben)",
      "amount": "AUD 50.000",
-     "eligibility": "Indonesische Staatsangehörige (Indonesien ist eines von 21 berechtigten Ländern); neue internationale Studierende, die direkt in ein Bachelor-/Masterprogramm an Curtin, ECU, Murdoch, Notre Dame Australia oder UWA eintreten - nicht über Pathway-/Foundation-/Englischkurs-Pakete; Vollzeitstudium von mindestens 2 Jahren; Erfüllung der Kriterien für das Studentenvisum 500; hohe akademische Leistung laut Universität.",
+     "eligibility": "Indonesische Staatsangehörige (Indonesien ist eines von 21 berechtigten Ländern); neue internationale Studierende, die direkt in ein Bachelor-/Masterprogramm (PhD mit Beginn nach dem 1. Jan. 2027) an Curtin, ECU, Murdoch, Notre Dame Australia oder UWA eintreten - nicht über Pathway-/Foundation-/Englischkurs-Pakete; Vollzeitstudium von mindestens 2 Jahren; Erfüllung der Kriterien für das Studentenvisum 500; hohe akademische Leistung laut Universität.",
      "english_test": "Gemäß Anforderungen der gewählten Universität",
      "intake": "Semester 1 2027 (Runde Semester 2 2027: 10. Mai-10. Sep. 2027)",
      "notes": "Stipendium der Regierung von Western Australia: nur 10 Stipendien pro Jahr (2 pro Universität). Runde Semester 1 2027 seit 30. Nov. 2026 offen, Schluss 19. März 2027 um 15:00 Uhr AWST; Vergabe im Mai 2027. Bewerbung direkt bei der Universität (Link unter wa.gov.au/WAPUS). Nicht mit einem anderen WA-Regierungsstipendium kombinierbar. Termine können sich ändern (die englische Fassung ist maßgeblich)."
@@ -14097,7 +14097,7 @@
      "fields": "Tutti i settori (livelli stabiliti da ciascuna università)",
      "coverage": "Contributo di AUD 50.000 alle tasse universitarie (borsa di 1 anno, accreditata sul conto tasse dopo la census date)",
      "amount": "AUD 50.000",
-     "eligibility": "Cittadini indonesiani (l'Indonesia è tra i 21 paesi ammessi); nuovi studenti internazionali che accedono direttamente a corsi triennali/magistrali presso Curtin, ECU, Murdoch, Notre Dame Australia o UWA - non tramite pacchetti pathway/foundation/corsi di inglese; studio a tempo pieno di almeno 2 anni; requisiti del visto studentesco 500; alto rendimento accademico valutato dall'università.",
+     "eligibility": "Cittadini indonesiani (l'Indonesia è tra i 21 paesi ammessi); nuovi studenti internazionali che accedono direttamente a corsi triennali/magistrali (dottorato con inizio dopo il 1° gen. 2027) presso Curtin, ECU, Murdoch, Notre Dame Australia o UWA - non tramite pacchetti pathway/foundation/corsi di inglese; studio a tempo pieno di almeno 2 anni; requisiti del visto studentesco 500; alto rendimento accademico valutato dall'università.",
      "english_test": "Secondo i requisiti dell'università scelta",
      "intake": "Semestre 1 2027 (sessione Semestre 2 2027: 10 mag.-10 set. 2027)",
      "notes": "Borsa del Governo dell'Australia Occidentale: solo 10 borse all'anno (2 per università). Sessione Semestre 1 2027 aperta dal 30 nov. 2026, chiusura il 19 mar. 2027 alle 15:00 AWST; assegnazione a maggio 2027. Candidatura diretta all'università (link su wa.gov.au/WAPUS). Non cumulabile con altre borse del Governo WA. Le date possono cambiare (fa fede la versione inglese)."
@@ -14109,7 +14109,7 @@
      "fields": "Alle richtingen (niveaus bepaald door elke universiteit)",
      "coverage": "Bijdrage in het collegegeld van AUD 50.000 (beurs van 1 jaar, na de census date op de collegegeldrekening bijgeschreven)",
      "amount": "AUD 50.000",
-     "eligibility": "Indonesische staatsburgers (Indonesië is een van de 21 in aanmerking komende landen); nieuwe internationale studenten die direct instromen in een bachelor-/masteropleiding aan Curtin, ECU, Murdoch, Notre Dame Australia of UWA - niet via pathway-/foundation-/Engelse-cursuspakketten; voltijdstudie van minimaal 2 jaar; voldoen aan de criteria van het studentenvisum 500; hoge studieresultaten volgens de universiteit.",
+     "eligibility": "Indonesische staatsburgers (Indonesië is een van de 21 in aanmerking komende landen); nieuwe internationale studenten die direct instromen in een bachelor-/masteropleiding (PhD met start na 1 jan. 2027) aan Curtin, ECU, Murdoch, Notre Dame Australia of UWA - niet via pathway-/foundation-/Engelse-cursuspakketten; voltijdstudie van minimaal 2 jaar; voldoen aan de criteria van het studentenvisum 500; hoge studieresultaten volgens de universiteit.",
      "english_test": "Volgens de eisen van de gekozen universiteit",
      "intake": "Semester 1 2027 (ronde semester 2 2027: 10 mei-10 sep. 2027)",
      "notes": "Beurs van de regering van West-Australië: slechts 10 beurzen per jaar (2 per universiteit). Ronde semester 1 2027 geopend op 30 nov. 2026, sluit 19 maart 2027 om 15.00 uur AWST; toekenning in mei 2027. Rechtstreeks aanvragen bij de universiteit (link op wa.gov.au/WAPUS). Niet combineerbaar met een andere WA-overheidsbeurs. Data kunnen wijzigen (de Engelse versie is leidend)."
@@ -14121,10 +14121,204 @@
      "fields": "Все направления (уровни обучения определяет каждый университет)",
      "coverage": "Взнос в оплату обучения AUD 50 000 (стипендия на 1 год, зачисляется на счёт оплаты обучения после census date)",
      "amount": "AUD 50 000",
-     "eligibility": "Граждане Индонезии (Индонезия входит в 21 страну-участницу); новые иностранные студенты, поступающие напрямую на бакалавриат/магистратуру в Curtin, ECU, Murdoch, Notre Dame Australia или UWA - не через пакеты pathway/foundation/курсы английского; очное обучение не менее 2 лет; соответствие требованиям студенческой визы 500; высокая успеваемость по оценке университета.",
+     "eligibility": "Граждане Индонезии (Индонезия входит в 21 страну-участницу); новые иностранные студенты, поступающие напрямую на бакалавриат/магистратуру (PhD с началом после 1 янв. 2027) в Curtin, ECU, Murdoch, Notre Dame Australia или UWA - не через пакеты pathway/foundation/курсы английского; очное обучение не менее 2 лет; соответствие требованиям студенческой визы 500; высокая успеваемость по оценке университета.",
      "english_test": "По требованиям выбранного университета",
      "intake": "Семестр 1 2027 (раунд семестра 2 2027: 10 мая-10 сен. 2027)",
      "notes": "Стипендия правительства Западной Австралии: всего 10 стипендий в год (по 2 на университет). Раунд семестра 1 2027 открыт с 30 нояб. 2026, закрывается 19 марта 2027 в 15:00 AWST; решение в мае 2027. Подача напрямую в университет (ссылка на wa.gov.au/WAPUS). Нельзя совмещать с другой стипендией правительства WA. Даты могут измениться (действует версия на английском языке)."
+    }
+   }
+  },
+  {
+   "id": "se-kth-scholarship-2027",
+   "name": "KTH Scholarship 2027",
+   "provider": "KTH Royal Institute of Technology",
+   "type": "Kampus / Sekolah",
+   "country": "Swedia",
+   "levels": [
+    "S2"
+   ],
+   "fields": "Semua program magister 2 tahun di KTH yang memenuhi syarat, program joint Molecular Techniques in Life Science dan Biostatistics and Data Science, serta Architectural Lighting Design (1 tahun); tidak termasuk program joint Erasmus+/EIT dan Computer Simulations for Science and Engineering",
+   "funding": "Sebagian",
+   "coverage": "Seluruh biaya kuliah (tuition) program magister 1 atau 2 tahun; tahun kedua dilanjutkan bila hasil studi tahun pertama memuaskan. Tidak menanggung biaya hidup.",
+   "amount": "100% tuition",
+   "eligibility": "Pelamar yang wajib membayar tuition fee (termasuk WNI) dan mendaftar program magister KTH yang memenuhi syarat sebagai pilihan PERTAMA lewat universityadmissions.se, sudah membayar biaya pendaftaran, dan memenuhi syarat masuk program. Tidak berlaku untuk pilihan kedua, ketiga atau keempat.",
+   "english_test": "Sesuai syarat bahasa Inggris program magister KTH",
+   "status": "Buka",
+   "open_date": "2026-12-01",
+   "deadline": "2027-01-15",
+   "intake": "Musim gugur 2027",
+   "url": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827",
+   "source_checked": "2026-12-12",
+   "partner": false,
+   "notes": "Formulir beasiswa dibuka 1 Des 2026 dan ditutup 15 Jan 2027 (isi setelah mendaftar program di universityadmissions.se dan membayar biaya pendaftaran; tanpa dokumen tambahan). Dokumen pendaftaran program paling lambat 1 Feb 2027; hasil diumumkan 1 Apr 2027. Tahun 2026: 65 dari 718 pelamar yang diterima (9%) dinominasikan. Konsultasikan pilihan program dengan Talented.",
+   "i18n": {
+    "en": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Sweden",
+     "fields": "All eligible two-year master's programmes at KTH, the joint programmes Molecular Techniques in Life Science and Biostatistics and Data Science, and Architectural Lighting Design (one year); excludes joint Erasmus+/EIT programmes and Computer Simulations for Science and Engineering",
+     "coverage": "Full tuition fee of a one- or two-year master's programme; the second year continues if first-year results are satisfactory. Living costs are not covered.",
+     "amount": "100% tuition",
+     "eligibility": "Fee-paying applicants (Indonesians included) who apply to an eligible KTH master's programme as FIRST priority via universityadmissions.se, have paid the application fee and meet the programme's admission requirements. Not available for second, third or fourth priority choices.",
+     "english_test": "As per KTH master's programme English requirements",
+     "intake": "Autumn 2027",
+     "notes": "The scholarship form opens 1 Dec 2026 and closes 15 Jan 2027 (submit after applying to the programme at universityadmissions.se and paying the application fee; no extra documents). Programme application documents due by 1 Feb 2027; results announced 1 Apr 2027. In 2026, 65 of 718 admitted applicants (9%) were nominated. Discuss programme choices with Talented."
+    },
+    "th": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "สวีเดน",
+     "fields": "หลักสูตรปริญญาโท 2 ปีที่มีสิทธิ์ทั้งหมดของ KTH, หลักสูตรร่วม Molecular Techniques in Life Science และ Biostatistics and Data Science และ Architectural Lighting Design (1 ปี); ไม่รวมหลักสูตรร่วม Erasmus+/EIT และ Computer Simulations for Science and Engineering",
+     "coverage": "ค่าเล่าเรียนเต็มจำนวนของหลักสูตรปริญญาโท 1 หรือ 2 ปี; ปีที่สองต่อเนื่องหากผลการเรียนปีแรกเป็นที่น่าพอใจ ไม่ครอบคลุมค่าครองชีพ",
+     "amount": "ค่าเล่าเรียน 100%",
+     "eligibility": "ผู้สมัครที่ต้องชำระค่าเล่าเรียน (รวมชาวอินโดนีเซีย) ที่สมัครหลักสูตรปริญญาโทของ KTH ที่มีสิทธิ์เป็นอันดับแรกผ่าน universityadmissions.se ชำระค่าสมัครแล้ว และผ่านเกณฑ์รับเข้า ไม่ใช้กับอันดับที่ 2, 3 หรือ 4",
+     "english_test": "ตามเกณฑ์ภาษาอังกฤษของหลักสูตรปริญญาโท KTH",
+     "intake": "ภาคฤดูใบไม้ร่วง 2027",
+     "notes": "แบบฟอร์มทุนเปิด 1 ธ.ค. 2026 ปิด 15 ม.ค. 2027 (ยื่นหลังสมัครหลักสูตรที่ universityadmissions.se และชำระค่าสมัคร ไม่ต้องใช้เอกสารเพิ่ม) ส่งเอกสารสมัครหลักสูตรภายใน 1 ก.พ. 2027 ประกาศผล 1 เม.ย. 2027 ปี 2026 มีผู้ได้รับการเสนอชื่อ 65 จาก 718 คนที่ได้รับการตอบรับ (9%) ปรึกษาการเลือกหลักสูตรกับ Talented"
+    },
+    "vi": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Thụy Điển",
+     "fields": "Tất cả chương trình thạc sĩ 2 năm đủ điều kiện tại KTH, các chương trình liên kết Molecular Techniques in Life Science và Biostatistics and Data Science, và Architectural Lighting Design (1 năm); không gồm chương trình liên kết Erasmus+/EIT và Computer Simulations for Science and Engineering",
+     "coverage": "Toàn bộ học phí chương trình thạc sĩ 1 hoặc 2 năm; năm thứ hai tiếp tục nếu kết quả năm đầu đạt yêu cầu. Không bao gồm chi phí sinh hoạt.",
+     "amount": "100% học phí",
+     "eligibility": "Ứng viên phải đóng học phí (gồm người Indonesia) nộp hồ sơ chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng 1 qua universityadmissions.se, đã đóng phí nộp hồ sơ và đáp ứng yêu cầu đầu vào. Không áp dụng cho nguyện vọng 2, 3 hoặc 4.",
+     "english_test": "Theo yêu cầu tiếng Anh của chương trình thạc sĩ KTH",
+     "intake": "Mùa thu 2027",
+     "notes": "Mẫu đơn học bổng mở 1/12/2026 và đóng 15/1/2027 (nộp sau khi đăng ký chương trình tại universityadmissions.se và đóng phí; không cần giấy tờ thêm). Hạn nộp hồ sơ chương trình 1/2/2027; công bố kết quả 1/4/2027. Năm 2026: 65 trên 718 ứng viên trúng tuyển (9%) được đề cử. Hãy trao đổi lựa chọn chương trình với Talented."
+    },
+    "zh": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "瑞典",
+     "fields": "KTH 所有符合条件的两年制硕士项目、联合项目 Molecular Techniques in Life Science 与 Biostatistics and Data Science，以及 Architectural Lighting Design（一年制）；不含 Erasmus+/EIT 联合项目和 Computer Simulations for Science and Engineering",
+     "coverage": "一年或两年制硕士项目全额学费；第一年成绩合格则续发第二年。不含生活费。",
+     "amount": "100% 学费",
+     "eligibility": "需缴学费的申请人（含印尼学生），通过 universityadmissions.se 将符合条件的 KTH 硕士项目列为第一志愿、已缴申请费并符合入学要求。第二、三、四志愿不适用。",
+     "english_test": "按 KTH 硕士项目英语要求",
+     "intake": "2027 年秋季",
+     "notes": "奖学金申请表 2026 年 12 月 1 日开放，2027 年 1 月 15 日截止（在 universityadmissions.se 申请项目并缴费后提交，无需额外材料）。项目申请材料截止 2027 年 2 月 1 日；2027 年 4 月 1 日公布结果。2026 年 718 名录取者中 65 人（9%）获提名。请与 Talented 讨论项目选择。"
+    },
+    "ja": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "スウェーデン",
+     "fields": "KTH の対象となる全2年制修士課程、共同課程 Molecular Techniques in Life Science と Biostatistics and Data Science、Architectural Lighting Design（1年制）。Erasmus+/EIT 共同課程と Computer Simulations for Science and Engineering は対象外",
+     "coverage": "1年または2年制修士課程の授業料全額。1年目の成績が良好なら2年目も継続。生活費は対象外。",
+     "amount": "授業料100%",
+     "eligibility": "授業料支払い対象の出願者（インドネシア人含む）で、universityadmissions.se で対象の KTH 修士課程を第1志望として出願し、出願料を支払い、入学要件を満たす人。第2～第4志望は対象外。",
+     "english_test": "KTH 修士課程の英語要件に準拠",
+     "intake": "2027年秋学期",
+     "notes": "奨学金フォームは2026年12月1日開始、2027年1月15日締切（universityadmissions.se で課程に出願し出願料を支払った後に提出、追加書類不要）。課程出願書類は2027年2月1日まで、結果発表は2027年4月1日。2026年は合格者718人中65人（9%）が推薦。課程選びは Talented にご相談ください。"
+    },
+    "ko": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "스웨덴",
+     "fields": "KTH의 대상 2년제 석사 과정 전체, 공동 과정 Molecular Techniques in Life Science 및 Biostatistics and Data Science, Architectural Lighting Design(1년제); Erasmus+/EIT 공동 과정과 Computer Simulations for Science and Engineering 제외",
+     "coverage": "1년 또는 2년제 석사 과정 등록금 전액; 1학년 성적이 양호하면 2학년도 지속. 생활비 미포함.",
+     "amount": "등록금 100%",
+     "eligibility": "등록금 납부 대상 지원자(인도네시아인 포함)로 universityadmissions.se에서 대상 KTH 석사 과정을 1지망으로 지원하고 전형료를 납부했으며 입학 요건을 충족한 사람. 2·3·4지망은 해당 없음.",
+     "english_test": "KTH 석사 과정 영어 요건에 따름",
+     "intake": "2027년 가을학기",
+     "notes": "장학금 신청서는 2026년 12월 1일 열리고 2027년 1월 15일 마감(universityadmissions.se에서 과정 지원 및 전형료 납부 후 제출, 추가 서류 없음). 과정 지원 서류 마감 2027년 2월 1일, 결과 발표 2027년 4월 1일. 2026년 합격자 718명 중 65명(9%) 추천. 과정 선택은 Talented와 상담하세요."
+    },
+    "km": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "ស៊ុយអែត",
+     "fields": "កម្មវិធីអនុបណ្ឌិត 2 ឆ្នាំដែលមានសិទ្ធិទាំងអស់នៅ KTH, កម្មវិធីរួម Molecular Techniques in Life Science និង Biostatistics and Data Science, និង Architectural Lighting Design (1 ឆ្នាំ); មិនរាប់បញ្ចូលកម្មវិធីរួម Erasmus+/EIT និង Computer Simulations for Science and Engineering",
+     "coverage": "ថ្លៃសិក្សាពេញលេញនៃកម្មវិធីអនុបណ្ឌិត 1 ឬ 2 ឆ្នាំ; ឆ្នាំទីពីរបន្តប្រសិនបើលទ្ធផលឆ្នាំទីមួយល្អ។ មិនគ្របដណ្តប់ថ្លៃរស់នៅ។",
+     "amount": "ថ្លៃសិក្សា 100%",
+     "eligibility": "អ្នកដាក់ពាក្យដែលត្រូវបង់ថ្លៃសិក្សា (រួមទាំងឥណ្ឌូនេស៊ី) ដែលដាក់ពាក្យកម្មវិធីអនុបណ្ឌិត KTH ដែលមានសិទ្ធិជាជម្រើសទីមួយតាម universityadmissions.se បានបង់ថ្លៃដាក់ពាក្យ និងបំពេញលក្ខខណ្ឌចូលរៀន។ មិនអនុវត្តចំពោះជម្រើសទី 2, 3 ឬ 4។",
+     "english_test": "តាមលក្ខខណ្ឌភាសាអង់គ្លេសនៃកម្មវិធីអនុបណ្ឌិត KTH",
+     "intake": "រដូវស្លឹកឈើជ្រុះ 2027",
+     "notes": "ទម្រង់អាហារូបករណ៍បើក 1 ធ្នូ 2026 និងបិទ 15 មករា 2027 (ដាក់បន្ទាប់ពីដាក់ពាក្យកម្មវិធីនៅ universityadmissions.se និងបង់ថ្លៃ; គ្មានឯកសារបន្ថែម)។ ឯកសារដាក់ពាក្យកម្មវិធីត្រូវដាក់ត្រឹម 1 កុម្ភៈ 2027; ប្រកាសលទ្ធផល 1 មេសា 2027។ ឆ្នាំ 2026៖ 65 នាក់ក្នុងចំណោម 718 នាក់ដែលត្រូវបានទទួល (9%) ត្រូវបានតែងតាំង។ ពិភាក្សាជម្រើសកម្មវិធីជាមួយ Talented។"
+    },
+    "fr": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Suède",
+     "fields": "Tous les masters de deux ans éligibles de KTH, les programmes conjoints Molecular Techniques in Life Science et Biostatistics and Data Science, et Architectural Lighting Design (un an) ; hors programmes conjoints Erasmus+/EIT et Computer Simulations for Science and Engineering",
+     "coverage": "Totalité des frais de scolarité d’un master d’un ou deux ans ; la deuxième année est maintenue si les résultats de la première année sont satisfaisants. Les frais de vie ne sont pas couverts.",
+     "amount": "100 % des frais de scolarité",
+     "eligibility": "Candidats soumis aux frais de scolarité (Indonésiens inclus) ayant placé un master KTH éligible en PREMIER choix sur universityadmissions.se, payé les frais de candidature et remplissant les conditions d’admission. Non valable pour les 2e, 3e ou 4e choix.",
+     "english_test": "Selon les exigences d’anglais du master KTH",
+     "intake": "Automne 2027",
+     "notes": "Le formulaire de bourse ouvre le 1er déc. 2026 et ferme le 15 janv. 2027 (à remplir après la candidature au programme sur universityadmissions.se et le paiement des frais ; aucun document supplémentaire). Documents de candidature au programme avant le 1er févr. 2027 ; résultats le 1er avr. 2027. En 2026, 65 des 718 admis (9 %) ont été nominés. Parlez du choix de programme avec Talented."
+    },
+    "pt": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Suécia",
+     "fields": "Todos os mestrados de dois anos elegíveis da KTH, os programas conjuntos Molecular Techniques in Life Science e Biostatistics and Data Science, e Architectural Lighting Design (um ano); exclui programas conjuntos Erasmus+/EIT e Computer Simulations for Science and Engineering",
+     "coverage": "Mensalidade integral de um mestrado de um ou dois anos; o segundo ano continua se os resultados do primeiro forem satisfatórios. Não cobre custo de vida.",
+     "amount": "100% da mensalidade",
+     "eligibility": "Candidatos pagantes de mensalidade (inclusive indonésios) que inscreverem um mestrado elegível da KTH como PRIMEIRA opção no universityadmissions.se, tenham pago a taxa de inscrição e cumpram os requisitos de admissão. Não vale para segunda, terceira ou quarta opção.",
+     "english_test": "Conforme os requisitos de inglês do mestrado da KTH",
+     "intake": "Outono de 2027",
+     "notes": "O formulário da bolsa abre em 1º dez. 2026 e fecha em 15 jan. 2027 (enviar após se inscrever no programa no universityadmissions.se e pagar a taxa; sem documentos extras). Documentos da inscrição no programa até 1º fev. 2027; resultados em 1º abr. 2027. Em 2026, 65 de 718 admitidos (9%) foram indicados. Converse com a Talented sobre a escolha do programa."
+    },
+    "es": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Suecia",
+     "fields": "Todos los másteres de dos años elegibles de KTH, los programas conjuntos Molecular Techniques in Life Science y Biostatistics and Data Science, y Architectural Lighting Design (un año); excluye programas conjuntos Erasmus+/EIT y Computer Simulations for Science and Engineering",
+     "coverage": "Matrícula completa de un máster de uno o dos años; el segundo año continúa si los resultados del primero son satisfactorios. No cubre gastos de vida.",
+     "amount": "100% de la matrícula",
+     "eligibility": "Solicitantes que pagan matrícula (incluidos indonesios) que pongan un máster elegible de KTH como PRIMERA opción en universityadmissions.se, hayan pagado la tasa de solicitud y cumplan los requisitos de admisión. No aplica a la segunda, tercera o cuarta opción.",
+     "english_test": "Según los requisitos de inglés del máster de KTH",
+     "intake": "Otoño de 2027",
+     "notes": "El formulario de la beca abre el 1 dic. 2026 y cierra el 15 ene. 2027 (enviar tras solicitar el programa en universityadmissions.se y pagar la tasa; sin documentos adicionales). Documentos de solicitud del programa hasta el 1 feb. 2027; resultados el 1 abr. 2027. En 2026, 65 de 718 admitidos (9%) fueron nominados. Consulta la elección de programa con Talented."
+    },
+    "de": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Schweden",
+     "fields": "Alle förderfähigen zweijährigen Masterprogramme der KTH, die gemeinsamen Programme Molecular Techniques in Life Science und Biostatistics and Data Science sowie Architectural Lighting Design (ein Jahr); ausgenommen gemeinsame Erasmus+/EIT-Programme und Computer Simulations for Science and Engineering",
+     "coverage": "Volle Studiengebühren eines ein- oder zweijährigen Masterprogramms; das zweite Jahr wird bei zufriedenstellenden Ergebnissen im ersten Jahr fortgeführt. Lebenshaltungskosten sind nicht abgedeckt.",
+     "amount": "100 % der Studiengebühren",
+     "eligibility": "Gebührenpflichtige Bewerber (auch Indonesier), die ein förderfähiges KTH-Masterprogramm über universityadmissions.se als ERSTE Priorität wählen, die Bewerbungsgebühr bezahlt haben und die Zulassungsvoraussetzungen erfüllen. Nicht für zweite, dritte oder vierte Priorität.",
+     "english_test": "Gemäß den Englischanforderungen des KTH-Masterprogramms",
+     "intake": "Herbst 2027",
+     "notes": "Das Stipendienformular ist vom 1. Dez. 2026 bis 15. Jan. 2027 geöffnet (nach der Programmbewerbung auf universityadmissions.se und Zahlung der Gebühr einreichen; keine zusätzlichen Unterlagen). Bewerbungsunterlagen für das Programm bis 1. Feb. 2027; Ergebnisse am 1. Apr. 2027. 2026 wurden 65 von 718 Zugelassenen (9 %) nominiert. Besprechen Sie die Programmwahl mit Talented."
+    },
+    "it": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Svezia",
+     "fields": "Tutti i master biennali ammissibili della KTH, i programmi congiunti Molecular Techniques in Life Science e Biostatistics and Data Science, e Architectural Lighting Design (un anno); esclusi i programmi congiunti Erasmus+/EIT e Computer Simulations for Science and Engineering",
+     "coverage": "Intera retta di un master di uno o due anni; il secondo anno prosegue se i risultati del primo sono soddisfacenti. Non copre le spese di vita.",
+     "amount": "100% della retta",
+     "eligibility": "Candidati soggetti a retta (anche indonesiani) che indicano un master KTH ammissibile come PRIMA scelta su universityadmissions.se, hanno pagato la tassa di iscrizione e soddisfano i requisiti di ammissione. Non valida per seconda, terza o quarta scelta.",
+     "english_test": "Secondo i requisiti di inglese del master KTH",
+     "intake": "Autunno 2027",
+     "notes": "Il modulo della borsa apre il 1° dic. 2026 e chiude il 15 gen. 2027 (da inviare dopo la candidatura al programma su universityadmissions.se e il pagamento della tassa; nessun documento aggiuntivo). Documenti di candidatura al programma entro il 1° feb. 2027; risultati il 1° apr. 2027. Nel 2026, 65 dei 718 ammessi (9%) sono stati nominati. Parla della scelta del programma con Talented."
+    },
+    "nl": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Zweden",
+     "fields": "Alle in aanmerking komende tweejarige masterprogramma's van KTH, de gezamenlijke programma's Molecular Techniques in Life Science en Biostatistics and Data Science, en Architectural Lighting Design (één jaar); exclusief gezamenlijke Erasmus+/EIT-programma's en Computer Simulations for Science and Engineering",
+     "coverage": "Volledig collegegeld van een een- of tweejarig masterprogramma; het tweede jaar loopt door bij voldoende resultaten in het eerste jaar. Levenskosten worden niet gedekt.",
+     "amount": "100% collegegeld",
+     "eligibility": "Collegegeldplichtige aanvragers (ook Indonesiërs) die een in aanmerking komend KTH-masterprogramma als EERSTE keuze opgeven via universityadmissions.se, de aanmeldkosten hebben betaald en aan de toelatingseisen voldoen. Niet voor tweede, derde of vierde keuze.",
+     "english_test": "Volgens de Engelse taaleisen van het KTH-masterprogramma",
+     "intake": "Najaar 2027",
+     "notes": "Het beursformulier is open van 1 dec. 2026 tot 15 jan. 2027 (indienen na aanmelding voor het programma op universityadmissions.se en betaling van de kosten; geen extra documenten). Aanmelddocumenten voor het programma uiterlijk 1 feb. 2027; uitslag op 1 apr. 2027. In 2026 werden 65 van de 718 toegelaten aanvragers (9%) genomineerd. Bespreek je programmakeuze met Talented."
+    },
+    "ru": {
+     "name": "KTH Scholarship 2027",
+     "provider": "KTH Royal Institute of Technology",
+     "country": "Швеция",
+     "fields": "Все подходящие двухлетние магистерские программы KTH, совместные программы Molecular Techniques in Life Science и Biostatistics and Data Science, а также Architectural Lighting Design (один год); кроме совместных программ Erasmus+/EIT и Computer Simulations for Science and Engineering",
+     "coverage": "Полная оплата обучения на одно- или двухлетней магистерской программе; второй год продлевается при удовлетворительных результатах первого. Расходы на проживание не покрываются.",
+     "amount": "100% стоимости обучения",
+     "eligibility": "Платные абитуриенты (включая индонезийцев), указавшие подходящую магистерскую программу KTH ПЕРВЫМ приоритетом на universityadmissions.se, оплатившие сбор за подачу и соответствующие требованиям приёма. Не действует для второго, третьего или четвёртого приоритета.",
+     "english_test": "Согласно требованиям к английскому языку магистерской программы KTH",
+     "intake": "Осень 2027",
+     "notes": "Форма заявки на стипендию открыта с 1 дек. 2026 по 15 янв. 2027 (подаётся после заявки на программу на universityadmissions.se и оплаты сбора; дополнительные документы не нужны). Документы для поступления на программу — до 1 февр. 2027; результаты — 1 апр. 2027. В 2026 году номинированы 65 из 718 принятых (9%). Обсудите выбор программы с Talented."
     }
    }
   }

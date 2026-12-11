@@ -5693,7 +5693,7 @@
    "no": 301,
    "date": "2026-12-11",
    "key": "mix:2026-12-12:info",
-   "file": "Talented Inggris Program Desember 2026.png",
+   "file": "Talented Australia Program Desember 2026 9.png",
    "provider": "-",
    "layout": "K",
    "palette": "N11",
@@ -5702,11 +5702,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
-   "deco": "none",
-   "cta": "split",
-   "sig": "d24cb2f15319",
-   "rendered_at": "2026-12-12T00:59:11+07:00"
+   "font": "poppins",
+   "deco": "dots",
+   "cta": "pill",
+   "sig": "4241b5b434c2",
+   "rendered_at": "2026-12-12T06:24:56+07:00"
   }
  ]
 }

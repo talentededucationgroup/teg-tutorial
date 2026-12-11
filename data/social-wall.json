@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T07:02:57+07:00",
+ "version": "2026-12-11T07:09:22+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "site:2026-12-11:site-07",
+   "kind": "marketing",
+   "date": "2026-12-11",
+   "title": "Jemput Bandara Saat Tiba",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=airport",
+   "source": null,
+   "caption": "Baru pertama kali tiba di Australia atau NZ? Cek tab Jemput Bandara di pricelist Talented, banyak kampus menjemput gratis. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-12-11-oa10-torrens-mba",
+   "kind": "marketing",
+   "date": "2026-12-11",
+   "title": "MBA di Torrens University Adelaide: ±AUD 36.000/tahun",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?q=Torrens",
+   "source": null,
+   "caption": "S2 Bisnis di Adelaide: Master of Business Administration di Torrens University Australia, total AUD 54.000 untuk 1,5 tahun (±AUD 36.000 per tahun, fee schedule resmi 2026; Torrens bisa menaikkan biaya tiap tahun kalender). Torrens menagih per trimester sesuai jumlah subject yang diambil.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "mix:2026-12-11:kami",
    "kind": "marketing",
@@ -444,32 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-06:blog:aturan-kerja-part-time-pelajar-australia",
-   "kind": "marketing",
-   "date": "2026-12-06",
-   "title": "Aturan kerja part-time pelajar di Australia & New Zealand 2026: batas jam, upah minimum &",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206.png",
-   "link": "https://info.talentededucationgroup.com/blog/aturan-kerja-part-time-pelajar-australia-new-zealand/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Aturan kerja part-time pelajar di Australia & New Zealand 2026: batas jam, upah minimum & hak kerja",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%206%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w49-3",
-   "kind": "marketing",
-   "date": "2026-12-05",
-   "title": "Kuliah S1 Manajemen di WITT New Plymouth dengan beasiswa NZD 2.500 intake 2027",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20WITT%20Program%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=WITT",
-   "source": "https://www.witt.ac.nz/international-students/international-scholarships",
-   "caption": "Lagi pertimbangkan kuliah di New Zealand? WITT di New Plymouth memberi beasiswa NZD 2.500 untuk Bachelor of Applied Management intake 2027. Info: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20WITT%20Program%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20WITT%20Program%20Desember%202026%202%20Reel.mp4"
   }
  ]
 }

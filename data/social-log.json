@@ -5634,7 +5634,7 @@
   },
   {
    "no": 301,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "key": "post:2026-12-11-oa10-torrens-mba",
    "file": "Talented Torrens University Australia Program Desember 2026.png",
    "provider": "Torrens University Australia",
@@ -5645,15 +5645,15 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
-   "deco": "blob",
-   "cta": "pill",
-   "sig": "b3dc4515af39",
-   "rendered_at": "2026-12-11T04:01:13+07:00"
+   "font": "poppins",
+   "deco": "plus",
+   "cta": "split",
+   "sig": "d566e2012650",
+   "rendered_at": "2026-12-11T07:03:07+07:00"
   },
   {
    "no": 301,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "key": "site:2026-12-11:site-07",
    "file": "Talented Pricelist Jemput Bandara Saat Desember 2026.png",
    "provider": "-",
@@ -5665,10 +5665,10 @@
    "v": 13,
    "credit": null,
    "font": "poppins",
-   "deco": "grid",
+   "deco": "plus",
    "cta": "app",
-   "sig": "0807d7f739f7",
-   "rendered_at": "2026-12-11T04:01:16+07:00"
+   "sig": "28fe7973a12d",
+   "rendered_at": "2026-12-11T07:03:10+07:00"
   },
   {
    "no": 301,

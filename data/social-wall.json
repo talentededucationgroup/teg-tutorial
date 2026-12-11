@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T06:24:09+07:00",
+ "version": "2026-12-11T07:02:57+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -160,6 +160,19 @@
  },
  "items": [
   {
+   "id": "mix:2026-12-11:kami",
+   "kind": "marketing",
+   "date": "2026-12-11",
+   "title": "Semua info Talented di satu tempat",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "📲 Semua info Talented di satu tempat: cek biaya kuliah 1 menit di pricelist (bisa dipasang jadi app gratis), beasiswa aktif, berita visa resmi, lowongan & akomodasi pelajar, sampai free mock test IELTS/PTE.",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Reel.mp4"
+  },
+  {
    "id": "post:2026-12-10-promo-pte-10",
    "kind": "marketing",
    "date": "2026-12-10",
@@ -184,6 +197,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "news:gb-hc791-settlement-10-years-2027-01-27",
+   "kind": "news",
+   "date": "2026-12-10",
+   "title": "Inggris: masa menuju settlement (ILR) jadi 10 tahun mulai 27 Jan 2027, penting untuk kerja setelah lulus",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "source": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
+   "caption": "Inggris: masa menuju settlement (ILR) jadi 10 tahun mulai 27 Jan 2027, penting untuk kerja setelah lulus. Ringkasan dan link sumber resminya ada di https://linktr.ee/talentededucationgroup",
+   "country": "GB",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Reel.mp4"
   },
   {
    "id": "mix:2026-12-10:testi",
@@ -444,32 +470,6 @@
    "country": "NZ",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20WITT%20Program%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20WITT%20Program%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-05:testi",
-   "kind": "marketing",
-   "date": "2026-12-05",
-   "title": "Hasil asli siswa VSA",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
-   "source": null,
-   "caption": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic (Speaking 90 · Listening 80).",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-04-panduan-studi",
-   "kind": "marketing",
-   "date": "2026-12-04",
-   "title": "Panduan kuliah ke luar negeri: biaya dalam Rupiah, visa, rekening koran, IELTS/PTE",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/panduan-studi/",
-   "source": null,
-   "caption": "Cari program studi ke luar negeri? Mulai dari panduan gratis ini: https://pricelist.talentededucationgroup.com/panduan-studi/",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

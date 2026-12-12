@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T06:23:32+07:00",
+ "version": "2026-12-13T06:29:45+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "site:2026-12-13:site-02",
+   "kind": "marketing",
+   "date": "2026-12-13",
+   "title": "Hitung Dana Awal & Rekening Koran",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "Mau tahu berapa saldo rekening koran yang disarankan untuk visa pelajar? Pricelist Talented menghitungnya otomatis. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "scholarship:se-kth-scholarship-2027|open",
    "kind": "scholarship",
@@ -457,19 +470,6 @@
    "country": "Amerika Serikat",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:be-kuleuven-asean-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "title": "Beasiswa dibuka: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KU%20Leuven%20ASEAN%20Scholarship%202027-2028",
-   "source": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship",
-   "caption": "KU Leuven ASEAN Scholarship 2027-2028 sedang dibuka, pendaftaran ditutup 15 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Belgia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

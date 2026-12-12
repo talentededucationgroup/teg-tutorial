@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T10:31:25+07:00",
+ "version": "2026-12-12T18:58:19+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "2027-01-15",
     "notes": "Formulir beasiswa dibuka 1 Des 2026 dan ditutup 15 Jan 2027 (isi setelah mendaftar program di universityadmissions.se dan membayar biaya pendaftaran; tanpa dokumen tambahan). Dokumen pendaftaran program paling lambat 1 Feb 2027; hasil diumumkan 1 Apr 2027. Tahun 2026: 65 dari 718 pelamar yang diterima (9%) dinominasikan. Konsultasikan pilihan program dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-12-213",
+   "kind": "jobs",
+   "date": "2026-12-12",
+   "priority": 1,
+   "title": {
+    "id": "💼 213 lowongan kerja luar negeri baru (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "en": "💼 213 new overseas job listings (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 213 ตำแหน่ง (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "vi": "💼 213 tin tuyển dụng nước ngoài mới (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "zh": "💼 213 个新的海外职位 (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "ja": "💼 海外の新着求人 213 件 (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 213건 (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 213 (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "fr": "💼 213 nouvelles offres d'emploi à l'étranger (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "pt": "💼 213 novas vagas no exterior (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "es": "💼 213 nuevas ofertas de empleo en el extranjero (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "de": "💼 213 neue Stellenangebote im Ausland (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "it": "💼 213 nuove offerte di lavoro all'estero (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "nl": "💼 213 nieuwe vacatures in het buitenland (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)",
+    "ru": "💼 213 новых вакансий за рубежом (Germany, Canada, United Kingdom, Australia, Singapore, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-12-228",
@@ -2703,45 +2728,6 @@
     "english_test": "",
     "deadline": "",
     "notes": "Kemitraan baru (MoU 30 Jul 2026, berlaku hingga tahun ajaran 2029-2030). Putaran pertama untuk tahun ajaran 2027-2028 dibuka 4 Agu-6 Okt 2026 (sudah ditutup); pendaftaran via chevening.org. Jadwal putaran berikutnya belum diumumkan."
-   }
-  },
-  {
-   "id": "scholarship:id-kemdiktisaintek-doktor-penyelesaian-studi",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Beasiswa Program Doktor Penyelesaian Studi di Dalam/Luar Negeri",
-    "en": "🎓 New scholarship: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "th": "🎓 ทุนใหม่: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "vi": "🎓 Học bổng mới: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "zh": "🎓 新奖学金：Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "ja": "🎓 新しい奨学金：Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "ko": "🎓 새 장학금: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "fr": "🎓 Nouvelle bourse : Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "pt": "🎓 Nova bolsa: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "es": "🎓 Nueva beca: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "de": "🎓 Neues Stipendium: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "it": "🎓 Nuova borsa: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "nl": "🎓 Nieuwe beurs: Doctoral Study Completion Scholarship (Domestic/Overseas)",
-    "ru": "🎓 Новая стипендия: Doctoral Study Completion Scholarship (Domestic/Overseas)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Program%20Doktor%20Penyelesaian%20Studi%20di%20Dalam/Luar%20Negeri",
-   "country": "Berbagai negara",
-   "provider": "Kemdiktisaintek RI (PPAPT)",
-   "source": "https://kemdiktisaintek.go.id/announcement/article/penawaran-beasiswa-program-doktor-penyelesaian-studi-di-dalamluar-negeri-tahun-2026",
-   "facts": {
-    "levels": [
-     "S3"
-    ],
-    "coverage": "Bantuan pembiayaan penyelesaian studi doktor (APBN); rincian komponen di buku panduan resmi",
-    "amount": "",
-    "eligibility": "WNI dosen pada perguruan tinggi negeri/swasta di bawah koordinasi Kemdiktisaintek yang sedang menempuh S3; Skema 1 (dalam/luar negeri): sudah terjadwal ujian tertutup/terbuka atau ada rekomendasi promotor tentang perkiraan waktu ujian; Skema 2 khusus dalam negeri.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Khusus dosen yang sedang studi S3. Putaran 2026 diumumkan 4 Nov 2026, pendaftaran daring 4-11 Nov 2026 via beasiswa.kemdiktisaintek.go.id (sudah ditutup). Putaran berikutnya belum diumumkan."
    }
   }
  ]

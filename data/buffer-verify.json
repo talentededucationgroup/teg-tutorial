@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-12T16:52:06+00:00",
+ "checked_at": "2026-12-12T23:26:53+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -14,8 +14,8 @@
    "text": "Victory Scholars Academy membuka kelas Foundation "
   },
   "facebook|story": {
-   "sentAt": "2026-12-12T05:17:06.587Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI1NzA2NzM0NDAxMjMzMTI=/?view_single=1",
+   "sentAt": "2026-12-12T15:17:54.000Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI5Njg0ODIyNjI0NDcwNTY2/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,18 +24,18 @@
    "text": "UNSW International Scientia Coursework Scholarship"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-12T01:47:11.470Z",
-   "link": "https://www.instagram.com/p/Dg1KEbgFqa1/",
-   "text": "Ballot Work and Holiday Visa (subclass 462) untuk "
+   "sentAt": "2026-12-12T15:17:02.000Z",
+   "link": "https://www.instagram.com/p/Dg2mwayqrxS/",
+   "text": ""
   },
   "instagram|reel": {
-   "sentAt": "2026-12-12T11:37:58.633Z",
-   "link": "https://www.instagram.com/reel/Dg2Nl6yv_7E/",
-   "text": "Ballot WHV 462 Indonesia sudah dibuka sampai 21 De"
+   "sentAt": "2026-12-12T15:10:05.000Z",
+   "link": "https://www.instagram.com/reel/Dg2l8BjKVur/",
+   "text": "Victory Scholars Academy membuka kelas Foundation "
   },
   "instagram|story": {
-   "sentAt": "2026-12-12T05:17:08.858Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4050293415358645797",
+   "sentAt": "2026-12-12T15:15:53.000Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4050594853378758425",
    "text": ""
   },
   "linkedin|feed": {

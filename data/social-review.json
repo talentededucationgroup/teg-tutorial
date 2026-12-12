@@ -2196,6 +2196,45 @@
    "checked_at": "2026-12-11T07:05:30+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "scholarship:se-kth-scholarship-2027|open": {
+   "verdict": "LOLOS",
+   "score": 5,
+   "reasons": [
+    "A: kth.se (KTH Scholarship) cocok: menanggung penuh tuition magister 1/2 tahun, tahun ke-2 bila hasil tahun 1 memuaskan, tidak termasuk biaya hidup; wajib fee-paying & program KTH pilihan PERTAMA + bayar biaya pendaftaran; formulir 1 Des 2026-15 Jan 2027; dokumen program 1 Feb; hasil 1 Apr 2027; tanpa dokumen tambahan. Deadline belum lewat (34 hari).",
+    "A2: poster KTH/Swedia/15 Jan 2027 = caption. A4: foto Stockholm, tanpa banner AU.",
+    "B/C: tanpa nama master agent/komisi, tanpa jaminan. D: logo Talented terlihat, teks tidak terpotong. E: link resmi ada, 3 hashtag, tanpa nomor telepon.",
+    "F: 5 - beasiswa penuh tuition dari kampus top, baru dibuka, deadline jelas."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-12T07:15:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827"
+  },
+  "trust:2026-12-12": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "C/D: judul poster 'PERSIAPAN BAHASA INGGRIS GRATIS' menyiratkan kelas persiapan gratis; yang gratis hanya mock test (masalah sama dengan trust:2026-12-03). Teks dari scripts/trust_posts.py baris 66 (tidak boleh diubah QA) - butuh perbaikan script.",
+    "F: 2 - promo VSA/mock test berulang (topik trust/VSA tayang beberapa kali dalam 7 hari); foto taman Wikimedia generik."
+   ],
+   "fix": "Ganti head di scripts/trust_posts.py jadi 'MOCK TEST IELTS & PTE GRATIS' (atau 'LATIHAN TES IELTS & PTE GRATIS').",
+   "checked_at": "2026-12-12T07:15:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "mix:2026-12-12:info": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "Butir 1 merangkum berita AU Framework 10/12 (news.json au-ie-skills-framework-transfer-visa-2026-12-10) yang bertanda social:false (belum berlaku, rincian belum diumumkan) - tidak boleh diposting. scripts/content_mix.py (pilar 'info') tidak menyaring social:false; build_updates.py sudah - butuh perbaikan script.",
+    "D: hero '3 UPDATE' tetapi poster hanya memuat 2 butir; foto lorong bandara/toilet buram, tidak menarik.",
+    "F: 2 - rangkuman ulang berita yang sudah ada di tab Berita."
+   ],
+   "fix": "content_mix.py: saring n.get('social') is False sebelum memilih top 3; render ulang.",
+   "checked_at": "2026-12-12T07:15:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework"
   }
  }
 }

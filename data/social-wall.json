@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T07:04:20+07:00",
+ "version": "2026-12-12T07:11:46+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -171,6 +171,19 @@
    "country": "Swedia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w50-3",
+   "kind": "marketing",
+   "date": "2026-12-12",
+   "title": "Syarat visa pelajar New Zealand: bukti dana hidup NZD 20.000 per tahun",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "caption": "Syarat visa pelajar New Zealand: kamu perlu menunjukkan dana biaya hidup NZD 20.000 per tahun, di luar biaya kuliah. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202%20Reel.mp4"
   },
   {
    "id": "site:2026-12-11:site-07",
@@ -457,19 +470,6 @@
    "country": "Belgia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KU%20Leuven%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-csu-international-student-success-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "title": "Beasiswa dibuka: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University%20International%20Student%20Success%20Scholarship%202027",
-   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship",
-   "caption": "Charles Sturt University International Student Success Scholarship sedang dibuka, pendaftaran ditutup 31 Desember 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

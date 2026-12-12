@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-11T23:32:58+00:00",
- "ok": true,
+ "checked_at": "2026-12-12T00:08:47+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-11T03:46:43.859Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1764236389045858",
-   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
+   "sentAt": "2026-12-12T00:05:22.744Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-12-11T00:03:55.757Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-11T00:04:44.496Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDp6RFgycHE5TTBSNU1XelZmYTQzUmh3",
-   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
+   "sentAt": "2026-12-12T00:04:43.366Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpBbGMzUmRxbzc1SmE0U1BWelAwQzhR",
+   "text": "UNSW International Scientia Coursework Scholarship"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-11T03:46:55.199Z",
-   "link": "https://www.instagram.com/p/Dgyy-b_joTy/",
-   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
+   "sentAt": "2026-12-12T00:06:50.932Z",
+   "link": "https://www.instagram.com/p/Dg0-lrwia-d/",
+   "text": "UNSW International Scientia Coursework Scholarship"
   },
   "instagram|reel": {
    "sentAt": "2026-12-11T00:08:06.459Z",
@@ -34,31 +34,33 @@
    "text": "Pakkapong dari Thailand berbagi pengalaman jadi si"
   },
   "instagram|story": {
-   "sentAt": "2026-12-11T00:07:57.157Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4049412483435662614",
+   "sentAt": "2026-12-12T00:07:28.854Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4050137374310257762",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-11T00:05:09.063Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7536944123400876033",
-   "text": "Suka olahraga dan kesehatan? Bachelor of Exercise "
+   "sentAt": "2026-12-12T00:05:07.105Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7537306503033278464",
+   "text": "UNSW International Scientia Coursework Scholarship"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-11T00:05:01.023Z",
-   "link": "https://www.tiktok.com/@talented.education/video/7717830432892488961?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "text": "Western Australian Premier's University Scholarshi"
+   "sentAt": "2026-12-12T00:06:16.646Z",
+   "link": "https://tiktok.com/@talented.education/video/7718201970615471381",
+   "text": "Beasiswa New Zealand untuk S1 di Massey University"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-11T00:09:54.592Z",
-   "link": "https://x.com/1511766381762531332/status/2131179631768158254",
-   "text": "Promo PTE Academic diskon 10% di Indonesia s.d. 31"
+   "sentAt": "2026-12-12T00:04:45.039Z",
+   "link": "https://x.com/1511766381762531332/status/2131540721475698943",
+   "text": "Beasiswa dibuka: UNSW International Scientia Cours"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-11T00:03:42.381Z",
-   "link": "https://www.youtube.com/shorts/pVt3cChcg-0",
-   "text": "Western Australian Premier's University Scholarshi"
+   "sentAt": "2026-12-12T00:05:46.478Z",
+   "link": "https://www.youtube.com/shorts/ZY49k9yzGC4",
+   "text": "Beasiswa New Zealand untuk S1 di Massey University"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-11T00:04:16.902Z)"
+ ]
 }

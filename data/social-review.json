@@ -2249,6 +2249,33 @@
    "checked_at": "2026-12-12T07:16:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  "site:2026-12-13:site-02": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A/B/C: promo fitur kalkulator pricelist Talented sendiri (dana awal, saran saldo rekening koran, tambahan pasangan/anak) - sesuai fitur website; tanpa angka/aturan yang perlu sumber; tanpa rahasia bisnis/jaminan.",
+    "D/A4: logo Talented terlihat, teks tidak terpotong; foto konsultasi kantor Pontianak Talented - sesuai tema.",
+    "E: bahasa wajar, penutup Talented ada, 3 hashtag, tanpa nomor telepon.",
+    "F: 3 - fitur sama terakhir tayang 01/12 (12 hari lalu, di luar 7 hari); satu-satunya bahan layak hari ini (mix SIT ditolak) agar feed & story IG/FB tetap tayang."
+   ],
+   "fix": "Opsional: hero 'DANA AWAL' mengulang headline - bisa diganti angka/manfaat lain pada render berikutnya.",
+   "checked_at": "2026-12-13T06:35:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/"
+  },
+  "mix:2026-12-13:school:sit-new-zealand": {
+   "verdict": "TOLAK",
+   "score": 1,
+   "reasons": [
+    "A2: logo & foto poster = SIT (Southern Institute of Technology, New Zealand), tetapi judul/poster/caption menulis 'University of Tasmania (UTAS)', '2039 program', kota 'Adelaide, Albury-Wodonga, Auckland' - sekolah tidak cocok, angka menyesatkan.",
+    "Penyebab: scripts/content_mix.py school_facts() mencocokkan nama provider secara substring ('sit' ada di kata 'univer-SIT-y'), jadi semua universitas ikut terhitung; hashtag juga AU padahal SIT di NZ.",
+    "Tidak bisa diperbaiki dari file data yang diizinkan untuk QA (scripts/ & social/library/providers.json di luar izin) - butuh sesi dev (tambahan OA-29)."
+   ],
+   "fix": "Sesi dev: school_facts() pakai pencocokan kata utuh/nama lengkap (mis. 'Southern Institute of Technology') atau hapus alias pendek 'SIT' di providers.json; render ulang lalu QA ulang.",
+   "checked_at": "2026-12-13T06:35:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

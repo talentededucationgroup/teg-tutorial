@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-12T12:01:26+00:00",
+ "checked_at": "2026-12-12T15:45:50+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-12T01:47:06.509Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1765401965595967",
-   "text": "Ballot Work and Holiday Visa (subclass 462) untuk "
+   "sentAt": "2026-12-12T15:17:44.000Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1766144808855016",
+   "text": "PTE open class Victory Scholars Academy dibuka Des"
   },
   "facebook|reel": {
-   "sentAt": "2026-12-12T03:31:52.999Z",
-   "link": "https://www.facebook.com/reel/1643283273644329/",
-   "text": "Nixie dari Indonesia cerita soal belajar di King's"
+   "sentAt": "2026-12-12T15:14:56.000Z",
+   "link": "https://www.facebook.com/reel/2339641873278566/",
+   "text": "Victory Scholars Academy membuka kelas Foundation "
   },
   "facebook|story": {
    "sentAt": "2026-12-12T05:17:06.587Z",

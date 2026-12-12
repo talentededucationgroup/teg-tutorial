@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T07:11:46+07:00",
+ "version": "2026-12-12T10:31:25+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "2027-01-15",
     "notes": "Formulir beasiswa dibuka 1 Des 2026 dan ditutup 15 Jan 2027 (isi setelah mendaftar program di universityadmissions.se dan membayar biaya pendaftaran; tanpa dokumen tambahan). Dokumen pendaftaran program paling lambat 1 Feb 2027; hasil diumumkan 1 Apr 2027. Tahun 2026: 65 dari 718 pelamar yang diterima (9%) dinominasikan. Konsultasikan pilihan program dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-12-228",
+   "kind": "jobs",
+   "date": "2026-12-12",
+   "priority": 1,
+   "title": {
+    "id": "💼 228 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "en": "💼 228 new overseas job listings (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 228 ตำแหน่ง (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "vi": "💼 228 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "zh": "💼 228 个新的海外职位 (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "ja": "💼 海外の新着求人 228 件 (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "ko": "💼 새 해외 채용 공고 228건 (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 228 (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "fr": "💼 228 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "pt": "💼 228 novas vagas no exterior (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "es": "💼 228 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "de": "💼 228 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "it": "💼 228 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "nl": "💼 228 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)",
+    "ru": "💼 228 новых вакансий за рубежом (Germany, Australia, United Kingdom, Switzerland, Canada, Spain, New Zealand, France, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-11-191",
@@ -2717,46 +2742,6 @@
     "english_test": "",
     "deadline": "",
     "notes": "Khusus dosen yang sedang studi S3. Putaran 2026 diumumkan 4 Nov 2026, pendaftaran daring 4-11 Nov 2026 via beasiswa.kemdiktisaintek.go.id (sudah ditutup). Putaran berikutnya belum diumumkan."
-   }
-  },
-  {
-   "id": "scholarship:au-utas-tasmanian-aurora-excellence",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "en": "🎓 New scholarship: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "th": "🎓 ทุนใหม่: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "vi": "🎓 Học bổng mới: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "zh": "🎓 新奖学金：Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "ja": "🎓 新しい奨学金：Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "ko": "🎓 새 장학금: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "fr": "🎓 Nouvelle bourse : Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "pt": "🎓 Nova bolsa: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "es": "🎓 Nueva beca: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "de": "🎓 Neues Stipendium: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "it": "🎓 Nuova borsa: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "nl": "🎓 Nieuwe beurs: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)",
-    "ru": "🎓 Новая стипендия: Tasmanian Aurora Excellence Scholarship (deadline 2027-04-30)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Tasmanian%20Aurora%20Excellence%20Scholarship",
-   "country": "Australia",
-   "provider": "University of Tasmania (UTAS)",
-   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan tuition selama masa studi (maks. 5 tahun FTE); tidak mencakup SSAF, akomodasi, asuransi, buku",
-    "amount": "Potongan tuition 50%",
-    "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
-    "english_test": "",
-    "deadline": "2027-04-30",
-    "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
    }
   }
  ]

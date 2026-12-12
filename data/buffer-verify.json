@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-12T00:08:47+00:00",
+ "checked_at": "2026-12-12T00:15:12+00:00",
  "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-12T00:05:22.744Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-12T00:12:01.340Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1765332865602877",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 79 di PTE Academic"
   },
   "facebook|reel": {
    "sentAt": "2026-12-11T00:03:55.757Z",
@@ -24,9 +24,9 @@
    "text": "UNSW International Scientia Coursework Scholarship"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-12T00:06:50.932Z",
-   "link": "https://www.instagram.com/p/Dg0-lrwia-d/",
-   "text": "UNSW International Scientia Coursework Scholarship"
+   "sentAt": "2026-12-12T00:12:12.368Z",
+   "link": "https://www.instagram.com/p/Dg0_MqKlTDN/",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 79 di PTE Academic"
   },
   "instagram|reel": {
    "sentAt": "2026-12-11T00:08:06.459Z",
@@ -49,9 +49,9 @@
    "text": "Beasiswa New Zealand untuk S1 di Massey University"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-12T00:04:45.039Z",
-   "link": "https://x.com/1511766381762531332/status/2131540721475698943",
-   "text": "Beasiswa dibuka: UNSW International Scientia Cours"
+   "sentAt": "2026-12-12T00:11:55.588Z",
+   "link": "https://x.com/1511766381762531332/status/2131542527081689158",
+   "text": "Hasil asli siswa VSA https://pricelist.talentededu"
   },
   "youtube|reel": {
    "sentAt": "2026-12-12T00:05:46.478Z",

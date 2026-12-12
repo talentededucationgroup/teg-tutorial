@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T06:29:39+07:00",
+ "version": "2026-12-12T07:04:20+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:se-kth-scholarship-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-12",
+   "title": "Beasiswa dibuka: KTH Scholarship 2027 (deadline 2027-01-15)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KTH%20Scholarship%202027",
+   "source": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827",
+   "caption": "KTH Scholarship 2027 sedang dibuka, pendaftaran ditutup 15 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Swedia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-11:site-07",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "Australia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Charles%20Sturt%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-06:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
-   "kind": "marketing",
-   "date": "2026-12-06",
-   "title": "Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202.png",
-   "link": "https://info.talentededucationgroup.com/blog/waktu-terbaik-ajukan-visa-pelajar-australia-2027/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%202%20Reel.mp4"
   }
  ]
 }

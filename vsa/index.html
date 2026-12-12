@@ -37,7 +37,7 @@ h2{text-align:center;font-size:clamp(1.6rem,4vw,2.3rem);margin:8px 0 4px}.lead{t
 const q=new URLSearchParams(location.search);if(q.get('embed')==='1')document.body.classList.add('embed');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(u);return /^https?:$/.test(x.protocol)?x.href:''}catch{return ''}};
-fetch('https://pricelist.talentededucationgroup.com/partners/vsa.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+fetch('https://pricelist.talentededucationgroup.com/partners/vsa.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{
  const now=Date.now(),WA='https://wa.me/6281995156088',P=(d.promos||[]).filter(p=>!p.until||Date.parse(p.until)>now).map(p=>p.link==='WA'?{...p,link:WA}:p);
  document.getElementById('pr').innerHTML=P.map(p=>`<div class="pr rv"><small>PROMO${p.until?' · s.d. '+new Date(p.until).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):''}</small><h3 class="H">${esc(p.title)}</h3><p>${esc(p.text)}</p>${p.code?`<span class="code" title="Klik untuk salin" onclick="navigator.clipboard&&navigator.clipboard.writeText('${esc(p.code)}');this.textContent='TERSALIN ✓'">${esc(p.code)}</span>`:''}${safe(p.link)?`<a href="${esc(safe(p.link))}" target="_blank" rel="noopener">${esc(p.cta||'Lihat')} →</a>`:''}</div>`).join('');
  const rp=n=>typeof n==='number'?'Rp'+n.toLocaleString('id-ID'):esc(n);
@@ -50,5 +50,5 @@ fetch('https://pricelist.talentededucationgroup.com/partners/vsa.json',{cache:'n
  document.getElementById('fn').textContent='Biaya per siswa · harga dapat berubah · diperbarui '+(d.updated||'');
  const io='IntersectionObserver'in window?new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1}):null;
  document.querySelectorAll('.rv').forEach(x=>io?io.observe(x):x.classList.add('on'));setTimeout(()=>document.querySelectorAll('.rv').forEach(x=>x.classList.add('on')),2500);
-});
+}).catch(e=>{console.warn('vsa',e);document.querySelectorAll('.rv').forEach(x=>x.classList.add('on'));const f=document.getElementById('fn');if(f)f.textContent='Data biaya belum bisa dimuat - coba muat ulang halaman.'});
 </script><script>/* tinggi otomatis untuk embed GoDaddy */(function(){if(window.parent===window)return;var last=0;function s(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-last)>4){last=h;parent.postMessage({tegH:h},"*")}}addEventListener("load",s);setInterval(s,800);if(window.ResizeObserver)new ResizeObserver(s).observe(document.documentElement)})();</script></body></html>

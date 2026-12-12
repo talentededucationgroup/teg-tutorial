@@ -1,6 +1,6 @@
 {
- "version": "2026-12-12",
- "updated_at": "2026-12-12T07:00:00+07:00",
+ "version": "2026-12-13",
+ "updated_at": "2026-12-13T06:40:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 135,
  "counts": {
@@ -5093,17 +5093,17 @@
    "fields": "Semua bidang (sesuai daftar program untuk Indonesia)",
    "funding": "Penuh",
    "coverage": "Pembebasan tuition, tunjangan bulanan, akomodasi/bantuan akomodasi, asuransi kesehatan",
-   "amount": "",
+   "amount": "Tunjangan HUF 43.700/bulan (±EUR 120) x 12 bulan + asrama gratis atau HUF 40.000/bulan + asuransi tambahan s.d. HUF 65.000/tahun (S1/S2/non-gelar)",
    "eligibility": "WNI dari negara mitra pengirim (Indonesia terdaftar sebagai Sending Partner); memenuhi syarat program yang dipilih.",
-   "english_test": "Sesuai syarat program",
+   "english_test": "Sesuai syarat program (ditentukan kampus tujuan)",
    "status": "Segera dibuka",
    "open_date": "",
-   "deadline": "",
+   "deadline": "2027-01-15",
    "intake": "September 2027 (2027/28)",
    "url": "https://stipendiumhungaricum.hu/apply/",
-   "source_checked": "2026-12-08",
+   "source_checked": "2026-12-13",
    "partner": false,
-   "notes": "Pengumuman resmi 26 Nov 2026: pendaftaran Stipendium Hungaricum 2027/2028 akan segera dibuka; tanggal buka & tutup belum diumumkan (periode lalu: dibuka Nov 2025, tutup 15 Jan 2026). Hanya satu tenggat per tahun - siapkan dokumen dari sekarang.",
+   "notes": "Call for Applications resmi 2027/2028 (S1, S2, one-tier master, non-gelar) sudah terbit: berkas lengkap harus masuk ke Tempus Public Foundation paling lambat 15 Jan 2027 pukul 14.00 CET; Sending Partner Indonesia bisa menetapkan tenggat lebih awal. Sistem pendaftaran online belum dibuka (berita resmi 11 Des 2026: segera dibuka). Bebas tuition penuh; S3 lewat call terpisah. Siapkan dokumen dari sekarang - konsultasi dengan Talented.",
    "i18n": {
     "en": {
      "name": "Stipendium Hungaricum Scholarship",
@@ -5112,9 +5112,10 @@
      "fields": "All fields (per the programme list for Indonesia)",
      "coverage": "Tuition waiver, monthly allowance, accommodation/accommodation support, health insurance",
      "eligibility": "Citizens of sending partner countries (Indonesia is listed as a Sending Partner); meet the chosen programme's requirements.",
-     "english_test": "As required by the programme",
+     "english_test": "As per programme requirements (set by the host university)",
      "intake": "September 2027 (2027/28)",
-     "notes": "Official announcement on 26 Nov 2026: applications for Stipendium Hungaricum 2027/2028 will open soon; opening and closing dates not yet announced (previous round: opened Nov 2025, closed 15 Jan 2026). Only one deadline per year - prepare documents now."
+     "notes": "The official 2027/2028 Call for Applications (Bachelor, Master, one-tier Master, non-degree) has been published: complete applications must reach Tempus Public Foundation by 15 Jan 2027, 2 p.m. CET; the Indonesian Sending Partner may set an earlier deadline. The online application system is not open yet (official news 11 Dec 2026: opening soon). Full tuition waiver; doctoral studies via a separate call. Prepare your documents now - consult Talented.",
+     "amount": "Stipend HUF 43,700/month (~EUR 120) x 12 months + free dormitory place or HUF 40,000/month + supplementary insurance up to HUF 65,000/year (Bachelor/Master/non-degree)"
     }
    }
   },
@@ -8893,9 +8894,9 @@
    "deadline": "2027-04-30",
    "intake": "Semester 2 2027",
    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "source_checked": "2026-12-08",
+   "source_checked": "2026-12-13",
    "partner": true,
-   "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 1 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
+   "notes": "Ronde Semester 1 2027 ditutup 30 Nov 2026. Ronde Semester 2 2027: tanggal buka belum diumumkan (TBC), tutup 30 April 2027 (halaman resmi, dicek 13 Des 2026). Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented.",
    "i18n": {
     "en": {
      "name": "Tasmanian Aurora Excellence Scholarship",

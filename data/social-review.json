@@ -2235,6 +2235,20 @@
    "checked_at": "2026-12-12T07:15:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework"
+  },
+  "post:2026-w50-3": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "Diperbaiki otomatis (commit 6401212): klaim tanpa sumber resmi dihapus ('tuition 1 tahun atau 1 program', 'rekening koran 3 bulan terakhir + nama pemilik', 'setoran besar mendadak'); halaman student-fund-requirements tidak bisa dibuka (izin WebFetch tidak terjawab), sumber diganti ke halaman Fee Paying Student Visa.",
+    "A: immigration.govt.nz Fee Paying Student Visa (snapshot sumber-resmi nz-student, dicek 11/12/2026 10:52 UTC): NZD 20.000/tahun bila studi >= 1 tahun, NZD 1.667/bulan bila < 1 tahun; dana tuition; tiket keluar NZ atau dana membelinya, di luar dana hidup; bukti dana: rekening koran, deposito berjangka, beasiswa, pinjaman pendidikan - cocok dengan caption & poster baru (render 07:04 WIB).",
+    "A2/A4/B/C/D/E: poster = caption; tanpa rahasia bisnis/jaminan; logo Talented terlihat, teks tidak terpotong; link resmi ada; 3 hashtag; 'New Zealand' (bukan Selandia Baru).",
+    "F: 4 - info syarat visa spesifik dengan angka resmi."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-12T07:16:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
   }
  }
 }

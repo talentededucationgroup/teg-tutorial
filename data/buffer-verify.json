@@ -1,6 +1,6 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-12T03:35:04+00:00",
+ "checked_at": "2026-12-12T12:01:26+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
@@ -14,8 +14,8 @@
    "text": "Nixie dari Indonesia cerita soal belajar di King's"
   },
   "facebook|story": {
-   "sentAt": "2026-12-12T00:05:22.744Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE3NDAxMTQ3MTc0NTY0Nzg=/?view_single=1",
+   "sentAt": "2026-12-12T05:17:06.587Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI1NzA2NzM0NDAxMjMzMTI=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -29,13 +29,13 @@
    "text": "Ballot Work and Holiday Visa (subclass 462) untuk "
   },
   "instagram|reel": {
-   "sentAt": "2026-12-11T00:08:06.459Z",
-   "link": "https://www.instagram.com/reel/DgyZx59MCOW/",
-   "text": "Pakkapong dari Thailand berbagi pengalaman jadi si"
+   "sentAt": "2026-12-12T11:37:58.633Z",
+   "link": "https://www.instagram.com/reel/Dg2Nl6yv_7E/",
+   "text": "Ballot WHV 462 Indonesia sudah dibuka sampai 21 De"
   },
   "instagram|story": {
-   "sentAt": "2026-12-12T00:07:28.854Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4050137374310257762",
+   "sentAt": "2026-12-12T05:17:08.858Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4050293415358645797",
    "text": ""
   },
   "linkedin|feed": {
@@ -44,9 +44,9 @@
    "text": "UNSW International Scientia Coursework Scholarship"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-12T00:06:16.646Z",
-   "link": "https://tiktok.com/@talented.education/video/7718201970615471381",
-   "text": "Beasiswa New Zealand untuk S1 di Massey University"
+   "sentAt": "2026-12-12T11:38:44.059Z",
+   "link": "https://tiktok.com/@talented.education/video/7718380149451836693",
+   "text": "Ballot WHV 462 Indonesia dibuka sampai 21 Desember"
   },
   "twitter|feed": {
    "sentAt": "2026-12-12T00:11:55.588Z",

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T06:06:12+07:00",
+ "version": "2026-12-14T06:26:07+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,46 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-murdoch-international-welcome-2028|open",
+   "kind": "scholarship",
+   "date": "2026-12-14",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Murdoch International Welcome Scholarship (potongan tuition 15%) - intake 2027 & 2028 (deadline 2028-09-01)",
+    "en": "🎓 Scholarship open: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "th": "🎓 เปิดรับทุน: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "vi": "🎓 Học bổng đang mở: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "zh": "🎓 奖学金开放申请：Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "ja": "🎓 奨学金募集中：Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "ko": "🎓 장학금 모집 중: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "fr": "🎓 Bourse ouverte : Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "pt": "🎓 Bolsa aberta: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "es": "🎓 Beca abierta: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "de": "🎓 Stipendium offen: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "it": "🎓 Borsa aperta: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "nl": "🎓 Beurs open: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
+    "ru": "🎓 Открыт приём на стипендию: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Murdoch%20International%20Welcome%20Scholarship%20%28potongan%20tuition%2015%25%29%20-%20intake%202027%20%26%202028",
+   "country": "Australia",
+   "provider": "Murdoch University",
+   "source": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2028-new",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "Potongan 15% tuition, dipotong otomatis setiap periode studi selama masa studi",
+    "amount": "Potongan tuition 15%",
+    "eligibility": "Mahasiswa internasional full-fee (Indonesia termasuk negara yang memenuhi syarat) yang mulai kuliah di kampus Murdoch Australia Barat; tidak menerima beasiswa Murdoch lain; bukan penerima beasiswa Pemerintah Australia atau sponsor yang menanggung tuition; bukan warga negara/PR Australia.",
+    "english_test": "Sesuai syarat masuk program Murdoch",
+    "deadline": "2028-09-01",
+    "notes": "Tanpa aplikasi terpisah: diberikan otomatis saat admisi bila memenuhi syarat. Versi intake 2027 juga tersedia (potongan 15%, tutup 1 Sep 2027 menurut Study Australia); deadline di atas untuk versi intake 2028. Daftar lewat konsultan Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-13-131",
    "kind": "jobs",
@@ -2676,31 +2716,6 @@
    "facts": {
     "summary": "Biaya aplikasi 485 untuk pemohon utama AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026). Sejak 28 Nov 2026, pemohon yang berada di Australia saat mengajukan juga membayar onshore application charge AUD 1.500 per pemohon (termasuk anggota keluarga), sehingga pemohon utama membayar AUD 7.250. Cek angka pasti di Visa Pricing Estimator Home Affairs dan masukkan biaya ini ke rencana dana setelah lulus."
    }
-  },
-  {
-   "id": "jobs:2026-11-24-180",
-   "kind": "jobs",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "💼 221 lowongan kerja luar negeri baru (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "en": "💼 221 new overseas job listings (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 221 ตำแหน่ง (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "vi": "💼 221 tin tuyển dụng nước ngoài mới (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "zh": "💼 221 个新的海外职位 (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "ja": "💼 海外の新着求人 221 件 (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "ko": "💼 새 해외 채용 공고 221건 (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 221 (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "fr": "💼 221 nouvelles offres d'emploi à l'étranger (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "pt": "💼 221 novas vagas no exterior (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "es": "💼 221 nuevas ofertas de empleo en el extranjero (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "de": "💼 221 neue Stellenangebote im Ausland (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "it": "💼 221 nuove offerte di lavoro all'estero (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "nl": "💼 221 nieuwe vacatures in het buitenland (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)",
-    "ru": "💼 221 новых вакансий за рубежом (Germany, Canada, Australia, United Kingdom, New Zealand, Spain, France, Switzerland)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

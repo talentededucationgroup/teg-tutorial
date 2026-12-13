@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 261,
-   "date": "2026-11-27",
-   "key": "scholarship:au-monash-vc-asean-award|open",
-   "file": "Talented Monash University Beasiswa November 2026.png",
-   "provider": "Monash University",
-   "layout": "K",
-   "palette": "N6",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + harga besar di bawah",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "rings",
-   "cta": "ticket",
-   "sig": "40f04c63f238",
-   "rendered_at": "2026-11-27T19:08:34+07:00"
-  },
-  {
    "no": 262,
    "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
@@ -5707,6 +5688,25 @@
    "cta": "app",
    "sig": "684fda787d7d",
    "rendered_at": "2026-12-14T06:06:17+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-13",
+   "key": "scholarship:au-murdoch-international-welcome-2028|open",
+   "file": "Talented Murdoch University Beasiswa Desember 2026.png",
+   "provider": "Murdoch University",
+   "layout": "G",
+   "palette": "N9",
+   "format": "Feed 4:5",
+   "layout_name": "Kalender deadline",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "mont",
+   "deco": "none",
+   "cta": "ticket",
+   "sig": "6a96ad5d6e6c",
+   "rendered_at": "2026-12-14T06:26:15+07:00"
   }
  ]
 }

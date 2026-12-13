@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-12T23:32:52+00:00",
+ "checked_at": "2026-12-13T02:14:27+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-12T15:17:44.000Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1766144808855016",
-   "text": "PTE open class Victory Scholars Academy dibuka Des"
+   "sentAt": "2026-12-13T02:10:32.309Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-12T15:14:56.000Z",
-   "link": "https://www.facebook.com/reel/2339641873278566/",
-   "text": "Victory Scholars Academy membuka kelas Foundation "
+   "sentAt": "2026-12-13T02:10:51.080Z",
+   "link": "https://www.facebook.com/reel/1632031708240357/",
+   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
   },
   "facebook|story": {
    "sentAt": "2026-12-12T15:17:54.000Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-12T00:04:43.366Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpBbGMzUmRxbzc1SmE0U1BWelAwQzhR",
-   "text": "UNSW International Scientia Coursework Scholarship"
+   "sentAt": "2026-12-13T02:11:13.978Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpIRUVHd2JGVE9TNG03NUVzMzdRTTJ3",
+   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
   },
   "instagram|feed": {
    "sentAt": "2026-12-12T15:17:02.000Z",
@@ -29,34 +29,34 @@
    "text": ""
   },
   "instagram|reel": {
-   "sentAt": "2026-12-12T15:10:05.000Z",
-   "link": "https://www.instagram.com/reel/Dg2l8BjKVur/",
-   "text": "Victory Scholars Academy membuka kelas Foundation "
+   "sentAt": "2026-12-13T02:11:50.273Z",
+   "link": "https://www.instagram.com/reel/Dg3xmq6iQ96/",
+   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
   },
   "instagram|story": {
-   "sentAt": "2026-12-12T15:15:53.000Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4050594853378758425",
+   "sentAt": "2026-12-13T02:13:29.070Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4050924601305420036",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-12T00:05:07.105Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7537306503033278464",
-   "text": "UNSW International Scientia Coursework Scholarship"
+   "sentAt": "2026-12-13T02:11:38.410Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7537700731127087104",
+   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-12T11:38:44.059Z",
-   "link": "https://tiktok.com/@talented.education/video/7718380149451836693",
-   "text": "Ballot WHV 462 Indonesia dibuka sampai 21 Desember"
+   "sentAt": "2026-12-13T02:11:51.931Z",
+   "link": "https://tiktok.com/@talented.education/video/7718605178391366933",
+   "text": "Nixie dari Indonesia cerita soal belajar di King's"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-12T00:11:55.588Z",
-   "link": "https://x.com/1511766381762531332/status/2131542527081689158",
-   "text": "Hasil asli siswa VSA https://pricelist.talentededu"
+   "sentAt": "2026-12-13T02:11:15.655Z",
+   "link": "https://x.com/1511766381762531332/status/2131934946595872946",
+   "text": "Bachelor of Education (Primary) di Western Sydney "
   },
   "youtube|reel": {
-   "sentAt": "2026-12-12T00:05:46.478Z",
-   "link": "https://www.youtube.com/shorts/ZY49k9yzGC4",
-   "text": "Beasiswa New Zealand untuk S1 di Massey University"
+   "sentAt": "2026-12-13T02:10:21.138Z",
+   "link": "https://www.youtube.com/shorts/nC8kjp_RPn4",
+   "text": "Nixie dari Indonesia cerita soal belajar di King's"
   }
  },
  "problems": [],

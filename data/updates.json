@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T09:10:00+07:00",
+ "version": "2026-12-13T16:48:14+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-13-131",
+   "kind": "jobs",
+   "date": "2026-12-13",
+   "priority": 1,
+   "title": {
+    "id": "💼 131 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 131 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 131 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 131 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 131 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 131 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 131건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 131 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 131 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 131 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 131 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 131 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 131 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 131 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 131 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-13-171",
    "kind": "jobs",
@@ -2676,45 +2701,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:au-sihe-35-onshore",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: SIHE 35% Onshore Scholarship",
-    "en": "🎓 New scholarship: SIHE 35% Onshore Scholarship",
-    "th": "🎓 ทุนใหม่: SIHE 35% Onshore Scholarship",
-    "vi": "🎓 Học bổng mới: SIHE 35% Onshore Scholarship",
-    "zh": "🎓 新奖学金：SIHE 35% Onshore Scholarship",
-    "ja": "🎓 新しい奨学金：SIHE 35% Onshore Scholarship",
-    "ko": "🎓 새 장학금: SIHE 35% Onshore Scholarship",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ SIHE 35% Onshore Scholarship",
-    "fr": "🎓 Nouvelle bourse : SIHE 35% Onshore Scholarship",
-    "pt": "🎓 Nova bolsa: SIHE 35% Onshore Scholarship",
-    "es": "🎓 Nueva beca: SIHE 35% Onshore Scholarship",
-    "de": "🎓 Neues Stipendium: SIHE 35% Onshore Scholarship",
-    "it": "🎓 Nuova borsa: SIHE 35% Onshore Scholarship",
-    "nl": "🎓 Nieuwe beurs: SIHE 35% Onshore Scholarship",
-    "ru": "🎓 Новая стипендия: SIHE 35% Onshore Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=SIHE%2035%25%20Onshore%20Scholarship",
-   "country": "Australia",
-   "provider": "Sydney Institute of Higher Education (SIHE)",
-   "source": "https://sydneyinstitute.edu.au/scholarships/",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan tuition",
-    "amount": "Potongan tuition 35%",
-    "eligibility": "Mahasiswa baru yang sudah berada di Australia (onshore) dengan kemampuan bahasa Inggris memadai.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Untuk WNI yang sudah di Australia; otomatis dinilai. Putaran terakhir hanya untuk intake November 2026 (kuliah mulai 16 November 2026); belum ada pengumuman untuk intake 2027."
-   }
   }
  ]
 }

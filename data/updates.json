@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T06:29:45+07:00",
+ "version": "2026-12-13T09:10:00+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-13-171",
+   "kind": "jobs",
+   "date": "2026-12-13",
+   "priority": 1,
+   "title": {
+    "id": "💼 171 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "en": "💼 171 new overseas job listings (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 171 ตำแหน่ง (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "vi": "💼 171 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "zh": "💼 171 个新的海外职位 (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "ja": "💼 海外の新着求人 171 件 (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 171건 (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 171 (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "fr": "💼 171 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "pt": "💼 171 novas vagas no exterior (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "es": "💼 171 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "de": "💼 171 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "it": "💼 171 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "nl": "💼 171 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)",
+    "ru": "💼 171 новых вакансий за рубежом (Germany, United Kingdom, Australia, Switzerland, Canada, France, Singapore, Spain, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:se-kth-scholarship-2027|open",
    "kind": "scholarship",
@@ -2689,45 +2714,6 @@
     "english_test": "",
     "deadline": "",
     "notes": "Untuk WNI yang sudah di Australia; otomatis dinilai. Putaran terakhir hanya untuk intake November 2026 (kuliah mulai 16 November 2026); belum ada pengumuman untuk intake 2027."
-   }
-  },
-  {
-   "id": "scholarship:id-kemendikdasmen-chevening",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Beasiswa Chevening-Kemendikdasmen (S2 Pendidikan di Inggris)",
-    "en": "🎓 New scholarship: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "th": "🎓 ทุนใหม่: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "vi": "🎓 Học bổng mới: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "zh": "🎓 新奖学金：Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "ja": "🎓 新しい奨学金：Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "ko": "🎓 새 장학금: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "fr": "🎓 Nouvelle bourse : Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "pt": "🎓 Nova bolsa: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "es": "🎓 Nueva beca: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "de": "🎓 Neues Stipendium: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "it": "🎓 Nuova borsa: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "nl": "🎓 Nieuwe beurs: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)",
-    "ru": "🎓 Новая стипендия: Chevening-Kemendikdasmen Scholarship (Master's in Education in the UK)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Chevening-Kemendikdasmen%20%28S2%20Pendidikan%20di%20Inggris%29",
-   "country": "Inggris",
-   "provider": "Kemendikdasmen RI & Pemerintah Inggris (Chevening)",
-   "source": "https://www.kemendikdasmen.go.id/siaran-pers/15928-kemendikdasmen-dan-pemerintah-inggris-hadirkan-beasiswa-chevening",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Beasiswa Chevening penuh (fully-funded); rincian komponen di chevening.org",
-    "amount": "",
-    "eligibility": "WNI profesional pendidikan (pendidik dan tenaga kependidikan pendidikan dasar dan menengah) yang akan menempuh S2 bidang pendidikan di Inggris; wajib kembali ke Indonesia dan mengabdi minimal 2 tahun; syarat lengkap mengikuti ketentuan Chevening.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Kemitraan baru (MoU 30 Jul 2026, berlaku hingga tahun ajaran 2029-2030). Putaran pertama untuk tahun ajaran 2027-2028 dibuka 4 Agu-6 Okt 2026 (sudah ditutup); pendaftaran via chevening.org. Jadwal putaran berikutnya belum diumumkan."
    }
   }
  ]

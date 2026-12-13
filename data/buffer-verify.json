@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-13T02:14:27+00:00",
+ "checked_at": "2026-12-13T09:51:46+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-13T02:10:32.309Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-13T09:48:33.508Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1767041468765350",
+   "text": "Tes PTE Academic di Indonesia sekarang bisa lebih "
   },
   "facebook|reel": {
    "sentAt": "2026-12-13T02:10:51.080Z",
@@ -14,8 +14,8 @@
    "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
   },
   "facebook|story": {
-   "sentAt": "2026-12-12T15:17:54.000Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjI5Njg0ODIyNjI0NDcwNTY2/?view_single=1",
+   "sentAt": "2026-12-13T02:10:32.309Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjE2OTU1OTExODE5NDEzNDE=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,9 +24,9 @@
    "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-12T15:17:02.000Z",
-   "link": "https://www.instagram.com/p/Dg2mwayqrxS/",
-   "text": ""
+   "sentAt": "2026-12-13T09:48:43.805Z",
+   "link": "https://www.instagram.com/p/Dg4l-SkFqGI/",
+   "text": "Tes PTE Academic di Indonesia sekarang bisa lebih "
   },
   "instagram|reel": {
    "sentAt": "2026-12-13T02:11:50.273Z",
@@ -49,9 +49,9 @@
    "text": "Nixie dari Indonesia cerita soal belajar di King's"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-13T02:11:15.655Z",
-   "link": "https://x.com/1511766381762531332/status/2131934946595872946",
-   "text": "Bachelor of Education (Primary) di Western Sydney "
+   "sentAt": "2026-12-13T09:48:46.075Z",
+   "link": "https://x.com/1511766381762531332/status/2132050082140701020",
+   "text": "Hitung Dana Awal & Rekening Koran https://pricelis"
   },
   "youtube|reel": {
    "sentAt": "2026-12-13T02:10:21.138Z",

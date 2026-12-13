@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/talented-umum/expo-gembala-baik-002.jpg",
+  "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/library/sit-new-zealand/1.jpg",
   "social/library/talented-umum/expo-gembala-baik-005.jpg",
   "social/library/talented-umum/career-day-immanuel-012.jpg",
@@ -23,8 +25,6 @@
   "social/photos/bcc575da2a33cafe.jpg",
   "social/library/talented-umum/bandara-tiba-sydney.jpg",
   "social/library/talented-umum/seminar.jpg",
-  "social/library/talented-umum/expo-gembala-baik-002.jpg",
-  "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/abm-further-education/a2.jpg",
   "social/library/topic-school/6.jpg",
@@ -161,6 +161,8 @@
   "mix:2026-12-12:info": "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "scholarship:se-kth-scholarship-2027|open": "social/photos/73a32667c7ee3f8c.jpg",
   "site:2026-12-13:site-02": "social/library/talented-umum/expo-gembala-baik-005.jpg",
-  "mix:2026-12-13:school:sit-new-zealand": "social/library/sit-new-zealand/1.jpg"
+  "mix:2026-12-13:school:sit-new-zealand": "social/library/sit-new-zealand/1.jpg",
+  "post:blog-rekening-koran-visa-pelajar-new-zealand": "social/library/talented-umum/seminar-pontianak-024.jpg",
+  "mix:2026-12-14:kuis": "social/library/talented-umum/expo-gembala-baik-002.jpg"
  }
 }

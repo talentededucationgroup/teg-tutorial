@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-13T09:51:46+00:00",
+ "checked_at": "2026-12-13T14:37:01+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-13T09:48:33.508Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1767041468765350",
-   "text": "Tes PTE Academic di Indonesia sekarang bisa lebih "
+   "sentAt": "2026-12-13T14:33:51.842Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1767321488737348",
+   "text": "Mau tahu berapa saldo rekening koran yang disarank"
   },
   "facebook|reel": {
    "sentAt": "2026-12-13T02:10:51.080Z",
@@ -24,9 +24,9 @@
    "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-13T09:48:43.805Z",
-   "link": "https://www.instagram.com/p/Dg4l-SkFqGI/",
-   "text": "Tes PTE Academic di Indonesia sekarang bisa lebih "
+   "sentAt": "2026-12-13T14:34:01.121Z",
+   "link": "https://www.instagram.com/p/Dg5Gnzali-0/",
+   "text": "Mau tahu berapa saldo rekening koran yang disarank"
   },
   "instagram|reel": {
    "sentAt": "2026-12-13T02:11:50.273Z",

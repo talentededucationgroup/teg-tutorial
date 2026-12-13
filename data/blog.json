@@ -4,6 +4,69 @@
  "rules": "Artikel blog bulanan (riset & tulis otomatis oleh tugas terjadwal). Hanya fakta dengan sumber resmi (pemerintah/sekolah); usulan & konsultasi wajib diberi label jelas. Tanpa data pribadi. Bahasa: id (utama) + en. Halaman dibuat oleh scripts/build_blog.py.",
  "posts": [
   {
+   "slug": "rekening-koran-visa-pelajar-new-zealand",
+   "date": "2026-12-14",
+   "countries": [
+    "NZ"
+   ],
+   "audience": [
+    "students"
+   ],
+   "news_ids": [],
+   "title": {
+    "id": "Rekening koran visa pelajar New Zealand: cara menghitung bukti dana NZD 20.000",
+    "en": "Bank statements for a New Zealand student visa: how to calculate the NZD 20,000 funds requirement"
+   },
+   "description": {
+    "id": "Rekening koran visa pelajar New Zealand: rumus bukti dana NZD 20.000/tahun atau NZD 1.667/bulan, tiket pulang, tuition, plus contoh hitungan.",
+    "en": "Bank statements for a New Zealand student visa: NZD 20,000/year or NZD 1,667/month living funds, return ticket, tuition, with worked examples."
+   },
+   "keywords": {
+    "id": "rekening koran visa pelajar, rekening koran visa pelajar New Zealand, syarat visa pelajar New Zealand, biaya hidup di New Zealand, kuliah di New Zealand, agen pendidikan Pontianak",
+    "en": "New Zealand student visa funds, bank statement student visa New Zealand, NZD 20,000 living costs, fee paying student visa"
+   },
+   "faq": {
+    "id": [
+     {
+      "q": "Berapa saldo rekening koran untuk visa pelajar New Zealand?",
+      "a": "Untuk studi 1 tahun atau lebih: NZD 20.000 per tahun untuk biaya hidup, ditambah dana tiket pulang, ditambah tuition 1 tahun bila belum dibayar. Studi kurang dari 1 tahun: NZD 1.667 per bulan."
+     },
+     {
+      "q": "Apakah uang tahun kedua harus ada sekarang?",
+      "a": "Tidak. Menurut INZ, uang tahun berikutnya tidak wajib tersedia sekarang, tetapi rencana pendanaan yang meyakinkan (misalnya bukti penghasilan keluarga) bisa memperkuat aplikasi."
+     },
+     {
+      "q": "Bolehkah orang tua menjadi sponsor?",
+      "a": "Boleh. Sponsor individu harus anggota keluarga atau teman dan menunjukkan kemampuan finansial; penjamin wajib memakai uang milik sendiri, bukan pinjaman."
+     }
+    ],
+    "en": [
+     {
+      "q": "How much money do I need for a New Zealand student visa?",
+      "a": "For study of 1 year or more: NZD 20,000 per year for living costs, plus return-ticket funds, plus 1 year of tuition if unpaid. For shorter study: NZD 1,667 per month."
+     },
+     {
+      "q": "Do I need second-year funds now?",
+      "a": "No. INZ says you do not need money for later years now, but a credible funding plan can strengthen your application."
+     },
+     {
+      "q": "Can my parents sponsor me?",
+      "a": "Yes. Individual sponsors must be family or friends and show they can afford it; guarantors must use their own money, not loans."
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Immigration New Zealand - Fee Paying Student Visa (bukti dana, tuition, tiket, biaya visa)",
+     "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+    }
+   ],
+   "body": {
+    "id": "<p><strong>Rekening koran visa pelajar New Zealand</strong> adalah bukti bahwa kamu sanggup membayar biaya kuliah, biaya hidup, dan tiket pulang selama belajar di sana. Banyak orang tua di Pontianak dan Singkawang bertanya: sebenarnya saldo berapa yang harus ada di rekening? Jawabannya bisa dihitung sendiri dengan aturan resmi Immigration New Zealand (INZ) untuk Fee Paying Student Visa. Artikel ini menjelaskan rumusnya langkah demi langkah, lengkap dengan contoh hitungan.</p>\n<h2>Tiga bagian rekening koran visa pelajar New Zealand</h2>\n<p>Menurut halaman resmi INZ, dana yang harus kamu tunjukkan terdiri dari tiga bagian:</p>\n<ul>\n<li><strong>Biaya kuliah (tuition fee)</strong> untuk 1 kursus atau 1 tahun studi, pilih yang lebih pendek. Bukti biasanya berupa surat atau kuitansi dari kampus bahwa biaya sudah dibayar.</li>\n<li><strong>Biaya hidup</strong> untuk studi tingkat perguruan tinggi, kursus bahasa Inggris, atau studi non-wajib lainnya: <strong>NZD 20.000 per tahun</strong> bila studi 1 tahun atau lebih, atau <strong>NZD 1.667 per bulan</strong> bila studi kurang dari 1 tahun.</li>\n<li><strong>Tiket keluar dari New Zealand</strong> di akhir masa tinggal, atau bukti uang untuk membelinya. INZ menegaskan uang tiket ini harus <em>di luar</em> uang biaya hidup.</li>\n</ul>\n<p>Untuk pelajar sekolah wajib (Year 1 sampai 13), angkanya berbeda: NZD 17.000 per tahun atau NZD 1.417 per bulan.</p>\n<h2>Cara menghitung saldo: rumus sederhana</h2>\n<p>Rumusnya bisa ditulis seperti ini:</p>\n<p><strong>Saldo minimum = tuition tahun pertama (bila belum dibayar) + biaya hidup + dana tiket pulang</strong></p>\n<p>Kalau tuition tahun pertama sudah dibayar ke kampus dan kamu punya kuitansinya, bagian tuition tidak perlu lagi ada di rekening. Yang tersisa adalah biaya hidup dan dana tiket.</p>\n<p>Satu hal yang sering membuat lega: bila kamu mengajukan visa dari luar New Zealand, INZ membolehkan kamu menunda pembayaran tuition sampai visa disetujui secara prinsip (approval in principle). Konsekuensinya, proses jadi lebih lama karena bukti bayar tuition tetap harus dikirim sebelum visa terbit.</p>\n<h2>Contoh hitungan 1: Diploma 2 tahun</h2>\n<p>Misalnya Rina dari Pontianak mendaftar Diploma 2 tahun. Angka tuition di bawah hanya <em>contoh</em>, bukan harga sekolah tertentu.</p>\n<ul>\n<li>Tuition tahun pertama (contoh): NZD 24.000, sudah dibayar ke kampus, ada kuitansi.</li>\n<li>Biaya hidup tahun pertama: NZD 20.000.</li>\n<li>Dana tiket pulang (contoh perkiraan, cek harga maskapai): NZD 1.500.</li>\n</ul>\n<p>Saldo yang perlu terlihat di rekening: NZD 20.000 + NZD 1.500 = <strong>NZD 21.500</strong>. Kalau tuition belum dibayar, tambahkan NZD 24.000 sehingga totalnya NZD 45.500.</p>\n<p>Untuk tahun kedua, INZ tidak mewajibkan uangnya sudah ada sekarang. Tetapi rencana pendanaan yang masuk akal, misalnya bukti penghasilan keluarga, bisa memperkuat aplikasi.</p>\n<h2>Contoh hitungan 2: kursus bahasa Inggris 6 bulan</h2>\n<ul>\n<li>Tuition seluruh kursus (contoh): NZD 9.000.</li>\n<li>Biaya hidup: 6 bulan x NZD 1.667 = NZD 10.002.</li>\n<li>Dana tiket pulang (contoh perkiraan): NZD 1.500.</li>\n</ul>\n<p>Bila tuition sudah lunas, saldo minimum sekitar <strong>NZD 11.502</strong>. Bila belum, totalnya NZD 20.502.</p>\n<h2>Dokumen bukti dana yang diterima INZ</h2>\n<p>Bukti biaya hidup tidak harus hanya rekening koran. INZ menyebut beberapa pilihan, antara lain:</p>\n<ul>\n<li>Rekening koran (bank statement) atau deposito berjangka.</li>\n<li>Bukti beasiswa penuh atau sebagian.</li>\n<li>Pinjaman pendidikan, lengkap dengan surat persetujuan pinjaman dan rencana pelunasannya.</li>\n<li>Bukti biaya hidup sudah dibayar, misalnya homestay sekolah.</li>\n<li>Sponsor (keluarga atau teman) dengan sharing ID, atau penjamin yang mengisi formulir Financial Undertaking for a Student.</li>\n</ul>\n<p>Penjamin wajib menunjukkan uang milik sendiri, <strong>bukan pinjaman</strong>. Asal-usul dana juga harus jelas dan bisa dikonfirmasi. Jadi hindari setoran besar mendadak tanpa penjelasan, misalnya titipan uang dari kerabat seminggu sebelum cetak rekening koran.</p>\n<h2>Biaya lain yang perlu disiapkan</h2>\n<ul>\n<li><strong>Biaya visa:</strong> halaman INZ mencantumkan biaya mulai NZD 850 untuk Fee Paying Student Visa.</li>\n<li><strong>Asuransi kesehatan dan perjalanan:</strong> wajib selama masa kuliah sampai visa berakhir. Kampus akan memberi tahu syarat polisnya.</li>\n<li><strong>Waktu pengajuan:</strong> INZ menyarankan mengajukan visa minimal 3 bulan sebelum berangkat. Periode tersibuk adalah Oktober sampai Maret.</li>\n</ul>\n<p>Pelajar memang bisa bekerja paruh waktu hingga 25 jam per minggu, tergantung kondisi visa. Namun penghasilan kerja nanti tidak dihitung sebagai bukti dana saat mengajukan visa.</p>\n<h2>Langkah berikutnya</h2>\n<p>Baca juga <a href=\"https://pricelist.talentededucationgroup.com/panduan-studi/rekening-koran-visa-pelajar/\">panduan rekening koran visa pelajar</a> dan <a href=\"https://pricelist.talentededucationgroup.com/panduan-studi/syarat-visa-pelajar-new-zealand/\">syarat visa pelajar New Zealand</a>. Cek perkiraan biaya kuliah, dana awal, dan saran saldo rekening koran per program di <a href=\"https://pricelist.talentededucationgroup.com/\">pricelist.talentededucationgroup.com</a>. Ingin dihitungkan sesuai sekolah pilihanmu? Konsultasi gratis dengan agen pendidikan Talented lewat <a href=\"https://linktr.ee/talentededucationgroup\">linktr.ee/talentededucationgroup</a>.</p>\n<p><em>Ringkasan informasi umum, bukan nasihat hukum/imigrasi. Keputusan visa sepenuhnya ada di Immigration New Zealand. Aturan bisa berubah - selalu cek link resmi di bawah.</em></p>\n<p>Artikel ini ditulis oleh Talented Education Group berdasarkan sumber resmi per 14 Desember 2026. Boleh dibagikan dengan menyebut sumber.</p>",
+    "en": "<p><strong>A bank statement for a New Zealand student visa</strong> shows that you can pay for tuition, living costs and a ticket home while you study there. Many parents ask how much money actually needs to be in the account. You can work it out yourself using the official Immigration New Zealand (INZ) rules for the Fee Paying Student Visa. This article explains the formula step by step, with worked examples.</p>\n<h2>The three parts of the funds requirement</h2>\n<ul>\n<li><strong>Tuition fees</strong> for 1 course or 1 year of study, whichever is shorter. Evidence is usually a letter or receipt from your provider showing the fees are paid.</li>\n<li><strong>Living costs</strong> for tertiary, English language or other non-compulsory study: <strong>NZD 20,000 per year</strong> if you study for 1 year or more, or <strong>NZD 1,667 per month</strong> if your study is shorter than 1 year.</li>\n<li><strong>A ticket out of New Zealand</strong> at the end of your stay, or proof you can buy one. INZ says this money must be <em>in addition</em> to your living-cost funds.</li>\n</ul>\n<p>For compulsory schooling (Years 1 to 13) the amounts are NZD 17,000 per year or NZD 1,417 per month.</p>\n<h2>A simple formula</h2>\n<p><strong>Minimum balance = first-year tuition (if unpaid) + living costs + return-ticket funds</strong></p>\n<p>If your first-year tuition is already paid and you have the receipt, it no longer needs to sit in your account. If you apply from outside New Zealand, INZ lets you delay paying tuition until your visa is approved in principle, but processing takes longer because proof of payment is still needed before the visa is issued.</p>\n<h2>Example 1: a 2-year diploma</h2>\n<ul>\n<li>First-year tuition (example only): NZD 24,000, already paid.</li>\n<li>First-year living costs: NZD 20,000.</li>\n<li>Return-ticket funds (example estimate): NZD 1,500.</li>\n</ul>\n<p>Balance to show: <strong>NZD 21,500</strong>, or NZD 45,500 if tuition is not yet paid. You do not need the second year's money now, but a credible funding plan (such as evidence of family income) can strengthen your application.</p>\n<h2>Example 2: a 6-month English course</h2>\n<ul>\n<li>Course tuition (example only): NZD 9,000.</li>\n<li>Living costs: 6 x NZD 1,667 = NZD 10,002.</li>\n<li>Return-ticket funds (example estimate): NZD 1,500.</li>\n</ul>\n<p>With tuition paid, the minimum is about <strong>NZD 11,502</strong>; unpaid, NZD 20,502.</p>\n<h2>Accepted evidence of funds</h2>\n<ul>\n<li>Bank statements or fixed-term deposits.</li>\n<li>A full or partial scholarship.</li>\n<li>An education loan, with the loan sanction letter and repayment evidence.</li>\n<li>Proof that living costs are prepaid, such as a school homestay.</li>\n<li>A sponsor (family member or friend) with a sharing ID, or a guarantor completing a Financial Undertaking for a Student form.</li>\n</ul>\n<p>A guarantor must show money that is their own and <strong>not loaned</strong>, and funds must come from a genuine source INZ can confirm.</p>\n<h2>Other costs to plan for</h2>\n<ul>\n<li><strong>Visa fee:</strong> the INZ page lists fees from NZD 850.</li>\n<li><strong>Medical and travel insurance:</strong> required from the start of your course until your visa expires.</li>\n<li><strong>Timing:</strong> INZ advises applying at least 3 months before travel; October to March is the busiest period.</li>\n</ul>\n<p>Students may work up to 25 hours a week depending on visa conditions, but future earnings do not count as evidence of funds.</p>\n<h2>Next steps</h2>\n<p>Check estimated tuition, upfront costs and suggested bank balances per program at <a href=\"https://pricelist.talentededucationgroup.com/\">pricelist.talentededucationgroup.com</a>, and book a free consultation at <a href=\"https://linktr.ee/talentededucationgroup\">linktr.ee/talentededucationgroup</a>.</p>\n<p><em>General information, not legal or immigration advice. Visa decisions are made by Immigration New Zealand. Rules can change - always check the official link below.</em></p>\n<p>This article was written by Talented Education Group based on official sources as of 14 December 2026. Feel free to share it with credit.</p>"
+   }
+  },
+  {
    "slug": "format-tes-ielts-academic-tips-per-bagian",
    "date": "2026-12-14",
    "countries": [

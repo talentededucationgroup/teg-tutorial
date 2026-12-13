@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/library/kings-own-institute/seminar-pontianak-085.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
   "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/library/sit-new-zealand/1.jpg",
@@ -58,8 +59,7 @@
   "social/photos/99e95a504c1517a3.jpg",
   "social/photos/c8f8b04892f0de33.jpg",
   "social/library/topic-childcare/a5f3c7e6c0.jpg",
-  "social/photos/f95852d6a227bb8e.jpg",
-  "social/library/charles-sturt-university/b3.jpg"
+  "social/photos/f95852d6a227bb8e.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -163,6 +163,7 @@
   "site:2026-12-13:site-02": "social/library/talented-umum/expo-gembala-baik-005.jpg",
   "mix:2026-12-13:school:sit-new-zealand": "social/library/sit-new-zealand/1.jpg",
   "post:blog-rekening-koran-visa-pelajar-new-zealand": "social/library/talented-umum/seminar-pontianak-024.jpg",
-  "mix:2026-12-14:kuis": "social/library/talented-umum/expo-gembala-baik-002.jpg"
+  "mix:2026-12-14:kuis": "social/library/talented-umum/expo-gembala-baik-002.jpg",
+  "post:2026-w51-1": "social/library/kings-own-institute/seminar-pontianak-085.jpg"
  }
 }

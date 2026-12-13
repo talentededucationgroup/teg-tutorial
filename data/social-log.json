@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 260,
-   "date": "2026-11-27",
-   "key": "scholarship:au-uts-southeast-asia-international|open",
-   "file": "Talented UTS Beasiswa November 2026.png",
-   "provider": "UTS",
-   "layout": "F",
-   "palette": "N9",
-   "format": "Feed 4:5",
-   "layout_name": "Tiket boarding pass",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "stripes",
-   "cta": "app",
-   "sig": "2eb837316fc6",
-   "rendered_at": "2026-11-27T19:08:30+07:00"
-  },
-  {
    "no": 261,
    "date": "2026-11-27",
    "key": "scholarship:au-monash-vc-asean-award|open",
@@ -5707,6 +5688,25 @@
    "cta": "pill",
    "sig": "3c61d811d340",
    "rendered_at": "2026-12-14T06:01:17+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-13",
+   "key": "post:2026-w51-1",
+   "file": "Talented KOI Program Desember 2026.png",
+   "provider": "KOI",
+   "layout": "K",
+   "palette": "N5",
+   "format": "Feed 4:5",
+   "layout_name": "Foto penuh + harga besar di bawah",
+   "photo": "Foto: Talented Education Group",
+   "v": 13,
+   "credit": "Foto: Talented Education Group",
+   "font": "poppins",
+   "deco": "dots",
+   "cta": "app",
+   "sig": "684fda787d7d",
+   "rendered_at": "2026-12-14T06:06:17+07:00"
   }
  ]
 }

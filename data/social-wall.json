@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T06:37:14+07:00",
+ "version": "2026-12-15T06:43:01+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:jp-mext-japanese-studies-teacher-training|open",
+   "kind": "scholarship",
+   "date": "2026-12-15",
+   "title": "Beasiswa dibuka: MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) (deadline 2027-01-13)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Pemerintah%20Jepang%20%28MEXT%29%202027%20-%20Japanese%20Studies%20%26%20Teacher%20Training%20%28rekomendasi%20Kedutaan%29",
+   "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
+   "caption": "MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) sedang dibuka, pendaftaran ditutup 13 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Jepang",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "mix:2026-12-15:testi",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w50-1",
-   "kind": "marketing",
-   "date": "2026-12-07",
-   "title": "Beasiswa New Zealand dari Massey University: potongan NZD 15.000 untuk S1 mulai 2027",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Massey%20University",
-   "source": "https://www.massey.ac.nz/study/scholarships-and-awards/undergraduate-international-study-grants/",
-   "caption": "Beasiswa New Zealand untuk S1 di Massey University: potongan NZD 15.000 untuk tahun pertama, bagi mahasiswa internasional yang mulai kuliah 2027. Cek syaratnya: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

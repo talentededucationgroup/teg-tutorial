@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T06:26:07+07:00",
+ "version": "2026-12-14T07:09:58+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -129,7 +129,7 @@
    "date": "2026-12-14",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Murdoch International Welcome Scholarship (potongan tuition 15%) - intake 2027 & 2028 (deadline 2028-09-01)",
+    "id": "🎓 Beasiswa dibuka: Murdoch International Welcome Scholarship 15% - intake 2027 & 2028 (deadline 2028-09-01)",
     "en": "🎓 Scholarship open: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
     "th": "🎓 เปิดรับทุน: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",
     "vi": "🎓 Học bổng đang mở: Murdoch International Welcome Scholarship (15% tuition reduction) - 2027 & 2028 intakes (deadline 2028-09-01)",

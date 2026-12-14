@@ -5691,7 +5691,7 @@
   },
   {
    "no": 301,
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "key": "scholarship:au-murdoch-international-welcome-2028|open",
    "file": "Talented Murdoch University Beasiswa Desember 2026.png",
    "provider": "Murdoch University",
@@ -5702,11 +5702,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
-   "deco": "none",
-   "cta": "ticket",
-   "sig": "6a96ad5d6e6c",
-   "rendered_at": "2026-12-14T06:26:15+07:00"
+   "font": "anton",
+   "deco": "rings",
+   "cta": "split",
+   "sig": "8550ae663e99",
+   "rendered_at": "2026-12-14T07:10:06+07:00"
   }
  ]
 }

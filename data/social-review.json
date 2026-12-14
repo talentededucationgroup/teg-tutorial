@@ -2276,6 +2276,19 @@
    "checked_at": "2026-12-13T06:35:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "mix:2026-12-14:kuis": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: snapshot immigration.govt.nz (nz-student, dicek 13/12/2026 09:04 UTC): NZD 20.000/tahun, NZD 1.667/bulan bila < 1 tahun, dana tiket pulang di luar biaya hidup - COCOK.",
+    "D: poster pilihan jawaban terbungkus janggal ('B) NZD 20.000 C)' satu baris, 'NZD 25.000' baris berikut).",
+    "F: 2 - topik sama dengan post:blog-rekening-koran-visa-pelajar-new-zealand di slot yang sama (14/12 09.00) dan reel syarat visa NZ 13/12."
+   ],
+   "fix": "Tampilkan A/B/C masing-masing 1 baris di poster; jadwalkan kuis NZ di hari lain dari artikel rekening koran NZ.",
+   "checked_at": "2026-12-14T07:25:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
   }
  }
 }

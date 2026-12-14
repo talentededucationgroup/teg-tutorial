@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T06:23:12+07:00",
+ "version": "2026-12-15T06:37:14+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -129,7 +129,7 @@
    "date": "2026-12-15",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Beasiswa Pemerintah Jepang (MEXT) 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) (deadline 2027-01-13)",
+    "id": "🎓 Beasiswa dibuka: MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) (deadline 2027-01-13)",
     "en": "🎓 Scholarship open: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
     "th": "🎓 เปิดรับทุน: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
     "vi": "🎓 Học bổng đang mở: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
@@ -148,7 +148,7 @@
    "tab": "scholarships",
    "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Pemerintah%20Jepang%20%28MEXT%29%202027%20-%20Japanese%20Studies%20%26%20Teacher%20Training%20%28rekomendasi%20Kedutaan%29",
    "country": "Jepang",
-   "provider": "Pemerintah Jepang (MEXT) via Kedutaan Besar Jepang di Indonesia",
+   "provider": "Pemerintah Jepang (MEXT) melalui Kedutaan Besar Jepang di Indonesia",
    "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
    "facts": {
     "levels": [

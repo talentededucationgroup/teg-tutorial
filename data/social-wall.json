@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T06:23:12+07:00",
+ "version": "2026-12-15T06:37:14+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "mix:2026-12-15:testi",
+   "kind": "marketing",
+   "date": "2026-12-15",
+   "title": "Hasil asli siswa VSA",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%205.png",
+   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
+   "source": null,
+   "caption": "🎉 Hasil asli Siswa VSA: Overall 64 di PTE Academic (Speaking 67 · Listening 62).",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%205%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%205%20Reel.mp4"
+  },
   {
    "id": "scholarship:au-murdoch-international-welcome-2028|open",
    "kind": "scholarship",
@@ -457,19 +470,6 @@
    "country": "NZ",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Massey%20University%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-07:tips",
-   "kind": "marketing",
-   "date": "2026-12-07",
-   "title": "Biaya Hidup Untuk Visa Australia",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
-   "caption": "💡 Untuk visa pelajar Australia, bukti dana biaya hidup yang diminta pemerintah adalah AUD 29.710 per tahun untuk pelajar (belum termasuk tuition, tiket, dan tanggungan). Di pricelist Talented saran saldo rekening koran sudah dihitung otomatis per program.",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Reel.mp4"
   }
  ]
 }

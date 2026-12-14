@@ -2377,16 +2377,17 @@
    "model": "claude (QA terjadwal)"
   },
   "scholarship:jp-mext-japanese-studies-teacher-training|open": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 5,
    "reasons": [
-    "A: id.emb-japan.go.jp sch_js.html & sch_tt.html (dibuka 15/12/2026): pendaftaran 11 Des 2026-13 Jan 2027 (berkas tiba 23.59 WIB), JPY 117.000/bln (JS) & 143.000/bln (TT), lahir 2 Apr 1997-1 Apr 2009 (JS) / >= 2 Apr 1992 & 5 th mengajar per 1 Okt 2027 (TT), JLPT opsional terbit >= Jan 2025, tiket PP - COCOK.",
-    "A2/D: poster memuat logo VIA Education (sponsor lain) karena provider 'Pemerintah Jepang (MEXT) via Kedutaan...' cocok kata 'via' di find_logo -> menyesatkan; subjudul terpotong 'Teacher Tr'.",
-    "AUTO-KOREKSI: data/scholarships.json provider 'via' -> 'melalui', nama ID dipersingkat jadi 'MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan)' (<=70 karakter) - menunggu poster baru."
+    "Cek ulang setelah AUTO-KOREKSI (commit 485106d; poster dirender ulang 15/12/2026 06:37 WIB): logo VIA Education HILANG, subjudul 'MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan)' utuh 2 baris, tidak terpotong.",
+    "A: id.emb-japan.go.jp sch_js.html & sch_tt.html (dibuka 15/12/2026): pendaftaran 11 Des 2026-13 Jan 2027 (berkas tiba 23.59 WIB), JPY 117.000/bln (JS) & 143.000/bln (TT), batas lahir & 5 th mengajar, JLPT opsional terbit >= Jan 2025, tiket PP - COCOK dengan poster & caption. Deadline 13/01/2027 belum lewat.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi Kedubes ada; 3 hashtag; penutup ada; tanpa nomor telepon. D/A4: logo Talented jelas, foto bernuansa Jepang (wajah diburamkan).",
+    "F: 5 - beasiswa pemerintah penuh, baru dibuka 11/12, deadline < 30 hari."
    ],
-   "fix": "Tunggu render ulang lalu cek ulang.",
+   "fix": "",
    "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
-   "checked_at": "2026-12-15T06:36:17+07:00",
+   "checked_at": "2026-12-15T06:41:33+07:00",
    "model": "claude (QA terjadwal)"
   }
  }

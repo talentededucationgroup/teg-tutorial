@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T07:09:58+07:00",
+ "version": "2026-12-14T07:16:01+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-murdoch-international-welcome-2028|open",
+   "kind": "scholarship",
+   "date": "2026-12-14",
+   "title": "Beasiswa dibuka: Murdoch International Welcome Scholarship 15% - intake 2027 & 2028 (deadline 2028-09-01)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Murdoch%20University%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Murdoch%20International%20Welcome%20Scholarship%20%28potongan%20tuition%2015%25%29%20-%20intake%202027%20%26%202028",
+   "source": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2028-new",
+   "caption": "Murdoch International Welcome Scholarship 15% - intake 2027 & 2028 sedang dibuka, pendaftaran ditutup 1 September 2028. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Australia",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Murdoch%20University%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Murdoch%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:blog-rekening-koran-visa-pelajar-new-zealand",
+   "kind": "marketing",
+   "date": "2026-12-14",
+   "title": "Rekening koran visa pelajar New Zealand: cara menghitung bukti dana",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026.png",
+   "link": "https://info.talentededucationgroup.com/blog/rekening-koran-visa-pelajar-new-zealand/",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "caption": "Rekening koran visa pelajar New Zealand bisa dihitung sendiri: biaya hidup NZD 20.000 per tahun, plus dana tiket pulang. Tanya gratis: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w51-1",
+   "kind": "marketing",
+   "date": "2026-12-14",
+   "title": "King's Own Institute biaya kuliah 2027: S1 di Sydney & Newcastle mulai AUD 7.500 per trimester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=King%27s%20Own%20Institute",
+   "source": "https://koi.edu.au/courses/course-summary/",
+   "caption": "King's Own Institute biaya kuliah 2027 untuk S1 di Sydney dan Newcastle mulai AUD 7.500 per trimester. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-13:site-02",
    "kind": "marketing",
@@ -431,45 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%204%20Reel.mp4"
-  },
-  {
-   "id": "trust:2026-12-06",
-   "kind": "promo",
-   "date": "2026-12-06",
-   "title": "Kantor Di Australia & Indonesia - Talented Education Group",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com",
-   "source": null,
-   "caption": "📍 Talented punya kantor di Sydney (Level 21, 133 Castlereagh Street) dan di Kalimantan Barat (Pontianak & Singkawang).",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-06:site-08",
-   "kind": "marketing",
-   "date": "2026-12-06",
-   "title": "Berita Visa Resmi Terbaru",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "source": null,
-   "caption": "Aturan visa pelajar sering berubah. Tab Berita Imigrasi di pricelist Talented hanya memuat info yang sudah dikonfirmasi situs resmi pemerintah. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Berita%20Visa%20Resmi%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:us-global-ugrad-aminef-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "title": "Beasiswa dibuka: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Global%20Undergraduate%20Exchange%20Program%20%28Global%20UGRAD%29%202027-2028",
-   "source": "https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/fellowships/global-undergraduate-exchange-program",
-   "caption": "Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 sedang dibuka, pendaftaran ditutup 11 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Amerika Serikat",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20US%20Department%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

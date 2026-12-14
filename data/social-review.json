@@ -2334,6 +2334,60 @@
    "checked_at": "2026-12-14T07:15:13+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  "site:2026-12-15:site-09": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A/B/C/E: fitur Talented sendiri (pasang pricelist jadi app, 15 bahasa) - benar; tanpa rahasia bisnis/jaminan; 3 hashtag, penutup ada, tanpa nomor telepon.",
+    "D/A4: foto lingkaran = interior toko makanan/oleh-oleh, tidak sesuai tema app; teks 'Gratis, tanpa Play / Store' terbungkus janggal, hero 'APP' mengulang headline, footnote '*Gratis.' membingungkan.",
+    "F: 2 - promo fitur generik, topik sama sudah tayang (site:2026-11-27:site-09)."
+   ],
+   "fix": "Ganti foto dengan screenshot app/HP; hero tanpa 'APP' berulang. Skor < 3: tidak diposting.",
+   "source": null,
+   "checked_at": "2026-12-15T06:36:17+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "trust:2026-12-15": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: QEAC #10224 cocok data/badges.json.",
+    "A/C: kalimat 'wajib mengikuti pelatihan lanjutan tiap tahun' tidak ditemukan di pieronline.org/qeac (dibuka 15/12/2026; hanya menyebut EATC) - klaim tanpa sumber. Teks dari scripts/trust_posts.py baris 41 (QA tidak boleh ubah scripts/) - butuh perbaikan script.",
+    "B/D: foto close-up orang bermasker di expo (wajah sebagian terlihat) - kurang pas untuk poster kredensial; logo Talented & QEAC jelas, teks tidak terpotong.",
+    "F: 2 - kredensial umum, badge PIER sudah ada di footer setiap poster; trust PIER sudah tayang 24/11 & 27/11."
+   ],
+   "fix": "Hapus kalimat pelatihan tahunan di scripts/trust_posts.py:41 atau beri sumber resmi PIER; pakai foto tanpa wajah orang.",
+   "source": "https://pieronline.org/qeac",
+   "checked_at": "2026-12-15T06:36:17+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "mix:2026-12-15:testi": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: skor cocok dengan poster resmi VSA assets/testimoni-pte/pte-64.jpg (PTE Academic Overall 64, Speaking 67, Listening 62; nama/ID disensor, tes 17 Jan 2026).",
+    "B/C: ada 'Hasil tiap siswa berbeda', tanpa data pribadi/jaminan skor; tanpa nomor telepon di caption.",
+    "D: logo Talented & VSA jelas; foto expo Talented Pontianak; baris 'Overall / 64' sedikit terbungkus tapi terbaca.",
+    "F: 3 - testimoni asli, tetapi skor PTE 64 yang sama sudah tayang 26/11 (>7 hari)."
+   ],
+   "fix": "",
+   "source": "assets/testimoni-pte/pte-64.jpg",
+   "checked_at": "2026-12-15T06:36:17+07:00",
+   "model": "claude (QA terjadwal)"
+  },
+  "scholarship:jp-mext-japanese-studies-teacher-training|open": {
+   "verdict": "REVISI",
+   "score": 5,
+   "reasons": [
+    "A: id.emb-japan.go.jp sch_js.html & sch_tt.html (dibuka 15/12/2026): pendaftaran 11 Des 2026-13 Jan 2027 (berkas tiba 23.59 WIB), JPY 117.000/bln (JS) & 143.000/bln (TT), lahir 2 Apr 1997-1 Apr 2009 (JS) / >= 2 Apr 1992 & 5 th mengajar per 1 Okt 2027 (TT), JLPT opsional terbit >= Jan 2025, tiket PP - COCOK.",
+    "A2/D: poster memuat logo VIA Education (sponsor lain) karena provider 'Pemerintah Jepang (MEXT) via Kedutaan...' cocok kata 'via' di find_logo -> menyesatkan; subjudul terpotong 'Teacher Tr'.",
+    "AUTO-KOREKSI: data/scholarships.json provider 'via' -> 'melalui', nama ID dipersingkat jadi 'MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan)' (<=70 karakter) - menunggu poster baru."
+   ],
+   "fix": "Tunggu render ulang lalu cek ulang.",
+   "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
+   "checked_at": "2026-12-15T06:36:17+07:00",
+   "model": "claude (QA terjadwal)"
   }
  }
 }

@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-14T02:06:19+00:00",
+ "checked_at": "2026-12-14T10:10:26+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-14T02:03:07.861Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1767924138677083",
-   "text": "King's Own Institute biaya kuliah 2027 untuk S1 di"
+   "sentAt": "2026-12-14T10:07:15.518Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1768272635308900",
+   "text": "Rekening koran visa pelajar New Zealand bisa dihit"
   },
   "facebook|reel": {
    "sentAt": "2026-12-14T00:11:29.724Z",
@@ -24,9 +24,9 @@
    "text": "Mulai minggu baru dengan jadwal yang lebih rapi. J"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-14T02:04:23.868Z",
-   "link": "https://www.instagram.com/p/Dg6Vn6-lry_/",
-   "text": "King's Own Institute biaya kuliah 2027 untuk S1 di"
+   "sentAt": "2026-12-14T10:07:26.679Z",
+   "link": "https://www.instagram.com/p/Dg7M6DXFRzl/",
+   "text": "Rekening koran visa pelajar New Zealand bisa dihit"
   },
   "instagram|reel": {
    "sentAt": "2026-12-14T00:12:28.164Z",

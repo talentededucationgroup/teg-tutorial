@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/photos/34e893e94cb2cf7b.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "social/library/talented-umum/career-day-immanuel-004.jpg",
   "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
@@ -58,8 +59,7 @@
   "social/photos/9784c3d82b0a335d.jpg",
   "social/photos/99e95a504c1517a3.jpg",
   "social/photos/c8f8b04892f0de33.jpg",
-  "social/library/topic-childcare/a5f3c7e6c0.jpg",
-  "social/photos/f95852d6a227bb8e.jpg"
+  "social/library/topic-childcare/a5f3c7e6c0.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -168,6 +168,7 @@
   "scholarship:au-murdoch-international-welcome-2028|open": "social/library/talented-umum/bandara-tiba-sydney.jpg",
   "site:2026-12-15:site-09": "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
   "trust:2026-12-15": "social/library/talented-umum/career-day-immanuel-004.jpg",
-  "mix:2026-12-15:testi": "social/library/talented-umum/expo-gembala-baik-011.jpg"
+  "mix:2026-12-15:testi": "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "scholarship:jp-mext-japanese-studies-teacher-training|open": "social/photos/34e893e94cb2cf7b.jpg"
  }
 }

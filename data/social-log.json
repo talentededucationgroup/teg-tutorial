@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 265,
-   "date": "2026-11-27",
-   "key": "post:2026-11-25-qs-sustainability",
-   "file": "Talented QS World University Program November 2026.png",
-   "provider": "QS World University",
-   "layout": "E",
-   "palette": "N5",
-   "format": "Feed 4:5",
-   "layout_name": "Majalah/editorial",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "grid",
-   "cta": "app",
-   "sig": "efdb4ba6d58e",
-   "rendered_at": "2026-11-27T19:08:46+07:00"
-  },
-  {
    "no": 266,
    "date": "2026-11-27",
    "key": "program:2026-11-25:a",
@@ -5705,6 +5686,25 @@
    "cta": "split",
    "sig": "a94419b3e0b2",
    "rendered_at": "2026-12-15T00:13:39+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-14",
+   "key": "scholarship:jp-mext-japanese-studies-teacher-training|open",
+   "file": "Talented MEXT Beasiswa Desember 2026.png",
+   "provider": "MEXT",
+   "layout": "C",
+   "palette": "N10",
+   "format": "Feed 4:5",
+   "layout_name": "Foto atas diagonal",
+   "photo": "Foto: Syced / Wikimedia Commons, CC0",
+   "v": 13,
+   "credit": "Foto: Syced / Wikimedia Commons, CC0",
+   "font": "mont",
+   "deco": "arc",
+   "cta": "sticker",
+   "sig": "8d1ccad60057",
+   "rendered_at": "2026-12-15T06:23:20+07:00"
   }
  ]
 }

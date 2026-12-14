@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T00:13:23+07:00",
+ "version": "2026-12-15T06:23:12+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:jp-mext-japanese-studies-teacher-training|open",
+   "kind": "scholarship",
+   "date": "2026-12-15",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Beasiswa Pemerintah Jepang (MEXT) 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) (deadline 2027-01-13)",
+    "en": "🎓 Scholarship open: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "th": "🎓 เปิดรับทุน: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "vi": "🎓 Học bổng đang mở: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "zh": "🎓 奖学金开放申请：Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "ja": "🎓 奨学金募集中：Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "ko": "🎓 장학금 모집 중: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "fr": "🎓 Bourse ouverte : Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "pt": "🎓 Bolsa aberta: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "es": "🎓 Beca abierta: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "de": "🎓 Stipendium offen: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "it": "🎓 Borsa aperta: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "nl": "🎓 Beurs open: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)",
+    "ru": "🎓 Открыт приём на стипендию: Japanese Government (MEXT) 2027 Scholarship - Japanese Studies & Teacher Training (Embassy recommendation) (deadline 2027-01-13)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Pemerintah%20Jepang%20%28MEXT%29%202027%20-%20Japanese%20Studies%20%26%20Teacher%20Training%20%28rekomendasi%20Kedutaan%29",
+   "country": "Jepang",
+   "provider": "Pemerintah Jepang (MEXT) via Kedutaan Besar Jepang di Indonesia",
+   "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
+   "facts": {
+    "levels": [
+     "Short course/Non-gelar"
+    ],
+    "coverage": "Tuition penuh, tunjangan bulanan, tiket pesawat PP Indonesia-Jepang, bebas biaya visa pelajar",
+    "amount": "Japanese Studies JPY 117.000/bulan; Teacher Training JPY 143.000/bulan",
+    "eligibility": "Japanese Studies: mahasiswa aktif S1/D4 jurusan sastra/pendidikan/budaya/bahasa Jepang min. semester 3, lahir 2 Apr 1997-1 Apr 2009 (maks. 29 tahun per 1 Apr 2027), direkomendasikan kampus. Teacher Training: guru aktif TK/RA s.d. SMA/MA/SMK/SLB, lulusan min. D4/S1, pengalaman mengajar min. 5 tahun per 1 Okt 2027, lahir pada/setelah 2 Apr 1992 (maks. 34 tahun per 1 Apr 2027). Wajib kembali ke Indonesia setelah program.",
+    "english_test": "Japanese Studies: menguasai bahasa Jepang (sertifikat JLPT opsional, terbit Jan 2025 atau sesudahnya). Teacher Training: bahasa Inggris atau Jepang",
+    "deadline": "2027-01-13",
+    "notes": "Pendaftaran 2027 DIBUKA 11 Des 2026-13 Jan 2027 (berkas harus tiba di Kedubes Jepang, Jakarta, paling lambat 13 Jan 2027 pukul 23.59 WIB). Daftar online di daftar.beasiswamext.com lalu kirim berkas; berkas Japanese Studies dikirim kolektif lewat kampus yang merekomendasikan. Jadwal perkiraan: pengumuman seleksi dokumen 29 Jan 2027, ujian tulis awal Feb 2027, wawancara Feb-Mar 2027. Japanese Studies 1 tahun (Sep/Okt 2027-Agu/Sep 2028); Teacher Training 1,5 tahun termasuk 6 bulan bahasa Jepang (s.d. Mar 2029). Halaman Teacher Training: id.emb-japan.go.jp/itpr_id/sch_tt.html. Panduan kuliah ke luar negeri: pricelist.talentededucationgroup.com/panduan-studi/ - konsultasi dengan Talented."
+   }
+  },
   {
    "id": "scholarship:au-murdoch-international-welcome-2028|open",
    "kind": "scholarship",
@@ -2649,46 +2688,6 @@
     "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dikecualikan bagi penutur asli atau lulusan program berbahasa Inggris)",
     "deadline": "2026-11-30",
     "notes": "Tenggat kandidat internasional 30 Nov 2026 pukul 09.00 waktu Beijing (08.00 WIB). Tenggat sangat dekat."
-   }
-  },
-  {
-   "id": "scholarship:au-torrens-family-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Torrens University Family Scholarship",
-    "en": "🎓 Scholarship open: Torrens University Family Scholarship",
-    "th": "🎓 เปิดรับทุน: Torrens University Family Scholarship",
-    "vi": "🎓 Học bổng đang mở: Torrens University Family Scholarship",
-    "zh": "🎓 奖学金开放申请：Torrens University Family Scholarship",
-    "ja": "🎓 奨学金募集中：Torrens University Family Scholarship",
-    "ko": "🎓 장학금 모집 중: Torrens University Family Scholarship",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Torrens University Family Scholarship",
-    "fr": "🎓 Bourse ouverte : Torrens University Family Scholarship",
-    "pt": "🎓 Bolsa aberta: Torrens University Family Scholarship",
-    "es": "🎓 Beca abierta: Torrens University Family Scholarship",
-    "de": "🎓 Stipendium offen: Torrens University Family Scholarship",
-    "it": "🎓 Borsa aperta: Torrens University Family Scholarship",
-    "nl": "🎓 Beurs open: Torrens University Family Scholarship",
-    "ru": "🎓 Открыт приём на стипендию: Torrens University Family Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Torrens%20University%20Family%20Scholarship",
-   "country": "Australia",
-   "provider": "Torrens University Australia",
-   "source": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships/family-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Hanya tuition, untuk keluarga inti mahasiswa/lulusan Torrens",
-    "amount": "Potongan tuition 35% selama masa studi",
-    "eligibility": "Pendaftar internasional baru S1/S2 yang merupakan keluarga inti (pasangan/de facto, orang tua, anak, saudara kandung) dari mahasiswa Torrens, pendaftar yang mulai bersamaan, atau lulusan ≤6 bulan.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Isi Scholarship Application Form + bukti hubungan keluarga (akta nikah/lahir atau statutory declaration). Tidak berlaku bila keluarga ambil Bachelor of Nursing; wajib full-time 1 EFTSL/12 bulan. Dokumen berbahasa Inggris/terjemahan tersertifikasi."
    }
   }
  ]

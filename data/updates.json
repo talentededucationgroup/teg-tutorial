@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T09:02:54+07:00",
+ "version": "2026-12-14T17:06:56+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -162,6 +162,31 @@
     "deadline": "2028-09-01",
     "notes": "Tanpa aplikasi terpisah: diberikan otomatis saat admisi bila memenuhi syarat. Versi intake 2027 juga tersedia (potongan 15%, tutup 1 Sep 2027 menurut Study Australia); deadline di atas untuk versi intake 2028. Daftar lewat konsultan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-14-145",
+   "kind": "jobs",
+   "date": "2026-12-14",
+   "priority": 1,
+   "title": {
+    "id": "💼 145 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 145 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 145 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 145 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 145 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 145 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 145건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 145 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 145 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 145 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 145 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 145 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 145 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 145 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 145 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-14-185",
@@ -2664,45 +2689,6 @@
     "english_test": "",
     "deadline": "",
     "notes": "Isi Scholarship Application Form + bukti hubungan keluarga (akta nikah/lahir atau statutory declaration). Tidak berlaku bila keluarga ambil Bachelor of Nursing; wajib full-time 1 EFTSL/12 bulan. Dokumen berbahasa Inggris/terjemahan tersertifikasi."
-   }
-  },
-  {
-   "id": "scholarship:ie-lpdp-ucd-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "en": "🎓 Scholarship open: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "th": "🎓 เปิดรับทุน: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "vi": "🎓 Học bổng đang mở: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "zh": "🎓 奖学金开放申请：LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "ja": "🎓 奨学金募集中：LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "ko": "🎓 장학금 모집 중: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "fr": "🎓 Bourse ouverte : LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "pt": "🎓 Bolsa aberta: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "es": "🎓 Beca abierta: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "de": "🎓 Stipendium offen: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "it": "🎓 Borsa aperta: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "nl": "🎓 Beurs open: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)",
-    "ru": "🎓 Открыт приём на стипендию: LPDP-UCD Scholarship Programme (Co-Funding) (deadline 2026-12-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=LPDP-UCD%20Scholarship%20Programme%20%28Co-Funding%29",
-   "country": "Irlandia",
-   "provider": "University College Dublin (UCD) & LPDP (Kemenkeu RI)",
-   "source": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/lpdp",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Beasiswa 100% tuition dan stipend untuk biaya hidup di Dublin",
-    "amount": "",
-    "eligibility": "WNI, berstatus non-EU untuk biaya kuliah, sudah memegang offer program Master taught 1 tahun yang memenuhi syarat di UCD (offer wajib diterima sebelum mengajukan beasiswa), studi di Dublin dan tidak ada bagian program yang diberikan institusi lain.",
-    "english_test": "Sesuai syarat masuk program UCD (tidak disebutkan di halaman beasiswa)",
-    "deadline": "2026-12-01",
-    "notes": "Bagian dari 7 program LPDP Co-Funding tahap 4 2026. Daftar program UCD dulu sampai dapat offer, lalu ajukan beasiswa via portal LPDP paling lambat 1 Des 2026. Wawancara kandidat terpilih 25 Jan-11 Feb 2027; pengumuman akhir April 2027. Daftar program dapat berubah. Kontak: internationalscholarships@ucd.ie."
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T07:16:01+07:00",
+ "version": "2026-12-14T09:02:54+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -162,6 +162,31 @@
     "deadline": "2028-09-01",
     "notes": "Tanpa aplikasi terpisah: diberikan otomatis saat admisi bila memenuhi syarat. Versi intake 2027 juga tersedia (potongan 15%, tutup 1 Sep 2027 menurut Study Australia); deadline di atas untuk versi intake 2028. Daftar lewat konsultan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-14-185",
+   "kind": "jobs",
+   "date": "2026-12-14",
+   "priority": 1,
+   "title": {
+    "id": "💼 185 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "en": "💼 185 new overseas job listings (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 185 ตำแหน่ง (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "vi": "💼 185 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "zh": "💼 185 个新的海外职位 (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "ja": "💼 海外の新着求人 185 件 (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "ko": "💼 새 해외 채용 공고 185건 (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 185 (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "fr": "💼 185 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "pt": "💼 185 novas vagas no exterior (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "es": "💼 185 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "de": "💼 185 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "it": "💼 185 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "nl": "💼 185 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)",
+    "ru": "💼 185 новых вакансий за рубежом (Germany, Australia, United Kingdom, Canada, France, Singapore, Switzerland, New Zealand, Spain)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-13-131",
@@ -2678,43 +2703,6 @@
     "english_test": "Sesuai syarat masuk program UCD (tidak disebutkan di halaman beasiswa)",
     "deadline": "2026-12-01",
     "notes": "Bagian dari 7 program LPDP Co-Funding tahap 4 2026. Daftar program UCD dulu sampai dapat offer, lalu ajukan beasiswa via portal LPDP paling lambat 1 Des 2026. Wawancara kandidat terpilih 25 Jan-11 Feb 2027; pengumuman akhir April 2027. Daftar program dapat berubah. Kontak: internationalscholarships@ucd.ie."
-   }
-  },
-  {
-   "id": "news:au-485-fee-2026-03",
-   "kind": "news",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "📰 Australia: visa 485 AUD 5.750, ditambah AUD 1.500 bila diajukan di Australia sejak 28 Nov 2026",
-    "en": "📰 Australia: 485 visa AUD 5,750, plus AUD 1,500 if applied for in Australia from 28 Nov 2026",
-    "th": "📰 ออสเตรเลีย: วีซ่า 485 AUD 5,750 และเพิ่ม AUD 1,500 หากยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
-    "vi": "📰 Úc: visa 485 AUD 5.750, cộng AUD 1.500 nếu nộp tại Úc từ 28/11/2026",
-    "zh": "📰 澳大利亚：485签证 AUD 5,750，自2026年11月28日起在澳境内申请另加 AUD 1,500",
-    "ja": "📰 オーストラリア：485ビザ AUD 5,750、2026年11月28日から国内申請は AUD 1,500 加算",
-    "ko": "📰 호주: 485 비자 AUD 5,750, 2026년 11월 28일부터 호주 내 신청 시 AUD 1,500 추가",
-    "km": "📰 អូស្ត្រាលី៖ ទិដ្ឋាការ 485 AUD 5,750 បូក AUD 1,500 ប្រសិនបើដាក់ពាក្យនៅអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
-    "fr": "📰 Australie : visa 485 à AUD 5 750, plus AUD 1 500 si demandé en Australie dès le 28 nov. 2026",
-    "pt": "📰 Austrália: visto 485 AUD 5.750, mais AUD 1.500 se solicitado na Austrália a partir de 28/11/2026",
-    "es": "📰 Australia: visado 485 AUD 5.750, más AUD 1.500 si se solicita en Australia desde el 28/11/2026",
-    "de": "📰 Australien: 485-Visum AUD 5.750, plus AUD 1.500 bei Antrag im Inland ab 28.11.2026",
-    "it": "📰 Australia: visto 485 AUD 5.750, più AUD 1.500 se richiesto in Australia dal 28/11/2026",
-    "nl": "📰 Australië: 485-visum AUD 5.750, plus AUD 1.500 bij aanvraag in Australië vanaf 28-11-2026",
-    "ru": "📰 Австралия: виза 485 стоит AUD 5 750, плюс AUD 1 500 при подаче в стране с 28.11.2026"
-   },
-   "tab": "news",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "country": "AU",
-   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
-   "category": "visa",
-   "effective": "2026-07-01",
-   "fee_checked": "2026-11-29",
-   "card": {
-    "headline": "BIAYA VISA 485 (DIAJUKAN DI AUSTRALIA)",
-    "hero": "AUD 7.250"
-   },
-   "facts": {
-    "summary": "Biaya aplikasi 485 untuk pemohon utama AUD 5.750 sejak 1 Jul 2026 (sebelumnya AUD 4.600 sejak 1 Mar 2026). Sejak 28 Nov 2026, pemohon yang berada di Australia saat mengajukan juga membayar onshore application charge AUD 1.500 per pemohon (termasuk anggota keluarga), sehingga pemohon utama membayar AUD 7.250. Cek angka pasti di Visa Pricing Estimator Home Affairs dan masukkan biaya ini ke rencana dana setelah lulus."
    }
   }
  ]

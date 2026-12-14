@@ -1,17 +1,17 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-13T23:29:23+00:00",
+ "checked_at": "2026-12-14T00:14:41+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-13T14:33:51.842Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1767321488737348",
-   "text": "Mau tahu berapa saldo rekening koran yang disarank"
+   "sentAt": "2026-12-14T00:10:30.378Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
-   "sentAt": "2026-12-13T02:10:51.080Z",
-   "link": "https://www.facebook.com/reel/1632031708240357/",
-   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
+   "sentAt": "2026-12-14T00:11:29.724Z",
+   "link": "https://www.facebook.com/reel/1629726409195109/",
+   "text": "KTH Scholarship 2027 sedang dibuka, pendaftaran di"
   },
   "facebook|story": {
    "sentAt": "2026-12-13T02:10:32.309Z",
@@ -19,9 +19,9 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-13T02:11:13.978Z",
-   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpIRUVHd2JGVE9TNG03NUVzMzdRTTJ3",
-   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
+   "sentAt": "2026-12-14T00:11:07.538Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpTQkI3NHN4SjU5UjVhbEFBelhMSWxB",
+   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
   },
   "instagram|feed": {
    "sentAt": "2026-12-13T14:34:01.121Z",
@@ -29,34 +29,34 @@
    "text": "Mau tahu berapa saldo rekening koran yang disarank"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-13T02:11:50.273Z",
-   "link": "https://www.instagram.com/reel/Dg3xmq6iQ96/",
-   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
+   "sentAt": "2026-12-14T00:12:28.164Z",
+   "link": "https://www.instagram.com/reel/Dg6Iuw_TxVr/",
+   "text": "KTH Scholarship 2027 sedang dibuka, pendaftaran di"
   },
   "instagram|story": {
-   "sentAt": "2026-12-13T02:13:29.070Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4050924601305420036",
+   "sentAt": "2026-12-14T00:11:26.218Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4051588724975785773",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-13T02:11:38.410Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7537700731127087104",
-   "text": "Mau jadi guru SD di Australia? Bachelor of Educati"
+   "sentAt": "2026-12-14T00:11:32.420Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7538032894993235968",
+   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-13T02:11:51.931Z",
-   "link": "https://tiktok.com/@talented.education/video/7718605178391366933",
-   "text": "Nixie dari Indonesia cerita soal belajar di King's"
+   "sentAt": "2026-12-14T00:11:24.560Z",
+   "link": "https://tiktok.com/@talented.education/video/7718945457329687809",
+   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-13T09:48:46.075Z",
-   "link": "https://x.com/1511766381762531332/status/2132050082140701020",
-   "text": "Hitung Dana Awal & Rekening Koran https://pricelis"
+   "sentAt": "2026-12-14T00:11:09.398Z",
+   "link": "https://x.com/1511766381762531332/status/2132267109254041970",
+   "text": "MBA di Torrens University Adelaide: ±AUD 36.000/ta"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-13T02:10:21.138Z",
-   "link": "https://www.youtube.com/shorts/nC8kjp_RPn4",
-   "text": "Nixie dari Indonesia cerita soal belajar di King's"
+   "sentAt": "2026-12-14T00:10:54.239Z",
+   "link": "https://www.youtube.com/shorts/lqd8Tansc14",
+   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
   }
  },
  "problems": [],

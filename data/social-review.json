@@ -2289,6 +2289,51 @@
    "checked_at": "2026-12-14T07:25:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  "scholarship:au-murdoch-international-welcome-2028|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: murdoch.edu.au (dibuka 14/12/2026): potongan 15% tuition otomatis tiap periode studi, tanpa aplikasi, S1 & S2 coursework (kecuali Vet Biology, DVM, Nursing, Clinical Psychology), mulai 2028 di kampus WA, tutup 1 Sep 2028, tidak bisa digabung beasiswa Murdoch lain / sponsor pemerintah - COCOK.",
+    "A2/D: diperbaiki otomatis (commit c8fc235): nama ID dipendekkan jadi 'Murdoch International Welcome Scholarship 15% - intake 2027 & 2028' karena subjudul poster lama terpotong '(potongan tuition ) - intake'; poster baru (render 07:10 WIB) rapi, deadline 1 Sep 2028 & 15% = caption.",
+    "A4: foto papan 'SYD' (bandara) = umum Australia, masih layak; idealnya foto Perth.",
+    "B/C/E: tanpa rahasia/jaminan; link resmi murdoch.edu.au; 3 hashtag; penutup ada.",
+    "F: 4 - beasiswa otomatis 15% untuk WNI, spesifik; deadline masih jauh."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-14T07:15:13+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2028-new"
+  },
+  "post:2026-w51-1": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: koi.edu.au/courses/course-summary gagal dibuka WebFetch (izin tidak terjawab); bukti: data CRICOS resmi 03171A (data 02/11/2026) Bachelor of Business AUD 45.000 / BB (Accounting) AUD 48.000, 156 minggu, non-tuition AUD 250, lokasi Sydney & Cooks Hill (Newcastle); catatan riset register/marketing/ide-konten-2026-w51.md (course-summary dicek 14/12/2026: AUD 7.500/8.000 per trimester, 24 subject, enrolment 2027 AUD 250) - COCOK (45.000/6 trimester = 7.500).",
+    "A: diperbaiki otomatis (commit c8fc235): kalimat 'Kampus Sydney ada di York Street, dekat Wynyard' dihapus - alamat tidak ada di sumber resmi yang bisa dibuka.",
+    "A2/D: poster KOI (logo KOI, Sydney & Newcastle, AUD 7.500/trimester, total 45.000-48.000) = caption; foto kegiatan Talented; teks rapi.",
+    "B/C/E: harga publik (bukan harga promo/agen), tanpa jaminan; label 'Harga perkiraan... final mengikuti offer letter'; 3 hashtag; penutup ada.",
+    "F: 4 - harga 2027 spesifik & bermanfaat."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-14T07:15:13+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://koi.edu.au/courses/course-summary/"
+  },
+  "post:blog-rekening-koran-visa-pelajar-new-zealand": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: immigration.govt.nz/visas/fee-paying-student-visa (WebFetch gagal izin; snapshot sumber-resmi nz-student dicek 13/12/2026 09:04 UTC): NZD 20.000/tahun, NZD 1.667/bulan < 1 tahun, uang tiket pulang di luar biaya hidup - COCOK.",
+    "A: diperbaiki otomatis (commit c8fc235): 'saldo minimum NZD 21.500' -> 'sekitar NZD 21.500 (NZD 20.000 + perkiraan dana tiket pulang NZD 1.500, cek harga maskapai)' sesuai artikel blog; 1.500 adalah perkiraan, bukan angka INZ.",
+    "D: poster NZD 20.000 'Biaya hidup per tahun studi, plus tuition 1 tahun & tiket pulang' = caption; foto kegiatan Talented; teks rapi.",
+    "B/C/E: tanpa rahasia/jaminan; link resmi INZ; 'New Zealand' (bukan Selandia Baru); 3 hashtag; penutup ada.",
+    "F: 3 - bermanfaat, tetapi topik visa NZ sudah tayang sebagai reel 13/12."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-14T07:15:13+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
   }
  }
 }

@@ -12,11 +12,15 @@
  "3.jpg": {
   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
   "page": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_01.jpg",
-  "license": "CC0"
+  "license": "CC0",
+  "campus_country": "HU",
+  "note": "Kampus/gedung yang dikenali di HU - hanya untuk konten negara HU (OA-27, 15/12/2026)"
  },
  "4.jpg": {
   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
   "page": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_03.jpg",
-  "license": "CC0"
+  "license": "CC0",
+  "campus_country": "HU",
+  "note": "Kampus/gedung yang dikenali di HU - hanya untuk konten negara HU (OA-27, 15/12/2026)"
  }
 }

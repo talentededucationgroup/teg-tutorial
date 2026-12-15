@@ -1215,6 +1215,8 @@ def make_card(kind, title, key, sub=None, country=None, provider=None, spec=None
     if (spec or {}).get('poster'):
         return custom_poster(kind, title, key, provider, spec)
     c = derive(kind, title, sub, country, provider, spec)
+    # OA-27 (15/12/2026): poster trust ('168+ Sekolah AU & NZ') diperlakukan seperti promo/beasiswa saat memilih foto
+    pk = 'trust' if str(key).startswith('trust:') else kind
     sig = hashlib.sha1(json.dumps([kind, title, sub, provider, spec], ensure_ascii=False, sort_keys=True, default=str).encode()).hexdigest()[:12]
     lay, pal, log, known = pick_style(key, bool(c['hero']), bool(c['dl']))
     set_palette(pal)
@@ -1237,12 +1239,12 @@ def make_card(kind, title, key, sub=None, country=None, provider=None, spec=None
             return BASE + urllib.parse.quote(rec['file'])
     # quality gate (owner 19/11/2026: 'lebih profesional, lebih natural'): only REAL photos of people/campus -
     # provider brochure photos, or Talented's own photos (social/library/talented-umum) for general posts.
-    photo, credit = get_photo(country or 'ANY', key, provider) if provider else (None, None)
+    photo, credit = get_photo(country or 'ANY', key, provider, pk) if provider else (None, None)
     topic_ok = False
     if not (credit and 'Wikimedia' not in credit) and kind == 'promo' and (spec or {}).get('topic') \
             and int(hashlib.sha256(key.encode()).hexdigest(), 16) % 10 < 7:
         # promo jurusan tanpa foto brosur: 70% foto topik bidang/kota/kampus supaya gambar bervariasi (pemilik 23/11/2026)
-        p_, c_ = get_photo(country or 'ANY', key, 'Topik ' + spec['topic'])
+        p_, c_ = get_photo(country or 'ANY', key, 'Topik ' + spec['topic'], pk)
         if p_ is not None:
             photo, credit, topic_ok = p_, c_, True
     from social_photos import code as _ccode
@@ -1250,14 +1252,14 @@ def make_card(kind, title, key, sub=None, country=None, provider=None, spec=None
         # foto umum Talented (booth/banner 'Study in Australia') hanya untuk konten AU/NZ/umum - QA 24/11/2026:
         # beasiswa Belanda/Tiongkok/Irlandia tampil dengan banner Australia
         if _ccode(country) in ('AU', 'NZ', 'ANY') or kind not in ('scholarship', 'news'):
-            photo, credit = get_photo(country or 'ANY', key, 'Talented Umum')
+            photo, credit = get_photo(country or 'ANY', key, 'Talented Umum', pk)
         else:
             photo, credit = None, None
         if _ccode(country) not in ('AU', 'NZ', 'ANY') and kind in ('scholarship', 'news', 'promo') \
                 and int(hashlib.sha256((key + '#c').encode()).hexdigest(), 16) % 10 < 6:
             # negara selain AU/NZ (pemilik 29/11/2026: 'kami urus negara lain juga'): 60% foto kota/kampus negara itu
             # (Wikimedia Commons berlisensi terbuka, dikreditkan di caption), sisanya foto topik - tidak lagi seragam
-            p_, c_ = get_photo(country, key)
+            p_, c_ = get_photo(country, key, None, pk)
             if p_ is not None:
                 photo, credit, topic_ok = p_, c_, True
         if topic_ok:
@@ -1265,11 +1267,14 @@ def make_card(kind, title, key, sub=None, country=None, provider=None, spec=None
         elif not (credit and 'Wikimedia' not in credit) and kind in ('news', 'scholarship', 'promo'):
             # topic photo (curated CC0/PD/CC BY, no lettering) - owner 20/11/2026; fallback: typography card.
             # Scholarships/promos must post on the day they open (owner 20/11/2026), so they never wait for a provider photo.
-            photo, credit = get_photo(country or 'ANY', key, 'Topik ' + ((spec or {}).get('topic') or {'news': 'visa', 'scholarship': 'school', 'promo': 'fees'}[kind]))
+            photo, credit = get_photo(country or 'ANY', key, 'Topik ' + ((spec or {}).get('topic') or {'news': 'visa', 'scholarship': 'school', 'promo': 'fees'}[kind]), pk)
+            if photo is None and _ccode(country) == 'AU' and kind in ('scholarship', 'promo'):
+                # OA-27: foto kampus luar negeri dikeluarkan -> foto kota Australia (akurat); bila tidak ada: kartu tipografi
+                photo, credit = get_photo('AU', key, 'Topik city-au', pk)
             if photo is None:
                 photo, credit, lay = None, None, 'T'
         elif not (credit and 'Wikimedia' not in credit) and (spec or {}).get('topic'):
-            photo, credit = get_photo(country or 'ANY', key, 'Topik ' + spec['topic'])
+            photo, credit = get_photo(country or 'ANY', key, 'Topik ' + spec['topic'], pk)
             if photo is None:
                 need_photo('Topik ' + spec['topic'], key); return None
         elif not (credit and 'Wikimedia' not in credit):

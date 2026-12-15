@@ -126,15 +126,41 @@ def resolve_provider(provider):
     return None
 
 
-def library_files(sl):
+# OA-27 (15/12/2026): foto banner/brosur pihak ketiga dengan angka (mis. banner "Scholarships up to $5,000")
+# tidak boleh dipakai untuk poster beasiswa/promo/trust sekolah lain - aturan nama file + tag credits.json.
+PROMO_KINDS = ('scholarship', 'promo', 'trust')
+BANNER_NAME = re.compile(r'banner|scholarship|beasiswa|promo|diskon|discount|\$|usd|aud|up-?to', re.I)
+
+
+def library_files(sl, target=None, kind=None):
     """foto library yang boleh dipakai: credits.json {"<file>": {"blocked": true}} = jangan dipakai
-    (QA 29/11/2026: foto perawat berbadge Clovis Community College/AS dipakai untuk poster sekolah Australia)"""
+    (QA 29/11/2026: foto perawat berbadge Clovis Community College/AS dipakai untuk poster sekolah Australia).
+    OA-27 (15/12/2026):
+    - "exclusive": "<provider>" -> hanya bila library itu memang milik provider tsb (bukan di library umum/topik);
+    - "campus_country": "US" -> kampus/gedung yang dikenali di negara itu: hanya untuk konten negara yang sama
+      (target AU/NZ/...); untuk target 'ANY' juga dikeluarkan dari poster beasiswa/promo/trust;
+    - "text_banner": true atau nama file berpola banner/scholarship/promo/$ -> tidak untuk beasiswa/promo/trust."""
     d = os.path.join(ROOT, 'social', 'library', sl)
     try:
         cj = json.load(open(os.path.join(d, 'credits.json'), encoding='utf-8'))
     except Exception:
         cj = {}
-    return [f for f in sorted(glob.glob(os.path.join(d, '*.[jp][pn]g'))) if not (cj.get(os.path.basename(f)) or {}).get('blocked')]
+    tc = code(target) if target else None
+    out = []
+    for f in sorted(glob.glob(os.path.join(d, '*.[jp][pn]g'))):
+        m = cj.get(os.path.basename(f)) or {}
+        if m.get('blocked'):
+            continue
+        ex = m.get('exclusive')
+        if ex and (sl in ('talented-umum',) or sl.startswith('topic-') or slug(ex) != sl and resolve_provider(ex) != sl):
+            continue
+        cc = m.get('campus_country')
+        if cc and tc and (cc != tc if tc != 'ANY' else kind in PROMO_KINDS):
+            continue
+        if kind in PROMO_KINDS and (m.get('text_banner') or BANNER_NAME.search(os.path.basename(f))):
+            continue
+        out.append(f)
+    return out
 
 
 RECENT = os.path.join(ROOT, 'social', 'library', 'recent.json')
@@ -167,7 +193,7 @@ def _pick_fresh(cands, seed, keep=60):
     return pick
 
 
-def get_photo(country, seed, provider=None):
+def get_photo(country, seed, provider=None, kind=None):
     """Return (PIL.Image or None, credit str or None). Never raises.
     1) social/library/<provider-slug>/*.jpg|png = official brochure/marketing images supplied by the
        provider to Talented as their agent (uploaded by the owner) -> used first, credit = provider.
@@ -176,7 +202,7 @@ def get_photo(country, seed, provider=None):
         from PIL import Image
         if provider:
             sl = resolve_provider(provider) or (('topic-' + slug(provider[6:])) if provider.startswith('Topik ') else slug(provider))
-            lib = library_files(sl)
+            lib = library_files(sl, country, kind)
             if lib:
                 pick = _pick_fresh(lib, seed)
                 cr = f"Foto: {provider}"

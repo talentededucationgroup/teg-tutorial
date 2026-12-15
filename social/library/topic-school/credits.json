@@ -2,31 +2,43 @@
  "1.jpg": {
   "credit": "Foto: Guywelch2000 / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Suzzallo_Reading_Room_University_of_Washington_restoration_Seattle_Washington_2026.jpg",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "campus_country": "US",
+  "note": "Kampus/gedung yang dikenali di US - hanya untuk konten negara US (OA-27, 15/12/2026)"
  },
  "2.jpg": {
   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
   "page": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_01.jpg",
-  "license": "CC0"
+  "license": "CC0",
+  "campus_country": "HU",
+  "note": "Kampus/gedung yang dikenali di HU - hanya untuk konten negara HU (OA-27, 15/12/2026)"
  },
  "3.jpg": {
   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
   "page": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_03.jpg",
-  "license": "CC0"
+  "license": "CC0",
+  "campus_country": "HU",
+  "note": "Kampus/gedung yang dikenali di HU - hanya untuk konten negara HU (OA-27, 15/12/2026)"
  },
  "4.jpg": {
   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Central_Lawn_of_Sapporo_Campus,_Hokkaido_University_06.jpg",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "campus_country": "JP",
+  "note": "Kampus/gedung yang dikenali di JP - hanya untuk konten negara JP (OA-27, 15/12/2026)"
  },
  "5.jpg": {
   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Central_Lawn_of_Sapporo_Campus,_Hokkaido_University_07.jpg",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "campus_country": "JP",
+  "note": "Kampus/gedung yang dikenali di JP - hanya untuk konten negara JP (OA-27, 15/12/2026)"
  },
  "6.jpg": {
   "credit": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Student_Walking_on_the_University_of_Oregon_Campus_(26811370679).jpg",
-  "license": "CC BY 2.0"
+  "license": "CC BY 2.0",
+  "campus_country": "US",
+  "note": "Kampus/gedung yang dikenali di US - hanya untuk konten negara US (OA-27, 15/12/2026)"
  }
 }

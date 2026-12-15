@@ -2,12 +2,16 @@
  "1.jpg": {
   "credit": "Foto: Tulane Public Relations / Wikimedia Commons, CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Students_walking_on_campus_(4683558338).jpg",
-  "license": "CC BY 2.0"
+  "license": "CC BY 2.0",
+  "campus_country": "US",
+  "note": "Kampus/gedung yang dikenali di US - hanya untuk konten negara US (OA-27, 15/12/2026)"
  },
  "2.jpg": {
   "credit": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Student_Walking_on_the_University_of_Oregon_Campus_(26811370679).jpg",
-  "license": "CC BY 2.0"
+  "license": "CC BY 2.0",
+  "campus_country": "US",
+  "note": "Kampus/gedung yang dikenali di US - hanya untuk konten negara US (OA-27, 15/12/2026)"
  },
  "3.jpg": {
   "credit": "Foto: delegateconnectimages / Wikimedia Commons, CC BY 2.0",
@@ -17,11 +21,15 @@
  "4.jpg": {
   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Central_Lawn_of_Sapporo_Campus,_Hokkaido_University_06.jpg",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "campus_country": "JP",
+  "note": "Kampus/gedung yang dikenali di JP - hanya untuk konten negara JP (OA-27, 15/12/2026)"
  },
  "5.jpg": {
   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Central_Lawn_of_Sapporo_Campus,_Hokkaido_University_07.jpg",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "campus_country": "JP",
+  "note": "Kampus/gedung yang dikenali di JP - hanya untuk konten negara JP (OA-27, 15/12/2026)"
  }
 }

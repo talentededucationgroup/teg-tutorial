@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16T06:26:10+07:00",
+ "version": "2026-12-16T06:31:27+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -285,21 +285,21 @@
    "date": "2026-12-16",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "en": "🎓 Scholarship open: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "th": "🎓 เปิดรับทุน: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "vi": "🎓 Học bổng đang mở: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "zh": "🎓 奖学金开放申请：University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "ja": "🎓 奨学金募集中：University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "ko": "🎓 장학금 모집 중: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "fr": "🎓 Bourse ouverte : University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "pt": "🎓 Bolsa aberta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "es": "🎓 Beca abierta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "de": "🎓 Stipendium offen: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "it": "🎓 Borsa aperta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "nl": "🎓 Beurs open: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
-    "ru": "🎓 Открыт приём на стипендию: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)"
+    "id": "🎓 Beasiswa dibuka: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "en": "🎓 Scholarship open: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "th": "🎓 เปิดรับทุน: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "vi": "🎓 Học bổng đang mở: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "zh": "🎓 奖学金开放申请：Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ja": "🎓 奨学金募集中：Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ko": "🎓 장학금 모집 중: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "fr": "🎓 Bourse ouverte : Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "pt": "🎓 Bolsa aberta: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "es": "🎓 Beca abierta: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "de": "🎓 Stipendium offen: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "it": "🎓 Borsa aperta: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "nl": "🎓 Beurs open: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ru": "🎓 Открыт приём на стипендию: Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)"
    },
    "tab": "scholarships",
    "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Exeter%20Postgraduate%20Taught%20Scholarships%202027/28%20for%20Indonesia",

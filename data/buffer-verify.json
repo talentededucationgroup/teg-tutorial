@@ -1,21 +1,21 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-15T07:52:18+00:00",
- "ok": false,
+ "checked_at": "2026-12-15T16:12:38+00:00",
+ "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-15T07:48:54.095Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-15T16:09:05.237Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1770124471790383",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 64 di PTE Academic"
   },
   "facebook|reel": {
-   "sentAt": "2026-12-14T00:11:29.724Z",
-   "link": "https://www.facebook.com/reel/1629726409195109/",
-   "text": "KTH Scholarship 2027 sedang dibuka, pendaftaran di"
+   "sentAt": "2026-12-15T16:09:40.477Z",
+   "link": "https://www.facebook.com/reel/1553976533211629/",
+   "text": "Jonalyn dari Filipina cerita pengalamannya belajar"
   },
   "facebook|story": {
-   "sentAt": "2026-12-14T00:10:30.378Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjEyMDkwMDc2OTE0NjQ1NjY=/?view_single=1",
+   "sentAt": "2026-12-15T07:48:54.095Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjEyNTIzMDMxNDQxMjU3NDI=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {
@@ -24,14 +24,14 @@
    "text": "Murdoch International Welcome Scholarship 15% - in"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-15T07:48:42.459Z",
-   "link": "https://www.instagram.com/p/Dg9h064FnlE/",
-   "text": "Murdoch International Welcome Scholarship 15% - in"
+   "sentAt": "2026-12-15T16:09:33.959Z",
+   "link": "https://www.instagram.com/p/Dg-bJU5m1-k/",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 64 di PTE Academic"
   },
   "instagram|reel": {
-   "sentAt": "2026-12-14T00:12:28.164Z",
-   "link": "https://www.instagram.com/reel/Dg6Iuw_TxVr/",
-   "text": "KTH Scholarship 2027 sedang dibuka, pendaftaran di"
+   "sentAt": "2026-12-15T16:12:01.403Z",
+   "link": "https://www.instagram.com/reel/Dg-bPSnB_bM/",
+   "text": "Jonalyn dari Filipina cerita pengalamannya belajar"
   },
   "instagram|story": {
    "sentAt": "2026-12-15T07:51:50.261Z",
@@ -45,13 +45,13 @@
   },
   "tiktok|reel": {
    "sentAt": "2026-12-15T07:50:48.447Z",
-   "link": "https://tiktok.com/@talented.education/video/7719434573813206280",
+   "link": "https://www.tiktok.com/@talented.education/video/7719434573813206280?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "text": "Jonalyn dari Filipina cerita pengalamannya belajar"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-15T07:48:14.631Z",
-   "link": "https://x.com/1511766381762531332/status/2132744526947074364",
-   "text": "Beasiswa dibuka: Murdoch International Welcome Sch"
+   "sentAt": "2026-12-15T16:08:56.671Z",
+   "link": "https://x.com/1511766381762531332/status/2132870532253024744",
+   "text": "Hasil asli siswa VSA https://pricelist.talentededu"
   },
   "youtube|reel": {
    "sentAt": "2026-12-15T07:49:17.868Z",
@@ -60,7 +60,5 @@
   }
  },
  "problems": [],
- "stale": [
-  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-14T00:10:30.378Z)"
- ]
+ "stale": []
 }

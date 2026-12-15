@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T14:47:45+07:00",
+ "version": "2026-12-15T23:08:48+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "2027-01-13",
     "notes": "Pendaftaran 2027 DIBUKA 11 Des 2026-13 Jan 2027 (berkas harus tiba di Kedubes Jepang, Jakarta, paling lambat 13 Jan 2027 pukul 23.59 WIB). Daftar online di daftar.beasiswamext.com lalu kirim berkas; berkas Japanese Studies dikirim kolektif lewat kampus yang merekomendasikan. Jadwal perkiraan: pengumuman seleksi dokumen 29 Jan 2027, ujian tulis awal Feb 2027, wawancara Feb-Mar 2027. Japanese Studies 1 tahun (Sep/Okt 2027-Agu/Sep 2028); Teacher Training 1,5 tahun termasuk 6 bulan bahasa Jepang (s.d. Mar 2029). Halaman Teacher Training: id.emb-japan.go.jp/itpr_id/sch_tt.html. Panduan kuliah ke luar negeri: pricelist.talentededucationgroup.com/panduan-studi/ - konsultasi dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-15-151",
+   "kind": "jobs",
+   "date": "2026-12-15",
+   "priority": 1,
+   "title": {
+    "id": "💼 151 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "en": "💼 151 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 151 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "vi": "💼 151 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "zh": "💼 151 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 151 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 151건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 151 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "fr": "💼 151 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "pt": "💼 151 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "es": "💼 151 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "de": "💼 151 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "it": "💼 151 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "nl": "💼 151 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
+    "ru": "💼 151 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-15-222",
@@ -2635,45 +2660,6 @@
     "english_test": "Sesuai syarat program UT",
     "deadline": "2027-04-01",
     "notes": "Formulir dibuka 15 Okt 2026 09:00 CET dan ditutup 1 Apr 2027 16:00 CET; hasil minggu pertama Mei 2027. Daftar Master dulu untuk mendapat nomor mahasiswa."
-   }
-  },
-  {
-   "id": "scholarship:nl-leiden-excellence-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "en": "🎓 Scholarship open: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "th": "🎓 เปิดรับทุน: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "vi": "🎓 Học bổng đang mở: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "zh": "🎓 奖学金开放申请：Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "ja": "🎓 奨学金募集中：Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "ko": "🎓 장학금 모집 중: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "fr": "🎓 Bourse ouverte : Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "pt": "🎓 Bolsa aberta: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "es": "🎓 Beca abierta: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "de": "🎓 Stipendium offen: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "it": "🎓 Borsa aperta: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "nl": "🎓 Beurs open: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)",
-    "ru": "🎓 Открыт приём на стипендию: Leiden University Excellence Scholarship (LExS) (deadline 2026-12-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Leiden%20University%20Excellence%20Scholarship%20%28LExS%29",
-   "country": "Belanda",
-   "provider": "Universiteit Leiden, Belanda",
-   "source": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan sebagian tuition",
-    "amount": "EUR 10.000 / 15.000 / 17.500 / 18.500 / 19.000",
-    "eligibility": "Pemegang paspor non-EEA/EFTA (termasuk WNI), sekitar 10% lulusan terbaik, mendaftar program Master Leiden mulai September; belum memiliki gelar Master Leiden. Sekitar 25 penerima per tahun.",
-    "english_test": "Sesuai syarat program",
-    "deadline": "2026-12-01",
-    "notes": "Tenggat 1 Des 2026 (halaman tidak menyebut tahun akademik secara eksplisit; program mulai September). Ajukan admisi dulu (proses hingga 3 hari kerja), lalu lengkapi bagian beasiswa + motivation letter maks. 500 kata. Notifikasi akhir Maret."
    }
   }
  ]

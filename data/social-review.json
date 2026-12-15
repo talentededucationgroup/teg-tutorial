@@ -2389,6 +2389,78 @@
    "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
    "checked_at": "2026-12-15T06:41:33+07:00",
    "model": "claude (QA terjadwal)"
+  },
+  "scholarship:uk-warwick-great-scholarship-indonesia-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: nominal, deadline & syarat dicocokkan ke halaman resmi kampus hari ini oleh subtugas beasiswa (16/12/2026) - cocok dengan poster & caption. B/C: tanpa rahasia bisnis/jaminan.",
+    "D: foto = Suzzallo Reading Room, University of Washington (Seattle, AS), dipasang di poster University of Warwick - menyesatkan seolah kampus Warwick (kelas masalah OA-27)."
+   ],
+   "fix": "Sesi dev: merge aturan foto OA-27 (branch oa27-foto-akurat 085b29d) atau pakai foto kota Inggris, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://warwick.ac.uk/study/scholarships-and-bursaries/scholarships/great-scholarships-2027/Indonesia/"
+  },
+  "scholarship:uk-portsmouth-great-scholarship-indonesia-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: nominal, deadline & syarat dicocokkan ke halaman resmi kampus hari ini oleh subtugas beasiswa (16/12/2026) - cocok dengan poster & caption. B/C: tanpa rahasia bisnis/jaminan.",
+    "D: foto = perpustakaan University of Miskolc (Hungaria), dipasang di poster University of Portsmouth - menyesatkan (OA-27)."
+   ],
+   "fix": "Sesi dev: merge aturan foto OA-27 (branch oa27-foto-akurat 085b29d) atau pakai foto kota Inggris, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.port.ac.uk/study/international-students/great-scholarships-2027"
+  },
+  "scholarship:uk-brunel-great-scholarship-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: nominal, deadline & syarat dicocokkan ke halaman resmi kampus hari ini oleh subtugas beasiswa (16/12/2026) - cocok dengan poster & caption. B/C: tanpa rahasia bisnis/jaminan.",
+    "D: Foto poster = reruntuhan pabrik Medlock Mill/Hotspur Press, Manchester (Wikimedia, data/social-photos.json) - bukan kampus dan tidak pantas untuk promosi beasiswa."
+   ],
+   "fix": "Sesi dev: tandai blocked:true untuk 3 foto Medlock Mill (c1d00a32fe9fb68e, 3d0fe8aa5585f31e, 6ed3181599018c1c) + hapus by_seed, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.brunel.ac.uk/scholarships/great-scholarships-2027"
+  },
+  "scholarship:uk-exeter-undergraduate-indonesia-2027|open": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: nominal, deadline & syarat dicocokkan ke halaman resmi kampus hari ini oleh subtugas beasiswa (16/12/2026) - cocok dengan poster & caption. B/C: tanpa rahasia bisnis/jaminan.",
+    "D: Foto poster = reruntuhan pabrik Medlock Mill/Hotspur Press, Manchester (Wikimedia, data/social-photos.json) - bukan kampus dan tidak pantas untuk promosi beasiswa."
+   ],
+   "fix": "Sesi dev: tandai blocked:true untuk 3 foto Medlock Mill (c1d00a32fe9fb68e, 3d0fe8aa5585f31e, 6ed3181599018c1c) + hapus by_seed, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.exeter.ac.uk/study/funding/award/?id=5983"
+  },
+  "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: nominal, deadline & syarat dicocokkan ke halaman resmi kampus hari ini oleh subtugas beasiswa (16/12/2026) - cocok dengan poster & caption. B/C: tanpa rahasia bisnis/jaminan.",
+    "D: Foto poster = reruntuhan pabrik Medlock Mill/Hotspur Press, Manchester (Wikimedia, data/social-photos.json) - bukan kampus dan tidak pantas untuk promosi beasiswa. Judul poster terpotong \"for Indo\" - nama dipendekkan di data (diperbaiki otomatis 16/12)."
+   ],
+   "fix": "Sesi dev: tandai blocked:true untuk 3 foto Medlock Mill (c1d00a32fe9fb68e, 3d0fe8aa5585f31e, 6ed3181599018c1c) + hapus by_seed, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.exeter.ac.uk/study/funding/award/?id=5964"
+  },
+  "mix:2026-12-16:info": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "Butir 1 (AU Framework 10/12) bertanda social:false di news.json (belum berlaku, rincian belum diumumkan) - tidak boleh diposting; kasus sama dengan mix:2026-12-12:info (OA-29a).",
+    "F: 2 - rangkuman ulang berita di tab Berita; teks poster kecil."
+   ],
+   "fix": "content_mix.py: saring social:false sebelum memilih butir; render ulang.",
+   "checked_at": "2026-12-16T06:30:27+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework"
   }
  }
 }

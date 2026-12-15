@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T06:43:01+07:00",
+ "version": "2026-12-15T14:47:45+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "2027-01-13",
     "notes": "Pendaftaran 2027 DIBUKA 11 Des 2026-13 Jan 2027 (berkas harus tiba di Kedubes Jepang, Jakarta, paling lambat 13 Jan 2027 pukul 23.59 WIB). Daftar online di daftar.beasiswamext.com lalu kirim berkas; berkas Japanese Studies dikirim kolektif lewat kampus yang merekomendasikan. Jadwal perkiraan: pengumuman seleksi dokumen 29 Jan 2027, ujian tulis awal Feb 2027, wawancara Feb-Mar 2027. Japanese Studies 1 tahun (Sep/Okt 2027-Agu/Sep 2028); Teacher Training 1,5 tahun termasuk 6 bulan bahasa Jepang (s.d. Mar 2029). Halaman Teacher Training: id.emb-japan.go.jp/itpr_id/sch_tt.html. Panduan kuliah ke luar negeri: pricelist.talentededucationgroup.com/panduan-studi/ - konsultasi dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-15-222",
+   "kind": "jobs",
+   "date": "2026-12-15",
+   "priority": 1,
+   "title": {
+    "id": "💼 222 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "en": "💼 222 new overseas job listings (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 222 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "vi": "💼 222 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "zh": "💼 222 个新的海外职位 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 222 件 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 222건 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 222 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "fr": "💼 222 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "pt": "💼 222 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "es": "💼 222 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "de": "💼 222 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "it": "💼 222 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "nl": "💼 222 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ru": "💼 222 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:au-murdoch-international-welcome-2028|open",
@@ -2649,45 +2674,6 @@
     "english_test": "Sesuai syarat program",
     "deadline": "2026-12-01",
     "notes": "Tenggat 1 Des 2026 (halaman tidak menyebut tahun akademik secara eksplisit; program mulai September). Ajukan admisi dulu (proses hingga 3 hari kerja), lalu lengkapi bagian beasiswa + motivation letter maks. 500 kata. Notifikasi akhir Maret."
-   }
-  },
-  {
-   "id": "scholarship:cn-yenching-academy-pku|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "en": "🎓 Scholarship open: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "th": "🎓 เปิดรับทุน: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "vi": "🎓 Học bổng đang mở: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "zh": "🎓 奖学金开放申请：Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "ja": "🎓 奨学金募集中：Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "ko": "🎓 장학금 모집 중: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "fr": "🎓 Bourse ouverte : Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "pt": "🎓 Bolsa aberta: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "es": "🎓 Beca abierta: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "de": "🎓 Stipendium offen: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "it": "🎓 Borsa aperta: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "nl": "🎓 Beurs open: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)",
-    "ru": "🎓 Открыт приём на стипендию: Yenching Academy Scholarship - Peking University (deadline 2026-11-30)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Yenching%20Academy%20Scholarship%20-%20Peking%20University",
-   "country": "Tiongkok",
-   "provider": "Yenching Academy, Peking University",
-   "source": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Tuition, akomodasi, tunjangan bulanan, satu kali tiket pesawat PP, biaya studi lapangan",
-    "amount": "",
-    "eligibility": "Minimal S1 bidang apa pun (atau mahasiswa tingkat akhir yang lulus paling lambat Agustus tahun masuk), prestasi akademik unggul, minat kuat pada studi Tiongkok, serta prestasi kepemimpinan/kemasyarakatan.",
-    "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dikecualikan bagi penutur asli atau lulusan program berbahasa Inggris)",
-    "deadline": "2026-11-30",
-    "notes": "Tenggat kandidat internasional 30 Nov 2026 pukul 09.00 waktu Beijing (08.00 WIB). Tenggat sangat dekat."
    }
   }
  ]

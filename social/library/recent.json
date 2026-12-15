@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/34e893e94cb2cf7b.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "social/library/talented-umum/career-day-immanuel-004.jpg",
@@ -25,7 +26,6 @@
   "social/photos/26b813c7af766c3f.jpg",
   "social/photos/3a417bde8c7b5963.jpg",
   "social/library/talented-umum/career-day.jpg",
-  "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/abm-further-education/a2.jpg",
@@ -169,6 +169,7 @@
   "site:2026-12-15:site-09": "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
   "trust:2026-12-15": "social/library/talented-umum/career-day-immanuel-004.jpg",
   "mix:2026-12-15:testi": "social/library/talented-umum/expo-gembala-baik-011.jpg",
-  "scholarship:jp-mext-japanese-studies-teacher-training|open": "social/photos/34e893e94cb2cf7b.jpg"
+  "scholarship:jp-mext-japanese-studies-teacher-training|open": "social/photos/34e893e94cb2cf7b.jpg",
+  "mix:2026-12-16:info": "social/library/talented-umum/career-day-immanuel-006.jpg"
  }
 }

@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 266,
-   "date": "2026-11-27",
-   "key": "program:2026-11-25:a",
-   "file": "Talented AIBI Higher Education Promo November 2026.png",
-   "provider": "AIBI Higher Education",
-   "layout": "F",
-   "palette": "N3",
-   "format": "Feed 4:5",
-   "layout_name": "Tiket boarding pass",
-   "photo": "Foto: AIBI Higher Education (brosur resmi)",
-   "v": 13,
-   "credit": "Foto: AIBI Higher Education (brosur resmi)",
-   "font": "poppins",
-   "deco": "rings",
-   "cta": "pill",
-   "sig": "2f56aa4ed4a7",
-   "rendered_at": "2026-11-27T23:00:29+07:00"
-  },
-  {
    "no": 267,
    "date": "2026-11-27",
    "key": "mix:2026-11-25:school:nzma",
@@ -5705,6 +5686,25 @@
    "cta": "ticket",
    "sig": "540f1f3ff146",
    "rendered_at": "2026-12-15T06:37:19+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-15",
+   "key": "mix:2026-12-16:info",
+   "file": "Talented Australia Program Desember 2026 10.png",
+   "provider": "-",
+   "layout": "J",
+   "palette": "P5",
+   "format": "Feed 4:5",
+   "layout_name": "Kolase polaroid",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "mont",
+   "deco": "blob",
+   "cta": "sticker",
+   "sig": "670a0b330415",
+   "rendered_at": "2026-12-16T03:26:36+07:00"
   }
  ]
 }

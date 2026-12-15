@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-14T23:46:11+00:00",
- "ok": true,
+ "checked_at": "2026-12-15T07:52:18+00:00",
+ "ok": false,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-14T10:07:15.518Z",
-   "link": "https://www.facebook.com/1737988071670690/posts/1768272635308900",
-   "text": "Rekening koran visa pelajar New Zealand bisa dihit"
+   "sentAt": "2026-12-15T07:48:54.095Z",
+   "link": "https://www.facebook.com/104126648347814",
+   "text": ""
   },
   "facebook|reel": {
    "sentAt": "2026-12-14T00:11:29.724Z",
@@ -19,14 +19,14 @@
    "text": ""
   },
   "googlebusiness|feed": {
-   "sentAt": "2026-12-14T00:30:49.515Z",
-   "link": "https://local.google.com/place?id=7461406532257566671&use=posts&lpsid=CAIQACoeChxtc3BfaDpCSVhfSm0zdlpMNUhFRnozY3pXVzN3",
-   "text": "Mulai minggu baru dengan jadwal yang lebih rapi. J"
+   "sentAt": "2026-12-15T07:48:12.217Z",
+   "link": "https://local.google.com/place?id=4286265813218852637&use=posts&lpsid=CAIQACoeChxtc3BfaDpEUGRTS1MtN3hHa29la2FoaVNGVzln",
+   "text": "Murdoch International Welcome Scholarship 15% - in"
   },
   "instagram|feed": {
-   "sentAt": "2026-12-14T10:07:26.679Z",
-   "link": "https://www.instagram.com/p/Dg7M6DXFRzl/",
-   "text": "Rekening koran visa pelajar New Zealand bisa dihit"
+   "sentAt": "2026-12-15T07:48:42.459Z",
+   "link": "https://www.instagram.com/p/Dg9h064FnlE/",
+   "text": "Murdoch International Welcome Scholarship 15% - in"
   },
   "instagram|reel": {
    "sentAt": "2026-12-14T00:12:28.164Z",
@@ -34,31 +34,33 @@
    "text": "KTH Scholarship 2027 sedang dibuka, pendaftaran di"
   },
   "instagram|story": {
-   "sentAt": "2026-12-14T00:11:26.218Z",
-   "link": "https://www.instagram.com/stories/talented.e.g/4051588724975785773",
+   "sentAt": "2026-12-15T07:51:50.261Z",
+   "link": "https://www.instagram.com/stories/talented.e.g/4052544463858836771",
    "text": ""
   },
   "linkedin|feed": {
-   "sentAt": "2026-12-14T00:11:32.420Z",
-   "link": "https://www.linkedin.com/feed/update/urn:li:share:7538032894993235968",
-   "text": "S2 Bisnis di Adelaide: Master of Business Administ"
+   "sentAt": "2026-12-15T07:48:38.709Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7538510316922507264",
+   "text": "Murdoch International Welcome Scholarship 15% - in"
   },
   "tiktok|reel": {
-   "sentAt": "2026-12-14T00:11:24.560Z",
-   "link": "https://tiktok.com/@talented.education/video/7718945457329687809",
-   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
+   "sentAt": "2026-12-15T07:50:48.447Z",
+   "link": "https://tiktok.com/@talented.education/video/7719434573813206280",
+   "text": "Jonalyn dari Filipina cerita pengalamannya belajar"
   },
   "twitter|feed": {
-   "sentAt": "2026-12-14T02:03:02.011Z",
-   "link": "https://x.com/1511766381762531332/status/2132295263913955442",
-   "text": "King's Own Institute biaya kuliah 2027: S1 di Sydn"
+   "sentAt": "2026-12-15T07:48:14.631Z",
+   "link": "https://x.com/1511766381762531332/status/2132744526947074364",
+   "text": "Beasiswa dibuka: Murdoch International Welcome Sch"
   },
   "youtube|reel": {
-   "sentAt": "2026-12-14T00:10:54.239Z",
-   "link": "https://www.youtube.com/shorts/lqd8Tansc14",
-   "text": "Syarat visa pelajar New Zealand: kamu perlu menunj"
+   "sentAt": "2026-12-15T07:49:17.868Z",
+   "link": "https://www.youtube.com/shorts/KlahVUhPAXQ",
+   "text": "Jonalyn dari Filipina cerita pengalamannya belajar"
   }
  },
  "problems": [],
- "stale": []
+ "stale": [
+  "facebook story: tidak ada yang tayang dalam 24 jam (terakhir 2026-12-14T00:10:30.378Z)"
+ ]
 }

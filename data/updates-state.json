@@ -163,8 +163,13 @@
 "tw-icdf-higher-education",
 "tw-icdf-higher-education|open",
 "tw-moe-taiwan-scholarship",
+"uk-brunel-great-scholarship-2027|open",
 "uk-chevening",
+"uk-exeter-postgraduate-taught-indonesia-2027|open",
+"uk-exeter-undergraduate-indonesia-2027|open",
 "uk-great-scholarships-indonesia",
+"uk-portsmouth-great-scholarship-indonesia-2027|open",
+"uk-warwick-great-scholarship-indonesia-2027|open",
 "us-fulbright-masters-aminef|open",
 "us-fulbright-phd-aminef|open",
 "us-global-ugrad-aminef-2027|open",
@@ -10696,11 +10701,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:cn-yenching-academy-pku",
-"jobs:2026-12-01-189",
-"jobs:2026-12-01-221",
-"scholarship:tw-icdf-higher-education|open",
-"scholarship:sg-astar-singa",
 "scholarship:nl-leiden-excellence-scholarship",
 "scholarship:ie-lpdp-ucd-scholarship-2027",
 "jobs:2026-12-02-232",
@@ -10745,6 +10745,11 @@
 "jobs:2026-12-14-145",
 "scholarship:jp-mext-japanese-studies-teacher-training|open",
 "jobs:2026-12-15-222",
-"jobs:2026-12-15-151"
+"jobs:2026-12-15-151",
+"scholarship:uk-warwick-great-scholarship-indonesia-2027|open",
+"scholarship:uk-brunel-great-scholarship-2027|open",
+"scholarship:uk-portsmouth-great-scholarship-indonesia-2027|open",
+"scholarship:uk-exeter-undergraduate-indonesia-2027|open",
+"scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open"
 ]
 }

@@ -1,5 +1,12 @@
 {
  "items": [
+  "social/photos/c1d00a32fe9fb68e.jpg",
+  "social/photos/3d0fe8aa5585f31e.jpg",
+  "social/library/topic-school/2.jpg",
+  "social/photos/73ab0045fdae5e25.jpg",
+  "social/photos/6ed3181599018c1c.jpg",
+  "social/library/topic-school/1.jpg",
+  "social/photos/2ece5484e760f667.jpg",
   "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/34e893e94cb2cf7b.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
@@ -37,8 +44,6 @@
   "social/photos/26f4c088b980ba78.jpg",
   "social/photos/29e32a10e7298dec.jpg",
   "social/library/topic-school/3.jpg",
-  "social/library/topic-school/2.jpg",
-  "social/library/topic-school/1.jpg",
   "social/library/witt/1.jpg",
   "social/photos/96dc61e3a951ef67.jpg",
   "social/library/massey-university/1.jpg",
@@ -54,12 +59,7 @@
   "social/photos/3e4407503cf8f400.jpg",
   "social/library/topic-construction/2223c06ff3.jpg",
   "social/photos/5f2dd1aee28895bb.jpg",
-  "social/library/ahm-oshc/ahm-app-di-hp.jpg",
-  "social/photos/87c23f7d1d33fab4.jpg",
-  "social/photos/9784c3d82b0a335d.jpg",
-  "social/photos/99e95a504c1517a3.jpg",
-  "social/photos/c8f8b04892f0de33.jpg",
-  "social/library/topic-childcare/a5f3c7e6c0.jpg"
+  "social/library/ahm-oshc/ahm-app-di-hp.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -170,6 +170,11 @@
   "trust:2026-12-15": "social/library/talented-umum/career-day-immanuel-004.jpg",
   "mix:2026-12-15:testi": "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "scholarship:jp-mext-japanese-studies-teacher-training|open": "social/photos/34e893e94cb2cf7b.jpg",
-  "mix:2026-12-16:info": "social/library/talented-umum/career-day-immanuel-006.jpg"
+  "mix:2026-12-16:info": "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "scholarship:uk-warwick-great-scholarship-indonesia-2027|open": "social/library/topic-school/1.jpg",
+  "scholarship:uk-brunel-great-scholarship-2027|open": "social/photos/6ed3181599018c1c.jpg",
+  "scholarship:uk-portsmouth-great-scholarship-indonesia-2027|open": "social/library/topic-school/2.jpg",
+  "scholarship:uk-exeter-undergraduate-indonesia-2027|open": "social/photos/3d0fe8aa5585f31e.jpg",
+  "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open": "social/photos/c1d00a32fe9fb68e.jpg"
  }
 }

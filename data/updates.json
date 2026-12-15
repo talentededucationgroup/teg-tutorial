@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16T04:31:57+07:00",
+ "version": "2026-12-16T06:26:10+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,201 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-warwick-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-16",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - University of Warwick (deadline 2027-05-05)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20University%20of%20Warwick",
+   "country": "Inggris",
+   "provider": "University of Warwick, British Council & GREAT Britain Campaign",
+   "source": "https://warwick.ac.uk/study/scholarships-and-bursaries/scholarships/great-scholarships-2027/Indonesia/",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 15.000 untuk program master taught; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 15.000 untuk tuition",
+    "eligibility": "WNI yang tinggal di Indonesia dan berstatus mahasiswa internasional untuk tuition; sudah mendaftar program master taught Warwick mulai September 2027 dan memegang offer; mampu membayar sisa tuition dan biaya hidup. Dinilai dari prestasi akademik dan isi formulir.",
+    "english_test": "Sesuai syarat bahasa Inggris program Warwick",
+    "deadline": "2027-05-05",
+    "notes": "Hanya 1 penerima untuk Indonesia. Jadwal resmi: pendaftaran dibuka 14 Des 2026, ditutup 5 Mei 2027 pukul 23:59 waktu Inggris. Isi formulir beasiswa online setelah mendaftar program; hanya pemegang offer Warwick yang dipertimbangkan. Konsultasikan pilihan program dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-brunel-great-scholarship-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-16",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 - Brunel University of London (deadline 2027-04-30)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20-%20Brunel%20University%20of%20London",
+   "country": "Inggris",
+   "provider": "Brunel University of London, British Council & GREAT Britain Campaign",
+   "source": "https://www.brunel.ac.uk/scholarships/great-scholarships-2027",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 12.000 untuk program master taught; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 12.000 untuk tuition",
+    "eligibility": "Warga negara Indonesia (atau India) berstatus biaya internasional, sudah mendaftar program master 1 tahun full-time Brunel dan menerima offer, mulai kuliah September/Oktober 2027. Tidak berlaku untuk pemegang kewarganegaraan ganda Inggris, kursus online/jarak jauh, atau program lebih dari 1 tahun.",
+    "english_test": "Syarat bahasa Inggris program harus dipenuhi paling lambat 30 Mei 2027 (kelas pre-sessional tidak didukung)",
+    "deadline": "2027-04-30",
+    "notes": "2 beasiswa untuk gabungan Indonesia dan India. Pendaftaran sudah dibuka (halaman resmi diperbarui 2 Des 2026), ditutup 30 April 2027 pukul 23:59. Dua tahap: daftar program master dan dapatkan offer, lalu kirim formulir beasiswa online. Konsultasikan pilihan program dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-portsmouth-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-16",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - University of Portsmouth (deadline 2027-05-31)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20University%20of%20Portsmouth",
+   "country": "Inggris",
+   "provider": "University of Portsmouth, British Council & GREAT Britain Campaign",
+   "source": "https://www.port.ac.uk/study/international-students/great-scholarships-2027",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 10.000 untuk program master taught; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 10.000 untuk tuition",
+    "eligibility": "Warga negara dan penduduk Indonesia berstatus biaya internasional; memegang offer program S2 taught yang memenuhi syarat (biaya sendiri, full-time, di kampus Portsmouth); S1 setara 1st atau Upper 2nd honours; belum pernah kuliah di Inggris. Tidak bisa digabung beasiswa/diskon lain.",
+    "english_test": "IELTS 7.0 (min. 6.5)",
+    "deadline": "2027-05-31",
+    "notes": "1 beasiswa untuk Indonesia, dipotong saat registrasi dan hanya berlaku tahun pertama. Formulir beasiswa (bagian dari pendaftaran Portsmouth) paling lambat 31 Mei 2027; IELTS juga harus ada sebelum tenggat. Halaman resmi tidak mencantumkan tanggal buka. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-exeter-undergraduate-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-16",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "en": "🎓 Scholarship open: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "th": "🎓 เปิดรับทุน: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "vi": "🎓 Học bổng đang mở: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "zh": "🎓 奖学金开放申请：University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "ja": "🎓 奨学金募集中：University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "ko": "🎓 장학금 모집 중: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "fr": "🎓 Bourse ouverte : University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "pt": "🎓 Bolsa aberta: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "es": "🎓 Beca abierta: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "de": "🎓 Stipendium offen: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "it": "🎓 Borsa aperta: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "nl": "🎓 Beurs open: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)",
+    "ru": "🎓 Открыт приём на стипендию: University of Exeter Undergraduate Scholarships 2027/28 for Indonesia (deadline 2027-06-30)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Exeter%20Undergraduate%20Scholarships%202027/28%20for%20Indonesia",
+   "country": "Inggris",
+   "provider": "University of Exeter",
+   "source": "https://www.exeter.ac.uk/study/funding/award/?id=5983",
+   "facts": {
+    "levels": [
+     "S1"
+    ],
+    "coverage": "Potongan tuition setiap tahun selama masa studi",
+    "amount": "GBP 3.000 per tahun",
+    "eligibility": "Warga negara/pemegang paspor Indonesia berstatus biaya internasional; memegang offer S1 Exeter yang memenuhi syarat dan masuk langsung tahun pertama September 2027; biaya sendiri. Lulusan ISC International Foundation tidak memenuhi syarat; tidak bisa digabung beasiswa Exeter lain.",
+    "english_test": "Sesuai syarat bahasa Inggris program Exeter",
+    "deadline": "2027-06-30",
+    "notes": "Khusus Indonesia. Tidak perlu daftar terpisah: diberikan otomatis kepada pendaftar S1 yang memenuhi syarat. Tenggat 30 Juni 2027; halaman resmi tidak mencantumkan jumlah penerima maupun tanggal buka. Konsultasikan pilihan jurusan dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-16",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "en": "🎓 Scholarship open: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "th": "🎓 เปิดรับทุน: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "vi": "🎓 Học bổng đang mở: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "zh": "🎓 奖学金开放申请：University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ja": "🎓 奨学金募集中：University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ko": "🎓 장학금 모집 중: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "fr": "🎓 Bourse ouverte : University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "pt": "🎓 Bolsa aberta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "es": "🎓 Beca abierta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "de": "🎓 Stipendium offen: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "it": "🎓 Borsa aperta: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "nl": "🎓 Beurs open: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)",
+    "ru": "🎓 Открыт приём на стипендию: University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia (deadline 2027-08-31)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Exeter%20Postgraduate%20Taught%20Scholarships%202027/28%20for%20Indonesia",
+   "country": "Inggris",
+   "provider": "University of Exeter",
+   "source": "https://www.exeter.ac.uk/study/funding/award/?id=5964",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition tahun pertama saja",
+    "amount": "GBP 7.500 untuk tuition",
+    "eligibility": "Warga negara/pemegang paspor Indonesia berstatus biaya internasional; memegang offer master Exeter yang memenuhi syarat, memenuhi syarat offer (termasuk membayar deposit tuition) dan terdaftar di tahun ajaran 2027/28; biaya sendiri. Tidak bisa digabung beasiswa Exeter lain.",
+    "english_test": "Sesuai syarat bahasa Inggris program Exeter",
+    "deadline": "2027-08-31",
+    "notes": "Khusus Indonesia. Tidak perlu daftar terpisah: diberikan otomatis kepada pendaftar master 2027/28 yang memenuhi syarat. Tenggat 31 Agustus 2027; halaman resmi tidak mencantumkan jumlah penerima maupun tanggal buka. Konsultasikan pilihan program dengan Talented."
+   }
+  },
   {
    "id": "scholarship:jp-mext-japanese-studies-teacher-training|open",
    "kind": "scholarship",
@@ -2463,204 +2658,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:au-uon-vc-international-academic-merit-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "en": "🎓 Scholarship open: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "th": "🎓 เปิดรับทุน: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "vi": "🎓 Học bổng đang mở: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "zh": "🎓 奖学金开放申请：Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "ja": "🎓 奨学金募集中：Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "ko": "🎓 장학금 모집 중: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "fr": "🎓 Bourse ouverte : Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "pt": "🎓 Bolsa aberta: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "es": "🎓 Beca abierta: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "de": "🎓 Stipendium offen: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "it": "🎓 Borsa aperta: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "nl": "🎓 Beurs open: Vice-Chancellor's International Academic Merit Scholarship 2027",
-    "ru": "🎓 Открыт приём на стипендию: Vice-Chancellor's International Academic Merit Scholarship 2027"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20International%20Academic%20Merit%20Scholarship%202027",
-   "country": "Australia",
-   "provider": "University of Newcastle",
-   "source": "https://www.newcastle.edu.au/scholarships/UNI_059",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Dari tuition tahunan, diterapkan pro-rata tiap term selama program",
-    "amount": "Potongan tuition 30% per tahun untuk S1/S2 mulai 2027",
-    "eligibility": "Mahasiswa internasional full-fee mulai Trimester 1 2027 atau setelahnya; S1 min. selection rank 85 (atau setara), S2 min. GPA 4.5/7; tinggal maks. 50 km dari kampus di CoE.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Tanpa aplikasi: otomatis dinilai saat daftar kuliah, tercantum di Letter of Offer. Kuota terbatas: maks. 270 beasiswa di 2027, lalu daftar tunggu. Tidak untuk program online/offshore, riset, atau mahasiswa bersponsor."
-   }
-  },
-  {
-   "id": "scholarship:au-uon-global-access-grant-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Global Access Grant 2027",
-    "en": "🎓 Scholarship open: Global Access Grant 2027",
-    "th": "🎓 เปิดรับทุน: Global Access Grant 2027",
-    "vi": "🎓 Học bổng đang mở: Global Access Grant 2027",
-    "zh": "🎓 奖学金开放申请：Global Access Grant 2027",
-    "ja": "🎓 奨学金募集中：Global Access Grant 2027",
-    "ko": "🎓 장학금 모집 중: Global Access Grant 2027",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Global Access Grant 2027",
-    "fr": "🎓 Bourse ouverte : Global Access Grant 2027",
-    "pt": "🎓 Bolsa aberta: Global Access Grant 2027",
-    "es": "🎓 Beca abierta: Global Access Grant 2027",
-    "de": "🎓 Stipendium offen: Global Access Grant 2027",
-    "it": "🎓 Borsa aperta: Global Access Grant 2027",
-    "nl": "🎓 Beurs open: Global Access Grant 2027",
-    "ru": "🎓 Открыт приём на стипендию: Global Access Grant 2027"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Global%20Access%20Grant%202027",
-   "country": "Australia",
-   "provider": "University of Newcastle",
-   "source": "https://www.newcastle.edu.au/scholarships/UNI_061",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Cair setelah census date periode studi pertama; untuk tiket/OSHC, akomodasi kampus, atau potongan tuition",
-    "amount": "Hibah tunai AUD 1.500 (satu kali)",
-    "eligibility": "Penerima International Excellence, Vice-Chancellor's Academic Merit atau Excelencia Internacional Scholarship 2027; mulai T1/S1 2027 di Australia; terima offer & bayar deposit tepat waktu; tinggal ≤50 km dari kampus.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Tanpa aplikasi: tercantum di Letter of Offer. Reimburse tiket/OSHC wajib bukti beli & dibayar ke rekening bank Australia atas nama siswa. Tidak untuk program online/offshore, riset, atau mahasiswa bersponsor."
-   }
-  },
-  {
-   "id": "scholarship:au-cihe-deans-list|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: CIHE Dean's List Scholarship",
-    "en": "🎓 Scholarship open: CIHE Dean's List Scholarship",
-    "th": "🎓 เปิดรับทุน: CIHE Dean's List Scholarship",
-    "vi": "🎓 Học bổng đang mở: CIHE Dean's List Scholarship",
-    "zh": "🎓 奖学金开放申请：CIHE Dean's List Scholarship",
-    "ja": "🎓 奨学金募集中：CIHE Dean's List Scholarship",
-    "ko": "🎓 장학금 모집 중: CIHE Dean's List Scholarship",
-    "km": "🎓 អាហារូបករណ៍បើក៖ CIHE Dean's List Scholarship",
-    "fr": "🎓 Bourse ouverte : CIHE Dean's List Scholarship",
-    "pt": "🎓 Bolsa aberta: CIHE Dean's List Scholarship",
-    "es": "🎓 Beca abierta: CIHE Dean's List Scholarship",
-    "de": "🎓 Stipendium offen: CIHE Dean's List Scholarship",
-    "it": "🎓 Borsa aperta: CIHE Dean's List Scholarship",
-    "nl": "🎓 Beurs open: CIHE Dean's List Scholarship",
-    "ru": "🎓 Открыт приём на стипендию: CIHE Dean's List Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=CIHE%20Dean%27s%20List%20Scholarship",
-   "country": "Australia",
-   "provider": "Crown Institute of Higher Education (CIHE)",
-   "source": "https://www.cihe.edu.au/scholarships/",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Hanya tuition; berlaku mulai semester kedua",
-    "amount": "Potongan tuition 15% (rata-rata High Distinction) atau 10% (rata-rata Distinction) per semester",
-    "eligibility": "Bukan beasiswa untuk pendaftar baru: untuk mahasiswa CIHE yang sedang kuliah (continuing), dinilai dari nilai di CIHE; rata-rata HD/Distinction harus dipertahankan tiap semester.",
-    "english_test": "",
-    "deadline": "",
-    "notes": "Tidak bisa diajukan saat mendaftar kuliah. Cara pengajuan tidak dicantumkan di situs resmi dan halaman sedang diperbarui - konfirmasi ke CIHE."
-   }
-  },
-  {
-   "id": "scholarship:sg-ntu-asean-undergraduate-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "en": "🎓 Scholarship open: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "th": "🎓 เปิดรับทุน: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "vi": "🎓 Học bổng đang mở: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "zh": "🎓 奖学金开放申请：NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "ja": "🎓 奨学金募集中：NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "ko": "🎓 장학금 모집 중: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "fr": "🎓 Bourse ouverte : NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "pt": "🎓 Bolsa aberta: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "es": "🎓 Beca abierta: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "de": "🎓 Stipendium offen: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "it": "🎓 Borsa aperta: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "nl": "🎓 Beurs open: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)",
-    "ru": "🎓 Открыт приём на стипендию: NTU ASEAN Undergraduate Scholarship (deadline 2027-01-20)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=NTU%20ASEAN%20Undergraduate%20Scholarship",
-   "country": "Singapura",
-   "provider": "Nanyang Technological University (NTU) Singapura",
-   "source": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship/asean-scholarship",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Setelah MOE Tuition Grant; S1 full-time pertama",
-    "amount": "Tuition bersubsidi penuh + SGD 5.800/tahun hidup + SGD 3.000/tahun akomodasi + SGD 1.750 komputer (sekali)",
-    "eligibility": "WNI/PR negara ASEAN (selain Singapura) dengan nilai sangat baik (Ijazah SMA/A-Level/IB), ko-kurikuler & potensi kepemimpinan; ikatan kerja 3 tahun (MOE Tuition Grant); wajib CGPA min. 3,5/5,0.",
-    "english_test": "Sesuai syarat admisi NTU",
-    "deadline": "2027-01-20",
-    "notes": "Daftar admisi NTU dulu, lalu ajukan beasiswa lewat link 'Apply for Scholarship' di akhir aplikasi admisi (esai 250 kata + penilaian guru). Periode Ijazah SMA Indonesia: 15 Okt 2026-20 Jan 2027."
-   }
-  },
-  {
-   "id": "scholarship:nl-university-of-twente-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-24",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "en": "🎓 Scholarship open: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "th": "🎓 เปิดรับทุน: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "vi": "🎓 Học bổng đang mở: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "zh": "🎓 奖学金开放申请：University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "ja": "🎓 奨学金募集中：University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "ko": "🎓 장학금 모집 중: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "fr": "🎓 Bourse ouverte : University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "pt": "🎓 Bolsa aberta: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "es": "🎓 Beca abierta: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "de": "🎓 Stipendium offen: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "it": "🎓 Borsa aperta: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "nl": "🎓 Beurs open: University of Twente Scholarship (UTS) (deadline 2027-04-01)",
-    "ru": "🎓 Открыт приём на стипендию: University of Twente Scholarship (UTS) (deadline 2027-04-01)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Twente%20Scholarship%20%28UTS%29",
-   "country": "Belanda",
-   "provider": "University of Twente, Belanda",
-   "source": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan biaya studi tahun pertama; dapat diperpanjang tahun kedua untuk program 2 tahun jika memenuhi syarat kemajuan studi",
-    "amount": "EUR 3.000 - 22.000 per tahun",
-    "eligibility": "Mahasiswa non-EU/EEA (termasuk WNI) yang sudah diterima (bersyarat) di program Master UT mulai September 2027, termasuk 5-10% terbaik di angkatannya, bukan lulusan UT.",
-    "english_test": "Sesuai syarat program UT",
-    "deadline": "2027-04-01",
-    "notes": "Formulir dibuka 15 Okt 2026 09:00 CET dan ditutup 1 Apr 2027 16:00 CET; hasil minggu pertama Mei 2027. Daftar Master dulu untuk mendapat nomor mahasiswa."
-   }
   }
  ]
 }

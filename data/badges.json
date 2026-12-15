@@ -16,7 +16,7 @@
     "nl": "Geverifieerd & gecertificeerd bureau",
     "ru": "Проверенное и сертифицированное агентство"
   },
-  "updated_at": "2026-11-11T12:10:00+07:00",
+  "updated_at": "2026-12-15T21:00:00+07:00",
   "holder": "Talented Education Group Pty Ltd",
   "items": [
     {
@@ -114,6 +114,33 @@
         "it": "Partner PTE Elite di Pearson 2026",
         "nl": "Pearson PTE Elite-partner 2026",
         "ru": "Партнёр Pearson PTE Elite 2026"
+      }
+    },
+    {
+      "id": "koi-authorised-agent-2026",
+      "order": 5,
+      "image": "https://info.talentededucationgroup.com/assets/badges/koi-authorised-agent-2027.png",
+      "certificate": "https://info.talentededucationgroup.com/assets/badges/koi-agent-certificate-2026.jpg",
+      "alt": "King's Own Institute (KOI) - Authorised agent - CRICOS Provider 03171A",
+      "name": "King's Own Institute (KOI) - Certificate of Appointment as an Agent (issued 10 December 2026, valid until 1 July 2027) - CRICOS Provider 03171A, TEQSA PRV12012",
+      "valid_from": "2026-12-10",
+      "valid_until": "2027-07-01",
+      "label": {
+        "id": "Agen resmi King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "en": "Authorised agent of King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "th": "ตัวแทนที่ได้รับการแต่งตั้งอย่างเป็นทางการของ King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "vi": "Đại lý chính thức của King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "zh": "King's Own Institute (KOI) 授权代理 - CRICOS Provider 03171A",
+        "ja": "King's Own Institute (KOI) 公認エージェント - CRICOS Provider 03171A",
+        "ko": "King's Own Institute (KOI) 공식 인가 에이전트 - CRICOS Provider 03171A",
+        "km": "ភ្នាក់ងារផ្លូវការរបស់ King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "fr": "Agent agréé de King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "pt": "Agente autorizado do King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "es": "Agente autorizado de King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "de": "Autorisierter Vertreter des King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "it": "Agente autorizzato del King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "nl": "Erkend agent van King's Own Institute (KOI) - CRICOS Provider 03171A",
+        "ru": "Официальный агент King's Own Institute (KOI) - CRICOS Provider 03171A"
       }
     }
   ],

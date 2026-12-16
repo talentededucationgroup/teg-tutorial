@@ -62,15 +62,22 @@ jobs:
             git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main
           fi
 
-  # AQ-040 r4 (AP-R3-04): posting Buffer dipisah ke job sendiri. Job build di atas TIDAK menerima secret Buffer/OpenAI.
-  # Secret diambil dari GitHub Environment "autopost-production" (pemilik: pindahkan BUFFER_API_KEY ke environment ini,
-  # hapus/rotasi secret level repo, batasi deployment branch = main + required reviewers). Hanya berjalan di main.
+  # AQ-040 r5: kiriman Buffer di job TERPISAH. Kunci Buffer hanya ada sebagai secret BUFFER_API_KEY di GitHub Environment
+  # 'autopost-production' (deployment branch: main saja; laporan pemilik #9/7777221927). Rahasia repo BUFFER_API_KEY sudah dihapus
+  # pemilik, jadi workflow lama tanpa 'environment:' mendapat kunci kosong. Job 'build' (riset, feed, push) tidak punya kunci Buffer.
+  # Rollback ke skrip lama yang ber-environment tetap tidak bisa kirim: guard v5 meminta AUTOPOST_SEND_GATE='open-guard5',
+  # skrip lama (v3/v4) hanya menerima 'open' (lihat scripts/check_workflow_secrets.py & PACKAGE.md AP-R4B-03).
   autopost:
     needs: build
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.repository == 'talentededucationgroup/teg-tutorial'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     environment: autopost-production
+    concurrency:
+      group: autopost-production
+      cancel-in-progress: false
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v5
         with:
@@ -84,11 +91,12 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}  # gerbang produksi TERPISAH dari kode (variabel; kosong = tidak kirim)
+          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}  # gerbang produksi TERPISAH dari kode (variabel repo; kosong = tidak kirim)
+          TEG_AUTOPOST_WHITELIST: ${{ secrets.TEG_AUTOPOST_WHITELIST }}  # kosong = semua ditahan
           WAIT_MEDIA_SECONDS: '540'
         run: |
-          # AQ-040 r4: skrip tanpa guard v4 (rollback) tidak boleh berjalan sama sekali
-          grep -q 'GUARD_VERSION = 4' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v4: autopost dihentikan'; exit 1; }
+          # AQ-040 r5: skrip tanpa guard v5 (rollback) tidak boleh berjalan sama sekali
+          grep -q 'GUARD_VERSION = 5' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v5: autopost dihentikan'; exit 1; }
           python scripts/post_to_buffer.py plan
       - name: Autopost - simpan rencana ke git SEBELUM kirim (gagal push = tidak kirim)
         id: commit_plan
@@ -102,15 +110,16 @@ jobs:
             git pull --rebase -q origin main
             git push -q origin HEAD:main
           fi
-      - name: Autopost fase 2 - kirim (hanya rencana yang sudah ter-commit; skrip/config = origin/main)
+      - name: Autopost fase 2 - kirim (hanya rencana yang sudah ter-commit)
         id: send
         if: steps.commit_plan.outcome == 'success'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}
           GITHUB_TOKEN: ${{ github.token }}
+          TEG_AUTOPOST_WHITELIST: ${{ secrets.TEG_AUTOPOST_WHITELIST }}
         run: |
-          grep -q 'GUARD_VERSION = 4' scripts/post_to_buffer.py || { echo '::error::guard v4 hilang'; exit 1; }
+          grep -q 'GUARD_VERSION = 5' scripts/post_to_buffer.py || { echo '::error::guard v5 hilang'; exit 1; }
           python scripts/post_to_buffer.py send
       - name: Cek postingan benar-benar tayang (IG/FB feed & story)
         env:

@@ -61,16 +61,34 @@ jobs:
             git commit -m "Feed yang baru otomatis $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main
           fi
+
+  # AQ-040 r4 (AP-R3-04): posting Buffer dipisah ke job sendiri. Job build di atas TIDAK menerima secret Buffer/OpenAI.
+  # Secret diambil dari GitHub Environment "autopost-production" (pemilik: pindahkan BUFFER_API_KEY ke environment ini,
+  # hapus/rotasi secret level repo, batasi deployment branch = main + required reviewers). Hanya berjalan di main.
+  autopost:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment: autopost-production
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -q pypdf
       - name: Autopost fase 1 - rencana (tanpa mutasi Buffer)
         id: plan
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}  # gerbang produksi TERPISAH dari kode (variabel repo; kosong = tidak kirim)
+          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}  # gerbang produksi TERPISAH dari kode (variabel; kosong = tidak kirim)
           WAIT_MEDIA_SECONDS: '540'
         run: |
-          # AQ-040 r3: skrip tanpa guard v3 (rollback) tidak boleh berjalan sama sekali
-          grep -q 'GUARD_VERSION = 3' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v3: autopost dihentikan'; exit 1; }
+          # AQ-040 r4: skrip tanpa guard v4 (rollback) tidak boleh berjalan sama sekali
+          grep -q 'GUARD_VERSION = 4' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v4: autopost dihentikan'; exit 1; }
           python scripts/post_to_buffer.py plan
       - name: Autopost - simpan rencana ke git SEBELUM kirim (gagal push = tidak kirim)
         id: commit_plan
@@ -84,7 +102,7 @@ jobs:
             git pull --rebase -q origin main
             git push -q origin HEAD:main
           fi
-      - name: Autopost fase 2 - kirim (hanya rencana yang sudah ter-commit)
+      - name: Autopost fase 2 - kirim (hanya rencana yang sudah ter-commit; skrip/config = origin/main)
         id: send
         if: steps.commit_plan.outcome == 'success'
         env:
@@ -92,7 +110,7 @@ jobs:
           AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          grep -q 'GUARD_VERSION = 3' scripts/post_to_buffer.py || { echo '::error::guard v3 hilang'; exit 1; }
+          grep -q 'GUARD_VERSION = 4' scripts/post_to_buffer.py || { echo '::error::guard v4 hilang'; exit 1; }
           python scripts/post_to_buffer.py send
       - name: Cek postingan benar-benar tayang (IG/FB feed & story)
         env:
@@ -102,6 +120,8 @@ jobs:
       - name: Simpan status kiriman Buffer
         if: always()
         run: |
+          git config user.name "teg-updates-bot"
+          git config user.email "actions@users.noreply.github.com"
           for f in data/buffer-sent.json data/buffer-outbox.json data/social-review.json data/buffer-verify.json; do [ -e "$f" ] && git add -A -- "$f"; done
           if ! git diff --cached --quiet; then
             git commit -m "Status kiriman Buffer $(date -u +%Y-%m-%dT%H:%MZ)"

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T06:26:28+07:00",
+ "version": "2026-12-17T06:29:55+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,58 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-great-scholarships-indonesia|open",
+   "kind": "scholarship",
+   "date": "2026-12-17",
+   "title": "Beasiswa dibuka: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarships%202027-28%20-%20Indonesia",
+   "source": "https://study-uk.britishcouncil.org/scholarships/great-scholarships/indonesia",
+   "caption": "GREAT Scholarships 2027-28 - Indonesia sedang dibuka, pendaftaran ditutup 31 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Inggris",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:nz-aut-international-scholarship-sea-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-17",
+   "title": "Beasiswa dibuka: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AUT%20International%20Scholarship%20-%20Southeast%20Asia%202027",
+   "source": "https://www.aut.ac.nz/__data/assets/pdf_file/0003/1157556/AUT-International-Scholarships-Southeast-Asia-Regulations_FINAL.pdf",
+   "caption": "AUT International Scholarship - Southeast Asia 2027 sedang dibuka, pendaftaran ditutup 23 Mei 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "New Zealand",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w51-2",
+   "kind": "marketing",
+   "date": "2026-12-17",
+   "title": "Beasiswa kuliah di Australia: University of Tasmania potongan 30% tuition untuk mulai 2027",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Tasmania",
+   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship",
+   "caption": "Beasiswa kuliah di Australia dari University of Tasmania: potongan 30% tuition selama masa studi untuk mahasiswa internasional baru tahun 2027. Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-17:blog:persiapan-berangkat-kuliah-ke-australia",
+   "kind": "marketing",
+   "date": "2026-12-17",
+   "title": "Persiapan berangkat kuliah ke Australia: checklist sebelum terbang & minggu pertama",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011.png",
+   "link": "https://info.talentededucationgroup.com/blog/persiapan-berangkat-kuliah-ke-australia/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Persiapan berangkat kuliah ke Australia: checklist sebelum terbang & minggu pertama",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Reel.mp4"
+  },
   {
    "id": "scholarship:jp-mext-japanese-studies-teacher-training|open",
    "kind": "scholarship",
@@ -418,58 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-08:blog:tips-skor-pte-academic-per-bagian",
-   "kind": "marketing",
-   "date": "2026-12-08",
-   "title": "Tips Skor PTE Academic per Bagian (Format Terbaru 2025): Speaking, Writing, Reading,",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207.png",
-   "link": "https://info.talentededucationgroup.com/blog/tips-skor-pte-academic-per-bagian/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Tips Skor PTE Academic per Bagian (Format Terbaru 2025): Speaking, Writing, Reading, Listening – Les PTE Pontianak/Singkawang",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%207%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-uwa-asean-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-12-07",
-   "title": "Beasiswa dibuka: UWA ASEAN Scholarship",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UWA%20ASEAN%20Scholarship",
-   "source": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/asean-scholarship",
-   "caption": "Info beasiswa: UWA ASEAN Scholarship. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UWA%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-federation-vc-award-s2-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-07",
-   "title": "Beasiswa dibuka: Federation University Vice-Chancellor's Award (Semester 2 2027) (deadline 2027-05-03)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Federation%20University%20Vice-Chancellor%27s%20Award%20%28Semester%202%202027%29",
-   "source": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027/",
-   "caption": "Federation University Vice-Chancellor's Award (Semester 2 2027) sedang dibuka, pendaftaran ditutup 3 Mei 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Federation%20University%20Australia%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:blog-persiapan-berangkat-kuliah-ke-australia",
-   "kind": "marketing",
-   "date": "2026-12-07",
-   "title": "Persiapan berangkat kuliah ke Australia: checklist sebelum terbang",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203.png",
-   "link": "https://info.talentededucationgroup.com/blog/persiapan-berangkat-kuliah-ke-australia/",
-   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/preparing-to-travel",
-   "caption": "Persiapan berangkat kuliah ke Australia sebaiknya dimulai begitu visa disetujui. Kami rangkum checklist resminya, dari tas kabin sampai minggu pertama. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%203%20Reel.mp4"
   }
  ]
 }

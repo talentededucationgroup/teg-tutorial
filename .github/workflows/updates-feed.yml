@@ -61,21 +61,46 @@ jobs:
             git commit -m "Feed yang baru otomatis $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main
           fi
-      - name: Kirim postingan baru ke Buffer (setelah poster terbit di GitHub Pages)
+      - name: Autopost fase 1 - rencana (tanpa mutasi Buffer)
+        id: plan
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}  # gerbang produksi TERPISAH dari kode (variabel repo; kosong = tidak kirim)
           WAIT_MEDIA_SECONDS: '540'
         run: |
-          # AQ-040 r2: rollback ke skrip lama (tanpa outbox/rekonsiliasi) tidak boleh mengirim
-          grep -q 'GUARD_VERSION = 2' scripts/post_to_buffer.py || { echo 'post_to_buffer tanpa guard v2: autopost dilewati'; exit 0; }
-          python scripts/post_to_buffer.py || true
+          # AQ-040 r3: skrip tanpa guard v3 (rollback) tidak boleh berjalan sama sekali
+          grep -q 'GUARD_VERSION = 3' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v3: autopost dihentikan'; exit 1; }
+          python scripts/post_to_buffer.py plan
+      - name: Autopost - simpan rencana ke git SEBELUM kirim (gagal push = tidak kirim)
+        id: commit_plan
+        if: steps.plan.outcome == 'success'
+        run: |
+          git config user.name "teg-updates-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in data/buffer-outbox.json data/buffer-sent.json data/social-review.json; do [ -e "$f" ] && git add -A -- "$f"; done
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Rencana autopost $(date -u +%Y-%m-%dT%H:%MZ) [run ${GITHUB_RUN_ID}]"
+            git pull --rebase -q origin main
+            git push -q origin HEAD:main
+          fi
+      - name: Autopost fase 2 - kirim (hanya rencana yang sudah ter-commit)
+        id: send
+        if: steps.commit_plan.outcome == 'success'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          AUTOPOST_SEND_GATE: ${{ vars.AUTOPOST_SEND_GATE }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          grep -q 'GUARD_VERSION = 3' scripts/post_to_buffer.py || { echo '::error::guard v3 hilang'; exit 1; }
+          python scripts/post_to_buffer.py send
       - name: Cek postingan benar-benar tayang (IG/FB feed & story)
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           VERIFY_WAIT_SECONDS: '180'
         run: python scripts/verify_buffer.py || true
       - name: Simpan status kiriman Buffer
+        if: always()
         run: |
           for f in data/buffer-sent.json data/buffer-outbox.json data/social-review.json data/buffer-verify.json; do [ -e "$f" ] && git add -A -- "$f"; done
           if ! git diff --cached --quiet; then

@@ -347,7 +347,7 @@ def staging_not_enforced_in_production_config():
     c = json.load(open(os.path.join(HERE, '..', 'data', 'social-autopost.json'), encoding='utf-8'))
     assert not AP.policy_enforced(c), 'kebijakan baru TIDAK boleh aktif sebelum audit AQ-040 + persetujuan pemilik'
     assert c['weekly_policy']['mode'] == 'staging' and c['weekly_policy']['enabled'] is False
-    assert c.get('emergency_pause') is False
+    assert c.get('emergency_pause') is True, 'pemilik 16/12/2026 22:14: autopost production di-pause sampai AQ-040 PASS independen'
     assert AP.policy_enforced({"weekly_policy": {"enabled": True, "mode": "enforce"}})
     assert not AP.policy_enforced({"weekly_policy": {"enabled": True, "mode": "staging"}})
 

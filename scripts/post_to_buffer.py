@@ -12,97 +12,161 @@ KEY = os.environ.get('BUFFER_API_KEY', '').strip()
 CFG_P = os.path.join(ROOT, 'data', 'social-autopost.json')
 SENT_P = os.path.join(ROOT, 'data', 'buffer-sent.json')
 OUTBOX_P = os.path.join(ROOT, 'data', 'buffer-outbox.json')
-GUARD_VERSION = 2  # AQ-040 r2: outbox idempotency + rekonsiliasi upstream + dry-run staging + CTA persis
+GUARD_VERSION = 3  # AQ-040 r3: rencana tahan-lama (git) sebelum mutasi, karantina pending, paginasi fail-closed, gerbang produksi berlapis
 CTA_LINE = 'Download app Talented: pricelist.talentededucationgroup.com'
 NOW = datetime.datetime.now(datetime.timezone.utc)
+REPO = 'talentededucationgroup/teg-tutorial'
+PROD_WORKFLOW_REF = REPO + '/.github/workflows/updates-feed.yml@refs/heads/main'
+OWN_MEDIA = ('https://info.talentededucationgroup.com/', 'https://talentededucationgroup.github.io/teg-tutorial/')
+RELEASE_P = os.path.join(ROOT, 'data', 'buffer-outbox-release.json')  # pemilik: kunci karantina yang sudah dicek manual tidak ada di Buffer
 
 
 def load(p, d):
+    """hanya untuk file status opsional (bukan konfigurasi kiriman)"""
     try:
         return json.load(open(p, encoding='utf-8'))
     except Exception:
         return d
 
 
+def strict_cfg_obj(cfg):
+    """konfigurasi kiriman WAJIB valid & eksplisit: enabled true dan emergency_pause false. Selain itu = tidak ada kiriman."""
+    if not isinstance(cfg, dict):
+        return 'konfigurasi bukan objek JSON'
+    if cfg.get('enabled') is not True:
+        return 'enabled bukan true'
+    if cfg.get('emergency_pause') is not False:
+        return 'emergency_pause tidak eksplisit false (aktif / hilang / rusak)'
+    return None
+
+
+def strict_cfg(p):
+    try:
+        cfg = json.load(open(p, encoding='utf-8'))
+    except Exception as e:
+        return None, 'konfigurasi tidak terbaca: ' + type(e).__name__
+    err = strict_cfg_obj(cfg)
+    return (None, err) if err else (cfg, None)
+
+
+def production_identity_errors():
+    """kirim hanya dari job produksi yang sah + gerbang terpisah (variabel repo AUTOPOST_SEND_GATE=open, di luar kode)"""
+    e = os.environ
+    errs = []
+    if e.get('GITHUB_ACTIONS') != 'true': errs.append('bukan GitHub Actions')
+    if e.get('GITHUB_REPOSITORY') != REPO: errs.append('repo bukan ' + REPO)
+    if e.get('GITHUB_REF') != 'refs/heads/main': errs.append('ref bukan main')
+    if e.get('GITHUB_WORKFLOW_REF') != PROD_WORKFLOW_REF: errs.append('workflow bukan updates-feed.yml@main')
+    if e.get('AUTOPOST_SEND_GATE') != 'open': errs.append('AUTOPOST_SEND_GATE tidak open')
+    if e.get('AUTOPOST_DRY_RUN'): errs.append('AUTOPOST_DRY_RUN')
+    return errs
+
+
+def remote_cfg_ok():
+    """cek ulang konfigurasi TERKINI di main (bukan salinan checkout) sebelum SETIAP mutasi; gagal = tidak kirim"""
+    tok = os.environ.get('GITHUB_TOKEN', '').strip()
+    if not tok:
+        return False, 'GITHUB_TOKEN tidak ada'
+    req = urllib.request.Request(f'https://api.github.com/repos/{REPO}/contents/data/social-autopost.json?ref=main',
+                                 headers={'Accept': 'application/vnd.github.raw+json', 'Authorization': 'Bearer ' + tok,
+                                          'Cache-Control': 'no-cache'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            cfg = json.loads(r.read().decode('utf-8'))
+    except Exception as e:
+        return False, 'konfigurasi main tidak terbaca: ' + type(e).__name__
+    err = strict_cfg_obj(cfg)
+    return (err is None), (err or 'ok')
+
+
 def save_json(p, obj, indent=0):
-    """tulis atomik (tmp + rename): file status tidak pernah setengah tertulis"""
+    """tulis atomik (tmp + fsync + rename)"""
     tmp = p + '.tmp'
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(obj, f, ensure_ascii=False, indent=indent)
+        f.flush(); os.fsync(f.fileno())
     os.replace(tmp, p)
 
 
 def redact(t):
     t = str(t)
-    for sec in (KEY, os.environ.get('OPENAI_API_KEY', '').strip()):
+    for sec in (KEY, os.environ.get('OPENAI_API_KEY', '').strip(), os.environ.get('GITHUB_TOKEN', '').strip()):
         if sec and len(sec) >= 8:
             t = t.replace(sec, '[REDACTED]')
     return re.sub(r'(?i)bearer\s+[a-z0-9._\-]{8,}', 'Bearer [REDACTED]', t)
 
 
 class Ambiguous(Exception):
-    """permintaan mungkin sudah diterima Buffer (timeout/putus koneksi/respons rusak) - JANGAN dikirim ulang tanpa rekonsiliasi"""
+    """permintaan mungkin sudah diterima Buffer (timeout/putus/respons rusak/sukses parsial) - JANGAN dikirim ulang"""
+
+
+class FailClosed(Exception):
+    """data wajib (daftar post/antrean Buffer, konfigurasi) tidak lengkap - run berhenti tanpa mutasi"""
 
 
 def norm_text(t):
-    return re.sub(r'\s+', ' ', str(t or '')).strip()
+    """normalisasi: spasi dirapikan + huruf kecil (casefold)"""
+    return re.sub(r'\s+', ' ', str(t or '')).strip().casefold()
 
 
-def fingerprint(channel_id, text, media):
-    """kunci unik konten+channel: channel | teks dinormalisasi | URL media pertama"""
-    return hashlib.sha256(f"{channel_id}|{norm_text(text)}|{media or ''}".encode()).hexdigest()[:32]
+def fingerprint(channel_id, text):
+    """kunci korelasi stabil: channel + teks dinormalisasi. URL media TIDAK dipakai (CDN Buffer menulis ulang URL).
+    Teks kosong (Story) tidak punya fingerprint -> hanya kunci outbox yang melindungi (karantina)."""
+    nt = norm_text(text)
+    if not nt:
+        return None
+    return hashlib.sha256(f"{channel_id}|{nt}".encode()).hexdigest()[:32]
 
 
-def input_media(inp):
-    for a in inp.get('assets') or []:
-        for k in ('image', 'video'):
-            if (a.get(k) or {}).get('url'):
-                return a[k]['url']
-    return None
-
-
-def upstream_fingerprints(orgs, days=14, pages=30):
-    """semua postingan Buffer (semua status) yang dibuat <= days terakhir -> set fingerprint.
-    Gagal dibaca = None (pemanggil WAJIB fail-closed: tidak ada kiriman)."""
+def upstream_fingerprints(orgs, days=14, pages=40):
+    """fingerprint semua post Buffer (semua status) yang dibuat <= days terakhir. Urut createdAt desc; berhenti bila
+    melewati batas tanggal. Paginasi rusak/berulang/melebihi batas/format aneh -> FailClosed (tidak pernah set parsial)."""
     since = NOW - datetime.timedelta(days=days)
-    q = """query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[draft,needs_approval,scheduled,sending,sent,error]}}, first:100, after:$a){
-      edges{ node{ id channelId text createdAt assets{ ... on ImageAsset { source } ... on VideoAsset { source } } } } pageInfo{ hasNextPage endCursor } } }"""
+    q = """query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[draft,needs_approval,scheduled,sending,sent,error]}, sort:[{field: createdAt, direction: desc}]}, first:100, after:$a){
+      edges{ node{ id channelId text createdAt } } pageInfo{ hasNextPage endCursor } } }"""
+    fps, ids = set(), set()
     try:
-        fps = set()
         for o in orgs:
-            after = None
+            after, seen, complete = None, set(), False
             for _ in range(pages):
                 d = gql(q, {"o": o['id'], "a": after})['posts']
-                for e in d['edges']:
+                edges, pi = d['edges'], d['pageInfo']
+                if not isinstance(edges, list) or not isinstance(pi, dict) or not isinstance(pi.get('hasNextPage'), bool):
+                    raise FailClosed('format daftar post tidak dikenal')
+                oldest = None
+                for e in edges:
                     n = e['node']
-                    try:
-                        created = datetime.datetime.fromisoformat(str(n.get('createdAt')).replace('Z', '+00:00'))
-                    except Exception:
-                        created = NOW
+                    created = datetime.datetime.fromisoformat(str(n['createdAt']).replace('Z', '+00:00'))
+                    oldest = created if oldest is None or created < oldest else oldest
                     if created < since:
                         continue
-                    src = next((a.get('source') for a in (n.get('assets') or []) if a and a.get('source')), None)
-                    fps.add(fingerprint(n.get('channelId'), n.get('text'), src))
-                if not d['pageInfo']['hasNextPage']:
+                    ids.add(n['id'])
+                    f = fingerprint(n['channelId'], n.get('text'))
+                    if f:
+                        fps.add(f)
+                if not pi['hasNextPage'] or (oldest is not None and oldest < since):
+                    complete = True
                     break
-                after = d['pageInfo']['endCursor']
-        return fps
+                c = pi.get('endCursor')
+                if not c or c in seen:
+                    raise FailClosed('cursor kosong/berulang')
+                seen.add(c); after = c
+            if not complete:
+                raise FailClosed('paginasi melebihi batas %d halaman' % pages)
+    except FailClosed:
+        raise
     except Exception as e:
-        print('upstream lookup failed:', redact(e)[:300])
-        return None
+        raise FailClosed('daftar post Buffer tidak terbaca: ' + redact(e)[:200])
+    return fps, ids
 
 
-def dry_run(cfg):
-    """staging/cabang selain main/variabel DRY RUN = tidak ada createPost sama sekali"""
-    ref = os.environ.get('GITHUB_REF_NAME', '')
-    return bool(os.environ.get('AUTOPOST_DRY_RUN')) or bool(cfg.get('dry_run')) or (ref not in ('', 'main'))
-
-
-def cta_ok(kind, svc_name, inp):
-    """CTA baku harus berdiri sendiri sebagai satu baris persis (feed/reel; X/Threads/Story dikecualikan)"""
-    if kind == 'story' or svc_name in ('twitter', 'threads'):
+def cta_ok(kind, svc_name, inp, cfg):
+    """CTA baku WAJIB satu baris persis di semua platform. Story tanpa teks hanya bila pemilik menyetujui
+    (cfg.story_without_cta_owner_approved=true, dengan tanggal); selain itu ditahan."""
+    lines = [l.strip() for l in str(inp.get('text') or '').split('\n')]
+    if CTA_LINE in lines:
         return True
-    return CTA_LINE in [l.strip() for l in str(inp.get('text') or '').split('\n')]
+    return kind == 'story' and not str(inp.get('text') or '').strip() and cfg.get('story_without_cta_owner_approved') is True
 
 
 def gql(query, variables=None):
@@ -118,7 +182,11 @@ def gql(query, variables=None):
     except Exception as e:  # timeout, koneksi putus, JSON rusak
         raise Ambiguous(redact(e)[:200])
     if out.get('errors'):
+        if out.get('data') and any(v for v in (out.get('data') or {}).values()):
+            raise Ambiguous('sukses parsial GraphQL: ' + redact(json.dumps(out['errors']))[:200])
         raise RuntimeError(redact(json.dumps(out['errors']))[:400])
+    if not isinstance(out.get('data'), dict):
+        raise Ambiguous('respons tanpa data')
     return out['data']
 
 
@@ -281,7 +349,7 @@ def queued_counts(orgs):
     try:
         counts = {}
         for o in orgs:
-            after = None
+            after, seen_c = None, set()
             for _ in range(20):
                 d = gql("""query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[scheduled]}}, first:100, after:$a){ edges{ node{ id channelId } } pageInfo{ hasNextPage endCursor } } }""",
                         {"o": o['id'], "a": after})['posts']
@@ -290,67 +358,49 @@ def queued_counts(orgs):
                     counts[c] = counts.get(c, 0) + 1
                 if not d['pageInfo']['hasNextPage']:
                     break
-                after = d['pageInfo']['endCursor']
+                c = d['pageInfo'].get('endCursor')
+                if not c or c in seen_c:
+                    raise FailClosed('antrean: cursor kosong/berulang')
+                seen_c.add(c); after = c
+            else:
+                raise FailClosed('antrean: paginasi melebihi batas')
         return counts
+    except FailClosed:
+        raise
     except Exception as e:
-        print('queue lookup failed:', str(e)[:300])
-        return None
+        raise FailClosed('antrean Buffer tidak terbaca: ' + redact(e)[:200])
 
 
-def main():
-    cfg = load(CFG_P, {})
-    if not KEY:
-        print('BUFFER_API_KEY not set: autopost skipped.')
-        return 0
-    if not cfg.get('enabled', True):
-        print('autopost disabled in data/social-autopost.json')
-        return 0
-    if cfg.get('emergency_pause'):
-        # MKT-17 (pemilik 10/12/2026): tombol darurat - tidak ada kiriman ke Buffer sama sekali sampai false lagi
-        print('EMERGENCY PAUSE aktif (data/social-autopost.json emergency_pause=true): tidak ada kiriman.')
-        return 0
-    sent = load(SENT_P, {"note": "Postingan yang sudah dikirim ke Buffer (guid|kind|channel).", "sent": []})
-    done = set(sent['sent'])
-    # KEBIJAKAN MINGGUAN (pemilik 10/12/2026 00:56 + revisi 01:05/01:08): STAGING. Hanya ditegakkan bila
-    # weekly_policy.enabled == true DAN mode == "enforce" (setelah audit AQ-040 + persetujuan pemilik). Selain itu perilaku lama.
-    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
-    import autopost_policy as AP
-    pol = dict(cfg.get('weekly_policy') or {})
-    pol['enabled'] = bool(pol.get('enabled')) and pol.get('mode') == 'enforce'
-    wl = AP.load_whitelist() if pol['enabled'] else {"items": []}
-    approvals = (load(os.path.join(ROOT, 'data', 'social-approvals.json'), {}) or {}).get('approved', {}) if pol['enabled'] else {}
-    sp_items = load(os.path.join(ROOT, 'data', 'social-posts.json'), {})
-    manual = AP.manual_guids(cfg, sp_items)
-    meta = {x['id']: x.get('provider') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', []) if x.get('provider')}
-    meta.update({'post:' + p['id']: p.get('provider') for p in sp_items.get('items', []) if p.get('id') and p.get('provider')})
-    reserved = AP.reserved_dates(manual, sp_items, sent, NOW, int(cfg.get('max_age_days', 4)))
-    skipped, audited = {}, set()
-    if pol.get('enabled'):
-        d_ = AP.wib_date(NOW)
-        print(f"kebijakan mingguan: minggu {AP.week_key(d_)} terpakai {AP.week_count(sent, d_)}/{pol.get('max_posts_per_week', 5)}, "
-              f"hari ini {AP.day_count(sent, d_)}/{pol.get('max_posts_per_day', 1)}; whitelist privat {len(wl.get('items', []))} provider; "
-              f"manual pemilik {len(manual)}; hari dipesan manual {sorted(reserved)}")
-        if not wl.get('items'):
-            print('PERINGATAN: whitelist privat (secret TEG_AUTOPOST_WHITELIST) kosong: hanya item manual pemilik yang bisa tayang.')
+OUTBOX_NOTE = ("Rencana & status kiriman Buffer. planned = dicatat & di-commit ke git SEBELUM mutasi; pending = createPost sedang/"
+               "mungkin sudah diterima; quarantined = tidak terbukti ada/tidak ada di Buffer -> TIDAK PERNAH dikirim ulang otomatis "
+               "(pemilik melepas lewat data/buffer-outbox-release.json); sent/not_sent/failed = final.")
+BLOCKING = ('planned', 'pending', 'quarantined', 'sent')
+
+
+def run_id():
+    return f"{os.environ.get('GITHUB_RUN_ID', 'local')}.{os.environ.get('GITHUB_RUN_ATTEMPT', '0')}"
+
+
+def load_outbox():
+    if not os.path.exists(OUTBOX_P):
+        return {"note": OUTBOX_NOTE, "items": {}}
     try:
-        orgs = gql("query { account { organizations { id name } } }")['account']['organizations']
-        chans = []
-        for o in orgs:
-            chans += gql("query C($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name displayName service isQueuePaused } }",
-                         {"o": o['id']})['channels']
-    except Exception as e:
-        # some schemas type organizationId as String
-        try:
-            chans = []
-            for o in orgs:
-                chans += gql("query C($o: String!) { channels(input: {organizationId: $o}) { id name displayName service isQueuePaused } }",
-                             {"o": o['id']})['channels']
-        except Exception as e2:
-            print('Buffer channel lookup failed:', str(e2)[:300])
-            return 0
+        ob = json.load(open(OUTBOX_P, encoding='utf-8'))
+        assert isinstance(ob.get('items'), dict)
+        ob['note'] = OUTBOX_NOTE
+        return ob
+    except Exception:
+        raise FailClosed('outbox rusak/tidak terbaca')
+
+
+def get_channels(cfg):
+    orgs = gql("query { account { organizations { id name } } }")['account']['organizations']
+    chans = []
+    for o in orgs:
+        chans += gql("query C($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name displayName service isQueuePaused } }",
+                     {"o": o['id']})['channels']
     allow = set(cfg.get('services') or [])
-    # ATURAN CHANNEL pemilik 29/11/2026: akun Buffer juga berisi channel bisnis lain (Toko Shin Jun, Bengkel Las).
-    # Konten TEG HANYA ke channel di daftar izin ini; channel lain/baru dibuang (tidak pernah dari list_channels mentah).
+    # ATURAN CHANNEL pemilik 29/11/2026: konten TEG HANYA ke channel di daftar izin ini (akun juga memuat bisnis lain).
     TEG_ALLOWED = {
         '6aff3375ece6dfde5f221ba1', '6aff3375ece6dfde5f221ba2', '6aff3375ece6dfde5f221ba3', '6aff3375ece6dfde5f221ba4',  # Google Business TEG
         '6aff319cece6dfde5f2206b4',  # Facebook
@@ -361,35 +411,37 @@ def main():
         '6aff3a05ece6dfde5f22802a',  # TikTok
     }
     TEG_FORBIDDEN = {'6b09def98541f09ecbc6f2a0', '6b09def98541f09ecbc6f2a1'}  # Toko SHINJUN Elektronik, Bengkel Las Bintang Samudra
-    dropped = [(c['id'], c.get('displayName') or c.get('name')) for c in chans
-               if c['id'] not in TEG_ALLOWED or c['id'] in TEG_FORBIDDEN]
+    dropped = [(c['id'], c.get('displayName') or c.get('name')) for c in chans if c['id'] not in TEG_ALLOWED or c['id'] in TEG_FORBIDDEN]
     if dropped:
         print('channels dropped (not in TEG allowlist):', dropped)
     chans = [c for c in chans if c['id'] in TEG_ALLOWED and c['id'] not in TEG_FORBIDDEN]
     chans = [c for c in chans if not c.get('isQueuePaused') and (not allow or svc(c['service']) in allow)]
-    print('channels:', [(svc(c['service']), c.get('displayName') or c.get('name')) for c in chans])
-    # AQ-040 r2: outbox + rekonsiliasi upstream SEBELUM kirim apa pun (fail-closed)
-    DRY = dry_run(cfg)
-    if DRY:
-        print('DRY RUN (staging/cabang bukan main/AUTOPOST_DRY_RUN): tidak ada createPost.')
-    outbox = load(OUTBOX_P, {"note": "Niat kirim ke Buffer (ditulis SEBELUM createPost). pending = status belum pasti -> tidak dikirim ulang sebelum dicocokkan dengan Buffer.", "items": {}})
-    up = upstream_fingerprints(orgs)
-    if up is None:
-        print('FAIL-CLOSED: daftar postingan Buffer tidak terbaca -> tidak ada kiriman run ini.')
-        if not DRY:
-            return 0
-        up = set()
-    for k_, ob in list(outbox['items'].items()):
-        if ob.get('status') == 'pending':
-            if ob.get('fp') in up:
-                ob['status'] = 'sent'; ob['reconciled_at'] = NOW.isoformat(); done.add(k_)
-                print('rekonsiliasi: sudah ada di Buffer ->', k_)
+    return orgs, chans
+
+
+def reconcile(outbox, up_fps, up_ids, rid):
+    """status belum final dari run LAIN -> sent bila terbukti ada di Buffer; selain itu quarantined (tidak dikirim ulang)."""
+    rel = set((load(RELEASE_P, {}) or {}).get('released_keys', []))
+    stat = {'sent': 0, 'quarantined': 0, 'released': 0}
+    for k, ob in outbox['items'].items():
+        st = ob.get('status')
+        if st in ('planned', 'pending', 'quarantined') and ob.get('run') != rid:
+            if (ob.get('post_id') and ob['post_id'] in up_ids) or (ob.get('fp') and ob['fp'] in up_fps):
+                ob.update(status='sent', reconciled_at=NOW.isoformat()); stat['sent'] += 1
+            elif k in rel:
+                ob.update(status='released', reconciled_at=NOW.isoformat()); stat['released'] += 1
             else:
-                ob['status'] = 'absent'; ob['reconciled_at'] = NOW.isoformat()
-                print('rekonsiliasi: tidak ada di Buffer, boleh dikirim lagi ->', k_)
-    if not DRY:
-        save_json(OUTBOX_P, outbox, 1)
-    # wait until freshly built posters are live on GitHub Pages (Buffer must be able to download them)
+                if st != 'quarantined':
+                    ob.update(status='quarantined', quarantined_at=NOW.isoformat())
+                stat['quarantined'] += 1
+    return stat
+
+
+def select(cfg, pol, AP, wl, approvals, manual, meta, reserved, sent, chans, queued, up_fps, outbox, skipped, audited, errors, waiting, reviews):
+    """pilih kiriman (logika pemilihan lama) -> daftar rencana. TIDAK ada mutasi & TIDAK mengubah file status."""
+    done = set(sent.get('sent', []))
+    blocked_keys = {k for k, v in outbox['items'].items() if v.get('status') in BLOCKING}
+    blocked_fps = {v.get('fp') for v in outbox['items'].values() if v.get('status') in BLOCKING and v.get('fp')}
     import time
     def live(u):
         try:
@@ -406,30 +458,19 @@ def main():
         ready |= {u for u in want - ready if live(u)}
     if len(ready) < len(want):
         print(f'media not live yet: {len(want) - len(ready)} (will retry next run)')
-    limit, n, errors = int(cfg.get('max_per_run', 6)), 0, []
-    waiting = set()
-    reviews = load(REVIEW_P, {"note": "Hasil cek otomatis ChatGPT (OpenAI) per postingan sebelum tayang.", "items": {}})
+    limit = int(cfg.get('max_per_run', 6))
+    day_total_cap = int(cfg.get('max_posts_per_day_total', 8))  # batas anggaran harian keras (semua channel)
     auto = cfg.get('mode') == 'auto_reviewed'
-    if auto and not OAI:
-        # owner 20/11/2026: no Drafts - verdicts come from the Claude QA scheduled task (data/social-review.json);
-        # posts without a verdict wait for the next review run.
-        print('mode auto_reviewed: no OPENAI_API_KEY, using verdicts written by the Claude QA reviewer.')
-    # Pilih sedikit tapi bermutu (pemilik 22/11/2026): urut skor (jenis + skor QA + kebaruan), 1 format per postingan
-    # per channel (Reel ATAU feed), batas harian kecil, dan tidak menambah bila antrean Buffer channel itu masih penuh.
     prio = cfg.get('priority', {})
-    # Fokus negara (pemilik 22/11/2026): AU, CA, NZ, JP, KR lebih sering; negara lain jarang (pelengkap).
     cf = cfg.get('country_focus', {})
     focus = {c.upper() for c in cf.get('priority', ['AU', 'CA', 'NZ', 'JP', 'KR'])}
     ALIAS = {'AUSTRALIA': 'AU', 'KANADA': 'CA', 'CANADA': 'CA', 'NEW ZEALAND': 'NZ', 'SELANDIA BARU': 'NZ', 'JEPANG': 'JP',
              'JAPAN': 'JP', 'KOREA': 'KR', 'KOREA SELATAN': 'KR', 'SOUTH KOREA': 'KR', 'AU & NZ': 'AU'}
-    try:
-        upd = {x['id']: x.get('country') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', [])}
-    except Exception:
-        upd = {}
+    upd = {x['id']: x.get('country') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', []) if isinstance(x, dict) and x.get('id')}
     def ctry(i):
         c = upd.get(i['guid'])
         if not c:
-            return None  # umum / tanpa negara = tidak dibatasi
+            return None
         c = str(c).strip().upper()
         return ALIAS.get(c, c)
     def other(i):
@@ -444,204 +485,308 @@ def main():
         elif other(i):
             base -= int(cf.get('other_penalty', 30))
         q = rv.get('score')
-        # variasi acak per hari (pemilik 23/11/2026: postingan dibuat random) - deterministik per guid+tanggal
         jit = int(cfg.get('random_jitter', 0))
         if jit:
             base += int(hashlib.sha1((i['guid'] + NOW.date().isoformat()).encode()).hexdigest()[:6], 16) % (2 * jit + 1) - jit
         return base + (int(q) - 3) * 10 if isinstance(q, (int, float)) else base, -(NOW - i['pub']).total_seconds()
-    try:
-        rendered = {r['key']: r.get('rendered_at') for r in load(os.path.join(ROOT, 'data', 'social-log.json'), {}).get('items', []) if r.get('rendered_at')}
-    except Exception:
-        rendered = {}
-    oth_day = sent.setdefault('daily_other', {}).setdefault(NOW.date().isoformat(), [])
+    rendered = {r['key']: r.get('rendered_at') for r in load(os.path.join(ROOT, 'data', 'social-log.json'), {}).get('items', []) if isinstance(r, dict) and r.get('rendered_at')}
+    today = NOW.date().isoformat()
+    oth_day = list(sent.get('daily_other', {}).get(today, []))
     oth_max = int(cf.get('other_max_per_day', 1))
     kinds_order = {'reel': 0, 'feed': 1, 'story': 2}
-    cands = []
     feeds = {kind: feed(fname) for kind, fname in (('feed', 'social-feed.xml'), ('story', 'social-feed-story.xml'), ('reel', 'social-feed-reels.xml'))}
     reel_guids = {i['guid'] for i in feeds['reel']}
     share = float(cfg.get('reel_share', 0))
     def fmt(i):
-        # satu format per postingan, dipilih acak per hari: video (Reel) atau gambar (feed) - pemilik 23/11/2026
         if not share or i['guid'] not in reel_guids:
             return None
         h = int(hashlib.sha1((i['guid'] + '|fmt|' + NOW.date().isoformat()).encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
         return 'reel' if h < share else 'feed'
+    cands = []
     for kind in ('feed', 'story', 'reel'):
         for i in feeds[kind]:
             f = fmt(i)
             if f and kind in ('feed', 'reel') and kind != f and not i['guid'].startswith('video:'):
                 continue
             cands.append((score(kind, i), kinds_order[kind], kind, i))
-    if pol.get('enabled'):  # manual pemilik dulu, lalu HE partner, lalu college dengan siswa
-        cands.sort(key=lambda c: (AP.sort_key(c[3], manual, wl, meta, sent, NOW, pol), -c[0][0], -c[0][1], c[1]))
-    else:
-        cands.sort(key=lambda c: (-c[0][0], -c[0][1], c[1]))
-    queued = queued_counts(orgs)
-    if queued is None:
-        print('antrean Buffer tidak terbaca: hanya batas harian yang dipakai')
-    else:
-        print('antrean Buffer saat ini:', {svc(c['service']) + ':' + c['id'][-4:]: queued.get(c['id'], 0) for c in chans})
+    cands.sort(key=lambda c: (AP.sort_key(c[3], manual, wl, meta, sent, NOW, pol), -c[0][0], -c[0][1], c[1]))
     max_q = int(cfg.get('max_queue_per_channel', 2))
-    run_count = {}
     max_age = int(cfg.get('max_age_days', 10))
     min_q = int(cfg.get('min_quality_score', 3))
+    day = dict(sent.get('daily', {}).get(today, {}))
+    day_total = sum(day.values())
+    pday_all = {k: list(v) for k, v in (sent.get('daily_prefix', {}).get(today, {}) or {}).items()}
+    wk = '%d-W%02d' % NOW.isocalendar()[:2]
+    pweek_all = {k: list(v) for k, v in (sent.get('weekly_prefix', {}).get(wk, {}) or {}).items()}
+    run_count, plan, planned_fps = {}, [], set()
+    sim_sent = json.loads(json.dumps(sent, default=str))  # salinan untuk simulasi kuota mingguan; file asli tidak diubah
     for (sc, _), _o, kind, i in cands:
-        if True:
-            if not i['media'] or i['media'] not in ready or i['pub'] > NOW or (NOW - i['pub']).days > max_age:
+        if not i['media'] or i['media'] not in ready or i['pub'] > NOW or (NOW - i['pub']).days > max_age:
+            continue
+        if not i['media'].startswith(OWN_MEDIA):
+            skipped['media_bukan_milik_teg'] = skipped.get('media_bukan_milik_teg', 0) + 1
+            continue  # lisensi: hanya media yang dibuat/di-host TEG sendiri
+        if i['guid'] in set(cfg.get('do_not_post') or []):
+            continue
+        if i['guid'].startswith('news:') and (NOW - i['pub']).days > int(cfg.get('news_max_age_days', 1)):
+            continue
+        ok_, why_ = AP.gate(i, sim_sent, NOW, pol, wl, manual, meta, reserved, approvals)
+        if not ok_:
+            if i['guid'] not in audited:
+                audited.add(i['guid']); AP.audit(sent, NOW, i['guid'], 'tahan', why_, kind)
+            skipped[why_] = skipped.get(why_, 0) + 1
+            continue
+        if kind == 'story' and i['media'].endswith('%20Story.png'):
+            alt = i['media'][:-len('%20Story.png')] + '%20Reel.mp4'
+            i['story_video'] = alt if alt in ready else None
+        # QA WAJIB untuk SETIAP kiriman otomatis (termasuk instant): verdict LOLOS yang lebih baru dari render terakhir
+        rv = reviews['items'].get(i['guid'])
+        ra = rendered.get(i['guid'])
+        if rv and ra and str(rv.get('checked_at') or '') < ra:
+            print('QA stale (kartu dibuat ulang setelah dicek):', i['guid'])
+            rv = None
+        if not rv and kind == 'feed' and OAI:
+            try:
+                rv = review(i, cfg); reviews['items'][i['guid']] = rv
+                print('review', i['guid'], rv['verdict'], '; '.join(rv.get('reasons', []))[:200])
+            except Exception as e:
+                errors.append(f"review/{i['guid']}: {redact(e)[:160]}"); continue
+        if not rv:
+            waiting.add(i['guid'])
+            continue
+        if rv.get('verdict') != 'LOLOS':
+            continue
+        if isinstance(rv.get('score'), (int, float)) and rv['score'] < min_q:
+            continue
+        # instant_prefixes TIDAK lagi melewati QA (AQ-040 r2 AP-R2-04); hanya urutan prioritas lewat skor
+        cfg['_draft'] = not (auto or cfg.get('mode') == 'queue')
+        cfg_post = dict(cfg)
+        if other(i) and not any(i['guid'].startswith(x) for x in cf.get('other_allowed_prefixes', ['promo:', 'scholarship:', 'program:'])):
+            continue
+        if other(i) and i['guid'] not in oth_day and len(oth_day) >= oth_max:
+            continue
+        pfx = next((p_ for p_ in (cfg.get('max_items_per_day_by_prefix') or {}) if i['guid'].startswith(p_)), None)
+        pday = pday_all.setdefault(pfx, []) if pfx else None
+        if pfx and i['guid'] not in pday and len(pday) >= int(cfg['max_items_per_day_by_prefix'][pfx]):
+            continue
+        wpfx = next((p_ for p_ in (cfg.get('max_items_per_week_by_prefix') or {}) if i['guid'].startswith(p_)), None)
+        pweek = pweek_all.setdefault(wpfx, []) if wpfx else None
+        if wpfx and i['guid'] not in pweek and len(pweek) >= int(cfg['max_items_per_week_by_prefix'][wpfx]):
+            continue
+        for ch in chans:
+            k = f"{i['guid']}|{kind}|{ch['id']}"
+            if k in done or k in blocked_keys:
                 continue
-            if i['guid'] in set(cfg.get('do_not_post') or []):
-                continue  # QA 29/11/2026: sudah tayang / tidak boleh dikirim ulang meski poster dirender ulang
-            # immigration news: only post while fresh (announced today or yesterday) - owner 20/11/2026
-            if i['guid'].startswith('news:') and (NOW - i['pub']).days > int(cfg.get('news_max_age_days', 1)):
+            if kind in ('feed', 'reel') and f"{i['guid']}|{'reel' if kind == 'feed' else 'feed'}|{ch['id']}" in done:
                 continue
-            if pol.get('enabled'):
-                ok_, why_ = AP.gate(i, sent, NOW, pol, wl, manual, meta, reserved, approvals)
-                if not ok_:
-                    if i['guid'] not in audited:
-                        audited.add(i['guid']); AP.audit(sent, NOW, i['guid'], 'tahan', why_, kind)
-                    skipped[why_] = skipped.get(why_, 0) + 1
-                    continue
-            if kind == 'story' and i['media'].endswith('%20Story.png'):
-                alt = i['media'][:-len('%20Story.png')] + '%20Reel.mp4'
-                i['story_video'] = alt if alt in ready else None
-            cfg['_draft'] = True
-            rv0 = reviews['items'].get(i['guid']) or {}
-            if isinstance(rv0.get('score'), (int, float)) and rv0['score'] < min_q:
-                continue  # kurang menarik menurut QA: tidak diposting
-            instant = any(i['guid'].startswith(x) for x in cfg.get('instant_prefixes', []))
-            if auto and instant and (reviews['items'].get(i['guid']) or {}).get('verdict') not in ('REVISI', 'TOLAK'):
-                cfg['_draft'] = False  # official scholarship/immigration news: post at once (owner 20/11/2026), QA checks afterwards
-            elif auto:
-                rv = reviews['items'].get(i['guid'])
-                ra = rendered.get(i['guid'])
-                if rv and ra and str(rv.get('checked_at') or '') < ra:
-                    print('QA stale (kartu dibuat ulang setelah dicek):', i['guid'])
-                    rv = None  # isi/kartu berubah setelah QA: tunggu verdict baru
-                if not rv and kind == 'feed' and OAI:
-                    try:
-                        rv = review(i, cfg); reviews['items'][i['guid']] = rv
-                        print('review', i['guid'], rv['verdict'], '; '.join(rv.get('reasons', []))[:200])
-                    except Exception as e:
-                        errors.append(f"review/{i['guid']}: {str(e)[:160]}"); continue
-                if not rv:
-                    waiting.add(i['guid'])
-                    continue  # waits for a QA verdict (story/reel follow the feed verdict)
-                if rv['verdict'] != 'LOLOS':
-                    continue  # held: shown to the owner in the daily WA report
-                cfg['_draft'] = False
-            elif cfg.get('mode') == 'queue':
-                cfg['_draft'] = False
-            # pemilik 23/11/2026: fokus AU & NZ; negara lain hanya bila promo/beasiswa (selang-seling, maks. per hari)
-            if other(i) and not any(i['guid'].startswith(x) for x in cf.get('other_allowed_prefixes', ['promo:', 'scholarship:', 'program:'])):
+            sv = svc(ch['service'])
+            ck = ch['id'] + '|' + kind
+            cap = (cfg.get('daily_caps_by_kind', {}).get(kind) or {}).get(sv)
+            if cap is not None and day.get(ck, 0) >= int(cap):
                 continue
-            if other(i) and i['guid'] not in oth_day and len(oth_day) >= oth_max:
-                continue  # negara pelengkap: maks. other_max_per_day postingan per hari
-            pfx = next((p for p in (cfg.get('max_items_per_day_by_prefix') or {}) if i['guid'].startswith(p)), None)
-            pday = sent.setdefault('daily_prefix', {}).setdefault(NOW.date().isoformat(), {}).setdefault(pfx, []) if pfx else None
-            if pfx and i['guid'] not in pday and len(pday) >= int(cfg['max_items_per_day_by_prefix'][pfx]):
-                continue  # mis. beasiswa dikurangi: maks. N postingan beasiswa per hari (pemilik 23/11/2026)
-            wpfx = next((p for p in (cfg.get('max_items_per_week_by_prefix') or {}) if i['guid'].startswith(p)), None)
-            wk = '%d-W%02d' % NOW.isocalendar()[:2]
-            pweek = sent.setdefault('weekly_prefix', {}).setdefault(wk, {}).setdefault(wpfx, []) if wpfx else None
-            if wpfx and i['guid'] not in pweek and len(pweek) >= int(cfg['max_items_per_week_by_prefix'][wpfx]):
-                continue  # QA 24/11/2026: loker maks. 2 postingan per minggu
-            for ch in chans:
-                k = f"{i['guid']}|{kind}|{ch['id']}"
-                if k in done:
-                    continue
-                # satu format per postingan per channel: sudah jadi Reel -> jangan dikirim lagi sebagai feed (dan sebaliknya)
-                if kind in ('feed', 'reel') and f"{i['guid']}|{'reel' if kind == 'feed' else 'feed'}|{ch['id']}" in done:
-                    continue
-                sv = svc(ch['service'])
-                day = sent.setdefault('daily', {}).setdefault(NOW.date().isoformat(), {})
-                ck = ch['id'] + '|' + kind
-                cap = (cfg.get('daily_caps_by_kind', {}).get(kind) or {}).get(sv)
-                if cap is not None and day.get(ck, 0) >= int(cap):
-                    continue  # batas harian per jenis (feed/reel/story terpisah)
-                rk = ch['id'] + '|' + kind
-                if run_count.get(rk, 0) >= int(cfg.get('max_per_channel_per_run', 1)):
-                    continue  # disebar ke beberapa run per hari
-                if cfg.get('post_mode') != 'now' and kind != 'story' and queued is not None and queued.get(ch['id'], 0) >= max_q:
-                    continue  # antrean Buffer channel ini masih ada; tunggu tayang dulu
-                if n >= limit:
-                    continue
-                inp = build(kind, ch, i, cfg)
-                if not inp:
-                    continue
-                if not cta_ok(kind, sv, inp):
-                    skipped['cta_tidak_persis'] = skipped.get('cta_tidak_persis', 0) + 1
-                    continue  # AQ-040: CTA baku wajib satu baris persis
-                fp = fingerprint(ch['id'], inp.get('text'), input_media(inp))
-                if fp in up:
-                    done.add(k); print('lewati: konten identik sudah ada di Buffer channel ini ->', k)
-                    continue  # kunci unik konten+channel: tidak pernah dobel walau status lokal hilang
-                if (outbox['items'].get(k) or {}).get('status') == 'pending':
-                    continue  # status belum pasti: tunggu rekonsiliasi run berikutnya
-                if DRY:
-                    print('DRY RUN akan kirim:', kind, sv, i['guid']); n += 1
-                    continue
-                outbox['items'][k] = {"fp": fp, "status": "pending", "at": NOW.isoformat(), "kind": kind, "channel": ch['id']}
-                save_json(OUTBOX_P, outbox, 1)  # niat dicatat SEBELUM createPost
-                try:
-                    r = gql(MUT, {"input": inp})['createPost']
-                    if r.get('message') and inp.get('mode') == 'shareNow':
-                        print('shareNow ditolak, pakai antrean:', redact(r['message'])[:120])
-                        inp['mode'] = 'addToQueue'
-                        r = gql(MUT, {"input": inp})['createPost']
-                    if r.get('message'):
-                        raise RuntimeError(r['message'])
-                    outbox['items'][k].update(status='sent', post_id=((r.get('post') or {}).get('id')))
-                    save_json(OUTBOX_P, outbox, 1)
-                    up.add(fp); done.add(k); n += 1
-                    if pol.get('enabled'):  # 1 konten = 1 kuota, berapa pun channel-nya; + audit log per kiriman
-                        AP.record(sent, i, NOW, manual=i['guid'] in manual,
-                                  cat=AP.content_category(i, dict(AP.DEFAULT, **pol), wl, AP.wib_date(NOW), meta), meta=meta)
-                        AP.audit(sent, NOW, i['guid'], 'kirim', why_, kind, sv)
-                    if other(i) and i['guid'] not in oth_day:
-                        oth_day.append(i['guid'])
-                    if pfx and i['guid'] not in pday:
-                        pday.append(i['guid'])
-                    if wpfx and i['guid'] not in pweek:
-                        pweek.append(i['guid'])
-                    day[ck] = day.get(ck, 0) + 1
-                    run_count[rk] = run_count.get(rk, 0) + 1
-                    if kind != 'story' and queued is not None:
-                        queued[ch['id']] = queued.get(ch['id'], 0) + 1
-                    print('sent', kind, sv, i['guid'], 'skor', sc)
-                    sent['sent'] = sorted(done)[-3000:]
-                    save_json(SENT_P, sent)  # status dipersist per kiriman, bukan hanya di akhir run
-                except Ambiguous as e:
-                    errors.append(f"AMBIGU {kind}/{sv}/{i['guid']}: {redact(e)[:160]}")
-                    print('respons ambigu: berhenti, tidak ada retry run ini ->', k)
-                    n = limit  # hentikan kiriman lain di run ini; pending dicocokkan dulu di run berikutnya
-                except Exception as e:
-                    outbox['items'][k]['status'] = 'failed'
-                    save_json(OUTBOX_P, outbox, 1)
-                    errors.append(f"{kind}/{sv}/{i['guid']}: {redact(e)[:160]}")
+            if run_count.get(ck, 0) >= int(cfg.get('max_per_channel_per_run', 1)):
+                continue
+            if cfg_post.get('post_mode') != 'now' and kind != 'story' and queued.get(ch['id'], 0) >= max_q:
+                continue
+            if len(plan) >= limit or day_total >= day_total_cap:
+                continue
+            inp = build(kind, ch, i, cfg_post)
+            if not inp:
+                continue
+            if not cta_ok(kind, sv, inp, cfg):
+                skipped['cta_tidak_persis'] = skipped.get('cta_tidak_persis', 0) + 1
+                continue
+            fp = fingerprint(ch['id'], inp.get('text'))
+            if fp and (fp in up_fps or fp in blocked_fps or fp in planned_fps):
+                print('lewati: konten identik sudah ada/terkarantina/direncanakan di channel ini ->', k)
+                continue
+            item_rec = {x: (i[x].isoformat() if x == 'pub' else i[x]) for x in i if x in ('guid', 'title', 'link', 'text', 'media', 'pub', 'program', 'topic', 'angle', 'image_hash', 'content_category')}
+            plan.append({"key": k, "fp": fp, "inp": inp, "kind": kind, "sv": sv, "ck": ck, "pfx": pfx, "wpfx": wpfx,
+                         "other": other(i), "manual": i['guid'] in manual, "why": why_, "item": item_rec, "score": sc})
+            if fp:
+                planned_fps.add(fp)
+            day[ck] = day.get(ck, 0) + 1; day_total += 1
+            run_count[ck] = run_count.get(ck, 0) + 1
+            if kind != 'story':
+                queued[ch['id']] = queued.get(ch['id'], 0) + 1
+            if other(i) and i['guid'] not in oth_day:
+                oth_day.append(i['guid'])
+            if pfx and i['guid'] not in pday:
+                pday.append(i['guid'])
+            if wpfx and i['guid'] not in pweek:
+                pweek.append(i['guid'])
+            AP.record(sim_sent, i, NOW, manual=i['guid'] in manual,
+                      cat=AP.content_category(i, dict(AP.DEFAULT, **pol), wl, AP.wib_date(NOW), meta), meta=meta)
+    return plan
+
+
+def common(phase):
+    """gerbang bersama. Mengembalikan (cfg, DRY, alasan) atau melempar FailClosed."""
+    cfg, err = strict_cfg(CFG_P)
+    if err:
+        return None, True, err
+    ident = production_identity_errors()
+    pol_ok = (cfg.get('weekly_policy') or {}).get('enabled') is True and (cfg.get('weekly_policy') or {}).get('mode') == 'enforce'
+    why = []
+    if ident:
+        why += ident
+    if not pol_ok:
+        why.append('weekly_policy belum enforce')
+    if cfg.get('dry_run'):
+        why.append('cfg.dry_run')
+    return cfg, bool(why), '; '.join(why)
+
+
+def git_plan_committed():
+    """rencana harus sudah tersimpan di origin/main (tahan crash/runner baru) sebelum mutasi apa pun"""
+    import subprocess
+    try:
+        subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT, check=True, timeout=60)
+        r = subprocess.run(['git', 'diff', '--quiet', 'origin/main', '--', 'data/buffer-outbox.json'], cwd=ROOT, timeout=30)
+        return r.returncode == 0
+    except Exception:
+        return False
+
+
+def apply_book(sent, AP, pol, wl, meta, it, sv_):
+    """pembukuan kuota/riwayat HANYA setelah kiriman terbukti diterima"""
+    today = NOW.date().isoformat()
+    i = dict(it['item']); guid = i['guid']
+    sent.setdefault('sent', [])
+    if it['key'] not in sent['sent']:
+        sent['sent'].append(it['key'])
+    AP.record(sent, i, NOW, manual=it['manual'], cat=AP.content_category(i, dict(AP.DEFAULT, **pol), wl, AP.wib_date(NOW), meta), meta=meta)
+    AP.audit(sent, NOW, guid, 'kirim', it.get('why'), it['kind'], sv_)
+    d = sent.setdefault('daily', {}).setdefault(today, {})
+    d[it['ck']] = d.get(it['ck'], 0) + 1
+    if it['other']:
+        lst = sent.setdefault('daily_other', {}).setdefault(today, [])
+        if guid not in lst: lst.append(guid)
+    if it['pfx']:
+        lst = sent.setdefault('daily_prefix', {}).setdefault(today, {}).setdefault(it['pfx'], [])
+        if guid not in lst: lst.append(guid)
+    if it['wpfx']:
+        wk = '%d-W%02d' % NOW.isocalendar()[:2]
+        lst = sent.setdefault('weekly_prefix', {}).setdefault(wk, {}).setdefault(it['wpfx'], [])
+        if guid not in lst: lst.append(guid)
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    phase = argv[0] if argv else 'plan'
+    if phase not in ('plan', 'send'):
+        print('pemakaian: post_to_buffer.py plan|send'); return 64
+    cfg, DRY, why = common(phase)
+    if cfg is None:
+        print('TIDAK ADA KIRIMAN (konfigurasi):', why)
+        return 0 if 'emergency_pause' in why or 'enabled' in why else 3
+    if not KEY:
+        print('BUFFER_API_KEY not set: autopost skipped.'); return 0
     if DRY:
-        print(f'DRY RUN selesai: {n} kiriman disimulasikan, status tidak diubah.')
-        return 0
-    cut = (NOW - datetime.timedelta(days=30)).isoformat()
-    outbox['items'] = {k_: v for k_, v in outbox['items'].items() if v.get('status') == 'pending' or str(v.get('at', '')) >= cut}
-    save_json(OUTBOX_P, outbox, 1)
-    json.dump(reviews, open(REVIEW_P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    sent['sent'] = sorted(done)[-3000:]
-    sent['daily_other'] = {d: v for d, v in sent.get('daily_other', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
-    sent['daily_prefix'] = {d: v for d, v in sent.get('daily_prefix', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
-    sent['daily'] = {d: v for d, v in sent.get('daily', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
-    sent['last_run'] = NOW.isoformat()
-    if pol.get('enabled'):
-        AP.prune(sent, NOW)
-        sent['policy_skipped'] = skipped
-    if skipped:
-        print('ditahan kebijakan mingguan:', skipped)
-    sent['last_errors'] = errors[-20:]
-    sent['waiting_review'] = sorted(waiting)
-    save_json(SENT_P, sent)
-    print(f'sent {n}; errors {len(errors)}; waiting for QA verdict {len(waiting)}')
-    for e in errors[:10]:
-        print(' !', e)
-    return 0
+        print('DRY RUN (tidak ada createPost):', why)
+    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+    import autopost_policy as AP
+    pol = dict(cfg.get('weekly_policy') or {}); pol['enabled'] = True  # pemilihan selalu memakai gerbang kebijakan
+    wl = AP.load_whitelist()
+    approvals = (load(os.path.join(ROOT, 'data', 'social-approvals.json'), {}) or {}).get('approved', {})
+    sp_items = load(os.path.join(ROOT, 'data', 'social-posts.json'), {})
+    manual = AP.manual_guids(cfg, sp_items)
+    meta = {x['id']: x.get('provider') for x in load(os.path.join(ROOT, 'data', 'updates.json'), {}).get('items', []) if x.get('provider')}
+    meta.update({'post:' + p_['id']: p_.get('provider') for p_ in sp_items.get('items', []) if p_.get('id') and p_.get('provider')})
+    rid = run_id()
+    try:
+        outbox = load_outbox()
+        orgs, chans = get_channels(cfg)
+        up_fps, up_ids = upstream_fingerprints(orgs)
+    except FailClosed as e:
+        print('FAIL-CLOSED:', e); return 3
+    except Exception as e:
+        print('FAIL-CLOSED (lookup Buffer):', redact(e)[:200]); return 3
+    print('channels:', [(svc(c['service']), c.get('displayName') or c.get('name')) for c in chans])
+    if phase == 'plan':
+        sent = load(SENT_P, {"note": "Postingan yang sudah dikirim ke Buffer (guid|kind|channel).", "sent": []})
+        stat = reconcile(outbox, up_fps, up_ids, rid)
+        print('rekonsiliasi:', stat)
+        try:
+            queued = queued_counts(orgs)
+        except FailClosed as e:
+            print('FAIL-CLOSED:', e); return 3
+        reserved = AP.reserved_dates(manual, sp_items, sent, NOW, int(cfg.get('max_age_days', 4)))
+        skipped, audited, errors, waiting = {}, set(), [], set()
+        reviews = load(REVIEW_P, {"note": "Hasil cek otomatis ChatGPT (OpenAI) per postingan sebelum tayang.", "items": {}})
+        plan = select(cfg, pol, AP, wl, approvals, manual, meta, reserved, sent, chans, queued, up_fps, outbox, skipped, audited, errors, waiting, reviews)
+        print(f'rencana: {len(plan)} kiriman; ditahan {skipped}; menunggu QA {len(waiting)}; karantina {stat["quarantined"]}')
+        if stat['quarantined']:
+            print('ALERT: ada kiriman terkarantina (status Buffer tidak pasti) - cek manual, lepas lewat data/buffer-outbox-release.json')
+        if DRY:
+            for it in plan:
+                print('DRY RUN akan kirim:', it['kind'], it['sv'], it['item']['guid'])
+            return 0
+        for it in plan:
+            outbox['items'][it['key']] = {"status": "planned", "run": rid, "at": NOW.isoformat(), "fp": it['fp'], "plan": it}
+        cut = (NOW - datetime.timedelta(days=30)).isoformat()
+        outbox['items'] = {k: v for k, v in outbox['items'].items() if v.get('status') in ('planned', 'pending', 'quarantined') or str(v.get('at', '')) >= cut}
+        save_json(OUTBOX_P, outbox, 1)
+        save_json(REVIEW_P, reviews, 1)
+        sent['waiting_review'] = sorted(waiting); sent['policy_skipped'] = skipped; sent['last_plan'] = NOW.isoformat()
+        save_json(SENT_P, sent)
+        return 2 if stat['quarantined'] else 0
+    # ---- send ----
+    if DRY:
+        print('DRY RUN: fase kirim dilewati.'); return 0
+    if not git_plan_committed():
+        print('FAIL-CLOSED: rencana outbox belum tersimpan di origin/main.'); return 3
+    sent = load(SENT_P, {"note": "Postingan yang sudah dikirim ke Buffer (guid|kind|channel).", "sent": []})
+    mine = [(k, v) for k, v in outbox['items'].items() if v.get('status') == 'planned' and v.get('run') == rid]
+    cnt = {'sent': 0, 'reconciled': 0, 'ambiguous': 0, 'failed': 0, 'not_sent': 0}
+    stop = None
+    for k, ob in mine:
+        it = ob['plan']
+        if stop:
+            ob['status'] = 'not_sent'; ob['reason'] = stop; cnt['not_sent'] += 1; continue
+        ok, why_c = remote_cfg_ok()
+        if not ok:
+            stop = 'gerbang konfigurasi main: ' + why_c
+            ob['status'] = 'not_sent'; ob['reason'] = stop; cnt['not_sent'] += 1; continue
+        if ob.get('fp') and ob['fp'] in up_fps:
+            ob['status'] = 'sent'; ob['reconciled_at'] = NOW.isoformat(); cnt['reconciled'] += 1
+            apply_book(sent, AP, pol, wl, meta, it, it['sv']); continue
+        ob['status'] = 'pending'; ob['sent_at'] = NOW.isoformat(); save_json(OUTBOX_P, outbox, 1)
+        inp = dict(it['inp'])
+        try:
+            r = gql(MUT, {"input": inp})['createPost']
+            if r.get('message') and inp.get('mode') == 'shareNow' and not (r.get('post') or {}).get('id'):
+                print('shareNow ditolak, pakai antrean:', redact(r['message'])[:120])
+                inp['mode'] = 'addToQueue'
+                r = gql(MUT, {"input": inp})['createPost']
+            pid = (r.get('post') or {}).get('id')
+            if r.get('message') and not pid:
+                raise RuntimeError(r['message'])
+            if not pid:
+                raise Ambiguous('respons sukses tanpa post id')
+            ob.update(status='sent', post_id=pid); cnt['sent'] += 1
+            up_fps.add(ob.get('fp')) if ob.get('fp') else None
+            apply_book(sent, AP, pol, wl, meta, it, it['sv'])
+            print('sent', it['kind'], it['sv'], it['item']['guid'])
+        except Ambiguous as e:
+            ob['error'] = redact(e)[:160]; cnt['ambiguous'] += 1  # tetap pending -> dikarantina run berikutnya
+            stop = 'respons ambigu'
+            print('AMBIGU: berhenti, tanpa retry ->', k)
+        except Exception as e:
+            if ob.get('status') == 'pending':
+                ob['status'] = 'failed'
+            ob['error'] = redact(e)[:160]; cnt['failed'] += 1
+            print('DITOLAK Buffer ->', k, ob['error'])
+        save_json(OUTBOX_P, outbox, 1); save_json(SENT_P, sent)
+    sent['sent'] = sorted(set(sent.get('sent', [])))[-3000:]
+    keep = (NOW.date() - datetime.timedelta(days=7)).isoformat()
+    for f_ in ('daily_other', 'daily_prefix', 'daily'):
+        sent[f_] = {d: v for d, v in sent.get(f_, {}).items() if d >= keep}
+    AP.prune(sent, NOW)
+    sent['last_run'] = NOW.isoformat(); sent['last_counts'] = cnt
+    save_json(OUTBOX_P, outbox, 1); save_json(SENT_P, sent)
+    print('HASIL KIRIM:', json.dumps(cnt))
+    return 2 if (cnt['ambiguous'] or cnt['failed']) else 0
 
 
 if __name__ == '__main__':

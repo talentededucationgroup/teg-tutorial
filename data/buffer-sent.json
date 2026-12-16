@@ -191,6 +191,7 @@
 "post:blog-persiapan-berangkat-kuliah-ke-australia|feed|6aff3328ece6dfde5f221865",
 "post:blog-rekening-koran-visa-pelajar-new-zealand|feed|6aff3157ece6dfde5f2203ab",
 "post:blog-rekening-koran-visa-pelajar-new-zealand|feed|6aff319cece6dfde5f2206b4",
+"post:blog-rekening-koran-visa-pelajar-new-zealand|feed|6aff3328ece6dfde5f221865",
 "program:2026-11-22:a|reel|6aff3157ece6dfde5f2203ab",
 "program:2026-11-22:a|reel|6aff319cece6dfde5f2206b4",
 "program:2026-11-22:a|reel|6aff31ffece6dfde5f220b47",
@@ -458,7 +459,7 @@
 "video:vsa-pte-promo:2026-12-14|story|6aff3157ece6dfde5f2203ab",
 "video:vsa-pte-promo:2026-12-14|story|6aff319cece6dfde5f2206b4"
 ],
-"last_run": "2026-12-16T04:50:48.373485+00:00",
+"last_run": "2026-12-16T05:35:50.922632+00:00",
 "last_errors": [],
 "daily": {
 "2026-12-09": {
@@ -584,7 +585,7 @@
 "6aff3375ece6dfde5f221ba3|feed": 1,
 "6aff3375ece6dfde5f221ba2|feed": 1,
 "6aff3375ece6dfde5f221ba1|feed": 1,
-"6aff3328ece6dfde5f221865|feed": 1,
+"6aff3328ece6dfde5f221865|feed": 2,
 "6aff32d7ece6dfde5f22151d|feed": 1
 }
 },

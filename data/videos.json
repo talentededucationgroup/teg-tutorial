@@ -323,7 +323,7 @@
       "note": "Video testimoni milik TEG dari pemilik 16/12/2026 (izin tampil dari siswa diurus TEG). Diedit: surat visa diburamkan (nama & data pribadi tidak terbaca), watermark/stiker CapCut & slide konsultasi lama dibuang, intro + outro CTA ditambahkan. Teks di video berbahasa Indonesia."
     },
     {
-      "id": "kegiatan-seminar-pontianak",
+      "id": "kegiatan-testimoni-yonatan-devi-gracia",
       "placement": "Halaman \"Program studi\" (/biaya-studi): strip \"Kegiatan TEG\" di atas filter/hasil pencarian - semua item berawalan \"kegiatan-\", urut field \"order\"",
       "section_title": {
         "id": "Kegiatan TEG",
@@ -343,6 +343,51 @@
         "ru": "Мероприятия TEG"
       },
       "order": 5,
+      "video": "https://info.talentededucationgroup.com/videos/testimoni-yonatan-devi-gracia.mp4",
+      "poster": "https://info.talentededucationgroup.com/videos/testimoni-yonatan-devi-gracia-poster.jpg",
+      "duration_seconds": 76.6,
+      "orientation": "portrait (720x1280)",
+      "title": {
+        "id": "Testimoni: Yonatan, Devi & Gracia dapat visa pelajar Australia",
+        "en": "Testimonials: Yonatan, Devi & Gracia got their Australian student visas",
+        "th": "คำรับรอง: Yonatan, Devi และ Gracia ได้รับวีซ่านักเรียนออสเตรเลียแล้ว",
+        "vi": "Cảm nhận: Yonatan, Devi và Gracia đã nhận thị thực du học Úc",
+        "zh": "学员见证：Yonatan、Devi 和 Gracia 已获得澳大利亚学生签证",
+        "ja": "体験談：Yonatan、Devi、Gracia がオーストラリア学生ビザを取得",
+        "ko": "후기: Yonatan, Devi, Gracia가 호주 학생 비자를 받았어요",
+        "km": "សក្ខីកម្ម៖ Yonatan, Devi និង Gracia ទទួលបានទិដ្ឋាការសិស្សអូស្ត្រាលីហើយ",
+        "fr": "Témoignages : Yonatan, Devi et Gracia ont obtenu leur visa étudiant australien",
+        "pt": "Depoimentos: Yonatan, Devi e Gracia conseguiram o visto de estudante australiano",
+        "es": "Testimonios: Yonatan, Devi y Gracia obtuvieron su visa de estudiante australiana",
+        "de": "Erfahrungsberichte: Yonatan, Devi und Gracia haben ihr australisches Studentenvisum erhalten",
+        "it": "Testimonianze: Yonatan, Devi e Gracia hanno ottenuto il visto per studenti australiano",
+        "nl": "Ervaringen: Yonatan, Devi en Gracia kregen hun Australische studentenvisum",
+        "ru": "Отзывы: Йонатан, Деви и Грасия получили студенческую визу в Австралию"
+      },
+      "source_title": "Video Testimoni Visa Grant Yonatan, Devi, Gracia",
+      "note": "Video testimoni milik TEG dari pemilik 16/12/2026 (izin tampil dari siswa diurus TEG). Diedit: slide daftar harga 2025 & kartu penutup bernomor HP dibuang; intro, nama per siswa (urutan sesuai judul file), outro CTA ditambahkan. Teks di video berbahasa Indonesia."
+    },
+    {
+      "id": "kegiatan-seminar-pontianak",
+      "placement": "Halaman \"Program studi\" (/biaya-studi): strip \"Kegiatan TEG\" di atas filter/hasil pencarian - semua item berawalan \"kegiatan-\", urut field \"order\"",
+      "section_title": {
+        "id": "Kegiatan TEG",
+        "en": "TEG events",
+        "th": "กิจกรรมของ TEG",
+        "vi": "Sự kiện của TEG",
+        "zh": "TEG 活动",
+        "ja": "TEGのイベント",
+        "ko": "TEG 행사",
+        "km": "ព្រឹត្តិការណ៍របស់ TEG",
+        "fr": "Événements TEG",
+        "pt": "Eventos da TEG",
+        "es": "Eventos de TEG",
+        "de": "TEG-Veranstaltungen",
+        "it": "Eventi TEG",
+        "nl": "TEG-evenementen",
+        "ru": "Мероприятия TEG"
+      },
+      "order": 6,
       "video": "https://info.talentededucationgroup.com/videos/kegiatan-seminar-pontianak.mp4",
       "poster": "https://info.talentededucationgroup.com/videos/kegiatan-seminar-pontianak-poster.jpg",
       "duration_seconds": 175.2,
@@ -387,7 +432,7 @@
         "nl": "TEG-evenementen",
         "ru": "Мероприятия TEG"
       },
-      "order": 6,
+      "order": 7,
       "video": "https://info.talentededucationgroup.com/videos/kegiatan-career-day-immanuel.mp4",
       "poster": "https://info.talentededucationgroup.com/videos/kegiatan-career-day-immanuel-poster.jpg",
       "duration_seconds": 24.9,
@@ -432,7 +477,7 @@
         "nl": "TEG-evenementen",
         "ru": "Мероприятия TEG"
       },
-      "order": 7,
+      "order": 8,
       "video": "https://info.talentededucationgroup.com/videos/kegiatan-expo-gembala-baik.mp4",
       "poster": "https://info.talentededucationgroup.com/videos/kegiatan-expo-gembala-baik-poster.jpg",
       "duration_seconds": 30.7,
@@ -477,7 +522,7 @@
         "nl": "TEG-evenementen",
         "ru": "Мероприятия TEG"
       },
-      "order": 8,
+      "order": 9,
       "video": "https://info.talentededucationgroup.com/videos/kegiatan-expo-santo-ignasius.mp4",
       "poster": "https://info.talentededucationgroup.com/videos/kegiatan-expo-santo-ignasius-poster.jpg",
       "duration_seconds": 39.7,

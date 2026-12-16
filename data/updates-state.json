@@ -143,6 +143,7 @@
 "nl-leiden-excellence-scholarship|open",
 "nl-nl-scholarship|open",
 "nl-university-of-twente-scholarship|open",
+"nz-aut-international-scholarship-sea-2027|open",
 "nz-manaaki-scholarships",
 "nz-vuw-postgraduate-international-scholarship|open",
 "nz-vuw-undergraduate-international-scholarship|open",
@@ -168,7 +169,9 @@
 "uk-exeter-postgraduate-taught-indonesia-2027|open",
 "uk-exeter-undergraduate-indonesia-2027|open",
 "uk-great-scholarships-indonesia",
+"uk-great-scholarships-indonesia|open",
 "uk-portsmouth-great-scholarship-indonesia-2027|open",
+"uk-southampton-great-scholarship-indonesia-2027|open",
 "uk-warwick-great-scholarship-indonesia-2027|open",
 "us-fulbright-masters-aminef|open",
 "us-fulbright-phd-aminef|open",
@@ -11244,9 +11247,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-12-02-198",
-"jobs:2026-12-03-213",
-"scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
 "jobs:2026-12-03-196",
 "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
 "news:ca-cap-2027-allocations",
@@ -11293,6 +11293,9 @@
 "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open",
 "jobs:2026-12-16-208",
 "jobs:2026-12-16-124",
-"jobs:2026-12-17-211"
+"jobs:2026-12-17-211",
+"scholarship:uk-great-scholarships-indonesia|open",
+"scholarship:nz-aut-international-scholarship-sea-2027|open",
+"scholarship:uk-southampton-great-scholarship-indonesia-2027|open"
 ]
 }

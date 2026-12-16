@@ -1,5 +1,10 @@
 {
  "items": [
+  "social/photos/6ed3181599018c1c.jpg",
+  "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "social/photos/87c23f7d1d33fab4.jpg",
+  "social/photos/2ece5484e760f667.jpg",
+  "social/photos/3a417bde8c7b5963.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/library/talented-umum/career-day.jpg",
   "social/photos/5488e103133fcb35.jpg",
@@ -7,9 +12,7 @@
   "social/photos/3d0fe8aa5585f31e.jpg",
   "social/library/topic-school/2.jpg",
   "social/photos/73ab0045fdae5e25.jpg",
-  "social/photos/6ed3181599018c1c.jpg",
   "social/library/topic-school/1.jpg",
-  "social/photos/2ece5484e760f667.jpg",
   "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/34e893e94cb2cf7b.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
@@ -30,10 +33,8 @@
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/topic-school/5.jpg",
   "social/photos/69e6a34e609546a3.jpg",
-  "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/a54df837b3ba7db5.jpg",
   "social/photos/26b813c7af766c3f.jpg",
-  "social/photos/3a417bde8c7b5963.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/abm-further-education/a2.jpg",
   "social/library/topic-school/6.jpg",
@@ -58,8 +59,7 @@
   "social/photos/5c16a7fcdf45d843.jpg",
   "social/photos/3e4407503cf8f400.jpg",
   "social/library/topic-construction/2223c06ff3.jpg",
-  "social/photos/5f2dd1aee28895bb.jpg",
-  "social/library/ahm-oshc/ahm-app-di-hp.jpg"
+  "social/photos/5f2dd1aee28895bb.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -177,6 +177,10 @@
   "scholarship:uk-exeter-undergraduate-indonesia-2027|open": "social/photos/3d0fe8aa5585f31e.jpg",
   "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open": "social/photos/c1d00a32fe9fb68e.jpg",
   "post:2026-w51-2": "social/library/talented-umum/career-day.jpg",
-  "mix:2026-12-17:blog:persiapan-berangkat-kuliah-ke-australia": "social/library/talented-umum/career-day-immanuel-009.jpg"
+  "mix:2026-12-17:blog:persiapan-berangkat-kuliah-ke-australia": "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "scholarship:uk-great-scholarships-indonesia|open": "social/photos/3a417bde8c7b5963.jpg",
+  "scholarship:uk-great-scholarships-indonesia|open#2": "social/photos/2ece5484e760f667.jpg",
+  "scholarship:nz-aut-international-scholarship-sea-2027|open": "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "scholarship:uk-southampton-great-scholarship-indonesia-2027|open": "social/photos/6ed3181599018c1c.jpg"
  }
 }

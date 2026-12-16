@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T06:25:05+07:00",
+ "version": "2026-12-17T06:26:28+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,124 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-great-scholarships-indonesia|open",
+   "kind": "scholarship",
+   "date": "2026-12-17",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "en": "🎓 Scholarship open: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "es": "🎓 Beca abierta: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "de": "🎓 Stipendium offen: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "it": "🎓 Borsa aperta: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "nl": "🎓 Beurs open: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarships%202027-28%20-%20Indonesia",
+   "country": "Inggris",
+   "provider": "British Council & Pemerintah Inggris (GREAT Britain Campaign) bersama universitas Inggris",
+   "source": "https://study-uk.britishcouncil.org/scholarships/great-scholarships/indonesia",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition minimal GBP 10.000 untuk master taught 1 tahun; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "Mulai GBP 10.000 untuk tuition (tenggat tiap universitas berbeda, 31 Mar - 6 Jun 2027)",
+    "eligibility": "Pemegang paspor dan penduduk tetap Indonesia; punya gelar S1 yang memenuhi syarat masuk S2; punya pengalaman kerja atau minat yang terbukti di bidangnya; memenuhi syarat bahasa Inggris dan akademik universitas tujuan.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "2027-03-31",
+    "notes": "Daftar 2027-28 sudah terbit di situs British Council. Tenggat 2027 per universitas: University of Northampton 31 Mar; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 Mei; University of Warwick 5 Mei; University of Portsmouth 31 Mei; Royal Conservatoire of Scotland 31 Mei; Birkbeck, University of London 6 Jun. Edinburgh Napier University: tenggat belum diumumkan. Universitas lain dalam daftar: cek halaman resminya. Daftar program dan beasiswanya langsung ke universitas. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:nz-aut-international-scholarship-sea-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-17",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "en": "🎓 Scholarship open: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "th": "🎓 เปิดรับทุน: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "vi": "🎓 Học bổng đang mở: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "zh": "🎓 奖学金开放申请：AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "ja": "🎓 奨学金募集中：AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "ko": "🎓 장학금 모집 중: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "fr": "🎓 Bourse ouverte : AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "pt": "🎓 Bolsa aberta: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "es": "🎓 Beca abierta: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "de": "🎓 Stipendium offen: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "it": "🎓 Borsa aperta: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "nl": "🎓 Beurs open: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
+    "ru": "🎓 Открыт приём на стипендию: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AUT%20International%20Scholarship%20-%20Southeast%20Asia%202027",
+   "country": "New Zealand",
+   "provider": "Auckland University of Technology (AUT)",
+   "source": "https://www.aut.ac.nz/__data/assets/pdf_file/0003/1157556/AUT-International-Scholarships-Southeast-Asia-Regulations_FINAL.pdf",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "Kredit tuition tahun pertama: NZD 10.000 (S1) atau NZD 7.000 (pascasarjana), berlaku satu tahun",
+    "amount": "NZD 10.000 (S1) / NZD 7.000 (S2)",
+    "eligibility": "Warga negara Asia Tenggara (termasuk Indonesia); mahasiswa internasional baru dengan biaya penuh dan belum pernah kuliah di AUT; memegang offer AUT (bersyarat/tanpa syarat); full-time (120 poin).",
+    "english_test": "Sesuai syarat masuk program AUT",
+    "deadline": "2027-05-23",
+    "notes": "Pendaftaran Semester 2 2027 ditutup 23 Mei 2027, atau lebih awal bila kuota penuh (Semester 1 sudah ditutup 22 Nov 2026). Daftar online lewat database beasiswa AUT dengan offer letter, transkrip, dan ijazah/sertifikat kelulusan; aplikasi ditinjau setiap dua minggu. Tidak bisa digabung beasiswa tuition AUT lain atau sponsor pemerintah. Konsultasi gratis dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-southampton-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-17",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - University of Southampton (deadline 2027-04-30)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20University%20of%20Southampton",
+   "country": "Inggris",
+   "provider": "University of Southampton, British Council & GREAT Britain Campaign",
+   "source": "https://www.southampton.ac.uk/study/fees-funding/scholarships/great-scholarships-indonesia",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 10.000; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 10.000 untuk tuition",
+    "eligibility": "Pemegang paspor Indonesia dan penduduk tetap di Indonesia; memegang offer (bersyarat/tanpa syarat) master taught 1 tahun yang memenuhi syarat; syarat offer terpenuhi paling lambat 30 Juni 2027; bersedia menjadi duta pendidikan tinggi Inggris.",
+    "english_test": "Sesuai syarat bahasa Inggris Southampton (terpenuhi paling lambat 30 April 2027)",
+    "deadline": "2027-04-30",
+    "notes": "Daftar program dulu, lalu isi formulir beasiswa University of Southampton paling lambat 30 April 2027 pukul 17.00 waktu Inggris. Halaman resmi tidak mencantumkan tanggal buka dan jumlah penerima. Siapkan IELTS bersama Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-17-211",
    "kind": "jobs",
@@ -2541,109 +2659,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "jobs:2026-11-26-247",
-   "kind": "jobs",
-   "date": "2026-11-26",
-   "priority": 1,
-   "title": {
-    "id": "💼 247 lowongan kerja luar negeri baru (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "en": "💼 247 new overseas job listings (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 247 ตำแหน่ง (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "vi": "💼 247 tin tuyển dụng nước ngoài mới (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "zh": "💼 247 个新的海外职位 (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "ja": "💼 海外の新着求人 247 件 (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "ko": "💼 새 해외 채용 공고 247건 (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 247 (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "fr": "💼 247 nouvelles offres d'emploi à l'étranger (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "pt": "💼 247 novas vagas no exterior (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "es": "💼 247 nuevas ofertas de empleo en el extranjero (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "de": "💼 247 neue Stellenangebote im Ausland (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "it": "💼 247 nuove offerte di lavoro all'estero (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "nl": "💼 247 nieuwe vacatures in het buitenland (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)",
-    "ru": "💼 247 новых вакансий за рубежом (Germany, Australia, Canada, United Kingdom, Switzerland, France, Singapore, Spain)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:nz-vuw-undergraduate-international-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-25",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: VUW Undergraduate International Scholarship",
-    "en": "🎓 Scholarship open: VUW Undergraduate International Scholarship",
-    "th": "🎓 เปิดรับทุน: VUW Undergraduate International Scholarship",
-    "vi": "🎓 Học bổng đang mở: VUW Undergraduate International Scholarship",
-    "zh": "🎓 奖学金开放申请：VUW Undergraduate International Scholarship",
-    "ja": "🎓 奨学金募集中：VUW Undergraduate International Scholarship",
-    "ko": "🎓 장학금 모집 중: VUW Undergraduate International Scholarship",
-    "km": "🎓 អាហារូបករណ៍បើក៖ VUW Undergraduate International Scholarship",
-    "fr": "🎓 Bourse ouverte : VUW Undergraduate International Scholarship",
-    "pt": "🎓 Bolsa aberta: VUW Undergraduate International Scholarship",
-    "es": "🎓 Beca abierta: VUW Undergraduate International Scholarship",
-    "de": "🎓 Stipendium offen: VUW Undergraduate International Scholarship",
-    "it": "🎓 Borsa aperta: VUW Undergraduate International Scholarship",
-    "nl": "🎓 Beurs open: VUW Undergraduate International Scholarship",
-    "ru": "🎓 Открыт приём на стипендию: VUW Undergraduate International Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=VUW%20Undergraduate%20International%20Scholarship",
-   "country": "New Zealand",
-   "provider": "Te Herenga Waka - Victoria University of Wellington",
-   "source": "https://www.wgtn.ac.nz/scholarships/current/vuw-undergraduate-international-scholarship",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan tuition NZD 15.000 untuk tahun pertama",
-    "amount": "NZD 15.000",
-    "eligibility": "Mahasiswa internasional baru (termasuk WNI) yang masuk tahun pertama program S1 (Bachelor) dan kuliah full-time di kampus VUW.",
-    "english_test": "Sesuai syarat masuk program VUW",
-    "deadline": "",
-    "notes": "Cara daftar & batas waktu mengikuti ketentuan resmi VUW (link di bawah). Tim Talented bantu cek syarat & proses daftarnya."
-   }
-  },
-  {
-   "id": "scholarship:nz-vuw-postgraduate-international-scholarship|open",
-   "kind": "scholarship",
-   "date": "2026-11-25",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: VUW Postgraduate International Scholarship",
-    "en": "🎓 Scholarship open: VUW Postgraduate International Scholarship",
-    "th": "🎓 เปิดรับทุน: VUW Postgraduate International Scholarship",
-    "vi": "🎓 Học bổng đang mở: VUW Postgraduate International Scholarship",
-    "zh": "🎓 奖学金开放申请：VUW Postgraduate International Scholarship",
-    "ja": "🎓 奨学金募集中：VUW Postgraduate International Scholarship",
-    "ko": "🎓 장학금 모집 중: VUW Postgraduate International Scholarship",
-    "km": "🎓 អាហារូបករណ៍បើក៖ VUW Postgraduate International Scholarship",
-    "fr": "🎓 Bourse ouverte : VUW Postgraduate International Scholarship",
-    "pt": "🎓 Bolsa aberta: VUW Postgraduate International Scholarship",
-    "es": "🎓 Beca abierta: VUW Postgraduate International Scholarship",
-    "de": "🎓 Stipendium offen: VUW Postgraduate International Scholarship",
-    "it": "🎓 Borsa aperta: VUW Postgraduate International Scholarship",
-    "nl": "🎓 Beurs open: VUW Postgraduate International Scholarship",
-    "ru": "🎓 Открыт приём на стипендию: VUW Postgraduate International Scholarship"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=VUW%20Postgraduate%20International%20Scholarship",
-   "country": "New Zealand",
-   "provider": "Te Herenga Waka - Victoria University of Wellington",
-   "source": "https://www.wgtn.ac.nz/scholarships/current/vuw-postgraduate-international-scholarship",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan tuition NZD 10.000 untuk tahun pertama (tidak diperpanjang)",
-    "amount": "NZD 10.000",
-    "eligibility": "Mahasiswa internasional baru (termasuk WNI) yang membayar biaya internasional penuh dan mulai Master/Postgraduate Diploma dengan Offer of Place, full-time di kampus; lulusan S1/EAP VUW juga berhak. Tidak untuk penerima beasiswa/sponsor pemerintah, siswa credit transfer, exchange/study abroad, atau warga/penduduk tetap Australia/NZ.",
-    "english_test": "Sesuai syarat masuk program VUW",
-    "deadline": "",
-    "notes": "Tidak perlu daftar terpisah: dinilai otomatis saat apply program VUW dan diberitahukan di Offer of Place. Batas waktu = batas pendaftaran program. Daftar lewat konsultan Talented."
-   }
   }
  ]
 }

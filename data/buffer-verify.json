@@ -1,12 +1,12 @@
 {
  "note": "Ditulis scripts/verify_buffer.py setelah setiap kiriman Buffer. ok=false = ada postingan IG/FB gagal/belum tayang atau feed/story kosong > 24 jam.",
- "checked_at": "2026-12-16T05:39:02+00:00",
+ "checked_at": "2026-12-16T10:00:07+00:00",
  "ok": true,
  "last_sent": {
   "facebook|feed": {
-   "sentAt": "2026-12-16T04:51:43.935Z",
-   "link": "https://www.facebook.com/104126648347814",
-   "text": ""
+   "sentAt": "2026-12-15T16:09:05.237Z",
+   "link": "https://www.facebook.com/1737988071670690/posts/1770124471790383",
+   "text": "🎉 Hasil asli Siswa VSA: Overall 64 di PTE Academic"
   },
   "facebook|reel": {
    "sentAt": "2026-12-16T04:51:20.476Z",
@@ -14,8 +14,8 @@
    "text": "Butuh skor PTE untuk visa pelajar atau kuliah? 🎯 V"
   },
   "facebook|story": {
-   "sentAt": "2026-12-15T07:48:54.095Z",
-   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjEyNTIzMDMxNDQxMjU3NDI=/?view_single=1",
+   "sentAt": "2026-12-16T04:51:43.935Z",
+   "link": "https://facebook.com/stories/105406048262242/UzpfSVNDOjEwNjI5MzYxMzM0OTI2ODE=/?view_single=1",
    "text": ""
   },
   "googlebusiness|feed": {

@@ -2461,6 +2461,66 @@
    "checked_at": "2026-12-16T06:30:27+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework"
+  },
+  "post:2026-w51-2": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: utas.edu.au Tasmanian International Merit Scholarship (dibuka 17/12/2026, salinan 16/12): 30% reduction in registered tuition fees selama masa kursus, S1/S2 coursework full-time, dinilai otomatis, hasil di offer letter, tidak boleh menerima beasiswa UTAS lain/sponsor luar, ada program dikecualikan - cocok dengan poster & caption. Tahun 2027 hanya dari judul T&C 2027 (isi T&C tidak terbaca).",
+    "A2/B/C/D/E: logo & nama UTAS sama; tanpa rahasia bisnis/jaminan/nomor telepon; foto stan Talented (banner Australia) untuk konten AU; 3 hashtag."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-17T06:28:58+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship"
+  },
+  "mix:2026-12-17:blog:persiapan-berangkat-kuliah-ke-australia": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: artikel blog bersumber Study Australia & AUSTRAC; kewajiban lapor uang tunai AUD 10.000 atau lebih cocok dengan austrac.gov.au (halaman terbuka = versi lama 2016). Halaman Study Australia tidak dibuka ulang hari ini.",
+    "Catatan: 'batas uang tunai' = ambang lapor, bukan larangan membawa (dijelaskan benar di isi artikel). B-E: tanpa rahasia/jaminan, poster terbaca, 3 hashtag."
+   ],
+   "fix": "Saran: ubah 'batas uang tunai' menjadi 'aturan lapor uang tunai' di deskripsi blog.",
+   "checked_at": "2026-12-17T06:28:58+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "http://www.austrac.gov.au/travellers/declare-your-cash-you-travel"
+  },
+  "scholarship:uk-great-scholarships-indonesia|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: study-uk.britishcouncil.org dibuka subtugas beasiswa 17/12/2026: mulai GBP 10.000, master taught 1 tahun; tenggat per universitas 31/3-6/6/2027. Poster memakai tenggat paling awal (31 Mar, Northampton); caption menyebut tenggat tiap universitas berbeda.",
+    "B-E: tanpa rahasia bisnis/jaminan; foto acara di Skotlandia (Scottish Government, ada kredit) sesuai Inggris Raya; 3 hashtag."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-17T06:28:58+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://study-uk.britishcouncil.org/scholarships/great-scholarships/indonesia"
+  },
+  "scholarship:nz-aut-international-scholarship-sea-2027|open": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: regulasi resmi AUT (PDF, dibaca subtugas beasiswa 17/12/2026, salinan 16/12): NZD 10.000 S1 / NZD 7.000 pascasarjana, Semester 2 2027, tutup 23/05/2027 atau lebih awal bila penuh - cocok dengan poster & caption.",
+    "B-E: tanpa rahasia bisnis/jaminan; foto kegiatan seminar (umum, tidak mengklaim kampus AUT); teks poster tidak terpotong; 3 hashtag."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-17T06:28:58+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.aut.ac.nz/__data/assets/pdf_file/0003/1157556/AUT-International-Scholarships-Southeast-Asia-Regulations_FINAL.pdf"
+  },
+  "scholarship:uk-southampton-great-scholarship-indonesia-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: nominal, tenggat & syarat cocok dengan southampton.ac.uk (dibuka subtugas beasiswa 17/12/2026). B/C/E: baik.",
+    "D: foto = bangunan bata runtuh dengan pita pembatas, bukan kampus Southampton - menyesatkan & tidak layak untuk poster universitas (kelas masalah OA-27/OA-29f, foto yang sama pola dengan poster 16/12)."
+   ],
+   "fix": "Sesi dev: merge aturan foto OA-27 (branch oa27-foto-akurat 085b29d) dan blokir foto bangunan runtuh, render ulang, lalu QA ulang.",
+   "checked_at": "2026-12-17T06:28:58+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.southampton.ac.uk/study/fees-funding/scholarships/great-scholarships-indonesia"
   }
  }
 }

@@ -9,6 +9,8 @@ permissions:
   contents: write
 jobs:
   run:
+    if: github.ref == 'refs/heads/main'
+    environment: autopost-production
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -17,7 +19,7 @@ jobs:
         with:
           python-version: '3.12'
       - env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_AUTOPOST }}
           MODE: ${{ github.event.inputs.mode }}
         run: python scripts/buffer_drafts_cleanup.py
       - name: Simpan buffer-sent.json (mode resync_sent)

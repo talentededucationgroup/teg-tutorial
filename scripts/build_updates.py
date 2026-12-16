@@ -287,6 +287,16 @@ def official_link(e):
     return u
 
 
+def ensure_cta(c):
+    """CTA baku satu baris persis (AQ-040): caption buatan sendiri yang sudah berpenutup lama tetap mendapat baris CTA, tepat di atas penutup"""
+    cta = CLOSING.split('\n')[0]
+    lines = c.split('\n')
+    if cta in [l.strip() for l in lines]:
+        return c
+    at = next((n for n, l in enumerate(lines) if l.strip().startswith(('Talented Education Group |', 'Guiding Futures,'))), len(lines))
+    return '\n'.join(lines[:at] + [cta] + lines[at:])
+
+
 def caption(e, t):
     """Universal caption (Panduan bagian M). Weekly marketing posts bring their own caption; closing is enforced."""
     from make_social_cards import credit_for, idate
@@ -296,6 +306,7 @@ def caption(e, t):
         c = e['caption'].strip()
         if 'Guiding Futures, Creating Opportunities.' not in c:
             c += '\n\n' + CLOSING
+        c = ensure_cta(c)
     else:
         from make_social_cards import split_title
         t2, dl0 = split_title(t)

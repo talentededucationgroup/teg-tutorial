@@ -1,9 +1,9 @@
-"""AQ-040 r3 - uji anti-dobel & gerbang post_to_buffer.py TANPA jaringan dan TANPA token asli.
+"""AQ-040 r4 - uji anti-dobel & gerbang post_to_buffer.py TANPA jaringan dan TANPA token asli.
 Jalankan: python3 tests/test_post_to_buffer_guard.py
 Mencakup contoh-lawan auditor AQ-040 r2 (AP-R2-01..05): crash/timeout setelah createPost, listing tertunda, URL CDN
 ditulis ulang, runner diganti/crash sebelum commit, paginasi berulang/terpotong, antrean tak terbaca, pause + config rusak,
 identitas produksi, pause berubah di tengah run, instant tanpa QA, CTA X/Threads/Story, respons tanpa post id,
-sukses parsial GraphQL, penolakan pasti, hitungan hasil, rencana belum ter-commit, kegagalan tulis tahan-lama."""
+sukses parsial GraphQL, penolakan pasti (r4: AP-R3-01..05 di bagian akhir), hitungan hasil, rencana belum ter-commit, kegagalan tulis tahan-lama."""
 import datetime, importlib, json, os, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCR = os.path.join(HERE, '..', 'scripts')
@@ -73,17 +73,22 @@ class FakeBuffer:
 
 
 def setup(caption, cfg_extra=None, guid='program:uji-1', media='https://info.talentededucationgroup.com/social/cards/uji.png',
-          verdict='LOLOS', env=PROD_ENV):
+          verdict='LOLOS', env=PROD_ENV, stamp=True):
     d = tempfile.mkdtemp()
     os.makedirs(os.path.join(d, 'data')); os.makedirs(os.path.join(d, 'scripts'))
     cfg = {'enabled': True, 'emergency_pause': False, 'mode': 'queue', 'max_per_run': 5, 'max_age_days': 4,
            'max_queue_per_channel': 9, 'stories': False, 'reels': False,
            'weekly_policy': {'enabled': True, 'mode': 'enforce'}}
     cfg.update(cfg_extra or {})
+    cfg = {k: v for k, v in cfg.items() if v is not None}
     json.dump(cfg, open(os.path.join(d, 'data', 'social-autopost.json'), 'w'))
-    if verdict:
-        json.dump({'items': {guid: {'verdict': verdict, 'checked_at': '2099-01-01T00:00:00+00:00', 'score': 4}}},
-                  open(os.path.join(d, 'data', 'social-review.json'), 'w'))
+    now = datetime.datetime.now(datetime.timezone.utc)
+    W = lambda n, o: json.dump(o, open(os.path.join(d, 'data', n), 'w'))
+    W('social-log.json', {'items': [{'key': guid, 'photo': 'tanpa foto', 'credit': None, 'rendered_at': (now - datetime.timedelta(hours=2)).isoformat()}]})
+    W('social-photos.json', {'items': []}); W('social-approvals.json', {'approved': {}})
+    if media.startswith('https://info.talentededucationgroup.com/'):
+        f = os.path.join(d, media.split('.com/')[1]); os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'wb').write(b'PNG-uji')
+    W('social-review.json', {'items': {guid: {'verdict': verdict, 'checked_at': (now - datetime.timedelta(hours=1)).isoformat(), 'score': 4}} if verdict else {}})
     for k in list(os.environ):
         if k.startswith('GITHUB_') or k.startswith('AUTOPOST_'):
             os.environ.pop(k)
@@ -100,7 +105,7 @@ def setup(caption, cfg_extra=None, guid='program:uji-1', media='https://info.tal
         setattr(PB, n, os.path.join(d, 'data', f))
     item = {'guid': guid, 'title': 'Uji', 'link': 'https://info.talentededucationgroup.com/x',
             'text': caption, 'media': media, 'pub': PB.NOW - datetime.timedelta(hours=1)}
-    PB.feed = lambda name: [dict(item)] if name == 'social-feed.xml' else []
+    PB.feed = lambda name, text=None: [dict(item)] if (name or text) == 'social-feed.xml' else []
 
     class Head:
         status = 200
@@ -109,11 +114,23 @@ def setup(caption, cfg_extra=None, guid='program:uji-1', media='https://info.tal
     PB.urllib.request.urlopen = lambda *a, **k: Head()
     PB.remote_cfg_ok = lambda: (True, 'ok')
     PB.git_plan_committed = lambda: True
+    # 'origin/main' tiruan = direktori uji; rencana dianggap sudah ter-push (berkas outbox sebelum fase kirim)
+    main = {}
+    def fetch(): pass
+    def read_main(p):
+        if p in main: return main[p]
+        if p.endswith('.xml'): return p
+        if p == 'data/buffer-outbox.json': return main.setdefault('_plan', open(os.path.join(d, p)).read())
+        return open(os.path.join(d, p)).read()
+    PB.fetch_main, PB.read_main, PB._main = fetch, read_main, main
+    PB.live_sha = lambda u: PB.local_sha(u)
+    if verdict == 'LOLOS' and stamp:
+        PB.stamp_cli(guid)
     return PB, d
 
 
 def run(PB, crash_after_plan=False):
-    RUN[0] += 1; os.environ['GITHUB_RUN_ID'] = str(RUN[0])
+    RUN[0] += 1; os.environ['GITHUB_RUN_ID'] = str(RUN[0]); PB._main.pop('_plan', None)
     rc1 = PB.main(['plan'])
     if rc1 != 0 or crash_after_plan:
         return rc1, None
@@ -129,6 +146,14 @@ def outbox(d):
 
 def st(d):
     return [v.get('status') for v in outbox(d).values()]
+
+
+def release(PB, d, **kw):
+    k, ob = next(iter(outbox(d).items()))
+    r = {'id': 'rel-1', 'key': k, 'attempt': ob.get('attempt'), 'approved_by': 'pemilik', 'approved_at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'reason': 'dicek manual: tidak ada di Buffer'}
+    r.update(kw)
+    json.dump({'releases': [r]}, open(os.path.join(d, 'data', 'buffer-outbox-release.json'), 'w'))
+    return r
 
 
 CAP = 'Info program uji.\n\n' + CTA + '\nTalented Education Group'
@@ -155,7 +180,7 @@ PB, d = setup(CAP); fb = FakeBuffer(); PB.gql = fb; run(PB, crash_after_plan=Tru
 t('R2-01 rencana tercatat sebelum mutasi (planned)', st(d) == ['planned'] and fb.creates == 0, st(d))
 run(PB)
 t('R2-01 runner crash/diganti sebelum kirim -> karantina (tidak tebak), 0 createPost', fb.creates == 0 and st(d) == ['quarantined'], (fb.creates, st(d)))
-json.dump({'released_keys': list(outbox(d))}, open(os.path.join(d, 'data', 'buffer-outbox-release.json'), 'w')); run(PB); run(PB)
+release(PB, d); run(PB); run(PB)
 t('R2-01 pemilik melepas karantina -> kirim tepat 1x', fb.creates == 1, fb.creates)
 
 PB, d = setup(CAP); fb = FakeBuffer(no_id=True); PB.gql = fb; rc = run(PB)
@@ -212,11 +237,11 @@ PB, d = setup(CAP, {'mode': 'auto_reviewed', 'instant_prefixes': ['program:'], '
 t('R2-04 instant tanpa verdict QA -> 0 createPost', fb.creates == 0, fb.creates)
 PB, d = setup(CAP, {'mode': 'auto_reviewed', 'instant_prefixes': ['program:']}, verdict='REVISI'); fb = FakeBuffer(); PB.gql = fb; run(PB)
 t('R2-04 verdict REVISI -> 0 createPost', fb.creates == 0, fb.creates)
-PB, d = setup(CAP, {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb; run(PB)
+PB, d = setup('Info tanpa CTA baku', {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb; run(PB)
 t('R2-04 X tanpa CTA baku persis -> ditahan', fb.creates == 0, fb.creates)
 PB, d = setup(CAP, {'stories': True}); fb = FakeBuffer(chans=(FB,)); PB.gql = fb
-PB.feed = lambda name: [{'guid': 'program:uji-1', 'title': 'Uji', 'link': 'x', 'text': CAP, 'media': 'https://info.talentededucationgroup.com/s.png',
-                         'pub': PB.NOW - datetime.timedelta(hours=1)}] if name == 'social-feed-story.xml' else []
+PB.feed = lambda name, text=None: [{'guid': 'program:uji-1', 'title': 'Uji', 'link': 'x', 'text': CAP, 'media': 'https://info.talentededucationgroup.com/s.png',
+                         'pub': PB.NOW - datetime.timedelta(hours=1)}] if (name or text) == 'social-feed-story.xml' else []
 run(PB)
 t('R2-04 Story tanpa CTA & tanpa persetujuan pemilik -> ditahan', fb.creates == 0, fb.creates)
 PB, d = setup(CAP, media='https://images.example.com/foto.png'); fb = FakeBuffer(); PB.gql = fb; run(PB)
@@ -239,9 +264,213 @@ os.environ['GITHUB_TOKEN'] = 'ghs_TOKENSECRET123456'
 t('redact: API key, bearer, GITHUB_TOKEN disensor', all(x not in PB.redact('bufkey_SECRET_1234567890 Bearer abcdefghijklmnop ghs_TOKENSECRET123456') for x in ('SECRET_', 'abcdefghijklmnop', 'TOKENSECRET')))
 os.environ.pop('GITHUB_TOKEN')
 wf = open(os.path.join(HERE, '..', '.github', 'workflows', 'updates-feed.yml')).read()
-t('workflow: guard v3, rencana di-commit sebelum kirim, tanpa "|| true" pada autopost', PB.GUARD_VERSION == 3 and wf.count("GUARD_VERSION = 3") == 2
+t('workflow: guard v4, rencana di-commit sebelum kirim, tanpa "|| true" pada autopost', PB.GUARD_VERSION == 4 and wf.count("GUARD_VERSION = 4") == 2
   and 'post_to_buffer.py plan' in wf and 'post_to_buffer.py send' in wf and 'post_to_buffer.py || true' not in wf
   and wf.index('post_to_buffer.py plan') < wf.index('simpan rencana ke git') < wf.index('post_to_buffer.py send')
   and 'vars.AUTOPOST_SEND_GATE' in wf)
+
+# ====================== AQ-040 r4: contoh-lawan auditor r3 (AP-R3-01..05) ======================
+import glob, io, contextlib
+import yaml
+iso = lambda **kw: (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(**kw)).isoformat()
+rj = lambda d, n: json.load(open(os.path.join(d, 'data', n)))
+wj = lambda d, n, o: json.dump(o, open(os.path.join(d, 'data', n), 'w'))
+first = lambda d: next(iter(outbox(d).values()))
+
+# --- AP-R3-01
+PB, d = setup(CAP, {'post_mode': 'now'}); fb = FakeBuffer(reject=True); PB.gql = fb; rc = run(PB)
+t('R3-01 shareNow ditolak -> tepat 1 createPost, tanpa cadangan antrean, failed', fb.creates == 1 and st(d) == ['failed'] and rc[1] == 2, (fb.creates, st(d), rc))
+PB, d = setup(CAP, {'post_mode': 'now', 'max_per_run': 5}); fb = FakeBuffer(chans=(IG, FB)); PB.gql = fb
+calls = []
+PB.remote_cfg_ok = lambda: (calls.append(1) or len(calls) == 1, 'emergency_pause aktif di main'); rc = run(PB)
+t('R3-01 jeda aktif di antara dua kiriman -> kiriman ke-2 tidak terjadi; cek ulang per mutasi', fb.creates == 1 and len(calls) == 2 and sorted(st(d)) == ['not_sent', 'sent'], (fb.creates, len(calls), st(d)))
+src = open(os.path.join(SCR, 'post_to_buffer.py')).read()
+t('R3-01 hanya ada satu pemanggilan createPost di kode', src.count('gql(MUT') == 1, src.count('gql(MUT'))
+PB, d = setup(CAP); fb = FakeBuffer(); real = fb.__call__
+def odd(q, v=None):
+    if 'createPost' in q:
+        fb.creates += 1; return {'createPost': None}
+    return real(q, v)
+PB.gql = odd; rc = run(PB); run(PB)
+t('R3-01 respons tak dikenal -> tidak pasti -> karantina, tetap 1 createPost', fb.creates == 1 and st(d) == ['quarantined'], (fb.creates, st(d)))
+
+
+def between(PB, d, change):
+    """rencana dulu, lalu keadaan berubah, baru fase kirim"""
+    RUN[0] += 1; os.environ['GITHUB_RUN_ID'] = str(RUN[0]); PB._main.pop('_plan', None)
+    r1 = PB.main(['plan']); n = len(outbox(d)); change(); return r1, n, PB.main(['send'])
+
+
+# --- AP-R3-02
+def case(name, change, cfg=None, chans=(IG,), want='not_sent', **kw):
+    PB, d = setup(CAP, cfg, **kw); fb = FakeBuffer(chans=chans); PB.gql = fb
+    rc = between(PB, d, lambda: change(PB, d, fb))
+    t(name, rc[1] == 1 and fb.creates == 0 and st(d) == [want], (rc, fb.creates, outbox(d)))
+def cfgmod(**kw):
+    def f(PB, d, fb):
+        c = rj(d, 'social-autopost.json'); c.update(kw); wj(d, 'social-autopost.json', c)
+    return f
+case('R3-02 semua channel hilang sebelum kirim -> 0 createPost', lambda PB, d, fb: setattr(fb, 'chans', []))
+case('R3-02 channel dijeda di Buffer -> 0', lambda PB, d, fb: setattr(fb, 'chans', [dict(IG, isQueuePaused=True)]))
+case('R3-02 jenis layanan channel berubah -> 0', lambda PB, d, fb: setattr(fb, 'chans', [dict(IG, service='facebook')]))
+for nm, kw in (('services dibatasi', {'services': ['facebook']}), ('do_not_post', {'do_not_post': ['program:uji-1']}), ('jeda darurat', {'emergency_pause': True}),
+               ('enabled dimatikan', {'enabled': False}), ('kebijakan kembali staging', {'weekly_policy': {'enabled': True, 'mode': 'staging'}}), ('dry_run', {'dry_run': True})):
+    case('R3-02 konfigurasi main berubah (' + nm + ') -> 0', lambda PB, d, fb, kw=kw: PB._main.update({'data/social-autopost.json': json.dumps(dict(rj(d, 'social-autopost.json'), **kw))}))
+case('R3-02 antrean channel menjadi penuh -> 0', lambda PB, d, fb: setattr(PB, 'queued_counts', lambda orgs: {IG['id']: 99}))
+case('R3-02 antrean tidak terbaca -> 0', lambda PB, d, fb: setattr(fb, 'qf', True))
+case('R3-02 kuota harian terpakai setelah rencana -> 0', lambda PB, d, fb: wj(d, 'buffer-sent.json', dict(rj(d, 'buffer-sent.json'), daily={PB.NOW.date().isoformat(): {'lain|feed': 8}})))
+case('R3-02 gerbang kebijakan kini menolak -> 0', lambda PB, d, fb: setattr(sys.modules['autopost_policy'], 'gate', lambda *a, **k: (False, 'kuota-minggu-penuh')))
+def other_caption(PB, d, fb):
+    old = PB.feed; PB.feed = lambda n, text=None: [dict(x, text='Isi baru\n' + CTA) for x in old(n, text)]
+case('R3-02 caption di feed berubah setelah rencana -> 0', other_caption)
+case('R3-02 rencana di berkas diubah -> 0', lambda PB, d, fb: (lambda o: (next(iter(o['items'].values()))['plan']['inp'].update(text='disusupi'), wj(d, 'buffer-outbox.json', o)))(rj(d, 'buffer-outbox.json')))
+case('R3-02 rencana di main berbeda -> 0', lambda PB, d, fb: PB._main.update({'data/buffer-outbox.json': '{"items":{}}'}))
+def nomain(PB, d, fb):
+    def f(): raise OSError('jaringan')
+    PB.fetch_main = f
+case('R3-02 main tidak terbaca -> 0', nomain)
+case('R3-02 gerbang ditutup setelah rencana -> 0 (fase kirim dry run)', lambda PB, d, fb: os.environ.pop('AUTOPOST_SEND_GATE'), want='planned')
+case('R3-02 konten sudah tampil di Buffer sebelum kirim -> tidak dikirim lagi, dihitung sent',
+     lambda PB, d, fb: fb.posts.append({'id': 'x9', 'channelId': IG['id'], 'text': CAP, 'createdAt': PB.NOW.isoformat()}), want='sent')
+
+# --- AP-R3-03
+def qa(name, mut, cfg=None, n=0, **kw):
+    PB, d = setup(CAP, cfg, **kw); fb = FakeBuffer(); PB.gql = fb; mut(PB, d); run(PB)
+    t(name, fb.creates == n, (fb.creates, outbox(d)))
+def rvmod(**kw):
+    def f(PB, d):
+        r = rj(d, 'social-review.json'); r['items']['program:uji-1'].update(kw); wj(d, 'social-review.json', r)
+    return f
+def logmod(**kw):
+    def f(PB, d):
+        r = rj(d, 'social-log.json'); r['items'][0].update(kw); wj(d, 'social-log.json', r)
+    return f
+qa('R3-03 kontrol: QA sah & terikat isi -> 1 kiriman', lambda PB, d: None, n=1)
+qa('R3-03 LOLOS tahun 2000 tanpa metadata render (contoh auditor) -> 0', lambda PB, d: (rvmod(checked_at='2000-01-01T00:00:00+00:00')(PB, d), wj(d, 'social-log.json', {'items': []})))
+qa('R3-03 LOLOS tahun 2000, render ada -> 0', rvmod(checked_at='2000-01-01T00:00:00+00:00'))
+qa('R3-03 checked_at masa depan (2099) -> 0', rvmod(checked_at='2099-01-01T00:00:00+00:00'))
+qa('R3-03 checked_at tanpa zona waktu -> 0', rvmod(checked_at='2026-12-16T09:00:00'))
+qa('R3-03 checked_at rusak -> 0', rvmod(checked_at='kemarin'))
+qa('R3-03 render tidak tercatat -> 0', logmod(rendered_at=None))
+qa('R3-03 render masa depan -> 0', logmod(rendered_at=iso(days=2)))
+qa('R3-03 render ulang setelah QA -> 0', logmod(rendered_at=iso(minutes=-5)))
+qa('R3-03 LOLOS tanpa stempel isi (putusan lama per guid) -> 0', lambda PB, d: None, stamp=False)
+qa('R3-03 caption berubah setelah QA -> 0', lambda PB, d: other_caption(PB, d, None))
+qa('R3-03 byte gambar berubah setelah QA -> 0', lambda PB, d: open(os.path.join(d, 'social/cards/uji.png'), 'wb').write(b'gambar lain'))
+qa('R3-03 situs menyajikan gambar lama/berbeda -> 0', lambda PB, d: setattr(PB, 'live_sha', lambda u: 'beda'))
+qa('R3-03 berkas gambar hilang -> 0', lambda PB, d: os.remove(os.path.join(d, 'social/cards/uji.png')))
+qa('R3-03 lisensi: foto brosur kampus tanpa izin tercatat -> 0', logmod(photo='Foto: Kampus X (brosur resmi)', credit='Foto: Kampus X (brosur resmi)'))
+PB, d = setup(CAP)
+L = lambda c, ph=(): PB.license_of('g', [{'key': 'g', 'photo': c, 'credit': None if c == 'tanpa foto' else c}], ph)
+t('R3-03 lisensi: CC BY/CC0 Commons, foto Talented, grafis sendiri sah; NC, tanpa lisensi, foto diblokir tidak',
+  L('Foto: A / Wikimedia Commons, CC BY 2.0') and L('Foto: A / Wikimedia Commons, CC0') and L('Foto: Talented Umum') and L('tanpa foto')
+  and not L('Foto: A / Wikimedia Commons, CC BY-NC 2.0') and not L('Foto: A') and not L('')
+  and not L('Foto: A / Wikimedia Commons, CC BY 2.0', [{'author': 'A', 'blocked': True}]) and PB.license_of('tak-ada', [], []) is None)
+PB, d = setup(CAP, stamp=False); rvmod(verdict='REVISI')(PB, d)
+t('R3-03 stempel QA menolak putusan bukan LOLOS', PB.stamp_cli('program:uji-1') == 1 and 'approved' not in rj(d, 'social-review.json')['items']['program:uji-1'])
+ALL = [dict(IG, service=s) for s in PB.SERVICES]
+long_ = {'guid': 'g', 'title': '🎓 ' + 'Judul panjang sekali ' * 20, 'link': 'https://pricelist.talentededucationgroup.com/?tab=news&utm_source=social', 'media': 'https://info.talentededucationgroup.com/a.png',
+         'text': ('Paragraf isi panjang.\n' * 400) + CTA + '\nTalented Education Group\n#Tag'}
+lim = {'twitter': 280, 'threads': 280, 'google': 1490, 'tiktok': 2000, 'youtube': 4900}
+bad = []
+for kind in ('feed', 'reel'):
+    for ch in ALL:
+        inp = PB.build(kind, ch, long_, {'_draft': False})
+        if inp and (not PB.cta_ok(kind, ch['service'], inp, {}) or len(inp['text']) > lim.get(ch['service'], 10**9)):
+            bad.append((kind, ch['service'], len(inp['text'])))
+t('R3-03 CTA persis & batas panjang di semua platform (caption sangat panjang)', not bad, bad)
+x = PB.x_text(long_)
+t('R3-03 X: link utuh + CTA baris sendiri, <= 280', long_['link'] in x.split('\n') and x.split('\n')[-1] == CTA and len(x) <= 280, x)
+PB, d = setup(CAP, {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb; run(PB)
+t('R3-03 X dengan caption ber-CTA -> terkirim 1x, teks memuat CTA', fb.creates == 1 and CTA in fb.posts[0]['text'].split('\n')[-1], fb.posts)
+import build_updates as BU
+old_close = 'Isi.\n\nTalented Education Group | PT. Pilar Pendidikan Internasional\nGuiding Futures, Creating Opportunities.'
+r_ = BU.ensure_cta(old_close).split('\n')
+t('R3-03 generator: caption berpenutup lama mendapat 1 baris CTA tepat di atas penutup, idempoten', r_.count(CTA) == 1 and r_[r_.index(CTA) + 1].startswith('Talented Education Group |')
+  and BU.ensure_cta('\n'.join(r_)) == '\n'.join(r_) and BU.CLOSING.split('\n')[0] == CTA, r_)
+
+# --- AP-R3-04
+W = yaml.safe_load(wf); jobs = W['jobs']
+raw = {p: open(p).read() for p in glob.glob(os.path.join(HERE, '..', '.github', 'workflows', '*.yml'))}
+t('R3-04 tidak ada workflow yang memakai rahasia repo lama BUFFER_API_KEY', not [p for p, s_ in raw.items() if 'secrets.BUFFER_API_KEY ' in s_ or 'secrets.BUFFER_API_KEY}' in s_])
+t('R3-04 job riset/feed tanpa kunci Buffer; kunci hanya di job ber-environment', 'BUFFER' not in json.dumps(jobs['build']) and all(
+  j.get('environment') == 'autopost-production' and "refs/heads/main" in str(j.get('if'))
+  for p in raw for j in yaml.safe_load(raw[p])['jobs'].values() if 'BUFFER_API_KEY_AUTOPOST' in json.dumps(j)))
+t('R3-04 job autopost terpisah, setelah build, satu per satu', jobs['autopost']['needs'] == 'build' and jobs['autopost']['concurrency']['cancel-in-progress'] is False)
+PB, d = setup(CAP); fb = FakeBuffer(); PB.gql = fb; PB.KEY = ''; run(PB)
+t('R3-04 tanpa kunci (rahasia lama dihapus / rollback workflow lama) -> 0 createPost', fb.creates == 0 and not outbox(d))
+
+# --- AP-R3-05
+def quarantine():
+    PB, d = setup(CAP); fb = FakeBuffer(amb=1); PB.gql = fb; run(PB); fb.posts.clear(); run(PB); return PB, d, fb
+PB, d, fb = quarantine(); a1 = first(d)['attempt']
+r1 = release(PB, d); fb.amb = 1; run(PB); run_after = fb.creates; fb.posts.clear(); run(PB); run(PB)
+t('R3-05 pelepasan sekali pakai: upaya ke-2 yang tidak pasti TIDAK ikut terlepas', run_after == 2 and fb.creates == 2 and st(d) == ['quarantined'] and first(d)['attempt'] != a1, (run_after, fb.creates, st(d)))
+used = rj(d, 'buffer-outbox.json')['consumed_releases']
+t('R3-05 jejak pelepasan tersimpan (id, upaya, oleh, alasan)', used.get('rel-1', {}).get('ref', '').endswith(a1) and used['rel-1']['approved_by'] == 'pemilik', used)
+release(PB, d, id='rel-1'); run(PB)
+t('R3-05 id pelepasan yang sama untuk upaya baru -> ditolak', fb.creates == 2 and st(d) == ['quarantined'], (fb.creates, st(d)))
+for nm, kw in (('upaya salah', {'attempt': 'x'}), ('kunci salah', {'key': 'x'}), ('tanpa pemberi izin', {'approved_by': ''}), ('tanpa alasan', {'reason': None}),
+               ('waktu sebelum upaya', {'approved_at': '2026-01-01T00:00:00+00:00'}), ('waktu masa depan', {'approved_at': '2099-01-01T00:00:00+00:00'})):
+    PB, d, fb = quarantine(); release(PB, d, **kw); run(PB)
+    t('R3-05 pelepasan tidak sah (' + nm + ') -> tetap karantina', fb.creates == 1 and st(d) == ['quarantined'], (fb.creates, st(d)))
+PB, d, fb = quarantine(); json.dump({'released_keys': list(outbox(d))}, open(os.path.join(d, 'data', 'buffer-outbox-release.json'), 'w')); run(PB)
+t('R3-05 format lama released_keys (dapat dipakai berulang) diabaikan', fb.creates == 1 and st(d) == ['quarantined'])
+# crash setelah mutasi diterima, sebelum status tersimpan -> rekonsiliasi membukukan kuota sebelum rencana baru
+PB, d = setup(CAP, {'daily_caps_by_kind': {'feed': {'instagram': 1}}}); fb = FakeBuffer(); PB.gql = fb; o_ap = PB.apply_book
+def crash(*a, **k): raise KeyboardInterrupt('runner mati')
+PB.apply_book = crash
+try: run(PB)
+except KeyboardInterrupt: pass
+PB.apply_book = o_ap
+t('R3-05 crash setelah diterima: mutasi 1, belum dibukukan', fb.creates == 1 and not rj(d, 'buffer-sent.json').get('daily'), rj(d, 'buffer-sent.json'))
+old = PB.feed; PB.feed = lambda n, text=None: old(n, text) + [dict(x, guid='program:uji-2', title='Lain', text='Konten lain\n' + CTA) for x in old(n, text)]
+lg = rj(d, 'social-log.json'); lg['items'].append(dict(lg['items'][0], key='program:uji-2')); wj(d, 'social-log.json', lg)
+rv = rj(d, 'social-review.json'); rv['items']['program:uji-2'] = {k: v for k, v in rv['items']['program:uji-1'].items() if k != 'approved'}; wj(d, 'social-review.json', rv); PB.stamp_cli('program:uji-2')
+run(PB); s1 = rj(d, 'buffer-sent.json'); run(PB); s2 = rj(d, 'buffer-sent.json')
+t('R3-05 kuota harian terisi dari rekonsiliasi -> konten lain tidak melampaui batas 1/hari', fb.creates == 1 and sum(sum(v.values()) for v in s1['daily'].values()) == 1, (fb.creates, s1))
+t('R3-05 pembukuan idempoten', s1['daily'] == s2['daily'] and s1['weekly_posts'] == s2['weekly_posts'] and len(s2['sent']) == 1, (s1, s2))
+PB, d = setup(CAP, {'daily_caps_by_kind': {'feed': {'instagram': 1}}}); fb = FakeBuffer(amb=1); PB.gql = fb; run(PB)
+t('R3-05 status tidak pasti hari ini memakan kuota', len(PB.uncertain_today(PB.load_outbox())) == 1)
+PB, d = setup(CAP); fb = FakeBuffer(amb=1); PB.gql = fb; run(PB)
+y = PB.NOW - datetime.timedelta(days=1); fb.posts[0]['createdAt'] = y.isoformat(); run(PB)
+t('R3-05 rekonsiliasi memakai tanggal diterima, bukan tanggal run', list(rj(d, 'buffer-sent.json')['daily']) == [y.date().isoformat()], rj(d, 'buffer-sent.json')['daily'])
+ob = {'status': 'sent'}
+try: PB.set_status(ob, 'planned'); back = True
+except PB.FailClosed: back = False
+t('R3-05 status monoton: sent tidak bisa mundur', not back and ob['status'] == 'sent')
+
+
+# --- tiap lapis diuji sendiri (mutan: satu lapis dicabut = uji gagal)
+def why(name, change, reason):
+    PB, d = setup(CAP); fb = FakeBuffer(); PB.gql = fb; between(PB, d, lambda: change(PB, d, fb))
+    t(name, fb.creates == 0 and reason in str(first(d).get('reason')), (fb.creates, first(d).get('reason')))
+why('lapis: konfigurasi lain berubah -> berhenti', lambda PB, d, fb: PB._main.update({'data/social-autopost.json': json.dumps(dict(rj(d, 'social-autopost.json'), max_age_days=5))}), 'konfigurasi main berubah')
+why('lapis: rencana lokal disusupi -> berhenti', lambda PB, d, fb: (lambda o: (next(iter(o['items'].values()))['plan']['inp'].update(text='disusupi'), wj(d, 'buffer-outbox.json', o)))(rj(d, 'buffer-outbox.json')), 'rencana berubah')
+why('lapis: QA dicabut setelah rencana -> 0', lambda PB, d, fb: rvmod(verdict='TOLAK')(PB, d), 'qa_bukan_lolos')
+why('lapis: situs menyajikan media lain saat kirim -> 0', lambda PB, d, fb: setattr(PB, 'live_sha', lambda u: 'beda'), 'media di situs berbeda')
+PB, d = setup(CAP); fb = FakeBuffer(); PB.gql = fb; PB.live_sha = lambda u: None; run(PB)
+t('lapis: media situs tak terverifikasi -> tidak masuk rencana', not outbox(d), outbox(d))
+PB, d = setup(CAP); inp_ = {'text': CAP, 'assets': []}; sh_ = PB.approval_sha('g', 'feed', 'x', 't', 'l', inp_, 'm', 'lic')
+q_ = lambda chk, ren: PB.qa_issue({'verdict': 'LOLOS', 'checked_at': chk, 'approved': {'feed|x': sh_}}, ren, 'g', 'feed', 'x', 't', 'l', inp_, 'm', 'lic')
+t('lapis: qa_issue menolak putusan lebih lama dari render', q_(iso(hours=-1), iso(hours=-2)) is None and q_(iso(hours=-2), iso(hours=-1)) == 'qa_basi')
+fb = FakeBuffer(); PB.gql = fb; run(PB); sn = rj(d, 'buffer-sent.json'); n0 = json.dumps(sn['daily']); it_ = first(d)['plan']
+t('lapis: pembukuan kunci yang sama dua kali = sekali', PB.apply_book(sn, sys.modules['autopost_policy'], {}, {}, {}, it_, it_['sv']) == 0 and json.dumps(sn['daily']) == n0, sn['daily'])
+
+# --- git nyata (repo lokal sementara): pembacaan main & bukti rencana ter-push, tanpa jaringan
+import subprocess, shutil
+g = tempfile.mkdtemp(); G = lambda *a, cwd=g: subprocess.run(['git', '-c', 'user.name=u', '-c', 'user.email=u@x', *a], cwd=cwd, check=True, capture_output=True)
+G('init', '-q', '--bare', '-b', 'main', 'o.git'); G('clone', '-q', 'o.git', 'a'); G('clone', '-q', 'o.git', 'b')
+A_, B_ = os.path.join(g, 'a'), os.path.join(g, 'b')
+os.makedirs(os.path.join(A_, 'data')); wj(A_, 'buffer-outbox.json', {'v': 1}); G('add', '-A', cwd=A_); G('commit', '-qm', '1', cwd=A_); G('push', '-q', 'origin', 'HEAD:main', cwd=A_)
+for k in list(os.environ):
+    if k.startswith('GITHUB_') or k.startswith('AUTOPOST_'): os.environ.pop(k)
+PB = importlib.reload(sys.modules['post_to_buffer']); PB.ROOT = A_
+c1 = PB.git_plan_committed(); wj(A_, 'buffer-outbox.json', {'v': 2}); c2 = PB.git_plan_committed()
+G('fetch', '-q', cwd=B_); G('checkout', '-q', '-B', 'main', 'origin/main', cwd=B_); wj(B_, 'buffer-outbox.json', {'v': 3}); G('commit', '-qam', '3', cwd=B_); G('push', '-q', 'origin', 'HEAD:main', cwd=B_)
+PB.fetch_main(); t('R3-02 git nyata: rencana belum ter-push terdeteksi; perubahan main dari run lain terbaca', c1 and not c2 and json.loads(PB.read_main('data/buffer-outbox.json')) == {'v': 3}, (c1, c2))
+try: PB.read_main('data/tidak-ada.json'); miss = False
+except Exception: miss = True
+t('R3-02 git nyata: berkas hilang di main = exception (berhenti)', miss); shutil.rmtree(g)
 
 ok = sum(R); print(f'\nHASIL: {ok}/{len(R)} PASS'); sys.exit(0 if ok == len(R) else 1)

@@ -10,6 +10,8 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-24.04
+    environment: autopost-production  # key Buffer hanya ada di environment ini (main saja)
+    if: github.ref == 'refs/heads/main'
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5

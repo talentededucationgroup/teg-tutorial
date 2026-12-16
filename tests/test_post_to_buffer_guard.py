@@ -456,19 +456,21 @@ q_ = lambda chk, ren: PB.qa_issue({'verdict': 'LOLOS', 'checked_at': chk, 'appro
 t('lapis: qa_issue menolak putusan lebih lama dari render', q_(iso(hours=-1), iso(hours=-2)) is None and q_(iso(hours=-2), iso(hours=-1)) == 'qa_basi')
 fb = FakeBuffer(); PB.gql = fb; run(PB); sn = rj(d, 'buffer-sent.json'); n0 = json.dumps(sn['daily']); it_ = first(d)['plan']
 t('lapis: pembukuan kunci yang sama dua kali = sekali', PB.apply_book(sn, sys.modules['autopost_policy'], {}, {}, {}, it_, it_['sv']) == 0 and json.dumps(sn['daily']) == n0, sn['daily'])
+t('lapis: QA lebih tua dari batas umur ditolak; batas tidak sah = ditolak', q_(iso(hours=-73), iso(hours=-74)) == 'qa_kedaluwarsa'
+  and PB.qa_issue({'verdict': 'LOLOS', 'checked_at': iso(hours=-1)}, iso(hours=-2), 'g', 'feed', 'x', 't', 'l', inp_, 'm', 'lic', 'abc') == 'qa_kedaluwarsa')
 
 # --- git nyata (repo lokal sementara): pembacaan main & bukti rencana ter-push, tanpa jaringan
 import subprocess, shutil
 g = tempfile.mkdtemp(); G = lambda *a, cwd=g: subprocess.run(['git', '-c', 'user.name=u', '-c', 'user.email=u@x', *a], cwd=cwd, check=True, capture_output=True)
 G('init', '-q', '--bare', '-b', 'main', 'o.git'); G('clone', '-q', 'o.git', 'a'); G('clone', '-q', 'o.git', 'b')
 A_, B_ = os.path.join(g, 'a'), os.path.join(g, 'b')
-os.makedirs(os.path.join(A_, 'data')); wj(A_, 'buffer-outbox.json', {'v': 1}); G('add', '-A', cwd=A_); G('commit', '-qm', '1', cwd=A_); G('push', '-q', 'origin', 'HEAD:main', cwd=A_)
+os.makedirs(os.path.join(A_, 'data')); wj(A_, 'buffer-outbox.json', {'v': 1}); os.makedirs(os.path.join(A_, 'scripts')); open(os.path.join(A_, 'scripts', 'post_to_buffer.py'), 'w').write('v4'); G('add', '-A', cwd=A_); G('commit', '-qm', '1', cwd=A_); G('push', '-q', 'origin', 'HEAD:main', cwd=A_)
 for k in list(os.environ):
     if k.startswith('GITHUB_') or k.startswith('AUTOPOST_'): os.environ.pop(k)
 PB = importlib.reload(sys.modules['post_to_buffer']); PB.ROOT = A_
-c1 = PB.git_plan_committed(); wj(A_, 'buffer-outbox.json', {'v': 2}); c2 = PB.git_plan_committed()
+c1 = PB.git_plan_committed(); wj(A_, 'buffer-outbox.json', {'v': 2}); c2 = PB.git_plan_committed(); wj(A_, 'buffer-outbox.json', {'v': 1}); open(os.path.join(A_, 'scripts', 'post_to_buffer.py'), 'w').write('lama'); c3 = PB.git_plan_committed()
 G('fetch', '-q', cwd=B_); G('checkout', '-q', '-B', 'main', 'origin/main', cwd=B_); wj(B_, 'buffer-outbox.json', {'v': 3}); G('commit', '-qam', '3', cwd=B_); G('push', '-q', 'origin', 'HEAD:main', cwd=B_)
-PB.fetch_main(); t('R3-02 git nyata: rencana belum ter-push terdeteksi; perubahan main dari run lain terbaca', c1 and not c2 and json.loads(PB.read_main('data/buffer-outbox.json')) == {'v': 3}, (c1, c2))
+PB.fetch_main(); t('R3-02 git nyata: rencana belum ter-push terdeteksi; perubahan main dari run lain terbaca', c1 and not c2 and not c3 and json.loads(PB.read_main('data/buffer-outbox.json')) == {'v': 3}, (c1, c2))
 try: PB.read_main('data/tidak-ada.json'); miss = False
 except Exception: miss = True
 t('R3-02 git nyata: berkas hilang di main = exception (berhenti)', miss); shutil.rmtree(g)

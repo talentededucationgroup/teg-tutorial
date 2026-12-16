@@ -487,7 +487,7 @@ def approval_sha(guid, kind, sv, title, link, inp, media_sha, lic):
                     "assets": inp.get('assets'), "metadata": inp.get('metadata'), "media_sha256": media_sha, "license": lic})
 
 
-def qa_issue(rv, rendered_at, guid, kind, sv, title, link, inp, media_sha, lic):
+def qa_issue(rv, rendered_at, guid, kind, sv, title, link, inp, media_sha, lic, max_h=72):
     """None bila putusan QA masih berlaku untuk isi PERSIS ini; selain itu alasan ditahan"""
     if not isinstance(rv, dict) or rv.get('verdict') != 'LOLOS':
         return 'qa_bukan_lolos'
@@ -498,6 +498,8 @@ def qa_issue(rv, rendered_at, guid, kind, sv, title, link, inp, media_sha, lic):
         return 'render_tidak_tercatat'
     if chk < ren:
         return 'qa_basi'
+    if not isinstance(max_h, (int, float)) or chk < NOW - datetime.timedelta(hours=max_h):
+        return 'qa_kedaluwarsa'
     if not media_sha:
         return 'media_tidak_terbaca'
     if not lic:
@@ -821,7 +823,7 @@ def select(cfg, pol, AP, wl, approvals, manual, meta, reserved, sent, chans, que
             if mu not in media_cache:
                 ls = local_sha(mu)
                 media_cache[mu] = ls if ls and live_sha(mu) == ls else None  # byte di situs harus sama dengan yang diperiksa
-            qi = qa_issue(rv, ra, i['guid'], kind, sv, i['title'], i['link'], inp, media_cache[mu], license_of(i['guid'], log_items, photos))
+            qi = qa_issue(rv, ra, i['guid'], kind, sv, i['title'], i['link'], inp, media_cache[mu], license_of(i['guid'], log_items, photos), cfg.get('qa_max_age_hours', 72))
             if qi:
                 skipped[qi] = skipped.get(qi, 0) + 1
                 if qi == 'qa_bukan_untuk_isi_ini' or qi.startswith('qa_'):
@@ -868,12 +870,15 @@ def common(phase):
     return cfg, bool(why), '; '.join(why)
 
 
+IMMUTABLE_AT_SEND = ('data/buffer-outbox.json', 'scripts/post_to_buffer.py', 'scripts/autopost_policy.py', 'data/social-autopost.json')
+
+
 def git_plan_committed():
-    """rencana harus sudah tersimpan di origin/main (tahan crash/runner baru) sebelum mutasi apa pun"""
+    """rencana harus sudah tersimpan di origin/main sebelum mutasi apa pun, dan skrip + kebijakan + config yang berjalan = origin/main"""
     import subprocess
     try:
         subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT, check=True, timeout=60)
-        r = subprocess.run(['git', 'diff', '--quiet', 'origin/main', '--', 'data/buffer-outbox.json'], cwd=ROOT, timeout=30)
+        r = subprocess.run(['git', 'diff', '--quiet', 'origin/main', '--', *IMMUTABLE_AT_SEND], cwd=ROOT, timeout=30)
         return r.returncode == 0
     except Exception:
         return False
@@ -968,7 +973,7 @@ def preflight(k, ob, cfg0, outbox, sent, AP, wl, manual, meta, sp_items):
     if not ms or live_sha(asset_url(it['inp'])) != ms:
         return 'hold', 'media di situs berbeda dari yang diperiksa', None
     ra = next((r.get('rendered_at') for r in reversed(log_items) if isinstance(r, dict) and r.get('key') == guid), None)
-    qi = qa_issue(rv, ra, guid, kind, sv, it['item']['title'], it['item']['link'], it['inp'], ms, license_of(guid, log_items, photos))
+    qi = qa_issue(rv, ra, guid, kind, sv, it['item']['title'], it['item']['link'], it['inp'], ms, license_of(guid, log_items, photos), cfg.get('qa_max_age_hours', 72))
     if qi:
         return 'hold', qi, None
     ok, why_c = remote_cfg_ok()  # pembacaan terakhir, sedekat mungkin dengan mutasi

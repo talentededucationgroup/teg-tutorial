@@ -1,7 +1,7 @@
 {
  "note": "Pengaturan posting otomatis ke Buffer (dibaca scripts/post_to_buffer.py). mode 'draft' = masuk Buffer > Drafts untuk disetujui pemilik; 'queue' = langsung masuk antrean & tayang sesuai jadwal Buffer.",
  "enabled": true,
- "emergency_pause": false,
+ "emergency_pause": true,
  "emergency_pause_note": "MKT-17: true = STOP semua kiriman ke Buffer (berlaku di production, apa pun mode kebijakan).",
  "weekly_policy": {
   "enabled": false,

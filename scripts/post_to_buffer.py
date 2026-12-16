@@ -269,8 +269,10 @@ def svc(s):
 
 
 def x_text(i):
-    t = re.sub(r'^[^\w]+', '', i['title'])[:200]
-    return f"{t} {i['link']}"[:280]
+    """X/Threads: judul + link + baris CTA baku persis (AQ-040); judul dipotong agar total <= 280"""
+    tail = f" {i['link']}\n{CTA_LINE}"
+    t = re.sub(r'^[^\w]+', '', i['title'])[:max(20, 280 - len(tail))]
+    return (t + tail)[-280:] if len(t + tail) > 280 else t + tail
 
 
 def no_hashtags(t):

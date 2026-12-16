@@ -434,4 +434,11 @@ PB, d = setup(CAP); fb = FakeBuffer(); PB.gql = fb; run(PB)
 ob = json.load(open(os.path.join(d, 'data', 'buffer-outbox.json'))); v0 = next(iter(ob['items'].values()))
 t('R3-05 kiriman normal: booked sekali + cfg_sha/plan_sha tersimpan', v0.get('booked') is True and len(v0.get('cfg_sha') or '') == 64 and len(v0.get('plan_sha') or '') == 64, v0)
 
+# --- CTA generator (residu r3: caption produksi tanpa CTA baku)
+PB, d = setup(CAP)
+xt = PB.x_text({'title': '🎓 ' + 'Judul sangat panjang ' * 30, 'link': 'https://info.talentededucationgroup.com/blog/x/?utm_source=social'})
+t('CTA: teks X/Threads <= 280 dan baris terakhir = CTA baku persis', len(xt) <= 280 and xt.split('\n')[-1] == PB.CTA_LINE, (len(xt), xt[-80:]))
+bu = open(os.path.join(HERE, '..', 'scripts', 'build_updates.py'), encoding='utf-8').read()
+t('CTA: build_updates menambah CTA baku ke caption lama yang belum memuatnya', 'elif CTA_LINE not in' in bu and 'CLOSING = (CTA_LINE' in bu)
+
 ok = sum(R); print(f'\nHASIL: {ok}/{len(R)} PASS'); sys.exit(0 if ok == len(R) else 1)

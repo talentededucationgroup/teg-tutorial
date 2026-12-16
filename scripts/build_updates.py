@@ -265,7 +265,8 @@ def main():
     print(f"new entries: {len(new)}; feed size: {len(items)}; pending push: {len(state.get('pending', []))}")
 
 
-CLOSING = ("Download app Talented: pricelist.talentededucationgroup.com\n"
+CTA_LINE = "Download app Talented: pricelist.talentededucationgroup.com"
+CLOSING = (CTA_LINE + "\n"
            "Talented Education Group | PT. Pilar Pendidikan Internasional\n"
            "Guiding Futures, Creating Opportunities.\n"
            "talentededucationgroup.com · S&K berlaku.\n"
@@ -296,6 +297,8 @@ def caption(e, t):
         c = e['caption'].strip()
         if 'Guiding Futures, Creating Opportunities.' not in c:
             c += '\n\n' + CLOSING
+        elif CTA_LINE not in [l.strip() for l in c.split('\n')]:
+            c += '\n\n' + CTA_LINE  # AQ-040: CTA baku wajib satu baris persis di setiap caption
     else:
         from make_social_cards import split_title
         t2, dl0 = split_title(t)

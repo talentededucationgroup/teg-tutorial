@@ -245,8 +245,12 @@ PB, d = setup(CAP, {'mode': 'auto_reviewed', 'instant_prefixes': ['program:'], '
 t('R2-04 instant tanpa verdict QA -> 0 createPost', fb.creates == 0, fb.creates)
 PB, d = setup(CAP, {'mode': 'auto_reviewed', 'instant_prefixes': ['program:']}, verdict='REVISI'); fb = FakeBuffer(); PB.gql = fb; run(PB)
 t('R2-04 verdict REVISI -> 0 createPost', fb.creates == 0, fb.creates)
-PB, d = setup(CAP, {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb; run(PB)
+PB, d = setup(CAP, {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb
+PB.x_text = lambda i: f"{i['title']} {i['link']}"  # generator lama tanpa CTA: gerbang tetap menahan
+run(PB)
 t('R2-04 X tanpa CTA baku persis -> ditahan', fb.creates == 0, fb.creates)
+PB, d = setup(CAP, {'services': ['twitter']}); fb = FakeBuffer(chans=(XC,)); PB.gql = fb; run(PB)
+t('R2-04 X dengan generator baru (CTA baku) -> lolos gerbang CTA, 1 createPost', fb.creates == 1, fb.creates)
 PB, d = setup(CAP, {'stories': True}); fb = FakeBuffer(chans=(FB,)); PB.gql = fb
 PB.feed = lambda name: [{'guid': 'program:uji-1', 'title': 'Uji', 'link': 'x', 'text': CAP, 'media': 'https://info.talentededucationgroup.com/s.png',
                          'pub': PB.NOW - datetime.timedelta(hours=1)}] if name == 'social-feed-story.xml' else []

@@ -339,7 +339,7 @@ def caption(e, t):
                     "tanya tim Talented, gratis.")
             sm = ' '.join(str((e.get('facts') or {}).get('summary') or '').split())
             if sm:  # ringkasan fakta dari news.json supaya caption tidak kosong isi (24/11/2026)
-                body = (sm if len(sm) <= 600 else sm[:600].rsplit(' ', 1)[0] + '...') + '\n\n' + body
+                body = _sentences(sm, 800) + '\n\n' + body
         elif k == 'accommodation':
             op = f"{t2}, lengkap dengan kisaran harga per minggu. Cek di {LT}"
             body = "Pilih yang dekat kampus dan cek dulu bond serta minimum stay. Jangan transfer uang sebelum lihat kamar atau kontrak resmi."
@@ -377,6 +377,23 @@ def caption(e, t):
         c += '\n' + cr
     return c
 
+
+
+def _sentences(text, n):
+    """Potong ringkasan di akhir KALIMAT utuh (16/12/2026: caption HC 791 terpotong 'cek GOV.UK sebelum...').
+    Kalimat yang tidak muat dibuang seluruhnya; bila kalimat pertama saja sudah > n, potong di kata + '...'."""
+    text = ' '.join(str(text or '').split())
+    if len(text) <= n:
+        return text
+    import re as _re
+    parts = _re.split(r'(?<=[.!?])\s+', text)
+    out = ''
+    for p in parts:
+        cand = (out + ' ' + p).strip()
+        if len(cand) > n:
+            break
+        out = cand
+    return out or text[:n].rsplit(' ', 1)[0] + '...'
 
 def write_rss(items):
     """social-feed.xml: RSS for auto-posting tools (IFTTT/Zapier -> Buffer -> FB/IG/X/LinkedIn/Google Business).

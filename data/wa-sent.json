@@ -187,6 +187,12 @@
     "site:2026-12-15:site-09",
     "trust:2026-12-15",
     "mix:2026-12-15:testi",
-    "scholarship:jp-mext-japanese-studies-teacher-training|open"
+    "scholarship:jp-mext-japanese-studies-teacher-training|open",
+    "mix:2026-12-16:info",
+    "scholarship:uk-warwick-great-scholarship-indonesia-2027|open",
+    "scholarship:uk-brunel-great-scholarship-2027|open",
+    "scholarship:uk-portsmouth-great-scholarship-indonesia-2027|open",
+    "scholarship:uk-exeter-undergraduate-indonesia-2027|open",
+    "scholarship:uk-exeter-postgraduate-taught-indonesia-2027|open"
   ]
 }

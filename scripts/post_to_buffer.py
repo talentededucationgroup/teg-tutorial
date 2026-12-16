@@ -4,13 +4,16 @@ Needs GitHub secret BUFFER_API_KEY (created by the owner at https://publish.buff
 Settings: data/social-autopost.json  (mode "draft" = lands in Buffer Drafts for approval, "queue" = Buffer queue).
 State: data/buffer-sent.json (what was already sent, per channel). No personal data. Never raises."""
 import hashlib
-import json, os, re, sys, datetime, email.utils, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, datetime, email.utils, urllib.request, urllib.error, xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = 'https://api.buffer.com'
 KEY = os.environ.get('BUFFER_API_KEY', '').strip()
 CFG_P = os.path.join(ROOT, 'data', 'social-autopost.json')
 SENT_P = os.path.join(ROOT, 'data', 'buffer-sent.json')
+OUTBOX_P = os.path.join(ROOT, 'data', 'buffer-outbox.json')
+GUARD_VERSION = 2  # AQ-040 r2: outbox idempotency + rekonsiliasi upstream + dry-run staging + CTA persis
+CTA_LINE = 'Download app Talented: pricelist.talentededucationgroup.com'
 NOW = datetime.datetime.now(datetime.timezone.utc)
 
 
@@ -21,13 +24,101 @@ def load(p, d):
         return d
 
 
+def save_json(p, obj, indent=0):
+    """tulis atomik (tmp + rename): file status tidak pernah setengah tertulis"""
+    tmp = p + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(obj, f, ensure_ascii=False, indent=indent)
+    os.replace(tmp, p)
+
+
+def redact(t):
+    t = str(t)
+    for sec in (KEY, os.environ.get('OPENAI_API_KEY', '').strip()):
+        if sec and len(sec) >= 8:
+            t = t.replace(sec, '[REDACTED]')
+    return re.sub(r'(?i)bearer\s+[a-z0-9._\-]{8,}', 'Bearer [REDACTED]', t)
+
+
+class Ambiguous(Exception):
+    """permintaan mungkin sudah diterima Buffer (timeout/putus koneksi/respons rusak) - JANGAN dikirim ulang tanpa rekonsiliasi"""
+
+
+def norm_text(t):
+    return re.sub(r'\s+', ' ', str(t or '')).strip()
+
+
+def fingerprint(channel_id, text, media):
+    """kunci unik konten+channel: channel | teks dinormalisasi | URL media pertama"""
+    return hashlib.sha256(f"{channel_id}|{norm_text(text)}|{media or ''}".encode()).hexdigest()[:32]
+
+
+def input_media(inp):
+    for a in inp.get('assets') or []:
+        for k in ('image', 'video'):
+            if (a.get(k) or {}).get('url'):
+                return a[k]['url']
+    return None
+
+
+def upstream_fingerprints(orgs, days=14, pages=30):
+    """semua postingan Buffer (semua status) yang dibuat <= days terakhir -> set fingerprint.
+    Gagal dibaca = None (pemanggil WAJIB fail-closed: tidak ada kiriman)."""
+    since = NOW - datetime.timedelta(days=days)
+    q = """query P($o:OrganizationId!,$a:String){ posts(input:{organizationId:$o, filter:{status:[draft,needs_approval,scheduled,sending,sent,error]}}, first:100, after:$a){
+      edges{ node{ id channelId text createdAt assets{ ... on ImageAsset { source } ... on VideoAsset { source } } } } pageInfo{ hasNextPage endCursor } } }"""
+    try:
+        fps = set()
+        for o in orgs:
+            after = None
+            for _ in range(pages):
+                d = gql(q, {"o": o['id'], "a": after})['posts']
+                for e in d['edges']:
+                    n = e['node']
+                    try:
+                        created = datetime.datetime.fromisoformat(str(n.get('createdAt')).replace('Z', '+00:00'))
+                    except Exception:
+                        created = NOW
+                    if created < since:
+                        continue
+                    src = next((a.get('source') for a in (n.get('assets') or []) if a and a.get('source')), None)
+                    fps.add(fingerprint(n.get('channelId'), n.get('text'), src))
+                if not d['pageInfo']['hasNextPage']:
+                    break
+                after = d['pageInfo']['endCursor']
+        return fps
+    except Exception as e:
+        print('upstream lookup failed:', redact(e)[:300])
+        return None
+
+
+def dry_run(cfg):
+    """staging/cabang selain main/variabel DRY RUN = tidak ada createPost sama sekali"""
+    ref = os.environ.get('GITHUB_REF_NAME', '')
+    return bool(os.environ.get('AUTOPOST_DRY_RUN')) or bool(cfg.get('dry_run')) or (ref not in ('', 'main'))
+
+
+def cta_ok(kind, svc_name, inp):
+    """CTA baku harus berdiri sendiri sebagai satu baris persis (feed/reel; X/Threads/Story dikecualikan)"""
+    if kind == 'story' or svc_name in ('twitter', 'threads'):
+        return True
+    return CTA_LINE in [l.strip() for l in str(inp.get('text') or '').split('\n')]
+
+
 def gql(query, variables=None):
     req = urllib.request.Request(API, data=json.dumps({"query": query, "variables": variables or {}}).encode(),
                                  headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + KEY})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        out = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code >= 500:
+            raise Ambiguous(f'HTTP {e.code}')  # server error: status kiriman tidak pasti
+        raise RuntimeError(f'HTTP {e.code}')  # 4xx: pasti ditolak
+    except Exception as e:  # timeout, koneksi putus, JSON rusak
+        raise Ambiguous(redact(e)[:200])
     if out.get('errors'):
-        raise RuntimeError(json.dumps(out['errors'])[:400])
+        raise RuntimeError(redact(json.dumps(out['errors']))[:400])
     return out['data']
 
 
@@ -277,6 +368,27 @@ def main():
     chans = [c for c in chans if c['id'] in TEG_ALLOWED and c['id'] not in TEG_FORBIDDEN]
     chans = [c for c in chans if not c.get('isQueuePaused') and (not allow or svc(c['service']) in allow)]
     print('channels:', [(svc(c['service']), c.get('displayName') or c.get('name')) for c in chans])
+    # AQ-040 r2: outbox + rekonsiliasi upstream SEBELUM kirim apa pun (fail-closed)
+    DRY = dry_run(cfg)
+    if DRY:
+        print('DRY RUN (staging/cabang bukan main/AUTOPOST_DRY_RUN): tidak ada createPost.')
+    outbox = load(OUTBOX_P, {"note": "Niat kirim ke Buffer (ditulis SEBELUM createPost). pending = status belum pasti -> tidak dikirim ulang sebelum dicocokkan dengan Buffer.", "items": {}})
+    up = upstream_fingerprints(orgs)
+    if up is None:
+        print('FAIL-CLOSED: daftar postingan Buffer tidak terbaca -> tidak ada kiriman run ini.')
+        if not DRY:
+            return 0
+        up = set()
+    for k_, ob in list(outbox['items'].items()):
+        if ob.get('status') == 'pending':
+            if ob.get('fp') in up:
+                ob['status'] = 'sent'; ob['reconciled_at'] = NOW.isoformat(); done.add(k_)
+                print('rekonsiliasi: sudah ada di Buffer ->', k_)
+            else:
+                ob['status'] = 'absent'; ob['reconciled_at'] = NOW.isoformat()
+                print('rekonsiliasi: tidak ada di Buffer, boleh dikirim lagi ->', k_)
+    if not DRY:
+        save_json(OUTBOX_P, outbox, 1)
     # wait until freshly built posters are live on GitHub Pages (Buffer must be able to download them)
     import time
     def live(u):
@@ -456,15 +568,31 @@ def main():
                 inp = build(kind, ch, i, cfg)
                 if not inp:
                     continue
+                if not cta_ok(kind, sv, inp):
+                    skipped['cta_tidak_persis'] = skipped.get('cta_tidak_persis', 0) + 1
+                    continue  # AQ-040: CTA baku wajib satu baris persis
+                fp = fingerprint(ch['id'], inp.get('text'), input_media(inp))
+                if fp in up:
+                    done.add(k); print('lewati: konten identik sudah ada di Buffer channel ini ->', k)
+                    continue  # kunci unik konten+channel: tidak pernah dobel walau status lokal hilang
+                if (outbox['items'].get(k) or {}).get('status') == 'pending':
+                    continue  # status belum pasti: tunggu rekonsiliasi run berikutnya
+                if DRY:
+                    print('DRY RUN akan kirim:', kind, sv, i['guid']); n += 1
+                    continue
+                outbox['items'][k] = {"fp": fp, "status": "pending", "at": NOW.isoformat(), "kind": kind, "channel": ch['id']}
+                save_json(OUTBOX_P, outbox, 1)  # niat dicatat SEBELUM createPost
                 try:
                     r = gql(MUT, {"input": inp})['createPost']
                     if r.get('message') and inp.get('mode') == 'shareNow':
-                        print('shareNow ditolak, pakai antrean:', r['message'][:120])
+                        print('shareNow ditolak, pakai antrean:', redact(r['message'])[:120])
                         inp['mode'] = 'addToQueue'
                         r = gql(MUT, {"input": inp})['createPost']
                     if r.get('message'):
                         raise RuntimeError(r['message'])
-                    done.add(k); n += 1
+                    outbox['items'][k].update(status='sent', post_id=((r.get('post') or {}).get('id')))
+                    save_json(OUTBOX_P, outbox, 1)
+                    up.add(fp); done.add(k); n += 1
                     if pol.get('enabled'):  # 1 konten = 1 kuota, berapa pun channel-nya; + audit log per kiriman
                         AP.record(sent, i, NOW, manual=i['guid'] in manual,
                                   cat=AP.content_category(i, dict(AP.DEFAULT, **pol), wl, AP.wib_date(NOW), meta), meta=meta)
@@ -480,8 +608,22 @@ def main():
                     if kind != 'story' and queued is not None:
                         queued[ch['id']] = queued.get(ch['id'], 0) + 1
                     print('sent', kind, sv, i['guid'], 'skor', sc)
+                    sent['sent'] = sorted(done)[-3000:]
+                    save_json(SENT_P, sent)  # status dipersist per kiriman, bukan hanya di akhir run
+                except Ambiguous as e:
+                    errors.append(f"AMBIGU {kind}/{sv}/{i['guid']}: {redact(e)[:160]}")
+                    print('respons ambigu: berhenti, tidak ada retry run ini ->', k)
+                    n = limit  # hentikan kiriman lain di run ini; pending dicocokkan dulu di run berikutnya
                 except Exception as e:
-                    errors.append(f"{kind}/{sv}/{i['guid']}: {str(e)[:160]}")
+                    outbox['items'][k]['status'] = 'failed'
+                    save_json(OUTBOX_P, outbox, 1)
+                    errors.append(f"{kind}/{sv}/{i['guid']}: {redact(e)[:160]}")
+    if DRY:
+        print(f'DRY RUN selesai: {n} kiriman disimulasikan, status tidak diubah.')
+        return 0
+    cut = (NOW - datetime.timedelta(days=30)).isoformat()
+    outbox['items'] = {k_: v for k_, v in outbox['items'].items() if v.get('status') == 'pending' or str(v.get('at', '')) >= cut}
+    save_json(OUTBOX_P, outbox, 1)
     json.dump(reviews, open(REVIEW_P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sent['sent'] = sorted(done)[-3000:]
     sent['daily_other'] = {d: v for d, v in sent.get('daily_other', {}).items() if d >= (NOW.date() - datetime.timedelta(days=7)).isoformat()}
@@ -495,7 +637,7 @@ def main():
         print('ditahan kebijakan mingguan:', skipped)
     sent['last_errors'] = errors[-20:]
     sent['waiting_review'] = sorted(waiting)
-    json.dump(sent, open(SENT_P, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    save_json(SENT_P, sent)
     print(f'sent {n}; errors {len(errors)}; waiting for QA verdict {len(waiting)}')
     for e in errors[:10]:
         print(' !', e)

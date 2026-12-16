@@ -66,7 +66,10 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           WAIT_MEDIA_SECONDS: '540'
-        run: python scripts/post_to_buffer.py || true
+        run: |
+          # AQ-040 r2: rollback ke skrip lama (tanpa outbox/rekonsiliasi) tidak boleh mengirim
+          grep -q 'GUARD_VERSION = 2' scripts/post_to_buffer.py || { echo 'post_to_buffer tanpa guard v2: autopost dilewati'; exit 0; }
+          python scripts/post_to_buffer.py || true
       - name: Cek postingan benar-benar tayang (IG/FB feed & story)
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -74,7 +77,7 @@ jobs:
         run: python scripts/verify_buffer.py || true
       - name: Simpan status kiriman Buffer
         run: |
-          for f in data/buffer-sent.json data/social-review.json data/buffer-verify.json; do [ -e "$f" ] && git add -A -- "$f"; done
+          for f in data/buffer-sent.json data/buffer-outbox.json data/social-review.json data/buffer-verify.json; do [ -e "$f" ] && git add -A -- "$f"; done
           if ! git diff --cached --quiet; then
             git commit -m "Status kiriman Buffer $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main

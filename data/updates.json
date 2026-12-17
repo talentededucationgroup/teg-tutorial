@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T23:44:08+07:00",
+ "version": "2026-12-18T06:26:54+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,202 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-gcu-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - Glasgow Caledonian University (deadline 2027-05-01)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20Glasgow%20Caledonian%20University",
+   "country": "Inggris",
+   "provider": "Glasgow Caledonian University (GCU), British Council & GREAT Britain Campaign",
+   "source": "https://www.gcu.ac.uk/study/scholarships/postgraduate/great-scholarships",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 10.000 untuk program master taught; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 10.000 untuk tuition",
+    "eligibility": "Mahasiswa dari Indonesia yang mulai program master taught 1 tahun di GCU pada September 2027. Kriteria lengkap ada di halaman resmi.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "2027-05-01",
+    "notes": "1 beasiswa untuk Indonesia. Isi formulir beasiswa di halaman resmi paling lambat 1 Mei 2027. Halaman resmi tidak mencantumkan tanggal buka. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-birkbeck-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - Birkbeck, University of London (deadline 2027-06-06)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20Birkbeck%2C%20University%20of%20London",
+   "country": "Inggris",
+   "provider": "Birkbeck, University of London, British Council & GREAT Britain Campaign",
+   "source": "https://www.bbk.ac.uk/international/finance/great-scholarship-indonesia",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition GBP 10.000 untuk program master taught; sisa tuition dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 10.000 untuk tuition",
+    "eligibility": "Penduduk tetap dan pemegang paspor Indonesia; memegang offer (bersyarat atau tidak) program master taught full-time di Birkbeck mulai musim gugur 2027. Tidak bisa digabung beasiswa Birkbeck lain.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "2027-06-06",
+    "notes": "1 beasiswa untuk Indonesia, dipotong saat registrasi dan hanya untuk tahun pertama. Isi formulir beasiswa di halaman resmi paling lambat 6 Jun 2027 pukul 23.59 GMT; hasil lewat email paling lambat 21 Jun 2027. Halaman resmi tidak mencantumkan tanggal buka. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-northampton-great-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "en": "🎓 Scholarship open: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "th": "🎓 เปิดรับทุน: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "vi": "🎓 Học bổng đang mở: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "zh": "🎓 奖学金开放申请：GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "ja": "🎓 奨学金募集中：GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "ko": "🎓 장학금 모집 중: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "fr": "🎓 Bourse ouverte : GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "pt": "🎓 Bolsa aberta: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "es": "🎓 Beca abierta: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "de": "🎓 Stipendium offen: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "it": "🎓 Borsa aperta: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "nl": "🎓 Beurs open: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)",
+    "ru": "🎓 Открыт приём на стипендию: GREAT Scholarship 2027 Indonesia - University of Northampton (deadline 2027-03-31)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarship%202027%20Indonesia%20-%20University%20of%20Northampton",
+   "country": "Inggris",
+   "provider": "University of Northampton, British Council & GREAT Britain Campaign",
+   "source": "https://www.northampton.ac.uk/bursaries-scholarships-and-funds/uon-international-scholarships/",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Beasiswa GBP 12.000 untuk studi pascasarjana; sisa biaya kuliah dan biaya hidup ditanggung sendiri",
+    "amount": "GBP 12.000",
+    "eligibility": "Pelajar Indonesia yang mendaftar program pascasarjana di University of Northampton untuk September 2027.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "2027-03-31",
+    "notes": "1 beasiswa untuk Indonesia. Tenggat 31 Mar 2027 mengikuti daftar resmi British Council; halaman universitas tidak mencantumkan tenggat maupun tanggal buka. Pendaftaran lewat tim Global Engagement universitas. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "en": "🎓 Scholarship open: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "th": "🎓 เปิดรับทุน: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "vi": "🎓 Học bổng đang mở: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "zh": "🎓 奖学金开放申请：Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "ja": "🎓 奨学金募集中：Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "ko": "🎓 장학금 모집 중: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "fr": "🎓 Bourse ouverte : Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "pt": "🎓 Bolsa aberta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "es": "🎓 Beca abierta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "de": "🎓 Stipendium offen: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "it": "🎓 Borsa aperta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "nl": "🎓 Beurs open: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
+    "ru": "🎓 Открыт приём на стипендию: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Innovation%20Scholarship%202027%20%28Indonesia%20%26%20Thailand%29%20-%20University%20of%20Northampton",
+   "country": "Inggris",
+   "provider": "University of Northampton",
+   "source": "https://www.northampton.ac.uk/bursaries-scholarships-and-funds/uon-international-scholarships/",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2"
+    ],
+    "coverage": "GBP 7.000 per tahun untuk S1 (maks. 3 tahun) atau GBP 7.000 untuk master taught; sisa biaya ditanggung sendiri",
+    "amount": "GBP 7.000 per tahun (S1) / GBP 7.000 (S2)",
+    "eligibility": "Warga negara yang berdomisili di Indonesia atau Thailand; memegang offer program yang memenuhi syarat dan memenuhi syarat masuk serta bahasa Inggris universitas.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "",
+    "notes": "Hanya 4 beasiswa, dibagi untuk Indonesia dan Thailand. Halaman resmi tidak mencantumkan tenggat dan menyarankan mendaftar seawal mungkin. Daftar program lengkap diminta ke universitas. Siapkan IELTS bersama Talented."
+   }
+  },
+  {
+   "id": "scholarship:nl-radboud-scholarship-programme-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "en": "🎓 Scholarship open: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "th": "🎓 เปิดรับทุน: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "vi": "🎓 Học bổng đang mở: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "zh": "🎓 奖学金开放申请：Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "ja": "🎓 奨学金募集中：Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "ko": "🎓 장학금 모집 중: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "fr": "🎓 Bourse ouverte : Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "pt": "🎓 Bolsa aberta: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "es": "🎓 Beca abierta: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "de": "🎓 Stipendium offen: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "it": "🎓 Borsa aperta: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "nl": "🎓 Beurs open: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+    "ru": "🎓 Открыт приём на стипендию: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Radboud%20Scholarship%20Programme%202027/2028",
+   "country": "Belanda",
+   "provider": "Radboud University, Belanda",
+   "source": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Tuition dipotong menjadi EUR 2.771 (nominal menunggu konfirmasi); termasuk biaya visa, izin tinggal, asuransi kesehatan dan liability. Biaya hidup tidak ditanggung",
+    "amount": "Tuition menjadi EUR 2.771 (contoh resmi: dari EUR 19.000, tergantung program)",
+    "eligibility": "Pemegang paspor non-EU/EEA (termasuk WNI) yang tidak berhak atas tarif EU/EEA; S1 dari luar Belanda dan belum pernah kuliah di Belanda (kecuali pertukaran); diterima penuh di Master berbahasa Inggris Radboud mulai 1 September 2027; full-time dan memenuhi syarat visa Belanda.",
+    "english_test": "Sesuai syarat program Master yang dipilih (bukti sebelum 14 Feb 2027)",
+    "deadline": "2027-01-31",
+    "notes": "Maks. 32 beasiswa. Ajukan lewat OSIRIS Application saat mendaftar Master, plus 2 surat rekomendasi dan CV, paling lambat 31 Jan 2027 pukul 23.59 CET; berkas lengkap paling lambat 14 Feb 2027 pukul 23.59 CET. Ada handling fee. Keputusan diperkirakan sebelum pertengahan April 2027. Master 2 tahun: semua mata kuliah tahun 1 harus lulus. Halaman resmi tidak mencantumkan tanggal buka."
+   }
+  },
   {
    "id": "scholarship:uk-great-scholarships-indonesia|open",
    "kind": "scholarship",
@@ -2460,190 +2656,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "jobs:2026-11-27-251",
-   "kind": "jobs",
-   "date": "2026-11-27",
-   "priority": 1,
-   "title": {
-    "id": "💼 251 lowongan kerja luar negeri baru (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "en": "💼 251 new overseas job listings (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 251 ตำแหน่ง (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "vi": "💼 251 tin tuyển dụng nước ngoài mới (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "zh": "💼 251 个新的海外职位 (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "ja": "💼 海外の新着求人 251 件 (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "ko": "💼 새 해외 채용 공고 251건 (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 251 (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "fr": "💼 251 nouvelles offres d'emploi à l'étranger (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "pt": "💼 251 novas vagas no exterior (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "es": "💼 251 nuevas ofertas de empleo en el extranjero (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "de": "💼 251 neue Stellenangebote im Ausland (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "it": "💼 251 nuove offerte di lavoro all'estero (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "nl": "💼 251 nieuwe vacatures in het buitenland (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)",
-    "ru": "💼 251 новых вакансий за рубежом (Germany, Canada, United Kingdom, Australia, Spain, France, Switzerland, New Zealand, Singapore)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:au-vu-sydney-brisbane-welcome-grant-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "en": "🎓 Scholarship open: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "th": "🎓 เปิดรับทุน: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "vi": "🎓 Học bổng đang mở: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "zh": "🎓 奖学金开放申请：ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "ja": "🎓 奨学金募集中：ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "ko": "🎓 장학금 모집 중: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "fr": "🎓 Bourse ouverte : ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "pt": "🎓 Bolsa aberta: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "es": "🎓 Beca abierta: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "de": "🎓 Stipendium offen: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "it": "🎓 Borsa aperta: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "nl": "🎓 Beurs open: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)",
-    "ru": "🎓 Открыт приём на стипендию: ECA Australia Welcome Grant (VU Sydney & Brisbane) (deadline 2027-01-15)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=ECA%20Australia%20Welcome%20Grant%20%28VU%20Sydney%20%26%20Brisbane%29",
-   "country": "Australia",
-   "provider": "Victoria University - VU Sydney & VU Brisbane",
-   "source": "https://www.vu.edu.au/vu-sydney/study-with-us/vu-sydney-scholarships",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Senilai biaya visa pelajar yang dibayar, maks. AUD 2.500: kredit tuition setelah lulus 2 semester berturut-turut bila visa disetujui, atau penggantian biaya visa bila visa ditolak karena alasan genuine (dinilai ECA Group)",
-    "amount": "s.d. AUD 2.500",
-    "eligibility": "Warga negara Indonesia, Brasil, Kamboja, Chile, China daratan, Kolombia, Hong Kong, Jepang, Makau, Malaysia, Meksiko, Peru, Korea Selatan, Taiwan, Thailand, Vietnam yang mengajukan visa pelajar (subclass 500) secara genuine untuk program di VU Sydney atau VU Brisbane sebelum 15 Januari 2027 dan memenuhi kriteria grant. Daftar negara bisa berubah tanpa pemberitahuan.",
-    "english_test": "Sesuai syarat masuk program VU",
-    "deadline": "2027-01-15",
-    "notes": "Info resmi tim VU Sydney & Brisbane (26/11/2026), belum tercantum di halaman beasiswa publik VU. Satu benefit per siswa. Tenggatnya adalah tanggal pengajuan visa, jadi siapkan offer, deposit dan CoE lebih awal. Tanyakan kombinasi dengan beasiswa VU 2027 ke konsultan Talented."
-   }
-  },
-  {
-   "id": "scholarship:au-ecu-asean-international-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "en": "🎓 Scholarship open: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "th": "🎓 เปิดรับทุน: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "vi": "🎓 Học bổng đang mở: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "zh": "🎓 奖学金开放申请：2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "ja": "🎓 奨学金募集中：2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "ko": "🎓 장학금 모집 중: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "fr": "🎓 Bourse ouverte : 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "pt": "🎓 Bolsa aberta: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "es": "🎓 Beca abierta: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "de": "🎓 Stipendium offen: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "it": "🎓 Borsa aperta: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "nl": "🎓 Beurs open: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: 2027 ECU ASEAN International Scholarship (deadline 2027-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=2027%20ECU%20ASEAN%20International%20Scholarship",
-   "country": "Australia",
-   "provider": "Edith Cowan University (ECU)",
-   "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Selama durasi standar program (hanya tuition)",
-    "amount": "Potongan tuition 20%",
-    "eligibility": "Warga ASEAN (termasuk Indonesia) yang terdaftar di paket pathway dengan mitra pathway resmi ECU menuju S1/S2 ECU 2027; kuliah di kampus Joondalup, City atau South West; full-fee, tanpa beasiswa pemerintah/sponsor.",
-    "english_test": "Sesuai syarat masuk program ECU",
-    "deadline": "2027-12-31",
-    "notes": "Halaman resmi mewajibkan paket pathway dan tidak menyebut direct entry - konfirmasi ke ECU. Tanpa aplikasi terpisah: otomatis dinilai, tercantum di Letter of Offer. Wajib full-time; tidak bisa ditunda."
-   }
-  },
-  {
-   "id": "scholarship:au-uts-southeast-asia-international|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "en": "🎓 Scholarship open: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "th": "🎓 เปิดรับทุน: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "vi": "🎓 Học bổng đang mở: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "zh": "🎓 奖学金开放申请：UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "ja": "🎓 奨学金募集中：UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "ko": "🎓 장학금 모집 중: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "fr": "🎓 Bourse ouverte : UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "pt": "🎓 Bolsa aberta: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "es": "🎓 Beca abierta: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "de": "🎓 Stipendium offen: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "it": "🎓 Borsa aperta: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "nl": "🎓 Beurs open: UTS Southeast Asia International Scholarship (deadline 2028-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: UTS Southeast Asia International Scholarship (deadline 2028-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UTS%20Southeast%20Asia%20International%20Scholarship",
-   "country": "Australia",
-   "provider": "University of Technology Sydney (UTS)",
-   "source": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/uts-southeast-asia-international-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan 20% tuition selama beban studi standar (S1 maks. 10 sesi, S2 maks. 4 sesi)",
-    "amount": "Potongan tuition 20%",
-    "eligibility": "Warga negara Brunei, Kamboja, Indonesia, Laos, Malaysia, Myanmar, Filipina, Singapura, Thailand, Timor-Leste atau Vietnam; mahasiswa internasional baru yang memenuhi syarat masuk dan kuliah full-time on-campus di Sydney (bukan program online/distance); tidak menerima beasiswa/grant UTS lain. Seleksi berdasarkan prestasi akademik.",
-    "english_test": "Sesuai syarat masuk program UTS",
-    "deadline": "2028-12-31",
-    "notes": "Tidak perlu daftar terpisah: dinilai otomatis saat apply program coursework UTS di Sydney. Untuk program UTS Business School, skor GMAT/GRE juga dapat dipakai (S2). Penerima sponsor pemerintah kemungkinan tidak memenuhi syarat - konfirmasi ke UTS. Konsultasi gratis dengan Talented."
-   }
-  },
-  {
-   "id": "scholarship:au-monash-vc-asean-award|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Vice-Chancellor's ASEAN Award",
-    "en": "🎓 Scholarship open: Vice-Chancellor's ASEAN Award",
-    "th": "🎓 เปิดรับทุน: Vice-Chancellor's ASEAN Award",
-    "vi": "🎓 Học bổng đang mở: Vice-Chancellor's ASEAN Award",
-    "zh": "🎓 奖学金开放申请：Vice-Chancellor's ASEAN Award",
-    "ja": "🎓 奨学金募集中：Vice-Chancellor's ASEAN Award",
-    "ko": "🎓 장학금 모집 중: Vice-Chancellor's ASEAN Award",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Vice-Chancellor's ASEAN Award",
-    "fr": "🎓 Bourse ouverte : Vice-Chancellor's ASEAN Award",
-    "pt": "🎓 Bolsa aberta: Vice-Chancellor's ASEAN Award",
-    "es": "🎓 Beca abierta: Vice-Chancellor's ASEAN Award",
-    "de": "🎓 Stipendium offen: Vice-Chancellor's ASEAN Award",
-    "it": "🎓 Borsa aperta: Vice-Chancellor's ASEAN Award",
-    "nl": "🎓 Beurs open: Vice-Chancellor's ASEAN Award",
-    "ru": "🎓 Открыт приём на стипендию: Vice-Chancellor's ASEAN Award"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20ASEAN%20Award",
-   "country": "Australia",
-   "provider": "Monash University",
-   "source": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/vice-chancellors-asean-award-6280",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Potongan 20% tuition hingga 3 tahun, tunai AUD 2.000 tiket pesawat, AUD 2.000 biaya visa, grant relokasi AUD 5.000, kartu Myki 12 bulan (AUD 683), jemputan bandara (AUD 187), OSHC (AUD 2.511)",
-    "amount": "Hingga AUD 37.054 total; 67 penerima per tahun",
-    "eligibility": "Mahasiswa internasional dari 10 negara ASEAN (Indonesia termasuk) yang baru mulai S1 full-time di kampus Monash di Australia; seleksi kompetitif berdasarkan prestasi akademik.",
-    "english_test": "Sesuai syarat masuk program Monash",
-    "deadline": "",
-    "notes": "Tidak perlu daftar terpisah: dinilai otomatis saat apply program S1 Monash. Untuk mempertahankan: rata-rata distinction (min. 70%) tiap semester dan tidak pindah program. Halaman resmi tidak mencantumkan tanggal buka/tutup atau intake - konfirmasi ke Monash. Konsultasi gratis dengan Talented."
-   }
   }
  ]
 }

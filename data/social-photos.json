@@ -747,6 +747,24 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "country": "GB",
    "file": "social/photos/6ed3181599018c1c.jpg"
+  },
+  {
+   "place": "Amsterdam",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Entering_Amsterdam,_Ohio.jpg",
+   "author": "Nyttend",
+   "license": "Public domain",
+   "license_url": "",
+   "country": "NL",
+   "file": "social/photos/01a7e1e8956a03ea.jpg"
+  },
+  {
+   "place": "Rotterdam",
+   "file_page": "https://commons.wikimedia.org/wiki/File:A_view_of_Rotterdam,_taken_from_the_roof_of_the_Maassilo,_Rotterdam,_The_Netherlands.jpg",
+   "author": "Rob Oo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "country": "NL",
+   "file": "social/photos/dcfff94b86835355.jpg"
   }
  ]
 }

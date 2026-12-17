@@ -287,6 +287,44 @@ def official_link(e):
     return u
 
 
+# Singkatan yang berakhir titik tetapi BUKAN akhir kalimat (huruf kecil)
+ABBR = {'a.l', 'al', 'mis', 'min', 'maks', 'dll', 'dsb', 'dst', 's.d', 'd.h', 'no', 'jl', 'st', 'dr', 'prof', 'mr', 'mrs', 'ms', 'e.g', 'i.e', 'etc',
+        'vs', 'approx', 'incl', 'jan', 'feb', 'mar', 'apr', 'jun', 'jul', 'agu', 'aug', 'sep', 'sept', 'okt', 'oct', 'nov', 'des', 'dec', 'para', 'ps', 'hal', 'tgl', 'thn', 'bln', 'u.s', 'u.k'}
+
+
+def split_sentences(text):
+    """Pecah di akhir kalimat saja. Ragu (singkatan, inisial, huruf kecil sesudah titik, di dalam kurung) = tidak dipecah."""
+    import re as _re
+    text = ' '.join(str(text or '').split())
+    out, start = [], 0
+    for m in _re.finditer(r'[.!?]+["\u201d\u2019)\]]*\s+', text):
+        seg, nxt = text[start:m.end()].strip(), text[m.end():m.end() + 1]
+        word = text[:m.start()].rsplit(' ', 1)[-1].strip('("\u201c\'').lower()
+        if text[m.start()] == '.' and (word in ABBR or _re.fullmatch(r'(?:[a-z]\.)*[a-z]', word)):
+            continue
+        if nxt.islower() or seg.count('(') > seg.count(')'):
+            continue
+        out.append(seg)
+        start = m.end()
+    if text[start:].strip():
+        out.append(text[start:].strip())
+    return out
+
+
+def whole_sentences(text, n, more):
+    """Kalimat utuh s.d. n karakter (AI73-03). Tidak pernah memotong kalimat: syarat hukum yang terpotong bisa berbalik arti.
+    Bila ada kalimat yang dibuang, `more` (petunjuk ke sumber resmi) WAJIB ikut; kalimat pertama terlalu panjang = hanya `more`."""
+    text = ' '.join(str(text or '').split())
+    if len(text) <= n:
+        return text
+    out = ''
+    for p in split_sentences(text):
+        if len((out + ' ' + p).strip()) + 1 + len(more) > n:
+            break
+        out = (out + ' ' + p).strip()
+    return (out + ' ' + more).strip()
+
+
 def caption(e, t):
     """Universal caption (Panduan bagian M). Weekly marketing posts bring their own caption; closing is enforced."""
     from make_social_cards import credit_for, idate
@@ -313,20 +351,20 @@ def caption(e, t):
                     "dan menyiapkan berkasnya, gratis.\n\nScan QR di gambar atau klik link di bio untuk konsultasi.")
             # fakta kunci dari scholarships.json (QA 24/11/2026: caption terlalu generik, syarat kunci tidak disebut)
             fx = e.get('facts') or {}
-            def _cut(v, n):
-                v = ' '.join(str(v or '').split())
-                return v if len(v) <= n else v[:n].rsplit(' ', 1)[0] + '...'
+            more = 'Selengkapnya di ketentuan resmi.'
+            def _cut(v, n):                               # batas = ruang caption (Instagram 2.200), bukan alasan memotong syarat
+                return whole_sentences(v, n, more)
             fl = []
             if fx.get('levels'):
                 fl.append('🎓 Jenjang: ' + ', '.join(fx['levels']) if isinstance(fx['levels'], list) else '🎓 Jenjang: ' + str(fx['levels']))
             if fx.get('amount') or fx.get('coverage'):
-                fl.append('💰 ' + _cut(' · '.join(x for x in (fx.get('amount'), fx.get('coverage')) if x), 160))
+                fl.append('💰 ' + _cut(' · '.join(x for x in (fx.get('amount'), fx.get('coverage')) if x), 360))
             if fx.get('eligibility'):
-                fl.append('✅ Syarat utama: ' + _cut(fx['eligibility'], 220))
+                fl.append('✅ Syarat utama: ' + _cut(fx['eligibility'], 430))
             if fx.get('english_test') and not str(fx['english_test']).lower().startswith('sesuai'):
-                fl.append('🗣 ' + _cut(fx['english_test'], 110))
+                fl.append('🗣 ' + _cut(fx['english_test'], 260))
             if fx.get('notes'):
-                fl.append('📝 ' + _cut(fx['notes'], 260))
+                fl.append('📝 ' + _cut(fx['notes'], max(len(more), min(320, 850 - sum(map(len, fl))))))
             if fl:
                 body = '\n'.join(fl) + '\n\n' + body
         elif k in ('promo', 'sponsored'):
@@ -339,7 +377,7 @@ def caption(e, t):
                     "tanya tim Talented, gratis.")
             sm = ' '.join(str((e.get('facts') or {}).get('summary') or '').split())
             if sm:  # ringkasan fakta dari news.json supaya caption tidak kosong isi (24/11/2026)
-                body = (sm if len(sm) <= 600 else sm[:600].rsplit(' ', 1)[0] + '...') + '\n\n' + body
+                body = whole_sentences(sm, 800, 'Ini belum semua ketentuannya: baca lengkap di sumber resmi pemerintah.') + '\n\n' + body
         elif k == 'accommodation':
             op = f"{t2}, lengkap dengan kisaran harga per minggu. Cek di {LT}"
             body = "Pilih yang dekat kampus dan cek dulu bond serta minimum stay. Jangan transfer uang sebelum lihat kamar atau kontrak resmi."

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T06:37:04+07:00",
+ "version": "2026-12-18T06:40:58+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "title": "Beasiswa dibuka: Innovation Scholarship 2027 - University of Northampton",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Northampton%20Beasiswa%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Innovation%20Scholarship%202027%20%28Indonesia%20%26%20Thailand%29%20-%20University%20of%20Northampton",
+   "source": "https://www.northampton.ac.uk/bursaries-scholarships-and-funds/uon-international-scholarships/",
+   "caption": "Info beasiswa: Innovation Scholarship 2027 - University of Northampton. Sumber resmi tidak mencantumkan tanggal tutup. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Inggris",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Northampton%20Beasiswa%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20University%20of%20Northampton%20Beasiswa%20Desember%202026%202%20Reel.mp4"
+  },
   {
    "id": "scholarship:nl-radboud-scholarship-programme-2027|open",
    "kind": "scholarship",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Western%20Sydney%20University%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-09:tips",
-   "kind": "marketing",
-   "date": "2026-12-09",
-   "title": "Asuransi Wajib Pelajar Australia",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
-   "caption": "💡 Pelajar internasional di Australia wajib punya Overseas Student Health Cover (OSHC) selama masa visa. Di pricelist Talented kamu bisa membandingkan tarif ahm, Allianz Care, Bupa, Medibank dan nib per bulan.",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Reel.mp4"
   }
  ]
 }

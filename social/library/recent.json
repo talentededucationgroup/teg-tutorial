@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/topic-school/6.jpg",
+  "social/photos/6ed3181599018c1c.jpg",
   "social/photos/5f2e3bd88236cd56.jpg",
   "social/photos/2ece5484e760f667.jpg",
   "social/library/topic-school/4.jpg",
@@ -10,7 +12,6 @@
   "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/topic-school/3.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
-  "social/photos/6ed3181599018c1c.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/87c23f7d1d33fab4.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
@@ -40,7 +41,6 @@
   "social/photos/26b813c7af766c3f.jpg",
   "social/photos/f403657f506f5288.jpg",
   "social/library/abm-further-education/a2.jpg",
-  "social/library/topic-school/6.jpg",
   "social/library/massey-university/4.jpg",
   "social/library/abm-further-education/a3.jpg",
   "social/library/charles-sturt-university/b1.jpg",
@@ -188,7 +188,7 @@
   "scholarship:uk-gcu-great-scholarship-indonesia-2027|open": "social/photos/73ab0045fdae5e25.jpg",
   "scholarship:uk-birkbeck-great-scholarship-indonesia-2027|open": "social/photos/3d0fe8aa5585f31e.jpg",
   "scholarship:uk-northampton-great-scholarship-indonesia-2027|open": "social/photos/c1d00a32fe9fb68e.jpg",
-  "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open": "social/library/topic-school/4.jpg",
+  "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open": "social/library/topic-school/6.jpg",
   "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open#2": "social/photos/2ece5484e760f667.jpg",
   "scholarship:nl-radboud-scholarship-programme-2027|open": "social/photos/5f2e3bd88236cd56.jpg"
  }

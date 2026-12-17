@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T06:26:54+07:00",
+ "version": "2026-12-18T06:37:04+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:nl-radboud-scholarship-programme-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-18",
+   "title": "Beasiswa dibuka: Radboud Scholarship Programme 2027/2028 (deadline 2027-01-31)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Radboud%20University%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Radboud%20Scholarship%20Programme%202027/2028",
+   "source": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+   "caption": "Radboud Scholarship Programme 2027/2028 sedang dibuka, pendaftaran ditutup 31 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Belanda",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Radboud%20University%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Radboud%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "scholarship:uk-great-scholarships-indonesia|open",
    "kind": "scholarship",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%208%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-08:site-06",
-   "kind": "marketing",
-   "date": "2026-12-08",
-   "title": "Cari Akomodasi Pelajar",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=accommodation",
-   "source": null,
-   "caption": "Cari tempat tinggal dekat kampus? Tab Akomodasi di pricelist Talented punya pilihan resmi dengan kisaran harga per minggu. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%20Reel.mp4"
   }
  ]
 }

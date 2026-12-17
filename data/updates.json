@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T06:26:54+07:00",
+ "version": "2026-12-18T06:37:04+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -246,21 +246,21 @@
    "date": "2026-12-18",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "en": "🎓 Scholarship open: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "th": "🎓 เปิดรับทุน: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "vi": "🎓 Học bổng đang mở: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "zh": "🎓 奖学金开放申请：Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "ja": "🎓 奨学金募集中：Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "ko": "🎓 장학금 모집 중: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "fr": "🎓 Bourse ouverte : Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "pt": "🎓 Bolsa aberta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "es": "🎓 Beca abierta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "de": "🎓 Stipendium offen: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "it": "🎓 Borsa aperta: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "nl": "🎓 Beurs open: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton",
-    "ru": "🎓 Открыт приём на стипендию: Innovation Scholarship 2027 (Indonesia & Thailand) - University of Northampton"
+    "id": "🎓 Beasiswa dibuka: Innovation Scholarship 2027 - University of Northampton",
+    "en": "🎓 Scholarship open: Innovation Scholarship 2027 - University of Northampton",
+    "th": "🎓 เปิดรับทุน: Innovation Scholarship 2027 - University of Northampton",
+    "vi": "🎓 Học bổng đang mở: Innovation Scholarship 2027 - University of Northampton",
+    "zh": "🎓 奖学金开放申请：Innovation Scholarship 2027 - University of Northampton",
+    "ja": "🎓 奨学金募集中：Innovation Scholarship 2027 - University of Northampton",
+    "ko": "🎓 장학금 모집 중: Innovation Scholarship 2027 - University of Northampton",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Innovation Scholarship 2027 - University of Northampton",
+    "fr": "🎓 Bourse ouverte : Innovation Scholarship 2027 - University of Northampton",
+    "pt": "🎓 Bolsa aberta: Innovation Scholarship 2027 - University of Northampton",
+    "es": "🎓 Beca abierta: Innovation Scholarship 2027 - University of Northampton",
+    "de": "🎓 Stipendium offen: Innovation Scholarship 2027 - University of Northampton",
+    "it": "🎓 Borsa aperta: Innovation Scholarship 2027 - University of Northampton",
+    "nl": "🎓 Beurs open: Innovation Scholarship 2027 - University of Northampton",
+    "ru": "🎓 Открыт приём на стипендию: Innovation Scholarship 2027 - University of Northampton"
    },
    "tab": "scholarships",
    "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Innovation%20Scholarship%202027%20%28Indonesia%20%26%20Thailand%29%20-%20University%20of%20Northampton",

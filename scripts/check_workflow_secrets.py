@@ -10,8 +10,8 @@ refs/heads/main; `toJSON(secrets)` / `secrets[...]` dilarang (membocorkan semua 
 Mode riwayat mengklasifikasi setiap job lama yang menyebut secret Buffer:
   A  tanpa environment      -> hanya bisa membaca secret REPO BUFFER_API_KEY (dihapus pemilik 16/12 23:03, #9/7777221927)
   B  environment, skrip tanpa gerbang 'open' -> butuh perhatian (dilaporkan)
-  C  environment, skrip lama menuntut AUTOPOST_SEND_GATE == 'open' -> tertolak selama gerbang bernilai 'open-guard5'/tertutup
-  D  kandidat v5 (menuntut 'open-guard5')
+  C  environment, skrip lama menuntut AUTOPOST_SEND_GATE == 'open' -> tertolak selama gerbang bernilai 'open-guard6'/tertutup
+  D  kandidat v6 (menuntut 'open-guard6')
   M  workflow manual lain ber-environment (mis. buffer-drafts-cleanup.yml: workflow_dispatch di main, tidak membuat post)
 """
 import json, os, re, subprocess, sys
@@ -73,7 +73,7 @@ def gate_class(script):
     """klasifikasi gerbang kirim di post_to_buffer.py pada commit itu"""
     if script is None:
         return 'skrip tidak ada'
-    if "SEND_GATE_VALUE = 'open-guard5'" in script:
+    if "SEND_GATE_VALUE = 'open-guard6'" in script:
         return 'D'
     if re.search(r"AUTOPOST_SEND_GATE'\)\s*!=\s*'open'", script):
         return 'C'

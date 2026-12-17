@@ -21,7 +21,7 @@ XC = {'id': '6aff3328ece6dfde5f221865', 'name': 'x', 'displayName': 'X', 'servic
 FB = {'id': '6aff319cece6dfde5f2206b4', 'name': 'fb', 'displayName': 'FB', 'service': 'facebook', 'isQueuePaused': False}
 PROD_ENV = {'GITHUB_ACTIONS': 'true', 'GITHUB_REPOSITORY': 'talentededucationgroup/teg-tutorial', 'GITHUB_REF': 'refs/heads/main',
             'GITHUB_WORKFLOW_REF': 'talentededucationgroup/teg-tutorial/.github/workflows/updates-feed.yml@refs/heads/main',
-            'AUTOPOST_SEND_GATE': 'open-guard5'}
+            'AUTOPOST_SEND_GATE': 'open-guard6'}
 RUN = [100]
 
 
@@ -58,7 +58,7 @@ class FakeBuffer:
         if 'createPost' in q:
             inp = v['input']; self.creates += 1
             if self.reject:
-                return {'createPost': {'message': 'Invalid media'}}
+                return {'createPost': {'__typename': 'UjiDitolak', 'message': 'Invalid media'}}
             self.posts.append({'id': 'p%d' % self.creates, 'channelId': inp['channelId'],
                                'text': inp.get('text', '') + '  ', 'createdAt': PB.NOW.isoformat().replace('+00:00', 'Z')})
             if self.amb:
@@ -263,7 +263,7 @@ for cap, nm in (('Info. Download app Talented: pricelist.talentededucationgroup.
     t('R2-04 ' + nm + ' -> ditahan', fb.creates == 0, fb.creates)
 
 # --- AP-R2-05
-PB, d = setup(CAP); fb = FakeBuffer(reject=True); PB.gql = fb; rc = run(PB)
+PB, d = setup(CAP); fb = FakeBuffer(reject=True); PB.gql = fb; PB.DEFINITE_REJECT = frozenset({'UjiDitolak'}); rc = run(PB)
 sent = json.load(open(os.path.join(d, 'data', 'buffer-sent.json')))
 t('R2-05 penolakan pasti -> failed, exit 2, hitungan jujur (sent 0, failed 1)', st(d) == ['failed'] and rc[1] == 2 and sent.get('last_counts', {}).get('sent') == 0 and sent['last_counts'].get('failed') == 1, (st(d), rc, sent.get('last_counts')))
 PB, d = setup(CAP, {'max_per_run': 1}); fb = FakeBuffer(chans=(IG, FB)); PB.gql = fb; run(PB)
@@ -275,7 +275,7 @@ os.environ['GITHUB_TOKEN'] = 'ghs_TOKENSECRET123456'
 t('redact: API key, bearer, GITHUB_TOKEN disensor', all(x not in PB.redact('bufkey_SECRET_1234567890 Bearer abcdefghijklmnop ghs_TOKENSECRET123456') for x in ('SECRET_', 'abcdefghijklmnop', 'TOKENSECRET')))
 os.environ.pop('GITHUB_TOKEN')
 wf = open(os.path.join(HERE, '..', '.github', 'workflows', 'updates-feed.yml')).read()
-t('workflow: guard v5, rencana di-commit sebelum kirim, tanpa "|| true" pada autopost', PB.GUARD_VERSION == 5 and wf.count("GUARD_VERSION = 5") == 2
+t('workflow: guard v6, rencana di-commit sebelum kirim, tanpa "|| true" pada autopost', PB.GUARD_VERSION == 6 and wf.count("GUARD_VERSION = 6") == 2
   and 'post_to_buffer.py plan' in wf and 'post_to_buffer.py send' in wf and 'post_to_buffer.py || true' not in wf
   and wf.index('post_to_buffer.py plan') < wf.index('simpan rencana ke git') < wf.index('post_to_buffer.py send')
   and 'vars.AUTOPOST_SEND_GATE' in wf)
@@ -289,7 +289,7 @@ wj = lambda d, n, o: json.dump(o, open(os.path.join(d, 'data', n), 'w'))
 first = lambda d: next(iter(outbox(d).values()))
 
 # --- AP-R3-01
-PB, d = setup(CAP, {'post_mode': 'now'}); fb = FakeBuffer(reject=True); PB.gql = fb; rc = run(PB)
+PB, d = setup(CAP, {'post_mode': 'now'}); fb = FakeBuffer(reject=True); PB.gql = fb; PB.DEFINITE_REJECT = frozenset({'UjiDitolak'}); rc = run(PB)
 t('R3-01 shareNow ditolak -> tepat 1 createPost, tanpa cadangan antrean, failed', fb.creates == 1 and st(d) == ['failed'] and rc[1] == 2, (fb.creates, st(d), rc))
 PB, d = setup(CAP, {'post_mode': 'now', 'max_per_run': 5}); fb = FakeBuffer(chans=(IG, FB)); PB.gql = fb
 calls = []
@@ -305,6 +305,62 @@ def odd(q, v=None):
 PB.gql = odd; rc = run(PB); run(PB)
 t('R3-01 respons tak dikenal -> tidak pasti -> karantina, tetap 1 createPost', fb.creates == 1 and st(d) == ['quarantined'], (fb.creates, st(d)))
 
+
+# ====================== AQ-040 r6: contoh-lawan auditor r5 (AP-R5-01/02) ======================
+# gql ASLI dipakai untuk createPost; hanya lapisan HTTP yang ditiru, jadi klasifikasi galat ikut teruji.
+import io as _io, urllib.error as _ue
+class _Resp(_io.BytesIO):
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+def r6(nm, jawab, tercipta=False, cfg=None, cap=CAP, teks=True, want=('quarantined',)):
+    """run 1: jawaban aneh (post mungkin tercipta tetapi belum terlihat di daftar). run 2-3: tidak boleh ada createPost kedua.
+    Bila tercipta: daftar baru memperlihatkannya pada run 4 -> sent lewat rekonsiliasi."""
+    PB, d = setup(cap, cfg); fb = FakeBuffer(); asli = PB.gql; n = [0]
+    def buka(req, timeout=None):
+        if getattr(req, 'full_url', None) != PB.API: return lama(req, timeout=timeout)
+        n[0] += 1; body = json.loads(req.data)
+        if tercipta:
+            fb.posts.append({'id': 'live%d' % n[0], 'channelId': body['variables']['input']['channelId'], 'text': body['variables']['input'].get('text', ''),
+                             'createdAt': PB.NOW.isoformat()})
+        j = jawab(req) if callable(jawab) else jawab
+        if isinstance(j, Exception): raise j
+        return _Resp(j if isinstance(j, bytes) else json.dumps(j).encode())
+    lama = PB.urllib.request.urlopen; PB.urllib.request.urlopen = buka
+    tampil = [False]
+    def g(q, v=None):
+        if 'createPost' in q: return asli(q, v)
+        if 'posts(' in q and 'status:[scheduled]' not in q.replace(' ', '') and not tampil[0]:
+            return {'posts': {'edges': [], 'pageInfo': {'hasNextPage': False, 'endCursor': None}}}
+        return fb(q, v)
+    PB.gql = g
+    try:
+        rc = run(PB); s1 = st(d); run(PB); run(PB)
+        t('R6 ' + nm + ' -> pending lalu karantina, 1 createPost dalam 3 run, exit 2', n[0] == 1 and s1 == ['pending'] and st(d) == ['quarantined'] and rc[1] == 2, (n[0], s1, st(d), rc))
+        t('R6 ' + nm + ' -> tidak pernah dihitung terkirim/failed', rj(d, 'buffer-sent.json')['last_counts'].get('sent') == 0 and rj(d, 'buffer-sent.json')['last_counts'].get('failed') == 0)
+        if tercipta:
+            tampil[0] = True; run(PB)
+            t('R6 ' + nm + ' -> post terlihat belakangan: sent lewat rekonsiliasi, tetap 1 createPost', n[0] == 1 and st(d) == ['sent'], (n[0], st(d)))
+    finally:
+        PB.urllib.request.urlopen = lama
+_he = lambda c: (lambda req: _ue.HTTPError('https://api', c, 'x', {}, _io.BytesIO(b'{}')))
+r6('AP-R5-01 {createPost:null}+errors, post tercipta', {'data': {'createPost': None}, 'errors': [{'message': 'Resolver failed after mutation'}]}, tercipta=True)
+r6('AP-R5-01 data null + errors', {'data': None, 'errors': [{'message': 'x'}]})
+r6('AP-R5-01 errors tanpa data', {'errors': [{'message': 'x'}]})
+r6('AP-R5-02 message tanpa tipe, post tercipta', {'data': {'createPost': {'message': 'Something went wrong'}}}, tercipta=True)
+r6('AP-R5-02 tipe penolakan tidak terdaftar', {'data': {'createPost': {'__typename': 'InvalidInputError', 'message': 'x'}}})
+for _c in (400, 401, 403, 404, 409, 422, 429, 500, 502):
+    r6('AP-R5-02 HTTP %d' % _c, _he(_c), tercipta=_c in (400, 429, 502))
+r6('timeout setelah post tercipta', lambda req: TimeoutError('timed out'), tercipta=True)
+r6('JSON rusak', b'{"data":')
+r6('JSON bukan objek', [])
+r6('post bukan objek', {'data': {'createPost': {'post': 'abc'}}})
+r6('post id kosong', {'data': {'createPost': {'__typename': 'PostActionSuccess', 'post': {'id': ''}}}})
+t('R6 DEFINITE_REJECT kosong sampai kontrak Buffer terbukti', setup(CAP)[0].DEFINITE_REJECT == frozenset())
+# Story tanpa teks tidak punya fingerprint: tidak bisa direkonsiliasi, jadi wajib tetap karantina (bukan dikirim ulang)
+PB, d = setup(CAP)
+ob_ = {'items': {'g|story|c': {'status': 'pending', 'run': 'lama', 'fp': PB.fingerprint('c', ''), 'plan': {}}}}
+PB.reconcile(ob_, {'lain': PB.NOW}, {}, 'baru')
+t('R6 Story tanpa teks: pending -> karantina, tidak dikirim ulang', ob_['items']['g|story|c']['status'] == 'quarantined' and ob_['items']['g|story|c']['fp'] is None and 'quarantined' in PB.BLOCKING, ob_)
 
 def between(PB, d, change):
     """rencana dulu, lalu keadaan berubah, baru fase kirim"""
@@ -649,7 +705,7 @@ PB, d = setup(CAP, env=dict(PROD_ENV, AUTOPOST_SEND_GATE='open')); fb = FakeBuff
 t('R4B-03 gerbang bernilai lama "open" -> v5 tidak kirim (dry run)', fb.creates == 0 and not outbox(d), fb.creates)
 import re as _re
 olds = [subprocess.run(['git', 'show', c + ':scripts/post_to_buffer.py'], cwd=os.path.join(HERE, '..'), capture_output=True).stdout.decode() for c in ('c2eab52', '2973536', '7adc9c4', 'e4b6d1f')]
-t('R4B-03 skrip lama (r3/r4/r4b/r5-awal) hanya menerima AUTOPOST_SEND_GATE == "open" -> gerbang "open-guard5" menolak rollback',
-  all(o_ and _re.search(r"AUTOPOST_SEND_GATE'\)\s*!=\s*'open'", o_) for o_ in olds) and PB.SEND_GATE_VALUE == 'open-guard5', [bool(o_) for o_ in olds])
+t('R4B-03 skrip lama (r3/r4/r4b/r5-awal) hanya menerima AUTOPOST_SEND_GATE == "open" -> gerbang "open-guard6" menolak rollback',
+  all(o_ and _re.search(r"AUTOPOST_SEND_GATE'\)\s*!=\s*'open'", o_) for o_ in olds) and PB.SEND_GATE_VALUE == 'open-guard6', [bool(o_) for o_ in olds])
 
 ok = sum(R); print(f'\nHASIL: {ok}/{len(R)} PASS'); sys.exit(0 if ok == len(R) else 1)

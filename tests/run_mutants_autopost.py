@@ -1,4 +1,4 @@
-"""AQ-040 r5: uji mutan untuk post_to_buffer.py - setiap lapis pengaman dicabut satu per satu; suite guard WAJIB gagal.
+"""AQ-040 r5+r6: uji mutan untuk post_to_buffer.py - setiap lapis pengaman dicabut satu per satu; suite guard WAJIB gagal.
 Mengubah scripts/post_to_buffer.py SEMENTARA dan selalu memulihkannya (finally). Jaringan luar diblokir di proses uji.
 Jalankan: python3 tests/run_mutants_autopost.py"""
 import subprocess, sys, os
@@ -30,6 +30,10 @@ M = [
  ('qa_issue tanpa link kanonik', "        return 'link_tidak_kanonik'", "        pass"),
  ('gerbang menerima open lama', "!= SEND_GATE_VALUE:", "not in (SEND_GATE_VALUE, 'open'):"),
  ('x_text memotong link (perilaku r4b)', "    if room < 20:\n        return ''", "    if room < 20:\n        return (t + tail)[-280:]"),
+ ('r6: RuntimeError gql diteruskan (perilaku r5)', "    except Ambiguous:\n        raise\n    except Exception as e:  # termasuk", "    except (Ambiguous, RuntimeError):\n        raise\n    except Exception as e:  # termasuk"),
+ ('r6: pesan tanpa tipe dianggap ditolak pasti (perilaku r5)', "    if post is None and r.get('__typename') in DEFINITE_REJECT:", "    if post is None and r.get('message'):"),
+ ('r6: daftar tipe penolakan diisi tanpa bukti', "DEFINITE_REJECT = frozenset()", "DEFINITE_REJECT = frozenset({'InvalidInputError'})"),
+ ('r6: post id kosong diterima', "    if isinstance(pid, str) and pid.strip():", "    if pid is not None:"),
 ]
 res = []
 for name, a, b in M:

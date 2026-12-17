@@ -40,6 +40,8 @@ CTA = 'Download app Talented: pricelist.talentededucationgroup.com'
 
 class Buffer:
     posts, creates, auth = [], [], set()
+    null_errors = False   # AP-R5-01: createPost null + errors padahal post tercipta
+    sembunyi = False      # daftar post belum memperlihatkan post baru (eventual consistency)
 
 
 class BufH(http.server.BaseHTTPRequestHandler):
@@ -58,17 +60,20 @@ class BufH(http.server.BaseHTTPRequestHandler):
             if 'status:[scheduled]' in q.replace(' ', ''):
                 edges = []
             else:
-                edges = [{'node': {k: p[k] for k in ('id', 'channelId', 'text', 'createdAt')}} for p in Buffer.posts]
+                edges = [{'node': {k: p[k] for k in ('id', 'channelId', 'text', 'createdAt')}} for p in ([] if Buffer.sembunyi else Buffer.posts)]
             data = {'posts': {'edges': edges, 'pageInfo': {'hasNextPage': False, 'endCursor': None}}}
         elif 'createPost' in q:
             inp = v['input']; pid = 'e2e-%d' % (len(Buffer.creates) + 1)
             Buffer.creates.append(inp)
             Buffer.posts.append({'id': pid, 'channelId': inp['channelId'], 'text': inp.get('text', ''),
                                  'createdAt': datetime.datetime.now(datetime.timezone.utc).isoformat()})
-            data = {'createPost': {'post': {'id': pid}}}
+            data = {'createPost': None if Buffer.null_errors else {'__typename': 'PostActionSuccess', 'post': {'id': pid}}}
         else:
             data = None
-        out = json.dumps({'data': data} if data is not None else {'errors': [{'message': 'query tak dikenal'}]}).encode()
+        isi = {'data': data} if data is not None else {'errors': [{'message': 'query tak dikenal'}]}
+        if Buffer.null_errors and 'createPost' in q:
+            isi['errors'] = [{'message': 'Resolver failed after mutation'}]
+        out = json.dumps(isi).encode()
         self.send_response(200); self.send_header('Content-Type', 'application/json'); self.send_header('Content-Length', str(len(out)))
         self.end_headers(); self.wfile.write(out)
 
@@ -177,17 +182,17 @@ def outbox():
 rc = workflow_run(gate=None)
 t('production-mirror: AUTOPOST_SEND_GATE kosong -> dry run, 0 createPost, outbox tidak ditulis', not Buffer.creates and not outbox(), (rc, Buffer.creates))
 rc = workflow_run(gate='open')
-t('rollback-gate: nilai lama "open" -> v5 tetap dry run, 0 createPost', not Buffer.creates and not outbox(), (rc, Buffer.creates))
+t('rollback-gate: nilai lama "open" -> v6 tetap dry run, 0 createPost', not Buffer.creates and not outbox(), (rc, Buffer.creates))
 # 2) emergency_pause=true di main (nilai production) -> tidak ada kiriman walau gerbang uji terbuka
 c = dict(CFG, emergency_pause=True); J('social-autopost.json', c); G('commit', '-qam', 'pause', cwd=W); G('push', '-q', 'origin', 'HEAD:main', cwd=W)
-rc = workflow_run(gate='open-guard5')
+rc = workflow_run(gate='open-guard6')
 t('production-mirror: emergency_pause=true -> 0 createPost', not Buffer.creates, (rc, Buffer.creates))
 J('social-autopost.json', CFG); G('commit', '-qam', 'buka uji', cwd=W); G('push', '-q', 'origin', 'HEAD:main', cwd=W)
 # 3) stempel QA (alat QA) lalu kirim ke Buffer TIRUAN
 os.environ.pop('AUTOPOST_SEND_GATE', None)
 t('stempel QA mengikat isi per platform', PB.stamp_cli(GUID) == 0)
 G('commit', '-qam', 'QA stempel', cwd=W); G('push', '-q', 'origin', 'HEAD:main', cwd=W)
-rc = workflow_run(gate='open-guard5')
+rc = workflow_run(gate='open-guard6')
 svcs = sorted(PB.svc(next(c_['service'] for c_ in (IG, XC) if c_['id'] == i['channelId'])) for i in Buffer.creates)
 t('kirim uji (mock): IG + X masing-masing tepat 1 createPost, exit 0', rc == (0, 0) and svcs == ['instagram', 'twitter'], (rc, svcs))
 xin = next((i for i in Buffer.creates if i['channelId'] == XC['id']), {})
@@ -196,7 +201,7 @@ t('outbox: semua sent + post id, rencana tercatat di main sebelum mutasi', sorte
 log = subprocess.run(['git', 'log', '--format=%s', 'origin/main'], cwd=W, capture_output=True).stdout.decode()
 t('git: commit "Rencana autopost" mendahului "Status kiriman"', log.index('Status kiriman') < log.index('Rencana autopost'), log)
 # 4) run berikutnya: tanpa duplikat
-n0 = len(Buffer.creates); rc = workflow_run(gate='open-guard5')
+n0 = len(Buffer.creates); rc = workflow_run(gate='open-guard6')
 t('run ulang -> 0 createPost tambahan (tanpa duplikat)', len(Buffer.creates) == n0, (rc, len(Buffer.creates)))
 # 5) byte poster diganti di URL yang sama setelah QA -> ditahan
 open(os.path.join(W, 'social', 'cards', 'e2e.png'), 'wb').write(b'\x89PNG e2e poster v2')
@@ -205,8 +210,22 @@ json.dump(s_, open(os.path.join(W, 'data', 'buffer-sent.json'), 'w'))
 ob_ = json.load(open(os.path.join(W, 'data', 'buffer-outbox.json'))); ob_['items'] = {}; json.dump(ob_, open(os.path.join(W, 'data', 'buffer-outbox.json'), 'w'))
 Buffer.posts.clear()
 G('commit', '-qam', 'poster diganti + status direset', cwd=W); G('push', '-q', 'origin', 'HEAD:main', cwd=W)
-n0 = len(Buffer.creates); rc = workflow_run(gate='open-guard5')
+n0 = len(Buffer.creates); rc = workflow_run(gate='open-guard6')
 t('byte poster berubah setelah QA (URL & caption sama) -> 0 createPost', len(Buffer.creates) == n0, (rc, len(Buffer.creates)))
+# 6) AP-R5-01 lewat HTTP + git nyata (lokal): createPost null + errors, post SEBENARNYA tercipta tetapi belum tampak di daftar
+os.environ.pop('AUTOPOST_SEND_GATE', None); PB.stamp_cli(GUID)
+ob_ = json.load(open(os.path.join(W, 'data', 'buffer-outbox.json'))); ob_['items'] = {}; json.dump(ob_, open(os.path.join(W, 'data', 'buffer-outbox.json'), 'w'))
+G('add', '-A', 'data', cwd=W); G('commit', '-qm', 'QA ulang poster v2', cwd=W); G('push', '-q', 'origin', 'HEAD:main', cwd=W)
+Buffer.null_errors = Buffer.sembunyi = True; n0 = len(Buffer.creates); rc = workflow_run(gate='open-guard6')
+n1 = len(Buffer.creates) - n0
+t('AP-R5-01 null+errors: berhenti setelah 1 createPost, exit 2, pending tersimpan di main', n1 == 1 and rc == (0, 2) and 'pending' in [v['status'] for v in json.loads(PB.read_main('data/buffer-outbox.json'))['items'].values()], (n1, rc, [v['status'] for v in outbox().values()]))
+Buffer.null_errors = False; kunci = [k for k, v in outbox().items() if v['status'] == 'pending'][:1]
+for _ in range(2):
+    workflow_run(gate='open-guard6')
+ch = kunci[0].rsplit('|', 1)[1] if kunci else ''
+t('AP-R5-01 dua run berikutnya: kiriman itu dikarantina, channel itu tetap 1 createPost', bool(kunci) and outbox()[kunci[0]]['status'] == 'quarantined' and sum(i['channelId'] == outbox()[kunci[0]]['plan']['inp']['channelId'] for i in Buffer.creates[n0:]) == 1, (kunci, {k: v['status'] for k, v in outbox().items()}, len(Buffer.creates) - n0))
+Buffer.sembunyi = False; workflow_run(gate='open-guard6')
+t('AP-R5-01 post muncul di daftar -> sent lewat rekonsiliasi, tanpa createPost baru untuk channel itu', bool(kunci) and outbox()[kunci[0]]['status'] == 'sent' and sum(i['channelId'] == outbox()[kunci[0]]['plan']['inp']['channelId'] for i in Buffer.creates[n0:]) == 1, {k: v['status'] for k, v in outbox().items()})
 t('isolasi: semua permintaan Buffer memakai kunci tiruan', Buffer.auth == {'Bearer ' + MOCK_KEY}, Buffer.auth)
 t('isolasi: tidak ada koneksi ke luar 127.0.0.1', not BLOCKED, BLOCKED)
 site.shutdown(); buf.shutdown(); shutil.rmtree(g, ignore_errors=True)

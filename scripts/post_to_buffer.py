@@ -12,8 +12,8 @@ KEY = os.environ.get('BUFFER_API_KEY', '').strip()
 CFG_P = os.path.join(ROOT, 'data', 'social-autopost.json')
 SENT_P = os.path.join(ROOT, 'data', 'buffer-sent.json')
 OUTBOX_P = os.path.join(ROOT, 'data', 'buffer-outbox.json')
-GUARD_VERSION = 5  # AQ-040 r5: QA terikat teks akhir per platform + link kanonik + byte SEMUA aset + hak; cek ulang revisi main terkini & Buffer per mutasi
-SEND_GATE_VALUE = 'open-guard5'  # AP-R4B-03: nilai gerbang khusus v5. Skrip lama (v3/v4) hanya menerima 'open' -> rollback tidak bisa kirim
+GUARD_VERSION = 6  # AQ-040 r6: createPost selain sukses ber-id = tidak pasti -> karantina. r5: QA terikat teks akhir per platform + link kanonik + byte SEMUA aset + hak; cek ulang revisi main terkini & Buffer per mutasi
+SEND_GATE_VALUE = 'open-guard6'  # AP-R4B-03: nilai gerbang khusus v6. Skrip lama (v3/v4) hanya menerima 'open' -> rollback tidak bisa kirim
 CTA_LINE = 'Download app Talented: pricelist.talentededucationgroup.com'
 NOW = datetime.datetime.now(datetime.timezone.utc)
 REPO = 'talentededucationgroup/teg-tutorial'
@@ -179,9 +179,11 @@ def gql(query, variables=None):
     except urllib.error.HTTPError as e:
         if e.code >= 500 or e.code in (408, 425):
             raise Ambiguous(f'HTTP {e.code}')  # server error: status kiriman tidak pasti
-        raise RuntimeError(f'HTTP {e.code}')  # 4xx: pasti ditolak
+        raise RuntimeError(f'HTTP {e.code}')  # query baca: gagal; mutasi: create_post mengubahnya menjadi Ambiguous
     except Exception as e:  # timeout, koneksi putus, JSON rusak
         raise Ambiguous(redact(e)[:200])
+    if not isinstance(out, dict):
+        raise Ambiguous('respons bukan objek JSON')
     if out.get('errors'):
         if out.get('data') and any(v for v in (out.get('data') or {}).values()):
             raise Ambiguous('sukses parsial GraphQL: ' + redact(json.dumps(out['errors']))[:200])
@@ -364,8 +366,33 @@ def review(i, cfg):
 
 
 MUT = """mutation P($input: CreatePostInput!) { createPost(input: $input) {
+  __typename
   ... on PostActionSuccess { post { id } }
   ... on MutationError { message } } }"""
+# AQ-040 r6 (AP-R5-01/02): tipe penolakan createPost yang TERBUKTI tidak menimbulkan kiriman. SENGAJA KOSONG: kontrak Buffer per tipe
+# belum dibuktikan (uji baca live belum ada). Selama kosong, semua jawaban selain sukses ber-id = tidak pasti -> karantina, bukan 'failed'.
+# Menambah tipe = perubahan guard: butuh bukti kontrak + audit.
+DEFINITE_REJECT = frozenset()
+
+
+def create_post(inp):
+    """TEPAT SATU createPost -> id post. Hanya dua hasil lain: RuntimeError = ditolak pasti (tipe di DEFINITE_REJECT);
+    Ambiguous = semua yang lain (HTTP 4xx/5xx, errors GraphQL, data/createPost null, pesan tanpa tipe dikenal, format aneh)."""
+    try:
+        r = gql(MUT, {"input": inp})['createPost']
+        if not isinstance(r, dict):
+            raise Ambiguous('respons createPost tidak dikenal')
+        post = r.get('post')
+        pid = post.get('id') if isinstance(post, dict) else None
+    except Ambiguous:
+        raise
+    except Exception as e:  # termasuk RuntimeError gql: galat GraphQL / 4xx bukan bukti bahwa mutasi tidak terjadi
+        raise Ambiguous('tidak pasti: ' + redact(e)[:160])
+    if isinstance(pid, str) and pid.strip():
+        return pid
+    if post is None and r.get('__typename') in DEFINITE_REJECT:
+        raise RuntimeError(str(r.get('__typename')) + ': ' + str(r.get('message') or '-'))
+    raise Ambiguous('createPost tanpa post id: ' + redact(r.get('__typename') or r.get('message') or '-')[:120])
 
 
 def queued_counts(orgs):
@@ -1265,17 +1292,9 @@ def main(argv=None):
             save_json(OUTBOX_P, outbox, 1); rebook(outbox, sent, AP, pol, wl, meta); save_json(SENT_P, sent); save_json(OUTBOX_P, outbox, 1); continue
         set_status(ob, 'pending', sent_at=NOW.isoformat()); save_json(OUTBOX_P, outbox, 1)
         try:
-            # TEPAT SATU createPost per upaya. Tidak ada jalur cadangan antrean: penolakan = failed, direncanakan ulang run berikutnya
-            r = gql(MUT, {"input": dict(it['inp'])}).get('createPost')
-            if not isinstance(r, dict):
-                raise Ambiguous('respons createPost tidak dikenal')
-            pid = (r.get('post') or {}).get('id')
-            if pid:
-                set_status(ob, 'sent', post_id=pid, accepted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
-            elif r.get('message'):
-                raise RuntimeError(r['message'])
-            else:
-                raise Ambiguous('respons sukses tanpa post id')
+            # TEPAT SATU createPost per upaya. Tidak ada jalur cadangan antrean. Hanya penolakan bertipe terbukti = failed (boleh direncanakan ulang)
+            pid = create_post(dict(it['inp']))
+            set_status(ob, 'sent', post_id=pid, accepted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             save_json(OUTBOX_P, outbox, 1)
             rebook(outbox, sent, AP, pol, wl, meta); cnt['sent'] += 1
             print('sent', it['kind'], it['sv'], it['item']['guid'])

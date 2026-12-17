@@ -65,7 +65,7 @@ jobs:
   # AQ-040 r5: kiriman Buffer di job TERPISAH. Kunci Buffer hanya ada sebagai secret BUFFER_API_KEY di GitHub Environment
   # 'autopost-production' (deployment branch: main saja; laporan pemilik #9/7777221927). Rahasia repo BUFFER_API_KEY sudah dihapus
   # pemilik, jadi workflow lama tanpa 'environment:' mendapat kunci kosong. Job 'build' (riset, feed, push) tidak punya kunci Buffer.
-  # Rollback ke skrip lama yang ber-environment tetap tidak bisa kirim: guard v5 meminta AUTOPOST_SEND_GATE='open-guard5',
+  # Rollback ke skrip lama yang ber-environment tetap tidak bisa kirim: guard v6 meminta AUTOPOST_SEND_GATE='open-guard6',
   # skrip lama (v3/v4) hanya menerima 'open' (lihat scripts/check_workflow_secrets.py & PACKAGE.md AP-R4B-03).
   autopost:
     needs: build
@@ -95,8 +95,8 @@ jobs:
           TEG_AUTOPOST_WHITELIST: ${{ secrets.TEG_AUTOPOST_WHITELIST }}  # kosong = semua ditahan
           WAIT_MEDIA_SECONDS: '540'
         run: |
-          # AQ-040 r5: skrip tanpa guard v5 (rollback) tidak boleh berjalan sama sekali
-          grep -q 'GUARD_VERSION = 5' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v5: autopost dihentikan'; exit 1; }
+          # AQ-040 r5: skrip tanpa guard v6 (rollback) tidak boleh berjalan sama sekali
+          grep -q 'GUARD_VERSION = 6' scripts/post_to_buffer.py || { echo '::error::post_to_buffer tanpa guard v6: autopost dihentikan'; exit 1; }
           python scripts/post_to_buffer.py plan
       - name: Autopost - simpan rencana ke git SEBELUM kirim (gagal push = tidak kirim)
         id: commit_plan
@@ -119,7 +119,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           TEG_AUTOPOST_WHITELIST: ${{ secrets.TEG_AUTOPOST_WHITELIST }}
         run: |
-          grep -q 'GUARD_VERSION = 5' scripts/post_to_buffer.py || { echo '::error::guard v5 hilang'; exit 1; }
+          grep -q 'GUARD_VERSION = 6' scripts/post_to_buffer.py || { echo '::error::guard v6 hilang'; exit 1; }
           python scripts/post_to_buffer.py send
       - name: Cek postingan benar-benar tayang (IG/FB feed & story)
         env:

@@ -31,9 +31,13 @@ M = [
  ('gerbang menerima open lama', "!= SEND_GATE_VALUE:", "not in (SEND_GATE_VALUE, 'open'):"),
  ('x_text memotong link (perilaku r4b)', "    if room < 20:\n        return ''", "    if room < 20:\n        return (t + tail)[-280:]"),
  ('r6: RuntimeError gql diteruskan (perilaku r5)', "    except Ambiguous:\n        raise\n    except Exception as e:  # termasuk", "    except (Ambiguous, RuntimeError):\n        raise\n    except Exception as e:  # termasuk"),
- ('r6: pesan tanpa tipe dianggap ditolak pasti (perilaku r5)', "    if post is None and r.get('__typename') in DEFINITE_REJECT:", "    if post is None and r.get('message'):"),
+ ('r6: pesan tanpa tipe dianggap ditolak pasti (perilaku r5)', "        if 'post' not in r and isinstance(tipe, str) and tipe in DEFINITE_REJECT and (pesan is None or isinstance(pesan, str)):", "        if 'post' not in r and pesan:"),
  ('r6: daftar tipe penolakan diisi tanpa bukti', "DEFINITE_REJECT = frozenset()", "DEFINITE_REJECT = frozenset({'InvalidInputError'})"),
- ('r6: post id kosong diterima', "    if isinstance(pid, str) and pid.strip():", "    if pid is not None:"),
+ ('r6: post id kosong diterima', "        if isinstance(pid, str) and pid.strip():", "        if pid is not None:"),
+ ('r7: galat bentuk jawaban tidak ditangkap (perilaku r6)', "    except Exception as e:  # termasuk RuntimeError gql", "    except RuntimeError as e:  # termasuk RuntimeError gql"),
+ ('r7: tipe bukan teks diperiksa ke daftar dan crash diteruskan sebagai penolakan', "        raise Ambiguous('tidak pasti: ' + redact(e)[:160])\n    raise RuntimeError(tolak)", "        raise RuntimeError('ditolak: ' + redact(e)[:160])\n    raise RuntimeError(tolak)"),
+ ('r7: bentuk post aneh pada tipe terdaftar dianggap ditolak', "        if 'post' not in r and isinstance(tipe, str)", "        if isinstance(tipe, str)"),
+ ('r7: message bukan teks pada tipe terdaftar dianggap ditolak', " and (pesan is None or isinstance(pesan, str)):", ":"),
 ]
 res = []
 for name, a, b in M:

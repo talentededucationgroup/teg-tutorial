@@ -378,21 +378,26 @@ DEFINITE_REJECT = frozenset()
 def create_post(inp):
     """TEPAT SATU createPost -> id post. Hanya dua hasil lain: RuntimeError = ditolak pasti (tipe di DEFINITE_REJECT);
     Ambiguous = semua yang lain (HTTP 4xx/5xx, errors GraphQL, data/createPost null, pesan tanpa tipe dikenal, format aneh)."""
+    # AQ-040 r7 (AP-R6-02): SELURUH klasifikasi ada di dalam penangkap. Bentuk jawaban apa pun yang tak terduga
+    # (mis. __typename berupa list) = Ambiguous, tidak pernah crash dan tidak pernah dianggap 'ditolak'.
+    tolak = None
     try:
         r = gql(MUT, {"input": inp})['createPost']
         if not isinstance(r, dict):
             raise Ambiguous('respons createPost tidak dikenal')
-        post = r.get('post')
+        post, tipe, pesan = r.get('post'), r.get('__typename'), r.get('message')
         pid = post.get('id') if isinstance(post, dict) else None
+        if isinstance(pid, str) and pid.strip():
+            return pid
+        if 'post' not in r and isinstance(tipe, str) and tipe in DEFINITE_REJECT and (pesan is None or isinstance(pesan, str)):
+            tolak = tipe + ': ' + redact(pesan or '-')[:160]
+        else:
+            raise Ambiguous('createPost tanpa post id: ' + redact(tipe or pesan or '-')[:120])
     except Ambiguous:
         raise
     except Exception as e:  # termasuk RuntimeError gql: galat GraphQL / 4xx bukan bukti bahwa mutasi tidak terjadi
         raise Ambiguous('tidak pasti: ' + redact(e)[:160])
-    if isinstance(pid, str) and pid.strip():
-        return pid
-    if post is None and r.get('__typename') in DEFINITE_REJECT:
-        raise RuntimeError(str(r.get('__typename')) + ': ' + str(r.get('message') or '-'))
-    raise Ambiguous('createPost tanpa post id: ' + redact(r.get('__typename') or r.get('message') or '-')[:120])
+    raise RuntimeError(tolak)
 
 
 def queued_counts(orgs):

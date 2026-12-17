@@ -355,6 +355,38 @@ r6('JSON rusak', b'{"data":')
 r6('JSON bukan objek', [])
 r6('post bukan objek', {'data': {'createPost': {'post': 'abc'}}})
 r6('post id kosong', {'data': {'createPost': {'__typename': 'PostActionSuccess', 'post': {'id': ''}}}})
+# AQ-040 r7 (AP-R6-02): bentuk jawaban rusak/bersarang tidak boleh crash, tidak boleh jadi 'failed', tetap 1 createPost walau proses dilanjutkan
+def r7_gql(fb, n, jawab):
+    asli = fb.__call__
+    def g(q, v=None):
+        if 'createPost' in q:
+            n[0] += 1; return {'createPost': jawab}
+        return asli(q, v)
+    return g
+class _Meledak(dict):
+    def get(self, *a): raise KeyError('rusak')
+R7 = [('__typename list', {'__typename': []}), ('__typename dict', {'__typename': {'a': [1]}}), ('__typename angka', {'__typename': 7, 'message': 'x'}),
+      ('__typename list + message dict', {'__typename': ['InvalidInputError'], 'message': {'x': []}}), ('post list', {'__typename': 'PostActionSuccess', 'post': [{'id': 'p1'}]}),
+      ('post.id dict', {'__typename': 'PostActionSuccess', 'post': {'id': {'id': 'p1'}}}), ('post.id list', {'post': {'id': ['p1']}}), ('createPost list', [{'post': {'id': 'p1'}}]),
+      ('createPost teks', 'ok'), ('objek meledak saat dibaca', _Meledak()), ('message bersarang dalam', {'message': [[[[{}]]]]})]
+for nm, jawab in R7:
+    for tipe_uji in (False, True):  # True: ada tipe penolakan terdaftar, supaya pemeriksaan keanggotaan benar-benar dijalankan
+        PB, d = setup(CAP); fb = FakeBuffer(); n = [0]; PB.gql = r7_gql(fb, n, jawab)
+        if tipe_uji: PB.DEFINITE_REJECT = frozenset({'TipeUjiTerbukti'})
+        galat = None
+        try: run(PB)
+        except Exception as e: galat = e
+        s1 = st(d)
+        try: run(PB); run(PB)
+        except Exception as e: galat = galat or e
+        t(f'R7 {nm} (daftar tolak {"terisi" if tipe_uji else "kosong"}) -> tanpa crash, pending lalu karantina, 1 createPost dalam 3 run',
+          galat is None and s1 == ['pending'] and st(d) == ['quarantined'] and n[0] == 1, (repr(galat), s1, st(d), n[0]))
+for nm, jawab in [('post null ikut dikirim', {'__typename': 'TipeUjiTerbukti', 'post': None, 'message': 'x'}), ('post bukan objek', {'__typename': 'TipeUjiTerbukti', 'post': 'p1'}), ('message bukan teks', {'__typename': 'TipeUjiTerbukti', 'message': {'a': 1}})]:
+    PB, d = setup(CAP); PB.DEFINITE_REJECT = frozenset({'TipeUjiTerbukti'}); PB.gql = lambda q, v=None, j=jawab: {'createPost': j}; hasil = None
+    try: PB.create_post({})
+    except PB.Ambiguous: hasil = 'ambigu'
+    except Exception as e: hasil = repr(e)
+    t('R7 tipe terdaftar tetapi bentuk aneh (' + nm + ') -> tetap tidak pasti, bukan failed', hasil == 'ambigu', hasil)
 t('R6 DEFINITE_REJECT kosong sampai kontrak Buffer terbukti', setup(CAP)[0].DEFINITE_REJECT == frozenset())
 # Story tanpa teks tidak punya fingerprint: tidak bisa direkonsiliasi, jadi wajib tetap karantina (bukan dikirim ulang)
 PB, d = setup(CAP)

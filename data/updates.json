@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T22:54:25+07:00",
+ "version": "2026-12-17T23:44:08+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -240,6 +240,31 @@
     "deadline": "2027-04-30",
     "notes": "Daftar program dulu, lalu isi formulir beasiswa University of Southampton paling lambat 30 April 2027 pukul 17.00 waktu Inggris. Halaman resmi tidak mencantumkan tanggal buka dan jumlah penerima. Siapkan IELTS bersama Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-17-195",
+   "kind": "jobs",
+   "date": "2026-12-17",
+   "priority": 1,
+   "title": {
+    "id": "💼 195 lowongan kerja luar negeri baru (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "en": "💼 195 new overseas job listings (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 195 ตำแหน่ง (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "vi": "💼 195 tin tuyển dụng nước ngoài mới (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "zh": "💼 195 个新的海外职位 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 195 件 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 195건 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 195 (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "fr": "💼 195 nouvelles offres d'emploi à l'étranger (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "pt": "💼 195 novas vagas no exterior (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "es": "💼 195 nuevas ofertas de empleo en el extranjero (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "de": "💼 195 neue Stellenangebote im Ausland (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "it": "💼 195 nuove offerte di lavoro all'estero (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "nl": "💼 195 nieuwe vacatures in het buitenland (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)",
+    "ru": "💼 195 новых вакансий за рубежом (Germany, Australia, Canada, United Kingdom, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-17-177",
@@ -2618,46 +2643,6 @@
     "english_test": "Sesuai syarat masuk program Monash",
     "deadline": "",
     "notes": "Tidak perlu daftar terpisah: dinilai otomatis saat apply program S1 Monash. Untuk mempertahankan: rata-rata distinction (min. 70%) tiap semester dan tidak pindah program. Halaman resmi tidak mencantumkan tanggal buka/tutup atau intake - konfirmasi ke Monash. Konsultasi gratis dengan Talented."
-   }
-  },
-  {
-   "id": "scholarship:nz-waikato-vcies-sea-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-26",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "en": "🎓 Scholarship open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "th": "🎓 เปิดรับทุน: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "vi": "🎓 Học bổng đang mở: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "zh": "🎓 奖学金开放申请：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "ja": "🎓 奨学金募集中：Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "ko": "🎓 장학금 모집 중: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "fr": "🎓 Bourse ouverte : Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "pt": "🎓 Bolsa aberta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "es": "🎓 Beca abierta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "de": "🎓 Stipendium offen: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "it": "🎓 Borsa aperta: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "nl": "🎓 Beurs open: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)",
-    "ru": "🎓 Открыт приём на стипендию: Vice-Chancellor's International Excellence Scholarship for South-East Asia 2027 (deadline 2027-05-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Vice-Chancellor%27s%20International%20Excellence%20Scholarship%20for%20South-East%20Asia%202027",
-   "country": "New Zealand",
-   "provider": "University of Waikato",
-   "source": "https://www.waikato.ac.nz/assets/Uploads/VCIES-2027-SEA.pdf",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Kredit tuition NZD 8.000-15.000 (S1 hingga NZD 15.000, S2 hingga NZD 10.000), dibayar penuh di trimester pertama",
-    "amount": "NZD 8.000 - 15.000",
-    "eligibility": "Warga negara Asia Tenggara (Indonesia termasuk), mahasiswa internasional baru dengan IPK setara min. B+ pada kualifikasi masuk dan offer of place (bersyarat/tanpa syarat) Waikato; full-time min. 120 poin, tinggal & kuliah on-campus di NZ selama 12 bulan.",
-    "english_test": "Sesuai syarat masuk program Waikato",
-    "deadline": "2027-05-31",
-    "notes": "Daftar online lewat portal MyWaikato dengan offer of place + esai alasan memilih Waikato. Tenggat pelamar offshore per trimester: A 30 Nov 2026, B 31 Mei 2027, C 31 Agu 2027, H/X 31 Okt 2027 (aplikasi dalam 4 minggu sebelum trimester mulai tidak diproses). Keputusan 3-4 minggu; terima dalam 14 hari. Tidak bisa digabung beasiswa tuition Waikato lain, Education NZ atau Manaaki. Konsultasi gratis dengan Talented."
    }
   }
  ]

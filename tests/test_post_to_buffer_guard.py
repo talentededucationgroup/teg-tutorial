@@ -569,7 +569,7 @@ PB, d = setup(CAP); feedmod(link='http://info.talentededucationgroup.com/x')(PB,
 t('R4B-01 link bukan https (tidak kanonik) -> 0 createPost walau distempel', fb.creates == 0, (fb.creates, PB.canonical_link('http://info.talentededucationgroup.com/x')))
 t('R4B-01 canonical_link: host kecil, port 443 & fragmen dibuang; kredensial/spasi/http ditolak',
   PB.canonical_link('https://INFO.Talentededucationgroup.com:443/a?b=1#c') == 'https://info.talentededucationgroup.com/a?b=1'
-  and PB.canonical_link('https://u:p@x.com/') is None and PB.canonical_link('https://x.com/a b') is None and PB.canonical_link('ftp://x.com') is None)
+  and PB.canonical_link('https://u:p@x.example/') is None and PB.canonical_link('https://x.com/a b') is None and PB.canonical_link('ftp://x.com') is None)
 # link panjang: tidak pernah dipotong menjadi link rusak (r4b :273-275)
 PB, d = setup(CAP)
 bad_x = []

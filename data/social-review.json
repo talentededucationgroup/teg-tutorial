@@ -2571,14 +2571,14 @@
    "source": "https://www.northampton.ac.uk/bursaries-scholarships-and-funds/uon-international-scholarships/"
   },
   "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 3,
    "reasons": [
     "Fakta cocok dengan halaman resmi (GBP 7.000 per tahun S1 maks. 3 tahun / GBP 7.000 S2, 4 beasiswa untuk Indonesia dan Thailand)",
-    "Nama kampus di poster terpotong (\"University of Nor\")"
+    "Poster hasil render ulang 18/12: nama kampus lengkap, foto wajar"
    ],
-   "fix": "Nama beasiswa dipendekkan di scholarships.json 18/12; cek poster hasil render ulang",
-   "checked_at": "2026-12-18T06:29:01+07:00",
+   "fix": "",
+   "checked_at": "2026-12-18T06:37:50+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.northampton.ac.uk/bursaries-scholarships-and-funds/uon-international-scholarships/"
   },

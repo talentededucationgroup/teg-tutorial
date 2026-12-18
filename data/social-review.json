@@ -2615,6 +2615,54 @@
    "checked_at": "2026-12-18T06:29:01+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/student-visa"
+  },
+  "mix:2026-12-19:school:manukau-institute-of-technology": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "Foto di poster adalah acara makan bersama, sedangkan caption menulis 'Foto dari brosur resmi sekolah' - menyesatkan",
+    "Kata 'Auckland' tertulis dua kali di poster"
+   ],
+   "fix": "Pakai foto kampus MIT atau hapus klaim foto di caption, lalu render ulang",
+   "checked_at": "2026-12-19T06:31:48+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "scholarship:au-unisq-international-excellence-2027|open": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "Fakta cocok dengan halaman resmi (potongan 15%, rata-rata min. 90%, IELTS 7.0 tiap bagian min. 6.5, tanpa tanggal tutup pasti)",
+    "Foto poster adalah siswa di depan banner pameran yang penuh tulisan lain, bukan kampus UniSQ; potongan 15% tidak tampil di poster",
+    "Halaman resmi tidak mencantumkan daftar negara, kelayakan WNI belum dikonfirmasi"
+   ],
+   "fix": "Ganti foto, tampilkan 15% di poster, konfirmasi kelayakan WNI ke UniSQ",
+   "checked_at": "2026-12-19T06:31:48+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship"
+  },
+  "post:2026-w51-3": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: halaman Study Australia (pathways-to-university) tidak bisa dibuka 19/12 (izin tidak terjawab); lama Foundation/ELICOS dan satu visa untuk paket belum dicocokkan"
+   ],
+   "fix": "Cek ulang setelah studyaustralia.gov.au bisa dibuka",
+   "checked_at": "2026-12-19T06:31:48+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/pathways-to-university"
+  },
+  "scholarship:uk-st-andrews-international-excellence-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "Fakta cocok dengan halaman resmi (tuition penuh S1, 1 beasiswa, tenggat 27 Jan 2027, status biaya overseas)",
+    "Foto poster adalah kampus Hokkaido University (Sapporo, Jepang), bukan St Andrews"
+   ],
+   "fix": "Ganti foto dengan kampus St Andrews atau foto netral, lalu render ulang",
+   "checked_at": "2026-12-19T06:31:48+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/"
   }
  }
 }

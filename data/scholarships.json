@@ -1,10 +1,10 @@
 {
- "version": "2026-12-18",
- "updated_at": "2026-12-18T06:25:39+07:00",
+ "version": "2026-12-19",
+ "updated_at": "2026-12-19T06:22:59+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 148,
+ "count": 150,
  "counts": {
-  "Buka": 96,
+  "Buka": 98,
   "Tahunan - jadwal berikutnya belum diumumkan": 47,
   "Segera dibuka": 5
  },
@@ -4771,9 +4771,9 @@
    "deadline": "2027-03-31",
    "intake": "Tahun akademik 2027-28",
    "url": "https://study-uk.britishcouncil.org/scholarships/great-scholarships/indonesia",
-   "source_checked": "2026-12-17",
+   "source_checked": "2026-12-19",
    "partner": false,
-   "notes": "Daftar 2027-28 sudah terbit di situs British Council. Tenggat 2027 per universitas: University of Northampton 31 Mar; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 Mei; University of Warwick 5 Mei; University of Portsmouth 31 Mei; Royal Conservatoire of Scotland 31 Mei; Birkbeck, University of London 6 Jun. Edinburgh Napier University: tenggat belum diumumkan. Universitas lain dalam daftar: cek halaman resminya. Daftar program dan beasiswanya langsung ke universitas. Siapkan IELTS bersama Talented.",
+   "notes": "Daftar 2027-28 sudah terbit di situs British Council. Tenggat 2027 per universitas: University of Northampton 31 Mar; Bournemouth University 23 Apr; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 Mei; University of Warwick 5 Mei; University of Portsmouth 31 Mei; Royal Conservatoire of Scotland 31 Mei; Birkbeck, University of London 6 Jun. Edinburgh Napier University: tenggat belum diumumkan. Universitas lain dalam daftar: cek halaman resminya. Daftar program dan beasiswanya langsung ke universitas. Siapkan IELTS bersama Talented.",
    "i18n": {
     "en": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4785,7 +4785,7 @@
      "eligibility": "Indonesian passport holders permanently resident in Indonesia; a Bachelor's degree qualifying for postgraduate entry; work experience or a proven interest in the field; meeting the university's English and academic requirements.",
      "english_test": "As required by the university",
      "intake": "2027-28 academic year",
-     "notes": "The 2027-28 list is published on the British Council website. 2027 deadlines by university: University of Northampton 31 Mar; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 May; University of Warwick 5 May; University of Portsmouth 31 May; Royal Conservatoire of Scotland 31 May; Birkbeck, University of London 6 Jun. Edinburgh Napier University: deadline to be confirmed. Other listed universities: check their official pages. Apply for the course and scholarship directly with the university. Prepare your IELTS with Talented."
+     "notes": "The 2027-28 list is published on the British Council website. 2027 deadlines by university: University of Northampton 31 Mar; Bournemouth University 23 Apr; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 May; University of Warwick 5 May; University of Portsmouth 31 May; Royal Conservatoire of Scotland 31 May; Birkbeck, University of London 6 Jun. Edinburgh Napier University: deadline to be confirmed. Other listed universities: check their official pages. Apply for the course and scholarship directly with the university. Prepare your IELTS with Talented."
     },
     "th": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4797,7 +4797,7 @@
      "eligibility": "ผู้ถือหนังสือเดินทางและพำนักถาวรในอินโดนีเซีย มีปริญญาตรีที่ผ่านเกณฑ์เข้าปริญญาโท มีประสบการณ์ทำงานหรือความสนใจในสาขา และผ่านเกณฑ์ภาษาอังกฤษและวิชาการของมหาวิทยาลัย",
      "english_test": "ตามเกณฑ์ของมหาวิทยาลัย",
      "intake": "ปีการศึกษา 2027-28",
-     "notes": "รายชื่อปี 2027-28 เผยแพร่บนเว็บไซต์ British Council แล้ว วันปิดรับปี 2027: University of Northampton 31 มี.ค.; Brunel University of London 30 เม.ย.; University of Southampton 30 เม.ย.; Glasgow Caledonian University 1 พ.ค.; University of Warwick 5 พ.ค.; University of Portsmouth 31 พ.ค.; Royal Conservatoire of Scotland 31 พ.ค.; Birkbeck, University of London 6 มิ.ย. Edinburgh Napier University: ยังไม่ประกาศวันปิด มหาวิทยาลัยอื่นในรายชื่อโปรดดูหน้าทางการ สมัครหลักสูตรและทุนกับมหาวิทยาลัยโดยตรง เตรียม IELTS กับ Talented"
+     "notes": "รายชื่อปี 2027-28 เผยแพร่บนเว็บไซต์ British Council แล้ว วันปิดรับปี 2027: University of Northampton 31 มี.ค.; Bournemouth University 23 เม.ย.; Brunel University of London 30 เม.ย.; University of Southampton 30 เม.ย.; Glasgow Caledonian University 1 พ.ค.; University of Warwick 5 พ.ค.; University of Portsmouth 31 พ.ค.; Royal Conservatoire of Scotland 31 พ.ค.; Birkbeck, University of London 6 มิ.ย. Edinburgh Napier University: ยังไม่ประกาศวันปิด มหาวิทยาลัยอื่นในรายชื่อโปรดดูหน้าทางการ สมัครหลักสูตรและทุนกับมหาวิทยาลัยโดยตรง เตรียม IELTS กับ Talented"
     },
     "vi": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4809,7 +4809,7 @@
      "eligibility": "Người mang hộ chiếu và thường trú tại Indonesia; có bằng cử nhân đủ điều kiện học thạc sĩ; có kinh nghiệm làm việc hoặc quan tâm rõ ràng đến ngành; đạt yêu cầu tiếng Anh và học thuật của trường.",
      "english_test": "Theo yêu cầu của trường",
      "intake": "Năm học 2027-28",
-     "notes": "Danh sách 2027-28 đã công bố trên trang British Council. Hạn chót năm 2027 theo trường: University of Northampton 31/3; Brunel University of London 30/4; University of Southampton 30/4; Glasgow Caledonian University 1/5; University of Warwick 5/5; University of Portsmouth 31/5; Royal Conservatoire of Scotland 31/5; Birkbeck, University of London 6/6. Edinburgh Napier University: chưa công bố hạn chót. Các trường khác trong danh sách: xem trang chính thức. Nộp hồ sơ chương trình và học bổng trực tiếp với trường. Luyện IELTS cùng Talented."
+     "notes": "Danh sách 2027-28 đã công bố trên trang British Council. Hạn chót năm 2027 theo trường: University of Northampton 31/3; Bournemouth University 23/4; Brunel University of London 30/4; University of Southampton 30/4; Glasgow Caledonian University 1/5; University of Warwick 5/5; University of Portsmouth 31/5; Royal Conservatoire of Scotland 31/5; Birkbeck, University of London 6/6. Edinburgh Napier University: chưa công bố hạn chót. Các trường khác trong danh sách: xem trang chính thức. Nộp hồ sơ chương trình và học bổng trực tiếp với trường. Luyện IELTS cùng Talented."
     },
     "zh": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4821,7 +4821,7 @@
      "eligibility": "持印尼护照并在印尼永久居住；拥有符合硕士入学要求的学士学位；具有相关工作经验或明确兴趣；达到大学的英语和学术要求。",
      "english_test": "按大学要求",
      "intake": "2027-28 学年",
-     "notes": "2027-28 名单已在 British Council 网站公布。2027年各校截止日期：University of Northampton 3月31日; Brunel University of London 4月30日; University of Southampton 4月30日; Glasgow Caledonian University 5月1日; University of Warwick 5月5日; University of Portsmouth 5月31日; Royal Conservatoire of Scotland 5月31日; Birkbeck, University of London 6月6日。Edinburgh Napier University：截止日期待公布。名单中的其他大学请查看其官网。课程和奖学金均直接向大学申请。可与 Talented 一起准备 IELTS。"
+     "notes": "2027-28 名单已在 British Council 网站公布。2027年各校截止日期：University of Northampton 3月31日; Bournemouth University 4月23日; Brunel University of London 4月30日; University of Southampton 4月30日; Glasgow Caledonian University 5月1日; University of Warwick 5月5日; University of Portsmouth 5月31日; Royal Conservatoire of Scotland 5月31日; Birkbeck, University of London 6月6日。Edinburgh Napier University：截止日期待公布。名单中的其他大学请查看其官网。课程和奖学金均直接向大学申请。可与 Talented 一起准备 IELTS。"
     },
     "ja": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4833,7 +4833,7 @@
      "eligibility": "インドネシアのパスポートを持ち永住する人。大学院入学要件を満たす学士号、関連する職歴または明確な関心があり、大学の英語・学力要件を満たすこと。",
      "english_test": "大学の要件に準拠",
      "intake": "2027-28年度",
-     "notes": "2027-28年度の一覧は British Council のサイトで公開済み。2027年の大学別締切：University of Northampton 3月31日; Brunel University of London 4月30日; University of Southampton 4月30日; Glasgow Caledonian University 5月1日; University of Warwick 5月5日; University of Portsmouth 5月31日; Royal Conservatoire of Scotland 5月31日; Birkbeck, University of London 6月6日。Edinburgh Napier University：締切未定。一覧のその他の大学は公式ページをご確認ください。コースと奨学金は大学に直接申請。IELTS 対策は Talented へ。"
+     "notes": "2027-28年度の一覧は British Council のサイトで公開済み。2027年の大学別締切：University of Northampton 3月31日; Bournemouth University 4月23日; Brunel University of London 4月30日; University of Southampton 4月30日; Glasgow Caledonian University 5月1日; University of Warwick 5月5日; University of Portsmouth 5月31日; Royal Conservatoire of Scotland 5月31日; Birkbeck, University of London 6月6日。Edinburgh Napier University：締切未定。一覧のその他の大学は公式ページをご確認ください。コースと奨学金は大学に直接申請。IELTS 対策は Talented へ。"
     },
     "ko": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4845,7 +4845,7 @@
      "eligibility": "인도네시아 여권 소지자이자 영구 거주자; 대학원 입학 요건을 충족하는 학사 학위; 관련 경력 또는 입증된 관심; 대학의 영어 및 학업 요건 충족.",
      "english_test": "대학 요건에 따름",
      "intake": "2027-28 학년도",
-     "notes": "2027-28 명단이 British Council 사이트에 공개됨. 2027년 대학별 마감: University of Northampton 3월 31일; Brunel University of London 4월 30일; University of Southampton 4월 30일; Glasgow Caledonian University 5월 1일; University of Warwick 5월 5일; University of Portsmouth 5월 31일; Royal Conservatoire of Scotland 5월 31일; Birkbeck, University of London 6월 6일. Edinburgh Napier University: 마감일 미정. 명단의 다른 대학은 공식 페이지를 확인하세요. 과정과 장학금은 대학에 직접 지원합니다. IELTS 준비는 Talented와 함께하세요."
+     "notes": "2027-28 명단이 British Council 사이트에 공개됨. 2027년 대학별 마감: University of Northampton 3월 31일; Bournemouth University 4월 23일; Brunel University of London 4월 30일; University of Southampton 4월 30일; Glasgow Caledonian University 5월 1일; University of Warwick 5월 5일; University of Portsmouth 5월 31일; Royal Conservatoire of Scotland 5월 31일; Birkbeck, University of London 6월 6일. Edinburgh Napier University: 마감일 미정. 명단의 다른 대학은 공식 페이지를 확인하세요. 과정과 장학금은 대학에 직접 지원합니다. IELTS 준비는 Talented와 함께하세요."
     },
     "km": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4857,7 +4857,7 @@
      "eligibility": "អ្នកកាន់លិខិតឆ្លងដែន និងរស់នៅអចិន្ត្រៃយ៍ក្នុងឥណ្ឌូនេស៊ី; មានបរិញ្ញាបត្រដែលមានសិទ្ធិចូលអនុបណ្ឌិត; មានបទពិសោធន៍ការងារ ឬចំណាប់អារម្មណ៍ក្នុងជំនាញ; បំពេញលក្ខខណ្ឌភាសាអង់គ្លេស និងការសិក្សារបស់សាកលវិទ្យាល័យ។",
      "english_test": "តាមលក្ខខណ្ឌសាកលវិទ្យាល័យ",
      "intake": "ឆ្នាំសិក្សា 2027-28",
-     "notes": "បញ្ជីឆ្នាំ 2027-28 បានចេញផ្សាយលើគេហទំព័រ British Council។ ថ្ងៃផុតកំណត់ឆ្នាំ 2027៖ University of Northampton 31 មីនា; Brunel University of London 30 មេសា; University of Southampton 30 មេសា; Glasgow Caledonian University 1 ឧសភា; University of Warwick 5 ឧសភា; University of Portsmouth 31 ឧសភា; Royal Conservatoire of Scotland 31 ឧសភា; Birkbeck, University of London 6 មិថុនា។ Edinburgh Napier University៖ មិនទាន់ប្រកាសថ្ងៃផុតកំណត់។ សាកលវិទ្យាល័យផ្សេងក្នុងបញ្ជី សូមមើលទំព័រផ្លូវការ។ ដាក់ពាក្យកម្មវិធី និងអាហារូបករណ៍ដោយផ្ទាល់ជាមួយសាកលវិទ្យាល័យ។ ត្រៀម IELTS ជាមួយ Talented។"
+     "notes": "បញ្ជីឆ្នាំ 2027-28 បានចេញផ្សាយលើគេហទំព័រ British Council។ ថ្ងៃផុតកំណត់ឆ្នាំ 2027៖ University of Northampton 31 មីនា; Bournemouth University 23 មេសា; Brunel University of London 30 មេសា; University of Southampton 30 មេសា; Glasgow Caledonian University 1 ឧសភា; University of Warwick 5 ឧសភា; University of Portsmouth 31 ឧសភា; Royal Conservatoire of Scotland 31 ឧសភា; Birkbeck, University of London 6 មិថុនា។ Edinburgh Napier University៖ មិនទាន់ប្រកាសថ្ងៃផុតកំណត់។ សាកលវិទ្យាល័យផ្សេងក្នុងបញ្ជី សូមមើលទំព័រផ្លូវការ។ ដាក់ពាក្យកម្មវិធី និងអាហារូបករណ៍ដោយផ្ទាល់ជាមួយសាកលវិទ្យាល័យ។ ត្រៀម IELTS ជាមួយ Talented។"
     },
     "fr": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4869,7 +4869,7 @@
      "eligibility": "Titulaires d’un passeport indonésien résidant de façon permanente en Indonésie ; licence permettant l’entrée en master ; expérience professionnelle ou intérêt avéré dans le domaine ; exigences d’anglais et académiques de l’université remplies.",
      "english_test": "Selon l’université",
      "intake": "Année universitaire 2027-28",
-     "notes": "La liste 2027-28 est publiée sur le site du British Council. Dates limites 2027 par université : University of Northampton 31 mars; Brunel University of London 30 avril; University of Southampton 30 avril; Glasgow Caledonian University 1 mai; University of Warwick 5 mai; University of Portsmouth 31 mai; Royal Conservatoire of Scotland 31 mai; Birkbeck, University of London 6 juin. Edinburgh Napier University : date à confirmer. Autres universités de la liste : voir leur page officielle. Candidature au programme et à la bourse directement auprès de l’université. Préparez l’IELTS avec Talented."
+     "notes": "La liste 2027-28 est publiée sur le site du British Council. Dates limites 2027 par université : University of Northampton 31 mars; Bournemouth University 23 avril; Brunel University of London 30 avril; University of Southampton 30 avril; Glasgow Caledonian University 1 mai; University of Warwick 5 mai; University of Portsmouth 31 mai; Royal Conservatoire of Scotland 31 mai; Birkbeck, University of London 6 juin. Edinburgh Napier University : date à confirmer. Autres universités de la liste : voir leur page officielle. Candidature au programme et à la bourse directement auprès de l’université. Préparez l’IELTS avec Talented."
     },
     "pt": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4881,7 +4881,7 @@
      "eligibility": "Portadores de passaporte indonésio com residência permanente na Indonésia; diploma de graduação que permita ingresso na pós; experiência profissional ou interesse comprovado na área; requisitos de inglês e acadêmicos da universidade cumpridos.",
      "english_test": "Conforme a universidade",
      "intake": "Ano acadêmico 2027-28",
-     "notes": "A lista 2027-28 está publicada no site do British Council. Prazos de 2027 por universidade: University of Northampton 31 mar.; Brunel University of London 30 abr.; University of Southampton 30 abr.; Glasgow Caledonian University 1 maio; University of Warwick 5 maio; University of Portsmouth 31 maio; Royal Conservatoire of Scotland 31 maio; Birkbeck, University of London 6 jun.. Edinburgh Napier University: prazo a confirmar. Outras universidades da lista: consulte a página oficial. Candidate-se ao curso e à bolsa diretamente na universidade. Prepare o IELTS com a Talented."
+     "notes": "A lista 2027-28 está publicada no site do British Council. Prazos de 2027 por universidade: University of Northampton 31 mar.; Bournemouth University 23 abr.; Brunel University of London 30 abr.; University of Southampton 30 abr.; Glasgow Caledonian University 1 maio; University of Warwick 5 maio; University of Portsmouth 31 maio; Royal Conservatoire of Scotland 31 maio; Birkbeck, University of London 6 jun.. Edinburgh Napier University: prazo a confirmar. Outras universidades da lista: consulte a página oficial. Candidate-se ao curso e à bolsa diretamente na universidade. Prepare o IELTS com a Talented."
     },
     "es": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4893,7 +4893,7 @@
      "eligibility": "Titulares de pasaporte indonesio con residencia permanente en Indonesia; título de grado que permita acceder al posgrado; experiencia laboral o interés demostrado en el área; requisitos de inglés y académicos de la universidad cumplidos.",
      "english_test": "Según la universidad",
      "intake": "Curso 2027-28",
-     "notes": "La lista 2027-28 está publicada en la web del British Council. Plazos de 2027 por universidad: University of Northampton 31 mar.; Brunel University of London 30 abr.; University of Southampton 30 abr.; Glasgow Caledonian University 1 may.; University of Warwick 5 may.; University of Portsmouth 31 may.; Royal Conservatoire of Scotland 31 may.; Birkbeck, University of London 6 jun.. Edinburgh Napier University: plazo por confirmar. Otras universidades de la lista: consulta su página oficial. Solicita el programa y la beca directamente a la universidad. Prepara el IELTS con Talented."
+     "notes": "La lista 2027-28 está publicada en la web del British Council. Plazos de 2027 por universidad: University of Northampton 31 mar.; Bournemouth University 23 abr.; Brunel University of London 30 abr.; University of Southampton 30 abr.; Glasgow Caledonian University 1 may.; University of Warwick 5 may.; University of Portsmouth 31 may.; Royal Conservatoire of Scotland 31 may.; Birkbeck, University of London 6 jun.. Edinburgh Napier University: plazo por confirmar. Otras universidades de la lista: consulta su página oficial. Solicita el programa y la beca directamente a la universidad. Prepara el IELTS con Talented."
     },
     "de": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4905,7 +4905,7 @@
      "eligibility": "Inhaber eines indonesischen Passes mit ständigem Wohnsitz in Indonesien; Bachelorabschluss mit Zugang zum Masterstudium; Berufserfahrung oder nachgewiesenes Interesse am Fach; Englisch- und Studienanforderungen der Universität erfüllt.",
      "english_test": "Je nach Universität",
      "intake": "Studienjahr 2027-28",
-     "notes": "Die Liste 2027-28 ist auf der Website des British Council veröffentlicht. Fristen 2027 je Universität: University of Northampton 31. März; Brunel University of London 30. April; University of Southampton 30. April; Glasgow Caledonian University 1. Mai; University of Warwick 5. Mai; University of Portsmouth 31. Mai; Royal Conservatoire of Scotland 31. Mai; Birkbeck, University of London 6. Juni. Edinburgh Napier University: Frist noch offen. Weitere Universitäten der Liste: siehe deren offizielle Seite. Bewerbung für Studiengang und Stipendium direkt bei der Universität. Bereiten Sie den IELTS mit Talented vor."
+     "notes": "Die Liste 2027-28 ist auf der Website des British Council veröffentlicht. Fristen 2027 je Universität: University of Northampton 31. März; Bournemouth University 23. April; Brunel University of London 30. April; University of Southampton 30. April; Glasgow Caledonian University 1. Mai; University of Warwick 5. Mai; University of Portsmouth 31. Mai; Royal Conservatoire of Scotland 31. Mai; Birkbeck, University of London 6. Juni. Edinburgh Napier University: Frist noch offen. Weitere Universitäten der Liste: siehe deren offizielle Seite. Bewerbung für Studiengang und Stipendium direkt bei der Universität. Bereiten Sie den IELTS mit Talented vor."
     },
     "it": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4917,7 +4917,7 @@
      "eligibility": "Titolari di passaporto indonesiano residenti stabilmente in Indonesia; laurea valida per l'accesso al master; esperienza lavorativa o interesse dimostrato nel settore; requisiti di inglese e accademici dell'università soddisfatti.",
      "english_test": "Secondo l'università",
      "intake": "Anno accademico 2027-28",
-     "notes": "L'elenco 2027-28 è pubblicato sul sito del British Council. Scadenze 2027 per università: University of Northampton 31 mar.; Brunel University of London 30 apr.; University of Southampton 30 apr.; Glasgow Caledonian University 1 mag.; University of Warwick 5 mag.; University of Portsmouth 31 mag.; Royal Conservatoire of Scotland 31 mag.; Birkbeck, University of London 6 giu.. Edinburgh Napier University: scadenza da confermare. Altre università in elenco: consulta la pagina ufficiale. Domanda per il corso e la borsa direttamente all'università. Prepara l'IELTS con Talented."
+     "notes": "L'elenco 2027-28 è pubblicato sul sito del British Council. Scadenze 2027 per università: University of Northampton 31 mar.; Bournemouth University 23 apr.; Brunel University of London 30 apr.; University of Southampton 30 apr.; Glasgow Caledonian University 1 mag.; University of Warwick 5 mag.; University of Portsmouth 31 mag.; Royal Conservatoire of Scotland 31 mag.; Birkbeck, University of London 6 giu.. Edinburgh Napier University: scadenza da confermare. Altre università in elenco: consulta la pagina ufficiale. Domanda per il corso e la borsa direttamente all'università. Prepara l'IELTS con Talented."
     },
     "nl": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4929,7 +4929,7 @@
      "eligibility": "Houders van een Indonesisch paspoort met vaste verblijfplaats in Indonesië; bachelordiploma dat toegang geeft tot een master; werkervaring of aantoonbare interesse in het vakgebied; voldoen aan de Engelse en academische eisen van de universiteit.",
      "english_test": "Volgens de universiteit",
      "intake": "Studiejaar 2027-28",
-     "notes": "De lijst voor 2027-28 staat op de website van de British Council. Deadlines 2027 per universiteit: University of Northampton 31 mrt.; Brunel University of London 30 apr.; University of Southampton 30 apr.; Glasgow Caledonian University 1 mei; University of Warwick 5 mei; University of Portsmouth 31 mei; Royal Conservatoire of Scotland 31 mei; Birkbeck, University of London 6 juni. Edinburgh Napier University: deadline nog niet bekend. Andere universiteiten op de lijst: zie hun officiële pagina. Vraag opleiding en beurs rechtstreeks bij de universiteit aan. Bereid IELTS voor met Talented."
+     "notes": "De lijst voor 2027-28 staat op de website van de British Council. Deadlines 2027 per universiteit: University of Northampton 31 mrt.; Bournemouth University 23 apr.; Brunel University of London 30 apr.; University of Southampton 30 apr.; Glasgow Caledonian University 1 mei; University of Warwick 5 mei; University of Portsmouth 31 mei; Royal Conservatoire of Scotland 31 mei; Birkbeck, University of London 6 juni. Edinburgh Napier University: deadline nog niet bekend. Andere universiteiten op de lijst: zie hun officiële pagina. Vraag opleiding en beurs rechtstreeks bij de universiteit aan. Bereid IELTS voor met Talented."
     },
     "ru": {
      "name": "GREAT Scholarships 2027-28 - Indonesia",
@@ -4941,7 +4941,7 @@
      "eligibility": "Владельцы паспорта Индонезии, постоянно живущие в Индонезии; диплом бакалавра, дающий право на магистратуру; опыт работы или подтверждённый интерес к области; соответствие требованиям университета к английскому и успеваемости.",
      "english_test": "По требованиям университета",
      "intake": "2027-28 учебный год",
-     "notes": "Список на 2027-28 опубликован на сайте British Council. Сроки 2027 года по университетам: University of Northampton 31 марта; Brunel University of London 30 апреля; University of Southampton 30 апреля; Glasgow Caledonian University 1 мая; University of Warwick 5 мая; University of Portsmouth 31 мая; Royal Conservatoire of Scotland 31 мая; Birkbeck, University of London 6 июня. Edinburgh Napier University: срок уточняется. Другие университеты из списка: смотрите их официальные страницы. Заявка на программу и стипендию подаётся напрямую в университет. Готовьтесь к IELTS с Talented."
+     "notes": "Список на 2027-28 опубликован на сайте British Council. Сроки 2027 года по университетам: University of Northampton 31 марта; Bournemouth University 23 апреля; Brunel University of London 30 апреля; University of Southampton 30 апреля; Glasgow Caledonian University 1 мая; University of Warwick 5 мая; University of Portsmouth 31 мая; Royal Conservatoire of Scotland 31 мая; Birkbeck, University of London 6 июня. Edinburgh Napier University: срок уточняется. Другие университеты из списка: смотрите их официальные страницы. Заявка на программу и стипендию подаётся напрямую в университет. Готовьтесь к IELTS с Talented."
     }
    }
   },
@@ -17002,6 +17002,396 @@
      "english_test": "Согласно требованиям выбранной магистратуры (подтверждение до 14 февраля 2027)",
      "intake": "Сентябрь 2027 (2027/2028)",
      "notes": "Не более 32 стипендий. Заявка в OSIRIS Application вместе с подачей в магистратуру, 2 рекомендации и CV — до 23:59 CET 31 января 2027; полный пакет — до 23:59 CET 14 февраля 2027. Взимается handling fee. Решение ожидается до середины апреля 2027. Для двухлетней магистратуры нужно сдать все курсы первого года. На официальной странице нет даты открытия."
+    }
+   }
+  },
+  {
+   "id": "au-unisq-international-excellence-2027",
+   "name": "UniSQ International Excellence Scholarship 2027",
+   "provider": "University of Southern Queensland (UniSQ)",
+   "type": "Kampus / Sekolah",
+   "country": "Australia",
+   "levels": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "fields": "Semua bidang (program bergelar/award)",
+   "funding": "Sebagian",
+   "coverage": "Potongan 15% tuition, langsung diterapkan ke tuition selama masa studi program",
+   "amount": "Potongan tuition 15%",
+   "eligibility": "Nilai akademik rata-rata min. 90% (kelas 12 untuk S1; gelar S1 untuk S2) dan IELTS 7.0 (tiap bagian min. 6.5); lulusan sekolah menengah Australia: ATAR min. 90. Mahasiswa internasional yang menerima offer program bergelar UniSQ yang memenuhi syarat dan dimulai pada tahun ajaran 2027, serta memenuhi syarat akademik & bahasa Inggris; tidak untuk program non-award atau program offshore/online lewat institusi partner; tidak dapat digabung dengan beasiswa tuition UniSQ lain; tidak berlaku bila mulai kuliah ditunda.",
+   "english_test": "IELTS 7.0 (tiap bagian min. 6.5)",
+   "status": "Buka",
+   "open_date": "",
+   "deadline": "",
+   "intake": "Semua periode studi 2027",
+   "url": "https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship",
+   "source_checked": "2026-12-19",
+   "partner": false,
+   "notes": "Tanpa aplikasi terpisah: dinilai otomatis oleh tim International Admissions saat mendaftar. Dibuka sepanjang periode studi 2027 dan ditutup setelah periode studi terakhir 2027 untuk mahasiswa internasional. Halaman resmi tidak merinci daftar negara - konfirmasi kelayakan WNI ke UniSQ International. Konsultasi gratis dengan Talented.",
+   "i18n": {
+    "en": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australia",
+     "fields": "All fields (award degree programmes)",
+     "coverage": "15% reduction on tuition fees, applied directly to tuition for the duration of the degree programme",
+     "amount": "15% tuition reduction",
+     "eligibility": "Academic average of at least 90% (Grade 12 for undergraduate; prior bachelor degree for postgraduate) and IELTS 7.0 (no sub-score below 6.5); Australian secondary qualifications: ATAR 90 or above. International students with an offer for an eligible UniSQ award degree starting in the 2027 teaching year who meet the academic and English requirements; excludes non-award programmes and programmes delivered offshore/online through partner institutions; cannot be combined with another UniSQ-funded tuition scholarship; does not carry over if the start is deferred.",
+     "english_test": "IELTS 7.0 (no sub-score below 6.5)",
+     "intake": "All 2027 study periods",
+     "notes": "No separate application: assessed automatically by the International Admissions team when you apply. Open across all 2027 study periods and closes after the last 2027 study period available to international students. The official page does not list eligible countries - confirm eligibility for Indonesian citizens with UniSQ International. Free consultation with Talented."
+    },
+    "th": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "ออสเตรเลีย",
+     "fields": "ทุกสาขา (หลักสูตรที่ได้รับปริญญา)",
+     "coverage": "ลดค่าเล่าเรียน 15% หักจากค่าเล่าเรียนโดยตรงตลอดหลักสูตรปริญญา",
+     "amount": "ลดค่าเล่าเรียน 15%",
+     "eligibility": "คะแนนเฉลี่ยอย่างน้อย 90% (เกรด 12 สำหรับปริญญาตรี; ปริญญาตรีสำหรับระดับบัณฑิตศึกษา) และ IELTS 7.0 (แต่ละทักษะไม่ต่ำกว่า 6.5); ผู้จบมัธยมในออสเตรเลีย: ATAR 90 ขึ้นไป นักศึกษาต่างชาติที่ได้รับ offer หลักสูตรปริญญาของ UniSQ ที่เข้าเกณฑ์ซึ่งเริ่มในปีการศึกษา 2027 และผ่านเกณฑ์วิชาการและภาษาอังกฤษ; ไม่รวมหลักสูตรที่ไม่ได้รับปริญญาและหลักสูตรที่สอนนอกประเทศ/ออนไลน์ผ่านสถาบันพันธมิตร; ใช้ร่วมกับทุนลดค่าเล่าเรียนอื่นของ UniSQ ไม่ได้; ไม่โอนสิทธิ์หากเลื่อนวันเริ่มเรียน",
+     "english_test": "IELTS 7.0 (แต่ละทักษะไม่ต่ำกว่า 6.5)",
+     "intake": "ทุกช่วงการศึกษาปี 2027",
+     "notes": "ไม่ต้องสมัครแยก: ทีม International Admissions พิจารณาอัตโนมัติเมื่อสมัครเรียน เปิดตลอดทุกช่วงการศึกษาปี 2027 และปิดหลังช่วงการศึกษาสุดท้ายของปี 2027 สำหรับนักศึกษาต่างชาติ หน้าทางการไม่ได้ระบุรายชื่อประเทศ - โปรดยืนยันสิทธิ์ของพลเมืองอินโดนีเซียกับ UniSQ International ปรึกษากับ Talented ได้ฟรี"
+    },
+    "vi": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Úc",
+     "fields": "Tất cả các ngành (chương trình cấp bằng)",
+     "coverage": "Giảm 15% học phí, trừ trực tiếp vào học phí trong suốt chương trình",
+     "amount": "Giảm 15% học phí",
+     "eligibility": "Điểm trung bình học tập tối thiểu 90% (lớp 12 cho bậc cử nhân; bằng cử nhân cho bậc sau đại học) và IELTS 7.0 (không kỹ năng nào dưới 6.5); tốt nghiệp trung học Úc: ATAR từ 90. Sinh viên quốc tế nhận offer chương trình cấp bằng đủ điều kiện của UniSQ bắt đầu trong năm học 2027 và đáp ứng yêu cầu học thuật & tiếng Anh; không áp dụng cho chương trình không cấp bằng và chương trình giảng dạy ở nước ngoài/trực tuyến qua đối tác; không kết hợp với học bổng học phí khác của UniSQ; không bảo lưu nếu hoãn nhập học.",
+     "english_test": "IELTS 7.0 (không kỹ năng nào dưới 6.5)",
+     "intake": "Tất cả các kỳ học năm 2027",
+     "notes": "Không cần nộp đơn riêng: được nhóm International Admissions xét tự động khi nộp hồ sơ. Mở trong tất cả các kỳ học 2027 và đóng sau kỳ học cuối cùng của năm 2027 dành cho sinh viên quốc tế. Trang chính thức không liệt kê quốc gia - hãy xác nhận điều kiện với công dân Indonesia qua UniSQ International. Tư vấn miễn phí cùng Talented."
+    },
+    "zh": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "澳大利亚",
+     "fields": "所有领域（学位课程）",
+     "coverage": "学费减免15%，在整个学位课程期间直接抵扣学费",
+     "amount": "学费减免15%",
+     "eligibility": "学术平均分至少90%（本科看12年级成绩；研究生看本科成绩），且 IELTS 7.0（单项不低于6.5）；澳大利亚中学学历：ATAR 90 或以上。获得2027教学年开课的符合条件 UniSQ 学位课程 offer、并满足学术及英语要求的国际学生；不适用于非学位课程以及通过合作院校在海外/在线授课的课程；不可与 UniSQ 其他学费奖学金叠加；推迟入学则不保留。",
+     "english_test": "IELTS 7.0（单项不低于6.5）",
+     "intake": "2027年所有学期",
+     "notes": "无需单独申请：申请入学时由 International Admissions 团队自动评估。2027年所有学期均开放，并在面向国际学生的2027年最后一个学期后截止。官方页面未列出适用国家 - 请向 UniSQ International 确认印度尼西亚公民的资格。可与 Talented 免费咨询。"
+    },
+    "ja": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "オーストラリア",
+     "fields": "全分野（学位課程）",
+     "coverage": "授業料15%減額、学位課程の期間中、授業料から直接差し引き",
+     "amount": "授業料15%減額",
+     "eligibility": "学業平均90%以上（学士課程は12年生の成績、大学院は学士の成績）および IELTS 7.0（各セクション6.5以上）；オーストラリアの中等教育修了者は ATAR 90以上。2027年度に開始する対象 UniSQ 学位課程の offer を受け、学業・英語要件を満たす留学生；非学位課程およびパートナー機関を通じた海外/オンライン課程は対象外；UniSQ の他の授業料奨学金との併用不可；入学延期の場合は引き継がれない。",
+     "english_test": "IELTS 7.0（各セクション6.5以上）",
+     "intake": "2027年の全学期",
+     "notes": "別途申請不要：出願時に International Admissions チームが自動審査します。2027年の全学期で受付し、留学生向けの2027年最終学期の後に締切。公式ページに対象国の記載はありません - インドネシア国籍者の対象可否は UniSQ International に確認してください。Talented で無料相談可能。"
+    },
+    "ko": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "호주",
+     "fields": "전 분야 (학위 과정)",
+     "coverage": "학비 15% 감면, 학위 과정 기간 동안 학비에서 직접 차감",
+     "amount": "학비 15% 감면",
+     "eligibility": "학업 평균 90% 이상(학사: 12학년 성적, 대학원: 학사 성적) 및 IELTS 7.0(각 영역 6.5 이상); 호주 중등 학력: ATAR 90 이상. 2027 학년도에 시작하는 자격 UniSQ 학위 과정 offer를 받고 학업 및 영어 요건을 충족한 유학생; 비학위 과정 및 파트너 기관을 통한 해외/온라인 과정 제외; 다른 UniSQ 학비 장학금과 중복 불가; 입학 연기 시 이월 불가.",
+     "english_test": "IELTS 7.0(각 영역 6.5 이상)",
+     "intake": "2027년 전 학기",
+     "notes": "별도 신청 불필요: 지원 시 International Admissions 팀이 자동 심사. 2027년 전 학기 동안 열려 있으며 유학생 대상 2027년 마지막 학기 이후 마감. 공식 페이지에 대상 국가 목록이 없으므로 인도네시아 국민 자격 여부를 UniSQ International에 확인하세요. Talented에서 무료 상담 가능."
+    },
+    "km": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "អូស្ត្រាលី",
+     "fields": "គ្រប់ជំនាញ (កម្មវិធីសញ្ញាបត្រ)",
+     "coverage": "បញ្ចុះថ្លៃសិក្សា 15% កាត់ដោយផ្ទាល់ពីថ្លៃសិក្សាពេញមួយកម្មវិធីសញ្ញាបត្រ",
+     "amount": "បញ្ចុះថ្លៃសិក្សា 15%",
+     "eligibility": "មធ្យមភាគសិក្សាយ៉ាងតិច 90% (ថ្នាក់ទី 12 សម្រាប់បរិញ្ញាបត្រ; បរិញ្ញាបត្រសម្រាប់ក្រោយបរិញ្ញាបត្រ) និង IELTS 7.0 (គ្រប់ផ្នែកមិនក្រោម 6.5); អ្នកបញ្ចប់មធ្យមសិក្សានៅអូស្ត្រាលី៖ ATAR ចាប់ពី 90។ និស្សិតអន្តរជាតិដែលទទួលបាន offer សម្រាប់កម្មវិធីសញ្ញាបត្រ UniSQ ដែលមានសិទ្ធិ ចាប់ផ្តើមក្នុងឆ្នាំសិក្សា 2027 និងបំពេញលក្ខខណ្ឌសិក្សា និងភាសាអង់គ្លេស; មិនរាប់បញ្ចូលកម្មវិធីគ្មានសញ្ញាបត្រ និងកម្មវិធីបង្រៀននៅក្រៅប្រទេស/អនឡាញតាមស្ថាប័នដៃគូ; មិនអាចផ្សំជាមួយអាហារូបករណ៍ថ្លៃសិក្សា UniSQ ផ្សេងទៀត; មិនផ្ទេរបើពន្យារការចាប់ផ្តើម។",
+     "english_test": "IELTS 7.0 (គ្រប់ផ្នែកមិនក្រោម 6.5)",
+     "intake": "គ្រប់រយៈពេលសិក្សាឆ្នាំ 2027",
+     "notes": "មិនចាំបាច់ដាក់ពាក្យដាច់ដោយឡែក៖ ក្រុម International Admissions ពិនិត្យដោយស្វ័យប្រវត្តិពេលដាក់ពាក្យ។ បើកពេញគ្រប់រយៈពេលសិក្សាឆ្នាំ 2027 ហើយបិទក្រោយរយៈពេលសិក្សាចុងក្រោយឆ្នាំ 2027 សម្រាប់និស្សិតអន្តរជាតិ។ ទំព័រផ្លូវការមិនរាយឈ្មោះប្រទេស - សូមបញ្ជាក់សិទ្ធិសម្រាប់ពលរដ្ឋឥណ្ឌូណេស៊ីជាមួយ UniSQ International។ ពិគ្រោះដោយឥតគិតថ្លៃជាមួយ Talented។"
+    },
+    "fr": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australie",
+     "fields": "Tous domaines (programmes diplômants)",
+     "coverage": "Réduction de 15 % des frais de scolarité, appliquée directement pendant toute la durée du diplôme",
+     "amount": "Réduction de 15 % des frais de scolarité",
+     "eligibility": "Moyenne académique d'au moins 90 % (terminale pour la licence ; diplôme de licence pour le postgraduate) et IELTS 7.0 (aucune partie sous 6.5) ; diplôme secondaire australien : ATAR 90 ou plus. Étudiants internationaux ayant une offre pour un diplôme UniSQ éligible débutant en 2027 et remplissant les conditions académiques et d'anglais ; exclut les programmes non diplômants et ceux dispensés à l'étranger/en ligne via des partenaires ; non cumulable avec une autre bourse de frais de scolarité UniSQ ; non reportable en cas de report de la rentrée.",
+     "english_test": "IELTS 7.0 (aucune partie sous 6.5)",
+     "intake": "Toutes les périodes d'études 2027",
+     "notes": "Pas de candidature séparée : évaluation automatique par l'équipe International Admissions lors de la candidature. Ouverte sur toutes les périodes d'études 2027 et close après la dernière période 2027 accessible aux étudiants internationaux. La page officielle ne liste pas les pays éligibles - confirmez l'éligibilité des citoyens indonésiens auprès d'UniSQ International. Conseil gratuit avec Talented."
+    },
+    "pt": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Austrália",
+     "fields": "Todas as áreas (cursos de graduação com diploma)",
+     "coverage": "Desconto de 15% nas mensalidades, aplicado diretamente durante todo o curso",
+     "amount": "Desconto de 15% nas mensalidades",
+     "eligibility": "Média acadêmica de pelo menos 90% (12º ano para graduação; diploma de graduação para pós) e IELTS 7.0 (nenhuma parte abaixo de 6.5); ensino médio australiano: ATAR 90 ou mais. Estudantes internacionais com oferta para um curso de diploma elegível da UniSQ com início no ano letivo de 2027 e que cumpram os requisitos acadêmicos e de inglês; exclui programas sem diploma e programas oferecidos no exterior/online por instituições parceiras; não acumulável com outra bolsa de mensalidade da UniSQ; não é transferida em caso de adiamento.",
+     "english_test": "IELTS 7.0 (nenhuma parte abaixo de 6.5)",
+     "intake": "Todos os períodos de estudo de 2027",
+     "notes": "Sem candidatura separada: avaliada automaticamente pela equipe de International Admissions na candidatura. Aberta em todos os períodos de estudo de 2027 e encerrada após o último período de 2027 disponível a estudantes internacionais. A página oficial não lista os países elegíveis - confirme a elegibilidade de cidadãos indonésios com a UniSQ International. Consultoria gratuita com a Talented."
+    },
+    "es": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australia",
+     "fields": "Todas las áreas (programas con titulación)",
+     "coverage": "15 % de descuento en la matrícula, aplicado directamente durante todo el programa",
+     "amount": "15 % de descuento en la matrícula",
+     "eligibility": "Promedio académico mínimo del 90 % (12.º grado para grado; título de grado para posgrado) e IELTS 7.0 (ninguna parte inferior a 6.5); secundaria australiana: ATAR 90 o más. Estudiantes internacionales con oferta para un programa con titulación elegible de UniSQ que comience en el año académico 2027 y que cumplan los requisitos académicos y de inglés; excluye programas sin titulación y programas impartidos en el extranjero/en línea mediante instituciones asociadas; no combinable con otra beca de matrícula de UniSQ; no se conserva si se aplaza el inicio.",
+     "english_test": "IELTS 7.0 (ninguna parte inferior a 6.5)",
+     "intake": "Todos los periodos de estudio de 2027",
+     "notes": "Sin solicitud aparte: el equipo de International Admissions la evalúa automáticamente al postular. Abierta durante todos los periodos de estudio de 2027 y se cierra tras el último periodo de 2027 disponible para estudiantes internacionales. La página oficial no indica países elegibles - confirma la elegibilidad de ciudadanos indonesios con UniSQ International. Asesoría gratuita con Talented."
+    },
+    "de": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australien",
+     "fields": "Alle Fachbereiche (Abschlussprogramme)",
+     "coverage": "15 % Ermäßigung der Studiengebühren, direkt für die Dauer des Studiengangs angerechnet",
+     "amount": "15 % Studiengebührenermäßigung",
+     "eligibility": "Notendurchschnitt von mindestens 90 % (12. Klasse für Bachelor; Bachelorabschluss für Postgraduate) und IELTS 7.0 (kein Teil unter 6.5); australischer Sekundarabschluss: ATAR ab 90. Internationale Studierende mit einem Angebot für einen förderfähigen UniSQ-Studiengang mit Beginn im Studienjahr 2027, die die akademischen und Englischanforderungen erfüllen; ausgenommen sind Programme ohne Abschluss sowie im Ausland/online über Partnerinstitutionen angebotene Programme; nicht mit anderen UniSQ-Studiengebührenstipendien kombinierbar; verfällt bei verschobenem Studienbeginn.",
+     "english_test": "IELTS 7.0 (kein Teil unter 6.5)",
+     "intake": "Alle Studienperioden 2027",
+     "notes": "Keine separate Bewerbung: automatische Prüfung durch das International-Admissions-Team bei der Bewerbung. Offen für alle Studienperioden 2027 und endet nach der letzten für internationale Studierende verfügbaren Periode 2027. Die offizielle Seite nennt keine Länderliste - Anspruch indonesischer Staatsangehöriger bei UniSQ International bestätigen. Kostenlose Beratung bei Talented."
+    },
+    "it": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australia",
+     "fields": "Tutti i settori (corsi con titolo di studio)",
+     "coverage": "Riduzione del 15% delle tasse universitarie, applicata direttamente per tutta la durata del corso",
+     "amount": "Riduzione del 15% delle tasse universitarie",
+     "eligibility": "Media accademica di almeno il 90% (12° anno per la laurea; laurea per il postgraduate) e IELTS 7.0 (nessuna prova sotto 6.5); diploma secondario australiano: ATAR 90 o superiore. Studenti internazionali con un'offerta per un corso di laurea UniSQ idoneo con inizio nell'anno accademico 2027 e in possesso dei requisiti accademici e di inglese; esclusi i programmi senza titolo e quelli erogati all'estero/online tramite istituzioni partner; non cumulabile con altre borse UniSQ sulle tasse; non trasferibile in caso di rinvio dell'inizio.",
+     "english_test": "IELTS 7.0 (nessuna prova sotto 6.5)",
+     "intake": "Tutti i periodi di studio 2027",
+     "notes": "Nessuna domanda separata: valutazione automatica da parte del team International Admissions al momento della candidatura. Aperta in tutti i periodi di studio 2027 e chiusa dopo l'ultimo periodo 2027 disponibile per gli studenti internazionali. La pagina ufficiale non elenca i Paesi idonei - verifica l'idoneità dei cittadini indonesiani con UniSQ International. Consulenza gratuita con Talented."
+    },
+    "nl": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Australië",
+     "fields": "Alle vakgebieden (opleidingen met diploma)",
+     "coverage": "15% korting op het collegegeld, direct verrekend gedurende de hele opleiding",
+     "amount": "15% korting op collegegeld",
+     "eligibility": "Academisch gemiddelde van minimaal 90% (klas 12 voor bachelor; bachelordiploma voor postgraduate) en IELTS 7.0 (geen onderdeel onder 6.5); Australisch middelbaar diploma: ATAR 90 of hoger. Internationale studenten met een aanbod voor een in aanmerking komende UniSQ-opleiding die start in studiejaar 2027 en die voldoen aan de academische en Engelse taaleisen; uitgezonderd zijn opleidingen zonder diploma en opleidingen in het buitenland/online via partnerinstellingen; niet te combineren met een andere UniSQ-collegegeldbeurs; vervalt bij uitgestelde start.",
+     "english_test": "IELTS 7.0 (geen onderdeel onder 6.5)",
+     "intake": "Alle studieperiodes in 2027",
+     "notes": "Geen aparte aanvraag: automatisch beoordeeld door het International Admissions-team bij aanmelding. Open gedurende alle studieperiodes van 2027 en sluit na de laatste studieperiode van 2027 voor internationale studenten. De officiële pagina vermeldt geen landen - bevestig de geschiktheid voor Indonesische staatsburgers bij UniSQ International. Gratis advies bij Talented."
+    },
+    "ru": {
+     "name": "UniSQ International Excellence Scholarship 2027",
+     "provider": "University of Southern Queensland (UniSQ)",
+     "country": "Австралия",
+     "fields": "Все направления (программы с присвоением степени)",
+     "coverage": "Скидка 15% на обучение, применяется напрямую на весь срок программы",
+     "amount": "Скидка 15% на обучение",
+     "eligibility": "Средний балл не ниже 90% (12 класс для бакалавриата; диплом бакалавра для магистратуры/аспирантуры) и IELTS 7.0 (каждая часть не ниже 6.5); выпускники австралийских школ: ATAR от 90. Иностранные студенты с предложением о зачислении на подходящую программу UniSQ со стартом в 2027 учебном году, выполнившие академические и языковые требования; не распространяется на программы без степени и программы за рубежом/онлайн через партнёров; не сочетается с другими стипендиями UniSQ на обучение; не сохраняется при переносе начала учёбы.",
+     "english_test": "IELTS 7.0 (каждая часть не ниже 6.5)",
+     "intake": "Все учебные периоды 2027 г.",
+     "notes": "Отдельная заявка не нужна: команда International Admissions рассматривает автоматически при поступлении. Действует во все учебные периоды 2027 г. и закрывается после последнего периода 2027 г., доступного иностранным студентам. Список стран на официальной странице не указан - уточните право граждан Индонезии в UniSQ International. Бесплатная консультация в Talented."
+    }
+   }
+  },
+  {
+   "id": "uk-st-andrews-international-excellence-2027",
+   "name": "St Andrews International Excellence Scholarship 2027",
+   "provider": "University of St Andrews",
+   "type": "Kampus / Sekolah",
+   "country": "Inggris",
+   "levels": [
+    "S1"
+   ],
+   "fields": "Program S1 di beberapa School, antara lain Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; tidak termasuk Medicine dan BA International Honours (bersama William & Mary)",
+   "funding": "Sebagian",
+   "coverage": "Tuition penuh setiap tahun selama masa studi S1; biaya hidup tidak disebutkan ditanggung",
+   "amount": "Tuition penuh (1 beasiswa)",
+   "eligibility": "Mahasiswa internasional berstatus biaya overseas yang mulai S1 di St Andrews tahun 2027; khusus mahasiswa tahun pertama (termasuk masuk langsung tahun ke-2), bukan transfer dari kampus lain. Seleksi berdasarkan prestasi akademik; penerima diharapkan ikut Student Ambassadors Scheme.",
+   "english_test": "Sesuai syarat program St Andrews",
+   "status": "Buka",
+   "open_date": "2026-08-17",
+   "deadline": "2027-01-27",
+   "intake": "Tahun masuk 2027",
+   "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/",
+   "source_checked": "2026-12-19",
+   "partner": false,
+   "notes": "Daftar program St Andrews dulu; login portal My Application dikirim setelahnya (minimal 2 hari kerja), jadi jangan menunggu hari terakhir. Isi formulir International Undergraduate Scholarships: motivasi maks. 2.000 karakter, 1 referensi akademik dan 1 referensi pribadi dari orang berbeda (masing-masing maks. 1 halaman A4). Hasil: pekan 17 Maret 2027. Halaman resmi tidak mencantumkan daftar negara; syaratnya status biaya overseas. Konsultasi gratis dengan Talented.",
+   "i18n": {
+    "en": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "United Kingdom",
+     "fields": "Undergraduate degrees in several Schools, including Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; excludes Medicine and the BA International Honours (joint with William & Mary)",
+     "coverage": "Full tuition fees each year for the length of the undergraduate programme; living costs are not stated as covered",
+     "amount": "Full tuition (1 award)",
+     "eligibility": "International students with overseas fee status starting an undergraduate degree at St Andrews in 2027; first-year entrants only (including direct entry to year two), no transfers from other institutions. Selection by academic merit; recipients are expected to join the Student Ambassadors Scheme.",
+     "english_test": "As per St Andrews course requirements",
+     "intake": "2027 entry",
+     "notes": "Apply for a St Andrews course first; My Application portal login details follow (allow at least 2 working days), so do not wait until the last day. Complete the International Undergraduate Scholarships form: statement of motivation up to 2,000 characters, 1 academic and 1 personal reference from different people (max. one A4 page each). Results: week of 17 March 2027. The official page lists no countries; overseas fee status is the requirement. Free consultation with Talented."
+    },
+    "th": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "สหราชอาณาจักร",
+     "fields": "หลักสูตรปริญญาตรีในหลาย School เช่น Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; ไม่รวม Medicine และ BA International Honours (ร่วมกับ William & Mary)",
+     "coverage": "ค่าเล่าเรียนเต็มจำนวนทุกปีตลอดหลักสูตรปริญญาตรี; ไม่ได้ระบุว่าครอบคลุมค่าครองชีพ",
+     "amount": "ค่าเล่าเรียนเต็มจำนวน (1 ทุน)",
+     "eligibility": "นักศึกษาต่างชาติที่มีสถานะค่าเล่าเรียนแบบ overseas และเริ่มปริญญาตรีที่ St Andrews ในปี 2027; เฉพาะผู้เข้าเรียนปีแรก (รวมการเข้าตรงชั้นปีที่ 2) ไม่รับผู้โอนย้ายจากสถาบันอื่น คัดเลือกจากผลการเรียน; ผู้รับทุนควรเข้าร่วม Student Ambassadors Scheme",
+     "english_test": "ตามเกณฑ์ของหลักสูตร St Andrews",
+     "intake": "เข้าเรียนปี 2027",
+     "notes": "สมัครหลักสูตรของ St Andrews ก่อน แล้วจะได้รับข้อมูลเข้าสู่ระบบ My Application (เผื่ออย่างน้อย 2 วันทำการ) จึงไม่ควรรอวันสุดท้าย กรอกแบบฟอร์ม International Undergraduate Scholarships: แรงจูงใจไม่เกิน 2,000 ตัวอักษร จดหมายรับรองด้านวิชาการ 1 ฉบับและส่วนบุคคล 1 ฉบับจากคนละคน (ไม่เกิน 1 หน้า A4 ต่อฉบับ) ประกาศผล: สัปดาห์ของวันที่ 17 มีนาคม 2027 หน้าทางการไม่ได้ระบุรายชื่อประเทศ เงื่อนไขคือสถานะค่าเล่าเรียนแบบ overseas ปรึกษากับ Talented ได้ฟรี"
+    },
+    "vi": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Vương quốc Anh",
+     "fields": "Chương trình cử nhân tại nhiều School, gồm Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; không gồm Medicine và BA International Honours (liên kết William & Mary)",
+     "coverage": "Toàn bộ học phí mỗi năm trong suốt chương trình cử nhân; không nêu hỗ trợ sinh hoạt phí",
+     "amount": "Toàn bộ học phí (1 suất)",
+     "eligibility": "Sinh viên quốc tế thuộc diện học phí overseas bắt đầu bậc cử nhân tại St Andrews năm 2027; chỉ dành cho sinh viên năm nhất (kể cả vào thẳng năm hai), không nhận chuyển trường. Xét theo thành tích học tập; người nhận được kỳ vọng tham gia Student Ambassadors Scheme.",
+     "english_test": "Theo yêu cầu của chương trình St Andrews",
+     "intake": "Nhập học 2027",
+     "notes": "Nộp hồ sơ chương trình St Andrews trước; thông tin đăng nhập My Application được gửi sau (ít nhất 2 ngày làm việc), vì vậy đừng đợi ngày cuối. Điền mẫu International Undergraduate Scholarships: bài nêu động lực tối đa 2.000 ký tự, 1 thư giới thiệu học thuật và 1 thư cá nhân từ hai người khác nhau (mỗi thư tối đa 1 trang A4). Kết quả: tuần 17/3/2027. Trang chính thức không liệt kê quốc gia; điều kiện là diện học phí overseas. Tư vấn miễn phí cùng Talented."
+    },
+    "zh": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "英国",
+     "fields": "多个学院的本科课程，包括 Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School；不包括 Medicine 及 BA International Honours（与 William & Mary 合办）",
+     "coverage": "本科期间每年全额学费；未说明涵盖生活费",
+     "amount": "全额学费（1个名额）",
+     "eligibility": "2027年入读 St Andrews 本科、具有 overseas 学费身份的国际学生；仅限一年级新生（含直接入读二年级），不接受其他院校转学生。按学术成绩选拔；获奖者应参与 Student Ambassadors Scheme。",
+     "english_test": "按 St Andrews 课程要求",
+     "intake": "2027年入学",
+     "notes": "请先申请 St Andrews 课程；之后会收到 My Application 登录信息（至少预留2个工作日），切勿等到最后一天。填写 International Undergraduate Scholarships 表格：动机陈述不超过2,000字符，学术推荐信和个人推荐信各1封，由不同的人撰写（每封不超过1页A4）。结果：2027年3月17日当周。官方页面未列出国家名单，要求为 overseas 学费身份。可与 Talented 免费咨询。"
+    },
+    "ja": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "イギリス",
+     "fields": "複数の School の学士課程（Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School など）；Medicine と BA International Honours（William & Mary との共同）は対象外",
+     "coverage": "学士課程の期間中、毎年の授業料全額；生活費の支給は記載なし",
+     "amount": "授業料全額（1名）",
+     "eligibility": "2027年に St Andrews の学士課程を始める overseas 学費区分の留学生；1年次入学者のみ（2年次への直接入学を含む）、他大学からの編入は不可。学業成績で選考；受給者は Student Ambassadors Scheme への参加が期待される。",
+     "english_test": "St Andrews の課程要件に準ずる",
+     "intake": "2027年入学",
+     "notes": "まず St Andrews の課程に出願。その後 My Application のログイン情報が届くため（少なくとも2営業日）、最終日まで待たないこと。International Undergraduate Scholarships フォームに記入：志望動機2,000文字以内、学業推薦状1通と個人推薦状1通（別々の人、各A4 1枚以内）。結果：2027年3月17日の週。公式ページに対象国の一覧はなく、条件は overseas 学費区分。Talented で無料相談可能。"
+    },
+    "ko": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "영국",
+     "fields": "여러 School의 학사 과정(Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School 등); Medicine 및 BA International Honours(William & Mary 공동) 제외",
+     "coverage": "학사 과정 기간 동안 매년 학비 전액; 생활비 지원은 명시되지 않음",
+     "amount": "학비 전액(1명)",
+     "eligibility": "2027년 St Andrews 학사 과정을 시작하는 overseas 학비 신분의 유학생; 1학년 입학자만(2학년 직접 입학 포함), 타 대학 편입 불가. 학업 성적으로 선발; 수혜자는 Student Ambassadors Scheme 참여가 기대됨.",
+     "english_test": "St Andrews 과정 요건에 따름",
+     "intake": "2027년 입학",
+     "notes": "먼저 St Andrews 과정에 지원하면 이후 My Application 로그인 정보가 발송되므로(최소 2영업일) 마지막 날까지 기다리지 마세요. International Undergraduate Scholarships 양식 작성: 지원 동기 2,000자 이내, 서로 다른 사람의 학업 추천서 1부와 개인 추천서 1부(각 A4 1장 이내). 결과: 2027년 3월 17일 주. 공식 페이지에 국가 목록은 없으며 overseas 학비 신분이 조건입니다. Talented에서 무료 상담 가능."
+    },
+    "km": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "ចក្រភពអង់គ្លេស",
+     "fields": "កម្មវិធីបរិញ្ញាបត្រក្នុង School មួយចំនួន រួមមាន Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; មិនរាប់បញ្ចូល Medicine និង BA International Honours (រួមជាមួយ William & Mary)",
+     "coverage": "ថ្លៃសិក្សាពេញលេញរៀងរាល់ឆ្នាំពេញកម្មវិធីបរិញ្ញាបត្រ; មិនបានបញ្ជាក់ថារ៉ាប់រងថ្លៃរស់នៅទេ",
+     "amount": "ថ្លៃសិក្សាពេញលេញ (1 អាហារូបករណ៍)",
+     "eligibility": "និស្សិតអន្តរជាតិដែលមានឋានៈថ្លៃសិក្សា overseas ចាប់ផ្តើមបរិញ្ញាបត្រនៅ St Andrews ឆ្នាំ 2027; សម្រាប់តែអ្នកចូលឆ្នាំទី 1 (រួមទាំងចូលផ្ទាល់ឆ្នាំទី 2) មិនទទួលអ្នកផ្ទេរពីស្ថាប័នផ្សេង។ ជ្រើសរើសតាមលទ្ធផលសិក្សា; អ្នកទទួលត្រូវបានរំពឹងថាចូលរួម Student Ambassadors Scheme។",
+     "english_test": "តាមលក្ខខណ្ឌកម្មវិធី St Andrews",
+     "intake": "ចូលរៀនឆ្នាំ 2027",
+     "notes": "ដាក់ពាក្យកម្មវិធី St Andrews ជាមុនសិន; ព័ត៌មានចូល My Application នឹងផ្ញើតាមក្រោយ (យ៉ាងតិច 2 ថ្ងៃធ្វើការ) ដូច្នេះកុំរង់ចាំថ្ងៃចុងក្រោយ។ បំពេញទម្រង់ International Undergraduate Scholarships៖ ការលើកទឹកចិត្តមិនលើស 2,000 តួអក្សរ លិខិតបញ្ជាក់ផ្នែកសិក្សា 1 និងផ្ទាល់ខ្លួន 1 ពីមនុស្សផ្សេងគ្នា (មួយៗមិនលើស 1 ទំព័រ A4)។ លទ្ធផល៖ សប្តាហ៍ថ្ងៃទី 17 មីនា 2027។ ទំព័រផ្លូវការមិនរាយឈ្មោះប្រទេស; លក្ខខណ្ឌគឺឋានៈថ្លៃសិក្សា overseas។ ពិគ្រោះដោយឥតគិតថ្លៃជាមួយ Talented។"
+    },
+    "fr": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Royaume-Uni",
+     "fields": "Licences dans plusieurs Schools, dont Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School ; hors Medicine et BA International Honours (avec William & Mary)",
+     "coverage": "Frais de scolarité complets chaque année pendant toute la licence ; aucune prise en charge du coût de la vie n'est indiquée",
+     "amount": "Frais de scolarité complets (1 bourse)",
+     "eligibility": "Étudiants internationaux au statut de frais overseas commençant une licence à St Andrews en 2027 ; première année uniquement (y compris entrée directe en deuxième année), pas de transfert d'un autre établissement. Sélection au mérite académique ; participation attendue au Student Ambassadors Scheme.",
+     "english_test": "Selon les conditions du programme de St Andrews",
+     "intake": "Rentrée 2027",
+     "notes": "Candidatez d'abord à un cursus de St Andrews ; les identifiants du portail My Application suivent (prévoir au moins 2 jours ouvrés), n'attendez donc pas le dernier jour. Remplissez le formulaire International Undergraduate Scholarships : motivation de 2 000 caractères max., 1 référence académique et 1 référence personnelle de personnes différentes (une page A4 max. chacune). Résultats : semaine du 17 mars 2027. La page officielle ne liste pas de pays ; la condition est le statut de frais overseas. Conseil gratuit avec Talented."
+    },
+    "pt": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Reino Unido",
+     "fields": "Graduação em várias Schools, incluindo Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; exclui Medicine e BA International Honours (com William & Mary)",
+     "coverage": "Mensalidades integrais todos os anos durante a graduação; não há menção a custo de vida",
+     "amount": "Mensalidades integrais (1 bolsa)",
+     "eligibility": "Estudantes internacionais com status de taxa overseas que iniciem a graduação em St Andrews em 2027; apenas ingressantes do primeiro ano (inclusive entrada direta no segundo ano), sem transferências. Seleção por mérito acadêmico; espera-se participação no Student Ambassadors Scheme.",
+     "english_test": "Conforme os requisitos do curso de St Andrews",
+     "intake": "Ingresso em 2027",
+     "notes": "Candidate-se primeiro a um curso de St Andrews; o acesso ao portal My Application vem depois (pelo menos 2 dias úteis), portanto não espere o último dia. Preencha o formulário International Undergraduate Scholarships: motivação de até 2.000 caracteres, 1 referência acadêmica e 1 pessoal de pessoas diferentes (máx. uma página A4 cada). Resultado: semana de 17 de março de 2027. A página oficial não lista países; o requisito é o status de taxa overseas. Consultoria gratuita com a Talented."
+    },
+    "es": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Reino Unido",
+     "fields": "Grados en varias Schools, incluidas Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; excluye Medicine y BA International Honours (con William & Mary)",
+     "coverage": "Matrícula completa cada año durante todo el grado; no se indica cobertura de gastos de vida",
+     "amount": "Matrícula completa (1 beca)",
+     "eligibility": "Estudiantes internacionales con estatus de tasas overseas que empiecen un grado en St Andrews en 2027; solo primer año (incluida la entrada directa a segundo), sin traslados de otras instituciones. Selección por mérito académico; se espera participación en el Student Ambassadors Scheme.",
+     "english_test": "Según los requisitos del programa de St Andrews",
+     "intake": "Ingreso 2027",
+     "notes": "Solicita primero un programa de St Andrews; después llegan los datos de acceso a My Application (al menos 2 días laborables), así que no esperes al último día. Completa el formulario International Undergraduate Scholarships: motivación de hasta 2.000 caracteres, 1 referencia académica y 1 personal de personas distintas (máx. una página A4 cada una). Resultados: semana del 17 de marzo de 2027. La página oficial no enumera países; el requisito es el estatus de tasas overseas. Asesoría gratuita con Talented."
+    },
+    "de": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Vereinigtes Königreich",
+     "fields": "Bachelorstudiengänge an mehreren Schools, darunter Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; ausgenommen Medicine und BA International Honours (mit William & Mary)",
+     "coverage": "Volle Studiengebühren in jedem Jahr des Bachelorstudiums; eine Übernahme der Lebenshaltungskosten ist nicht angegeben",
+     "amount": "Volle Studiengebühren (1 Stipendium)",
+     "eligibility": "Internationale Studierende mit Overseas-Gebührenstatus, die 2027 ein Bachelorstudium in St Andrews beginnen; nur Erstsemester (einschließlich Direkteinstieg ins zweite Jahr), keine Wechsel von anderen Hochschulen. Auswahl nach akademischer Leistung; Teilnahme am Student Ambassadors Scheme wird erwartet.",
+     "english_test": "Gemäß den Anforderungen des St-Andrews-Programms",
+     "intake": "Studienbeginn 2027",
+     "notes": "Zuerst für einen Studiengang in St Andrews bewerben; die Zugangsdaten für My Application folgen danach (mindestens 2 Werktage), daher nicht bis zum letzten Tag warten. Formular International Undergraduate Scholarships ausfüllen: Motivation bis 2.000 Zeichen, 1 akademische und 1 persönliche Referenz von verschiedenen Personen (je max. eine A4-Seite). Ergebnis: Woche des 17. März 2027. Die offizielle Seite nennt keine Länder; Voraussetzung ist der Overseas-Gebührenstatus. Kostenlose Beratung bei Talented."
+    },
+    "it": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Regno Unito",
+     "fields": "Corsi di laurea in varie Schools, tra cui Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; esclusi Medicine e BA International Honours (con William & Mary)",
+     "coverage": "Tasse universitarie complete ogni anno per tutta la durata della laurea; non è indicata la copertura delle spese di vita",
+     "amount": "Tasse universitarie complete (1 borsa)",
+     "eligibility": "Studenti internazionali con status di tasse overseas che iniziano una laurea a St Andrews nel 2027; solo primo anno (incluso ingresso diretto al secondo), nessun trasferimento da altri atenei. Selezione per merito accademico; è attesa la partecipazione allo Student Ambassadors Scheme.",
+     "english_test": "Secondo i requisiti del corso di St Andrews",
+     "intake": "Ingresso 2027",
+     "notes": "Candidati prima a un corso di St Andrews; le credenziali del portale My Application arrivano dopo (almeno 2 giorni lavorativi), quindi non aspettare l'ultimo giorno. Compila il modulo International Undergraduate Scholarships: motivazione fino a 2.000 caratteri, 1 referenza accademica e 1 personale di persone diverse (max. una pagina A4 ciascuna). Risultati: settimana del 17 marzo 2027. La pagina ufficiale non elenca Paesi; il requisito è lo status di tasse overseas. Consulenza gratuita con Talented."
+    },
+    "nl": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Verenigd Koninkrijk",
+     "fields": "Bacheloropleidingen bij meerdere Schools, waaronder Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; uitgezonderd Medicine en BA International Honours (met William & Mary)",
+     "coverage": "Volledig collegegeld per jaar gedurende de hele bachelor; vergoeding van levenskosten wordt niet vermeld",
+     "amount": "Volledig collegegeld (1 beurs)",
+     "eligibility": "Internationale studenten met overseas-tariefstatus die in 2027 een bachelor in St Andrews starten; alleen eerstejaars (inclusief directe instroom in jaar twee), geen overstap van andere instellingen. Selectie op academische prestaties; deelname aan het Student Ambassadors Scheme wordt verwacht.",
+     "english_test": "Volgens de eisen van de St Andrews-opleiding",
+     "intake": "Instroom 2027",
+     "notes": "Meld je eerst aan voor een opleiding in St Andrews; de inloggegevens voor My Application volgen daarna (minstens 2 werkdagen), dus wacht niet tot de laatste dag. Vul het formulier International Undergraduate Scholarships in: motivatie tot 2.000 tekens, 1 academische en 1 persoonlijke referentie van verschillende personen (elk max. één A4). Uitslag: week van 17 maart 2027. De officiële pagina noemt geen landen; vereist is de overseas-tariefstatus. Gratis advies bij Talented."
+    },
+    "ru": {
+     "name": "St Andrews International Excellence Scholarship 2027",
+     "provider": "University of St Andrews",
+     "country": "Великобритания",
+     "fields": "Бакалавриат в ряде School, включая Biology, Chemistry, Computer Science, History, Philosophy, Physics and Astronomy, Business School; кроме Medicine и BA International Honours (совместно с William & Mary)",
+     "coverage": "Полная стоимость обучения каждый год на весь срок бакалавриата; покрытие расходов на проживание не указано",
+     "amount": "Полная оплата обучения (1 стипендия)",
+     "eligibility": "Иностранные студенты со статусом оплаты overseas, начинающие бакалавриат в St Andrews в 2027 году; только поступающие на первый курс (включая прямое зачисление на второй), без перевода из других вузов. Отбор по академическим успехам; ожидается участие в Student Ambassadors Scheme.",
+     "english_test": "Согласно требованиям программы St Andrews",
+     "intake": "Поступление 2027 г.",
+     "notes": "Сначала подайте заявку на программу St Andrews; затем придут данные для входа в My Application (не менее 2 рабочих дней), поэтому не ждите последнего дня. Заполните форму International Undergraduate Scholarships: мотивация до 2 000 символов, 1 академическая и 1 личная рекомендация от разных людей (каждая не более одной страницы A4). Результаты: неделя 17 марта 2027 г. На официальной странице нет списка стран; условие - статус оплаты overseas. Бесплатная консультация в Talented."
     }
    }
   }

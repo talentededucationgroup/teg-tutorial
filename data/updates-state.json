@@ -75,6 +75,7 @@
 "au-unisc-bright-future|open",
 "au-unisc-global-future|open",
 "au-unisc-international-welcome-grant|open",
+"au-unisq-international-excellence-2027|open",
 "au-unisq-international-student-support-2027|open",
 "au-unsw-international-scientia-coursework",
 "au-unsw-international-scientia-coursework|open",
@@ -177,6 +178,7 @@
 "uk-northampton-innovation-scholarship-indonesia-2027|open",
 "uk-portsmouth-great-scholarship-indonesia-2027|open",
 "uk-southampton-great-scholarship-indonesia-2027|open",
+"uk-st-andrews-international-excellence-2027|open",
 "uk-warwick-great-scholarship-indonesia-2027|open",
 "us-fulbright-masters-aminef|open",
 "us-fulbright-phd-aminef|open",
@@ -12027,8 +12029,6 @@
 },
 "push_log": [],
 "pending": [
-"scholarship:us-global-ugrad-aminef-2027|open",
-"scholarship:au-csu-international-student-success-2027|open",
 "jobs:2026-12-06-168",
 "jobs:2026-12-07-164",
 "scholarship:au-uwa-asean-scholarship|open",
@@ -12076,6 +12076,8 @@
 "scholarship:uk-northampton-innovation-scholarship-indonesia-2027|open",
 "scholarship:nl-radboud-scholarship-programme-2027|open",
 "jobs:2026-12-18-219",
-"jobs:2026-12-18-184"
+"jobs:2026-12-18-184",
+"scholarship:au-unisq-international-excellence-2027|open",
+"scholarship:uk-st-andrews-international-excellence-2027|open"
 ]
 }

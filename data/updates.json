@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T23:21:45+07:00",
+ "version": "2026-12-19T06:24:07+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,86 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:au-unisq-international-excellence-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-19",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: UniSQ International Excellence Scholarship 2027",
+    "en": "🎓 Scholarship open: UniSQ International Excellence Scholarship 2027",
+    "th": "🎓 เปิดรับทุน: UniSQ International Excellence Scholarship 2027",
+    "vi": "🎓 Học bổng đang mở: UniSQ International Excellence Scholarship 2027",
+    "zh": "🎓 奖学金开放申请：UniSQ International Excellence Scholarship 2027",
+    "ja": "🎓 奨学金募集中：UniSQ International Excellence Scholarship 2027",
+    "ko": "🎓 장학금 모집 중: UniSQ International Excellence Scholarship 2027",
+    "km": "🎓 អាហារូបករណ៍បើក៖ UniSQ International Excellence Scholarship 2027",
+    "fr": "🎓 Bourse ouverte : UniSQ International Excellence Scholarship 2027",
+    "pt": "🎓 Bolsa aberta: UniSQ International Excellence Scholarship 2027",
+    "es": "🎓 Beca abierta: UniSQ International Excellence Scholarship 2027",
+    "de": "🎓 Stipendium offen: UniSQ International Excellence Scholarship 2027",
+    "it": "🎓 Borsa aperta: UniSQ International Excellence Scholarship 2027",
+    "nl": "🎓 Beurs open: UniSQ International Excellence Scholarship 2027",
+    "ru": "🎓 Открыт приём на стипендию: UniSQ International Excellence Scholarship 2027"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UniSQ%20International%20Excellence%20Scholarship%202027",
+   "country": "Australia",
+   "provider": "University of Southern Queensland (UniSQ)",
+   "source": "https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "coverage": "Potongan 15% tuition, langsung diterapkan ke tuition selama masa studi program",
+    "amount": "Potongan tuition 15%",
+    "eligibility": "Nilai akademik rata-rata min. 90% (kelas 12 untuk S1; gelar S1 untuk S2) dan IELTS 7.0 (tiap bagian min. 6.5); lulusan sekolah menengah Australia: ATAR min. 90. Mahasiswa internasional yang menerima offer program bergelar UniSQ yang memenuhi syarat dan dimulai pada tahun ajaran 2027, serta memenuhi syarat akademik & bahasa Inggris; tidak untuk program non-award atau program offshore/online lewat institusi partner; tidak dapat digabung dengan beasiswa tuition UniSQ lain; tidak berlaku bila mulai kuliah ditunda.",
+    "english_test": "IELTS 7.0 (tiap bagian min. 6.5)",
+    "deadline": "",
+    "notes": "Tanpa aplikasi terpisah: dinilai otomatis oleh tim International Admissions saat mendaftar. Dibuka sepanjang periode studi 2027 dan ditutup setelah periode studi terakhir 2027 untuk mahasiswa internasional. Halaman resmi tidak merinci daftar negara - konfirmasi kelayakan WNI ke UniSQ International. Konsultasi gratis dengan Talented."
+   }
+  },
+  {
+   "id": "scholarship:uk-st-andrews-international-excellence-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-19",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "en": "🎓 Scholarship open: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "th": "🎓 เปิดรับทุน: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "vi": "🎓 Học bổng đang mở: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "zh": "🎓 奖学金开放申请：St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "ja": "🎓 奨学金募集中：St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "ko": "🎓 장학금 모집 중: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "fr": "🎓 Bourse ouverte : St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "pt": "🎓 Bolsa aberta: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "es": "🎓 Beca abierta: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "de": "🎓 Stipendium offen: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "it": "🎓 Borsa aperta: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "nl": "🎓 Beurs open: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)",
+    "ru": "🎓 Открыт приём на стипендию: St Andrews International Excellence Scholarship 2027 (deadline 2027-01-27)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=St%20Andrews%20International%20Excellence%20Scholarship%202027",
+   "country": "Inggris",
+   "provider": "University of St Andrews",
+   "source": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/",
+   "facts": {
+    "levels": [
+     "S1"
+    ],
+    "coverage": "Tuition penuh setiap tahun selama masa studi S1; biaya hidup tidak disebutkan ditanggung",
+    "amount": "Tuition penuh (1 beasiswa)",
+    "eligibility": "Mahasiswa internasional berstatus biaya overseas yang mulai S1 di St Andrews tahun 2027; khusus mahasiswa tahun pertama (termasuk masuk langsung tahun ke-2), bukan transfer dari kampus lain. Seleksi berdasarkan prestasi akademik; penerima diharapkan ikut Student Ambassadors Scheme.",
+    "english_test": "Sesuai syarat program St Andrews",
+    "deadline": "2027-01-27",
+    "notes": "Daftar program St Andrews dulu; login portal My Application dikirim setelahnya (minimal 2 hari kerja), jadi jangan menunggu hari terakhir. Isi formulir International Undergraduate Scholarships: motivasi maks. 2.000 karakter, 1 referensi akademik dan 1 referensi pribadi dari orang berbeda (masing-masing maks. 1 halaman A4). Hasil: pekan 17 Maret 2027. Halaman resmi tidak mencantumkan daftar negara; syaratnya status biaya overseas. Konsultasi gratis dengan Talented."
+   }
+  },
   {
    "id": "scholarship:uk-gcu-great-scholarship-indonesia-2027|open",
    "kind": "scholarship",
@@ -405,7 +485,7 @@
     "eligibility": "Pemegang paspor dan penduduk tetap Indonesia; punya gelar S1 yang memenuhi syarat masuk S2; punya pengalaman kerja atau minat yang terbukti di bidangnya; memenuhi syarat bahasa Inggris dan akademik universitas tujuan.",
     "english_test": "Sesuai syarat universitas",
     "deadline": "2027-03-31",
-    "notes": "Daftar 2027-28 sudah terbit di situs British Council. Tenggat 2027 per universitas: University of Northampton 31 Mar; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 Mei; University of Warwick 5 Mei; University of Portsmouth 31 Mei; Royal Conservatoire of Scotland 31 Mei; Birkbeck, University of London 6 Jun. Edinburgh Napier University: tenggat belum diumumkan. Universitas lain dalam daftar: cek halaman resminya. Daftar program dan beasiswanya langsung ke universitas. Siapkan IELTS bersama Talented."
+    "notes": "Daftar 2027-28 sudah terbit di situs British Council. Tenggat 2027 per universitas: University of Northampton 31 Mar; Bournemouth University 23 Apr; Brunel University of London 30 Apr; University of Southampton 30 Apr; Glasgow Caledonian University 1 Mei; University of Warwick 5 Mei; University of Portsmouth 31 Mei; Royal Conservatoire of Scotland 31 Mei; Birkbeck, University of London 6 Jun. Edinburgh Napier University: tenggat belum diumumkan. Universitas lain dalam daftar: cek halaman resminya. Daftar program dan beasiswanya langsung ke universitas. Siapkan IELTS bersama Talented."
    }
   },
   {
@@ -2580,68 +2660,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "jobs:2026-11-28-228",
-   "kind": "jobs",
-   "date": "2026-11-28",
-   "priority": 1,
-   "title": {
-    "id": "💼 228 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "en": "💼 228 new overseas job listings (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 228 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "vi": "💼 228 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "zh": "💼 228 个新的海外职位 (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "ja": "💼 海外の新着求人 228 件 (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "ko": "💼 새 해외 채용 공고 228건 (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 228 (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "fr": "💼 228 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "pt": "💼 228 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "es": "💼 228 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "de": "💼 228 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "it": "💼 228 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "nl": "💼 228 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)",
-    "ru": "💼 228 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, Spain, Switzerland, Singapore, France, New Zealand)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "news:au-onshore-application-charge-2026-11-28",
-   "kind": "news",
-   "date": "2026-11-27",
-   "priority": 2,
-   "title": {
-    "id": "📰 Australia: biaya tambahan AUD 1.500 untuk visa yang diajukan di Australia mulai 28 Nov 2026",
-    "en": "📰 Australia: extra AUD 1,500 charge for visas applied for in Australia from 28 Nov 2026",
-    "th": "📰 ออสเตรเลีย: ค่าธรรมเนียมเพิ่ม AUD 1,500 สำหรับวีซ่าที่ยื่นในออสเตรเลีย ตั้งแต่ 28 พ.ย. 2026",
-    "vi": "📰 Úc: phụ phí AUD 1.500 cho visa nộp tại Úc từ 28/11/2026",
-    "zh": "📰 澳大利亚：自2026年11月28日起在澳境内申请签证需额外缴纳 AUD 1,500",
-    "ja": "📰 オーストラリア：2026年11月28日から国内申請のビザに AUD 1,500 の追加料金",
-    "ko": "📰 호주: 2026년 11월 28일부터 호주 내 신청 비자에 AUD 1,500 추가 요금",
-    "km": "📰 អូស្ត្រាលី៖ ថ្លៃបន្ថែម AUD 1,500 សម្រាប់ទិដ្ឋាការដែលដាក់ពាក្យនៅក្នុងអូស្ត្រាលី ចាប់ពី 28 វិច្ឆិកា 2026",
-    "fr": "📰 Australie : frais supplémentaires de AUD 1 500 pour les visas demandés en Australie dès le 28 nov. 2026",
-    "pt": "📰 Austrália: taxa extra de AUD 1.500 para vistos solicitados na Austrália a partir de 28/11/2026",
-    "es": "📰 Australia: cargo adicional de AUD 1.500 para visados solicitados en Australia desde el 28/11/2026",
-    "de": "📰 Australien: AUD 1.500 Zusatzgebühr für im Inland beantragte Visa ab 28.11.2026",
-    "it": "📰 Australia: supplemento di AUD 1.500 per i visti richiesti in Australia dal 28/11/2026",
-    "nl": "📰 Australië: extra AUD 1.500 voor visa die in Australië worden aangevraagd vanaf 28-11-2026",
-    "ru": "📰 Австралия: доплата AUD 1 500 за визы, поданные внутри страны, с 28.11.2026"
-   },
-   "tab": "news",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "country": "AU",
-   "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
-   "category": "fees",
-   "effective": "2026-11-28",
-   "fee_checked": "2026-11-29",
-   "card": {
-    "headline": "BIAYA ONSHORE VISA AUSTRALIA",
-    "hero": "+AUD 1.500"
-   },
-   "facts": {
-    "summary": "Sejak 28 Nov 2026 (F2026L01607), pemohon yang berada di Australia saat mengajukan visa Student (500) tarif umum AUD 2.500, Temporary Graduate (485) dan beberapa visa partner/keluarga membayar onshore application charge AUD 1.500 per pemohon, di luar biaya visa. Menurut teks instrumen, visa 500 berpaspor Indonesia/ASEAN, kursus ELICOS/non-award dan paspor Pasifik memakai tarif khusus yang tidak dikenai biaya ini, sedangkan pemohon 485 di Australia (termasuk WNI) kini membayar AUD 5.750 + 1.500 = AUD 7.250. Permohonan sebelum 28 Nov 2026 tidak terkena; cek total di Visa Pricing Estimator sebelum membayar."
-   }
   }
  ]
 }

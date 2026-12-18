@@ -15,6 +15,8 @@ def sector(c):
     if 'ELICOS' in det: return 'ELICOS'
     if lv in SCH: return 'Schools'
     if lv in ('Graduate Diploma','Graduate Certificate') and c['VET National Code']: return 'VET'
+    # Kursus VET selalu punya kode nasional. Diploma tanpa kode = gelar pendidikan tinggi (mis. Monash College, UOWC).
+    if lv in ('Diploma','Advanced Diploma') and not (c['VET National Code'] or '').strip(): return 'Higher Education'
     if lv in VET: return 'VET'
     if lv in HE: return 'Higher Education'
     if c['Foundation Studies']=='Yes': return 'Foundation'

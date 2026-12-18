@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T22:52:18+07:00",
+ "version": "2026-12-18T23:21:45+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -318,6 +318,31 @@
     "deadline": "2027-01-31",
     "notes": "Maks. 32 beasiswa. Ajukan lewat OSIRIS Application saat mendaftar Master, plus 2 surat rekomendasi dan CV, paling lambat 31 Jan 2027 pukul 23.59 CET; berkas lengkap paling lambat 14 Feb 2027 pukul 23.59 CET. Ada handling fee. Keputusan diperkirakan sebelum pertengahan April 2027. Master 2 tahun: semua mata kuliah tahun 1 harus lulus. Halaman resmi tidak mencantumkan tanggal buka."
    }
+  },
+  {
+   "id": "jobs:2026-12-18-184",
+   "kind": "jobs",
+   "date": "2026-12-18",
+   "priority": 1,
+   "title": {
+    "id": "💼 184 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "en": "💼 184 new overseas job listings (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 184 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "vi": "💼 184 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "zh": "💼 184 个新的海外职位 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 184 件 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 184건 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 184 (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "fr": "💼 184 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "pt": "💼 184 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "es": "💼 184 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "de": "💼 184 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "it": "💼 184 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "nl": "💼 184 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)",
+    "ru": "💼 184 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-18-219",
@@ -2616,45 +2641,6 @@
    },
    "facts": {
     "summary": "Sejak 28 Nov 2026 (F2026L01607), pemohon yang berada di Australia saat mengajukan visa Student (500) tarif umum AUD 2.500, Temporary Graduate (485) dan beberapa visa partner/keluarga membayar onshore application charge AUD 1.500 per pemohon, di luar biaya visa. Menurut teks instrumen, visa 500 berpaspor Indonesia/ASEAN, kursus ELICOS/non-award dan paspor Pasifik memakai tarif khusus yang tidak dikenai biaya ini, sedangkan pemohon 485 di Australia (termasuk WNI) kini membayar AUD 5.750 + 1.500 = AUD 7.250. Permohonan sebelum 28 Nov 2026 tidak terkena; cek total di Visa Pricing Estimator sebelum membayar."
-   }
-  },
-  {
-   "id": "scholarship:kr-kaist-scholarship-undergraduate-2027|open",
-   "kind": "scholarship",
-   "date": "2026-11-27",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "en": "🎓 Scholarship open: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "th": "🎓 เปิดรับทุน: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "vi": "🎓 Học bổng đang mở: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "zh": "🎓 奖学金开放申请：KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "ja": "🎓 奨学金募集中：KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "ko": "🎓 장학금 모집 중: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "fr": "🎓 Bourse ouverte : KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "pt": "🎓 Bolsa aberta: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "es": "🎓 Beca abierta: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "de": "🎓 Stipendium offen: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "it": "🎓 Borsa aperta: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "nl": "🎓 Beurs open: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)",
-    "ru": "🎓 Открыт приём на стипендию: KAIST Scholarship - Undergraduate 2027 (deadline 2027-01-14)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KAIST%20Scholarship%20-%20Undergraduate%20International%20Admission%202027%20%28Regular%20Admissions%29",
-   "country": "Korea Selatan",
-   "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
-   "source": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-   "facts": {
-    "levels": [
-     "S1"
-    ],
-    "coverage": "Bebas tuition penuh selama 8 semester, tunjangan biaya hidup KRW 350.000 per bulan, dan subsidi asuransi kesehatan",
-    "amount": "Tuition penuh 8 semester + KRW 350.000/bulan",
-    "eligibility": "Pendaftar jalur International Student Admission KAIST (termasuk WNI) yang diterima di program S1; dipilih otomatis saat seleksi admisi. Wajib menjaga IPK di atas 2,7 (skala 4,3) setelah tahun pertama.",
-    "english_test": "Sesuai syarat admisi internasional KAIST (lihat Application Guide resmi)",
-    "deadline": "2027-01-14",
-    "notes": "Tidak ada aplikasi beasiswa terpisah: centang opsi \"KAIST scholarship\" di bagian Statement of Financial Resources pada formulir admisi online. Regular Admissions (Fall Track): pendaftaran & dokumen 10 Nov 2026-14 Jan 2027 pukul 18.00 KST, surat rekomendasi s.d. 21 Jan 2027, wawancara online (bila diminta) 3 Mar 2027, hasil 25 Mar 2027. Jadwal resmi: admission.kaist.ac.kr (Application Timeline 2027)."
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T06:40:58+07:00",
+ "version": "2026-12-18T08:37:10+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -318,6 +318,31 @@
     "deadline": "2027-01-31",
     "notes": "Maks. 32 beasiswa. Ajukan lewat OSIRIS Application saat mendaftar Master, plus 2 surat rekomendasi dan CV, paling lambat 31 Jan 2027 pukul 23.59 CET; berkas lengkap paling lambat 14 Feb 2027 pukul 23.59 CET. Ada handling fee. Keputusan diperkirakan sebelum pertengahan April 2027. Master 2 tahun: semua mata kuliah tahun 1 harus lulus. Halaman resmi tidak mencantumkan tanggal buka."
    }
+  },
+  {
+   "id": "jobs:2026-12-18-219",
+   "kind": "jobs",
+   "date": "2026-12-18",
+   "priority": 1,
+   "title": {
+    "id": "💼 219 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "en": "💼 219 new overseas job listings (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 219 ตำแหน่ง (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "vi": "💼 219 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "zh": "💼 219 个新的海外职位 (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "ja": "💼 海外の新着求人 219 件 (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 219건 (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 219 (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "fr": "💼 219 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "pt": "💼 219 novas vagas no exterior (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "es": "💼 219 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "de": "💼 219 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "it": "💼 219 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "nl": "💼 219 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)",
+    "ru": "💼 219 новых вакансий за рубежом (Germany, Australia, United Kingdom, Canada, France, Spain, Singapore, Switzerland, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:uk-great-scholarships-indonesia|open",
@@ -2631,31 +2656,6 @@
     "deadline": "2027-01-14",
     "notes": "Tidak ada aplikasi beasiswa terpisah: centang opsi \"KAIST scholarship\" di bagian Statement of Financial Resources pada formulir admisi online. Regular Admissions (Fall Track): pendaftaran & dokumen 10 Nov 2026-14 Jan 2027 pukul 18.00 KST, surat rekomendasi s.d. 21 Jan 2027, wawancara online (bila diminta) 3 Mar 2027, hasil 25 Mar 2027. Jadwal resmi: admission.kaist.ac.kr (Application Timeline 2027)."
    }
-  },
-  {
-   "id": "jobs:2026-11-27-231",
-   "kind": "jobs",
-   "date": "2026-11-27",
-   "priority": 1,
-   "title": {
-    "id": "💼 231 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "en": "💼 231 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 231 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "vi": "💼 231 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "zh": "💼 231 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ja": "💼 海外の新着求人 231 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ko": "💼 새 해외 채용 공고 231건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 231 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "fr": "💼 231 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "pt": "💼 231 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "es": "💼 231 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "de": "💼 231 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "it": "💼 231 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "nl": "💼 231 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ru": "💼 231 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

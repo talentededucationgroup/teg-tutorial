@@ -1,10 +1,10 @@
 {
- "version": "2026-12-19",
- "updated_at": "2026-12-19T06:22:59+07:00",
+ "version": "2026-12-20",
+ "updated_at": "2026-12-20T06:22:09+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
- "count": 150,
+ "count": 151,
  "counts": {
-  "Buka": 98,
+  "Buka": 99,
   "Tahunan - jadwal berikutnya belum diumumkan": 47,
   "Segera dibuka": 5
  },
@@ -17392,6 +17392,200 @@
      "english_test": "Согласно требованиям программы St Andrews",
      "intake": "Поступление 2027 г.",
      "notes": "Сначала подайте заявку на программу St Andrews; затем придут данные для входа в My Application (не менее 2 рабочих дней), поэтому не ждите последнего дня. Заполните форму International Undergraduate Scholarships: мотивация до 2 000 символов, 1 академическая и 1 личная рекомендация от разных людей (каждая не более одной страницы A4). Результаты: неделя 17 марта 2027 г. На официальной странице нет списка стран; условие - статус оплаты overseas. Бесплатная консультация в Talented."
+    }
+   }
+  },
+  {
+   "id": "uk-lincoln-south-east-asia-2027",
+   "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+   "provider": "University of Lincoln (Inggris)",
+   "type": "Kampus / Sekolah",
+   "country": "Inggris",
+   "levels": [
+    "S2"
+   ],
+   "fields": "Master taught full-time",
+   "funding": "Sebagian",
+   "coverage": "Potongan tuition tahun pertama: GBP 5.000 bila S1 setara 2:1, GBP 4.000 bila S1 setara 2:2; sisa biaya ditanggung sendiri",
+   "amount": "GBP 4.000-5.000",
+   "eligibility": "Warga negara atau penduduk tetap negara Asia Tenggara, termasuk Indonesia; memegang offer conditional atau unconditional untuk intake yang memenuhi syarat.",
+   "english_test": "Sesuai syarat universitas",
+   "status": "Buka",
+   "open_date": "",
+   "deadline": "",
+   "intake": "September 2027 atau Januari 2028",
+   "url": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/southeastasiascholarship/",
+   "source_checked": "2026-12-20",
+   "partner": false,
+   "notes": "Tidak perlu mendaftar terpisah. Halaman resmi tidak mencantumkan tenggat dan jumlah penerima; cek syarat dan ketentuan sebelum membayar deposit. Siapkan IELTS bersama Talented.",
+   "i18n": {
+    "en": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "United Kingdom",
+     "fields": "Full-time taught Master's",
+     "coverage": "Tuition fee reduction in the first year: GBP 5,000 with a 2:1 (or equivalent) Bachelor's, GBP 4,000 with a 2:2 (or equivalent); remaining costs are self-funded",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "Nationals or permanent residents of South East Asian countries, including Indonesia; holding a conditional or unconditional offer for an eligible intake.",
+     "english_test": "As required by the university",
+     "intake": "September 2027 or January 2028",
+     "notes": "No separate application needed. The official page gives no deadline and no number of awards; check the terms and conditions before paying a deposit. Prepare your IELTS with Talented."
+    },
+    "th": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "สหราชอาณาจักร",
+     "fields": "ปริญญาโท taught เต็มเวลา",
+     "coverage": "ลดค่าเล่าเรียนปีแรก: GBP 5,000 หากจบปริญญาตรีระดับ 2:1 (หรือเทียบเท่า), GBP 4,000 หากระดับ 2:2 (หรือเทียบเท่า) ส่วนที่เหลือจ่ายเอง",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "พลเมืองหรือผู้พำนักถาวรของประเทศในเอเชียตะวันออกเฉียงใต้ รวมถึงอินโดนีเซีย และมี offer แบบมีเงื่อนไขหรือไม่มีเงื่อนไขสำหรับรอบที่มีสิทธิ์",
+     "english_test": "ตามเกณฑ์ของมหาวิทยาลัย",
+     "intake": "กันยายน 2027 หรือมกราคม 2028",
+     "notes": "ไม่ต้องสมัครแยก หน้าเว็บทางการไม่ระบุกำหนดส่งและจำนวนทุน ตรวจสอบข้อกำหนดก่อนจ่ายเงินมัดจำ เตรียม IELTS กับ Talented"
+    },
+    "vi": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Vương quốc Anh",
+     "fields": "Thạc sĩ taught toàn thời gian",
+     "coverage": "Giảm học phí năm đầu: GBP 5.000 nếu bằng cử nhân loại 2:1 (hoặc tương đương), GBP 4.000 nếu loại 2:2 (hoặc tương đương); chi phí còn lại tự chi trả",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Công dân hoặc thường trú nhân các nước Đông Nam Á, gồm Indonesia; có offer có điều kiện hoặc không điều kiện cho kỳ nhập học đủ điều kiện.",
+     "english_test": "Theo yêu cầu của trường",
+     "intake": "Tháng 9/2027 hoặc tháng 1/2028",
+     "notes": "Không cần nộp đơn riêng. Trang chính thức không ghi hạn và số suất; hãy xem điều khoản trước khi đóng tiền cọc. Luyện IELTS cùng Talented."
+    },
+    "zh": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "英国",
+     "fields": "全日制授课型硕士",
+     "coverage": "第一年学费减免：本科成绩 2:1（或同等）减 GBP 5,000，2:2（或同等）减 GBP 4,000；其余费用自理",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "东南亚国家（含印尼）公民或永久居民；持有符合条件入学批次的有条件或无条件 offer。",
+     "english_test": "按大学要求",
+     "intake": "2027年9月或2028年1月",
+     "notes": "无需单独申请。官网未注明截止日期和名额；支付押金前请查看条款。可与 Talented 一起准备 IELTS。"
+    },
+    "ja": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "イギリス",
+     "fields": "フルタイムのタウト修士",
+     "coverage": "初年度の学費減額：学士成績 2:1（または同等）は GBP 5,000、2:2（または同等）は GBP 4,000。残りの費用は自己負担",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "インドネシアを含む東南アジア諸国の国民または永住者。対象入学時期の条件付きまたは無条件オファーを保有していること。",
+     "english_test": "大学の要件に準拠",
+     "intake": "2027年9月または2028年1月",
+     "notes": "別途申請は不要。公式ページに締切と採用人数の記載はありません。デポジット支払い前に規約を確認してください。IELTS 対策は Talented へ。"
+    },
+    "ko": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "영국",
+     "fields": "전일제 taught 석사",
+     "coverage": "첫해 등록금 감면: 학사 성적 2:1(또는 동등) GBP 5,000, 2:2(또는 동등) GBP 4,000; 나머지 비용은 본인 부담",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "인도네시아를 포함한 동남아시아 국가의 국민 또는 영주권자; 대상 입학 시기의 조건부 또는 무조건부 오퍼 보유.",
+     "english_test": "대학 요건에 따름",
+     "intake": "2027년 9월 또는 2028년 1월",
+     "notes": "별도 신청 불필요. 공식 페이지에 마감일과 선발 인원 표기가 없으니 보증금 납부 전 약관을 확인하세요. IELTS 준비는 Talented와 함께하세요."
+    },
+    "km": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "ចក្រភពអង់គ្លេស",
+     "fields": "អនុបណ្ឌិត taught ពេញម៉ោង",
+     "coverage": "បញ្ចុះថ្លៃសិក្សាឆ្នាំដំបូង៖ GBP 5,000 បើបរិញ្ញាបត្រកម្រិត 2:1 (ឬសមមូល), GBP 4,000 បើកម្រិត 2:2 (ឬសមមូល); ចំណាយនៅសល់បង់ដោយខ្លួនឯង",
+     "amount": "GBP 4,000-5,000",
+     "eligibility": "ពលរដ្ឋ ឬអ្នករស់នៅអចិន្ត្រៃយ៍នៃប្រទេសអាស៊ីអាគ្នេយ៍ រួមទាំងឥណ្ឌូនេស៊ី; មាន offer មានលក្ខខណ្ឌ ឬគ្មានលក្ខខណ្ឌសម្រាប់វគ្គដែលមានសិទ្ធិ។",
+     "english_test": "តាមលក្ខខណ្ឌសាកលវិទ្យាល័យ",
+     "intake": "កញ្ញា 2027 ឬមករា 2028",
+     "notes": "មិនចាំបាច់ដាក់ពាក្យដាច់ដោយឡែក។ ទំព័រផ្លូវការមិនបញ្ជាក់ថ្ងៃផុតកំណត់ និងចំនួនអាហារូបករណ៍ទេ; សូមពិនិត្យលក្ខខណ្ឌមុនបង់ប្រាក់កក់។ ត្រៀម IELTS ជាមួយ Talented។"
+    },
+    "fr": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Royaume-Uni",
+     "fields": "Master taught à temps plein",
+     "coverage": "Réduction des frais la première année : GBP 5 000 avec une licence 2:1 (ou équivalent), GBP 4 000 avec une 2:2 (ou équivalent) ; le reste est à votre charge",
+     "amount": "GBP 4 000-5 000",
+     "eligibility": "Ressortissants ou résidents permanents des pays d’Asie du Sud-Est, dont l’Indonésie ; offre conditionnelle ou ferme pour une rentrée éligible.",
+     "english_test": "Selon l’université",
+     "intake": "Septembre 2027 ou janvier 2028",
+     "notes": "Aucune candidature séparée. La page officielle n’indique ni date limite ni nombre de bourses ; vérifiez les conditions avant de payer un acompte. Préparez l’IELTS avec Talented."
+    },
+    "pt": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Reino Unido",
+     "fields": "Mestrado taught em tempo integral",
+     "coverage": "Redução da anuidade no primeiro ano: GBP 5.000 com graduação 2:1 (ou equivalente), GBP 4.000 com 2:2 (ou equivalente); o restante é por conta própria",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Cidadãos ou residentes permanentes de países do Sudeste Asiático, incluindo a Indonésia; oferta condicional ou incondicional para uma entrada elegível.",
+     "english_test": "Conforme a universidade",
+     "intake": "Setembro de 2027 ou janeiro de 2028",
+     "notes": "Sem inscrição separada. A página oficial não informa prazo nem número de bolsas; confira os termos antes de pagar o depósito. Prepare o IELTS com a Talented."
+    },
+    "es": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Reino Unido",
+     "fields": "Máster taught a tiempo completo",
+     "coverage": "Reducción de matrícula el primer año: GBP 5.000 con un grado 2:1 (o equivalente), GBP 4.000 con un 2:2 (o equivalente); el resto corre por cuenta propia",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Ciudadanos o residentes permanentes de países del Sudeste Asiático, incluida Indonesia; oferta condicional o incondicional para una entrada elegible.",
+     "english_test": "Según la universidad",
+     "intake": "Septiembre de 2027 o enero de 2028",
+     "notes": "Sin solicitud aparte. La página oficial no indica plazo ni número de becas; revisa las condiciones antes de pagar el depósito. Prepara el IELTS con Talented."
+    },
+    "de": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Vereinigtes Königreich",
+     "fields": "Taught Master in Vollzeit",
+     "coverage": "Ermäßigung der Studiengebühren im ersten Jahr: GBP 5.000 bei Bachelor-Note 2:1 (oder gleichwertig), GBP 4.000 bei 2:2 (oder gleichwertig); restliche Kosten selbst finanziert",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Staatsangehörige oder dauerhaft Ansässige südostasiatischer Länder, einschließlich Indonesien; bedingtes oder unbedingtes Angebot für einen förderfähigen Studienstart.",
+     "english_test": "Je nach Universität",
+     "intake": "September 2027 oder Januar 2028",
+     "notes": "Keine separate Bewerbung nötig. Die offizielle Seite nennt weder Frist noch Anzahl der Stipendien; prüfen Sie die Bedingungen vor einer Anzahlung. Bereiten Sie den IELTS mit Talented vor."
+    },
+    "it": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Regno Unito",
+     "fields": "Master taught a tempo pieno",
+     "coverage": "Riduzione delle tasse il primo anno: GBP 5.000 con laurea 2:1 (o equivalente), GBP 4.000 con 2:2 (o equivalente); il resto è a proprio carico",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Cittadini o residenti permanenti dei Paesi del Sud-est asiatico, Indonesia inclusa; offerta condizionata o incondizionata per un ingresso ammissibile.",
+     "english_test": "Secondo l'università",
+     "intake": "Settembre 2027 o gennaio 2028",
+     "notes": "Nessuna domanda separata. La pagina ufficiale non indica scadenza né numero di borse; verifica le condizioni prima di pagare un acconto. Prepara l'IELTS con Talented."
+    },
+    "nl": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Verenigd Koninkrijk",
+     "fields": "Voltijdse taught master",
+     "coverage": "Korting op het collegegeld in het eerste jaar: GBP 5.000 met een bachelor 2:1 (of gelijkwaardig), GBP 4.000 met 2:2 (of gelijkwaardig); overige kosten zelf betalen",
+     "amount": "GBP 4.000-5.000",
+     "eligibility": "Staatsburgers of permanente inwoners van Zuidoost-Aziatische landen, waaronder Indonesië; voorwaardelijk of onvoorwaardelijk offer voor een in aanmerking komende instroom.",
+     "english_test": "Volgens de universiteit",
+     "intake": "September 2027 of januari 2028",
+     "notes": "Geen aparte aanvraag nodig. De officiële pagina vermeldt geen deadline en geen aantal beurzen; controleer de voorwaarden voordat u een aanbetaling doet. Bereid IELTS voor met Talented."
+    },
+    "ru": {
+     "name": "South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+     "provider": "University of Lincoln (UK)",
+     "country": "Великобритания",
+     "fields": "Очная taught-магистратура",
+     "coverage": "Скидка на обучение в первый год: GBP 5 000 при дипломе бакалавра 2:1 (или эквиваленте), GBP 4 000 при 2:2 (или эквиваленте); остальное — за свой счёт",
+     "amount": "GBP 4 000-5 000",
+     "eligibility": "Граждане или постоянные жители стран Юго-Восточной Азии, включая Индонезию; условный или безусловный offer на подходящий набор.",
+     "english_test": "По требованиям университета",
+     "intake": "Сентябрь 2027 или январь 2028",
+     "notes": "Отдельная заявка не нужна. На официальной странице не указаны срок и число стипендий; проверьте условия до внесения депозита. Готовьтесь к IELTS с Talented."
     }
    }
   }

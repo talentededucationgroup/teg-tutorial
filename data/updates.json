@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T22:34:02+07:00",
+ "version": "2026-12-20T06:23:21+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:uk-lincoln-south-east-asia-2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-20",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "en": "🎓 Scholarship open: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "th": "🎓 เปิดรับทุน: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "vi": "🎓 Học bổng đang mở: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "zh": "🎓 奖学金开放申请：South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "ja": "🎓 奨学金募集中：South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "ko": "🎓 장학금 모집 중: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "fr": "🎓 Bourse ouverte : South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "pt": "🎓 Bolsa aberta: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "es": "🎓 Beca abierta: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "de": "🎓 Stipendium offen: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "it": "🎓 Borsa aperta: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "nl": "🎓 Beurs open: South East Asia Scholarship 2027/28 - University of Lincoln (UK)",
+    "ru": "🎓 Открыт приём на стипендию: South East Asia Scholarship 2027/28 - University of Lincoln (UK)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=South%20East%20Asia%20Scholarship%202027/28%20-%20University%20of%20Lincoln%20%28UK%29",
+   "country": "Inggris",
+   "provider": "University of Lincoln (Inggris)",
+   "source": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/southeastasiascholarship/",
+   "facts": {
+    "levels": [
+     "S2"
+    ],
+    "coverage": "Potongan tuition tahun pertama: GBP 5.000 bila S1 setara 2:1, GBP 4.000 bila S1 setara 2:2; sisa biaya ditanggung sendiri",
+    "amount": "GBP 4.000-5.000",
+    "eligibility": "Warga negara atau penduduk tetap negara Asia Tenggara, termasuk Indonesia; memegang offer conditional atau unconditional untuk intake yang memenuhi syarat.",
+    "english_test": "Sesuai syarat universitas",
+    "deadline": "",
+    "notes": "Tidak perlu mendaftar terpisah. Halaman resmi tidak mencantumkan tenggat dan jumlah penerima; cek syarat dan ketentuan sebelum membayar deposit. Siapkan IELTS bersama Talented."
+   }
+  },
   {
    "id": "scholarship:au-unisq-international-excellence-2027|open",
    "kind": "scholarship",
@@ -2635,31 +2674,6 @@
     "deadline": "2026-11-30",
     "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
    }
-  },
-  {
-   "id": "jobs:2026-11-29-153",
-   "kind": "jobs",
-   "date": "2026-11-29",
-   "priority": 1,
-   "title": {
-    "id": "💼 153 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "en": "💼 153 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 153 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "vi": "💼 153 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "zh": "💼 153 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "ja": "💼 海外の新着求人 153 件 (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "ko": "💼 새 해외 채용 공고 153건 (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 153 (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "fr": "💼 153 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "pt": "💼 153 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "es": "💼 153 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "de": "💼 153 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "it": "💼 153 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "nl": "💼 153 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand)",
-    "ru": "💼 153 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

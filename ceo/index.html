@@ -1,8 +1,8 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><title>Talented CEO</title>
-<link rel="manifest" href="manifest.webmanifest?v=4"><link rel="icon" href="icon-192-v3.png"><link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
+<link rel="manifest" href="manifest.webmanifest?v=5"><link rel="icon" href="icon-192-v4.png"><link rel="apple-touch-icon" href="apple-touch-icon-v4.png">
 <meta name="theme-color" content="#0e2047"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Talented CEO">
-<style>
+<style>[hidden]{display:none!important}
 :root{color-scheme:dark}*{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:#0e2047;color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px 16px}
 main{max-width:420px;width:100%;text-align:center}
@@ -13,12 +13,12 @@ h1{font-size:26px;margin:18px 0 4px}p{color:#cfd7ee;margin:6px 0}
 .help{display:none;text-align:left;background:rgba(255,255,255,.07);border-radius:12px;padding:12px 16px;margin-top:16px;font-size:15px}
 .help ol{margin:6px 0 0;padding-left:20px}small{display:block;margin-top:18px;color:#8e9abb}
 </style></head><body><main>
-<img src="icon-512-v3.png" alt="Ikon Talented CEO">
+<img src="icon-512-v4.png" alt="Ikon Talented CEO (Scarlett)">
 <h1>Talented CEO</h1>
 <p id="msg">Pasang ikon Talented CEO di layar HP dengan satu klik.</p>
 <button class="btn" id="inst" hidden>&#11015; Pasang Talented CEO</button>
 <a class="btn alt" id="open" href="https://claude.ai/artifact/Sf4qCoLX3icadRPkd89MKj" rel="noopener">Buka Talented CEO</a>
-<div class="help" id="help"><b>Bila tombol Pasang tidak muncul:</b><ol id="steps"><li>Ketuk menu <b>&#8942;</b> Chrome (kanan atas).</li><li>Pilih <b>Tambahkan ke layar utama</b> / <b>Add to home screen</b>.</li><li>Pilih <b>Instal</b>. Ikon CEO emas akan muncul di layar HP.</li></ol></div>
+<div class="help" id="help"><b>Bila tombol Pasang tidak muncul:</b><ol id="steps"><li>Ketuk menu <b>&#8942;</b> Chrome (kanan atas).</li><li>Pilih <b>Tambahkan ke layar utama</b> / <b>Add to home screen</b>.</li><li>Pilih <b>Instal</b>. Ikon Scarlett akan muncul di layar HP.</li></ol></div>
 <small>Pintasan pribadi. Isi aplikasi tetap di akun Claude pemilik dan hanya bisa dibuka setelah login.</small>
 </main><script>
 const APP='https://claude.ai/artifact/Sf4qCoLX3icadRPkd89MKj';
@@ -27,7 +27,7 @@ if(standalone||new URLSearchParams(location.search).get('app')==='1'){document.g
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 let ev=null;const b=document.getElementById('inst'),help=document.getElementById('help');
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false;help.style.display='none'});
-b.onclick=async()=>{if(!ev)return;ev.prompt();const r=await ev.userChoice;ev=null;b.hidden=true;document.getElementById('msg').textContent=r.outcome==='accepted'?'Terpasang! Cari ikon Talented CEO di layar HP.':'Pemasangan dibatalkan.'};
+b.onclick=async()=>{if(!ev){help.style.display='block';help.scrollIntoView({block:'nearest'});return}ev.prompt();const r=await ev.userChoice;ev=null;b.hidden=true;document.getElementById('msg').textContent=r.outcome==='accepted'?'Terpasang! Cari ikon Talented CEO di layar HP.':'Pemasangan dibatalkan.'};
 addEventListener('appinstalled',()=>{b.hidden=true;document.getElementById('msg').textContent='Terpasang! Cari ikon Talented CEO di layar HP.'});
 if(/iphone|ipad/i.test(navigator.userAgent))document.getElementById('steps').innerHTML='<li>Ketuk tombol <b>Bagikan</b> Safari.</li><li>Pilih <b>Tambahkan ke Layar Utama</b>.</li><li>Ketuk <b>Tambah</b>.</li>';
 setTimeout(()=>{if(!ev&&!standalone)help.style.display='block'},2500);

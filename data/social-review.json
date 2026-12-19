@@ -2664,6 +2664,44 @@
    "checked_at": "2026-12-19T06:31:48+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/"
+  },
+  "scholarship:uk-lincoln-south-east-asia-2027|open": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "Fakta caption cocok dengan halaman resmi Lincoln yang dibuka 20/12 (GBP 5.000 / 4.000, S2 taught, WNI termasuk, tanpa pendaftaran terpisah, tenggat tidak dicantumkan)",
+    "Foto poster adalah ruang baca bergaya gotik yang tidak terbukti milik University of Lincoln, sehingga bisa dikira kampusnya",
+    "Nominal beasiswa tidak tampil di poster"
+   ],
+   "fix": "Ganti dengan foto resmi University of Lincoln atau foto netral, tambahkan GBP 4.000-5.000, lalu render ulang",
+   "checked_at": "2026-12-20T06:25:34+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/southeastasiascholarship/"
+  },
+  "mix:2026-12-20:kami": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "Foto toko di bandara dan dinding bertulisan SYD tidak sesuai tema aplikasi Talented",
+    "Promo fitur umum yang berulang tiap minggu (terakhir 11/12, skor 2)"
+   ],
+   "fix": "Pakai tampilan layar aplikasi pricelist sebagai gambar",
+   "checked_at": "2026-12-20T06:25:34+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "site:2026-12-20:site-06": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "Promo tab Akomodasi; kisaran harga per minggu dan panduan bond ada di data/accommodation.json (dicek ulang 20/12 dari data situs)",
+    "Tanpa rahasia bisnis, jaminan, atau nomor telepon; logo terlihat dan teks tidak terpotong",
+    "Topik terakhir dibuat 08/12 (lebih dari 7 hari); foto acara Talented, bukan foto hunian, jadi skor hanya 3"
+   ],
+   "fix": "Lain kali pakai foto kamar atau asrama",
+   "checked_at": "2026-12-20T06:25:34+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

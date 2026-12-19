@@ -2645,10 +2645,11 @@
    "verdict": "REVISI",
    "score": 3,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: halaman Study Australia (pathways-to-university) tidak bisa dibuka 19/12 (izin tidak terjawab); lama Foundation/ELICOS dan satu visa untuk paket belum dicocokkan"
+    "OK: fakta caption cocok dengan halaman Study Australia (dibuka 19/12): Foundation 'Six months to one year', ELICOS 'Five weeks to one year', kredit VET ke S1, satu visa untuk paket kursus",
+    "FOTO: kepala orang terpotong, foto buram, dan tas promosi sekolah lain terlihat jelas di poster umum"
    ],
-   "fix": "Cek ulang setelah studyaustralia.gov.au bisa dibuka",
-   "checked_at": "2026-12-19T06:31:48+07:00",
+   "fix": "Ganti foto poster dengan foto pelajar/kampus Australia yang netral, lalu cek ulang poster; fakta tidak perlu diubah",
+   "checked_at": "2026-12-19T19:15:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/pathways-to-university"
   },

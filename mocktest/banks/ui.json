@@ -5353,5 +5353,39 @@
   "it": "La registrazione di questa domanda è danneggiata o in formato non valido ed è stata ignorata.",
   "nl": "De opname van deze vraag is beschadigd of ongeldig en is genegeerd.",
   "ru": "Запись этого задания повреждена или имеет неверный формат и была пропущена."
+ },
+ "app_desc_pc": {
+  "id": "Buka langsung dari desktop/taskbar komputer, seperti aplikasi biasa.",
+  "en": "Open it straight from your computer's desktop or taskbar, like a normal app.",
+  "th": "เปิดได้ทันทีจากเดสก์ท็อปหรือแถบงานของคอมพิวเตอร์ เหมือนแอปทั่วไป",
+  "vi": "Mở ngay từ màn hình nền hoặc thanh tác vụ của máy tính, như một ứng dụng thông thường.",
+  "zh": "像普通应用一样，直接从电脑桌面或任务栏打开。",
+  "ja": "通常のアプリのように、パソコンのデスクトップやタスクバーから直接開けます。",
+  "ko": "일반 앱처럼 컴퓨터 바탕화면이나 작업 표시줄에서 바로 열 수 있습니다.",
+  "km": "បើកដោយផ្ទាល់ពីផ្ទៃតុ ឬរបារភារកិច្ចរបស់កុំព្យូទ័រ ដូចកម្មវិធីធម្មតា។",
+  "fr": "Ouvrez-la directement depuis le bureau ou la barre des tâches de votre ordinateur, comme une application normale.",
+  "pt": "Abra direto da área de trabalho ou da barra de tarefas do computador, como um app normal.",
+  "es": "Ábrela directamente desde el escritorio o la barra de tareas de tu computadora, como una app normal.",
+  "de": "Direkt vom Desktop oder der Taskleiste des Computers öffnen – wie eine normale App.",
+  "it": "Aprila direttamente dal desktop o dalla barra delle applicazioni del computer, come una normale app.",
+  "nl": "Open hem direct vanaf het bureaublad of de taakbalk van je computer, zoals een gewone app.",
+  "ru": "Открывайте прямо с рабочего стола или панели задач компьютера, как обычное приложение."
+ },
+ "app_pc": {
+  "id": "Di komputer (Chrome/Edge): klik ikon Instal di ujung kanan bilah alamat, atau menu ⋮ → “Instal aplikasi”. Safari Mac: File → “Tambahkan ke Dock”.",
+  "en": "On a computer (Chrome/Edge): click the Install icon at the right end of the address bar, or menu ⋮ → “Install app”. Safari on Mac: File → “Add to Dock”.",
+  "th": "บนคอมพิวเตอร์ (Chrome/Edge): คลิกไอคอนติดตั้งที่ด้านขวาของแถบที่อยู่ หรือเมนู ⋮ → “ติดตั้งแอป” Safari บน Mac: ไฟล์ → “เพิ่มไปยัง Dock”",
+  "vi": "Trên máy tính (Chrome/Edge): bấm biểu tượng Cài đặt ở cuối thanh địa chỉ, hoặc menu ⋮ → “Cài đặt ứng dụng”. Safari trên Mac: Tệp → “Thêm vào Dock”.",
+  "zh": "电脑（Chrome/Edge）：点击地址栏右侧的“安装”图标，或菜单 ⋮ →“安装应用”。Mac 上的 Safari：文件 →“添加到程序坞”。",
+  "ja": "パソコン（Chrome/Edge）：アドレスバー右端のインストールアイコンをクリック、またはメニュー ⋮ →「アプリをインストール」。Mac の Safari：ファイル →「Dock に追加」。",
+  "ko": "컴퓨터(Chrome/Edge): 주소창 오른쪽 끝의 설치 아이콘을 클릭하거나 메뉴 ⋮ → “앱 설치”. Mac Safari: 파일 → “Dock에 추가”.",
+  "km": "នៅលើកុំព្យូទ័រ (Chrome/Edge)៖ ចុចរូបតំណាងដំឡើងនៅចុងខាងស្តាំនៃរបារអាសយដ្ឋាន ឬម៉ឺនុយ ⋮ → “ដំឡើងកម្មវិធី”។ Safari លើ Mac៖ File → “Add to Dock”។",
+  "fr": "Sur ordinateur (Chrome/Edge) : cliquez sur l'icône Installer à droite de la barre d'adresse, ou menu ⋮ → « Installer l'application ». Safari sur Mac : Fichier → « Ajouter au Dock ».",
+  "pt": "No computador (Chrome/Edge): clique no ícone Instalar no fim da barra de endereço, ou menu ⋮ → “Instalar app”. Safari no Mac: Arquivo → “Adicionar ao Dock”.",
+  "es": "En la computadora (Chrome/Edge): haz clic en el icono Instalar al final de la barra de direcciones, o menú ⋮ → “Instalar aplicación”. Safari en Mac: Archivo → “Añadir al Dock”.",
+  "de": "Am Computer (Chrome/Edge): auf das Installieren-Symbol rechts in der Adressleiste klicken oder Menü ⋮ → „App installieren“. Safari auf dem Mac: Ablage → „Zum Dock hinzufügen“.",
+  "it": "Sul computer (Chrome/Edge): fai clic sull'icona Installa a destra della barra degli indirizzi, oppure menu ⋮ → “Installa app”. Safari su Mac: File → “Aggiungi al Dock”.",
+  "nl": "Op de computer (Chrome/Edge): klik op het installatiepictogram rechts in de adresbalk, of menu ⋮ → ‘App installeren’. Safari op Mac: Archief → ‘Voeg toe aan Dock’.",
+  "ru": "На компьютере (Chrome/Edge): нажмите значок «Установить» справа в адресной строке или меню ⋮ → «Установить приложение». Safari на Mac: Файл → «Добавить в Dock»."
  }
 }

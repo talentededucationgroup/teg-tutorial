@@ -794,7 +794,7 @@ window.addEventListener('popstate',()=>{if(!BANK||MODE)return;
   testPage();
 })();
 if(/[?&]debug=1\b/.test(location.search))window.__mt={get RUN(){return RUN},renderRun:()=>renderRun(),finish:f=>finish(f),overall:(sk,rep)=>overallOf(sk,rep)};
-/* "Pasang aplikasi" pop-up (home page only, phones/tablets). Android/Chrome/Samsung: real install prompt when the browser offers it,
+/* "Pasang aplikasi" pop-up (home page only; phones, tablets and computers - since 2026-12-19, like the CEO PT Pilar app). Android/Chrome/Samsung: real install prompt when the browser offers it,
    otherwise menu instructions; iPhone/iPad: Share -> Add to Home Screen. Hidden when already installed, after "Later"
    for 14 days, and in print. Nothing is sent anywhere; the choice is kept in this browser only. */
 let INSTALL_EVT=null;
@@ -803,11 +803,12 @@ window.addEventListener('appinstalled',()=>{const p=$('#appPop');p&&p.remove();c
 function appDlBtn(){const b=$('#appDl');if(!b)return;try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.remove();return}}catch(_){}
   b.onclick=async()=>{if(INSTALL_EVT){INSTALL_EVT.prompt();try{const r=await INSTALL_EVT.userChoice;if(r&&r.outcome==='accepted'){b.remove();const p=$('#appPop');p&&p.remove()}}catch(_){}INSTALL_EVT=null;return}const p=$('#appPop');if(p){p.scrollIntoView({block:'nearest'});return}appPrompt(true)}}
 function appPrompt(force){
-  try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;if(!force&&!matchMedia('(pointer: coarse)').matches)return;if(!force&&Date.now()<(store.get('app_pop_until',0)||0))return}catch(_){}
+  try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;if(!force&&Date.now()<(store.get('app_pop_until',0)||0))return}catch(_){}
   if($('#appPop'))return;
   const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  let pc=false;try{pc=!ios&&!/Android|Mobi/i.test(navigator.userAgent)&&!matchMedia('(pointer: coarse)').matches}catch(_){}
   const d=document.createElement('div');d.id='appPop';d.className='app-pop';d.setAttribute('role','dialog');d.setAttribute('aria-label',t('app_title'));
-  d.innerHTML=`<img src="img/app-icon-192.png" alt="" width="48" height="48"><div class="ap-txt"><b>${esc(t('app_title'))}</b><span>${esc(t('app_desc'))}</span><small id="apHow">${esc(ios?t('app_ios'):t('app_android'))}</small></div><div class="ap-act"><button class="btn" id="apInstall" ${INSTALL_EVT?'':'hidden'}>${esc(t('app_install'))}</button><button class="btn ghost" id="apLater">${esc(t('app_later'))}</button></div>`;
+  d.innerHTML=`<img src="img/app-icon-192.png" alt="" width="48" height="48"><div class="ap-txt"><b>${esc(t('app_title'))}</b><span>${esc(pc?t('app_desc_pc'):t('app_desc'))}</span><small id="apHow">${esc(ios?t('app_ios'):pc?t('app_pc'):t('app_android'))}</small></div><div class="ap-act"><button class="btn" id="apInstall" ${INSTALL_EVT?'':'hidden'}>${esc(t('app_install'))}</button><button class="btn ghost" id="apLater">${esc(t('app_later'))}</button></div>`;
   document.body.appendChild(d);
   $('#apLater').onclick=()=>{store.set('app_pop_until',Date.now()+14*864e5);d.remove()};
   $('#apInstall').onclick=async()=>{if(!INSTALL_EVT)return;INSTALL_EVT.prompt();try{const r=await INSTALL_EVT.userChoice;if(r&&r.outcome==='accepted')d.remove()}catch(_){}INSTALL_EVT=null};

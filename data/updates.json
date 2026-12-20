@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20T06:26:43+07:00",
+ "version": "2026-12-20T08:10:42+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "",
     "notes": "Tidak perlu mendaftar terpisah. Halaman resmi tidak mencantumkan tenggat dan jumlah penerima; cek syarat dan ketentuan sebelum membayar deposit. Siapkan IELTS bersama Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-20-163",
+   "kind": "jobs",
+   "date": "2026-12-20",
+   "priority": 1,
+   "title": {
+    "id": "💼 163 lowongan kerja luar negeri baru (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "en": "💼 163 new overseas job listings (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 163 ตำแหน่ง (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "vi": "💼 163 tin tuyển dụng nước ngoài mới (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "zh": "💼 163 个新的海外职位 (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "ja": "💼 海外の新着求人 163 件 (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "ko": "💼 새 해외 채용 공고 163건 (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 163 (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "fr": "💼 163 nouvelles offres d'emploi à l'étranger (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "pt": "💼 163 novas vagas no exterior (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "es": "💼 163 nuevas ofertas de empleo en el extranjero (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "de": "💼 163 neue Stellenangebote im Ausland (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "it": "💼 163 nuove offerte di lavoro all'estero (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "nl": "💼 163 nieuwe vacatures in het buitenland (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)",
+    "ru": "💼 163 новых вакансий за рубежом (Germany, Australia, Canada, France, United Kingdom, Spain, Switzerland, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "scholarship:au-unisq-international-excellence-2027|open",
@@ -2634,46 +2659,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:au-utas-tasmanian-aurora-excellence|open",
-   "kind": "scholarship",
-   "date": "2026-11-29",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "en": "🎓 Scholarship open: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "th": "🎓 เปิดรับทุน: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "vi": "🎓 Học bổng đang mở: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "zh": "🎓 奖学金开放申请：Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "ja": "🎓 奨学金募集中：Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "ko": "🎓 장학금 모집 중: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "fr": "🎓 Bourse ouverte : Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "pt": "🎓 Bolsa aberta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "es": "🎓 Beca abierta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "de": "🎓 Stipendium offen: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "it": "🎓 Borsa aperta: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "nl": "🎓 Beurs open: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)",
-    "ru": "🎓 Открыт приём на стипендию: Tasmanian Aurora Excellence Scholarship (deadline 2026-11-30)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Tasmanian%20Aurora%20Excellence%20Scholarship",
-   "country": "Australia",
-   "provider": "University of Tasmania (UTAS)",
-   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan tuition selama masa studi (maks. 5 tahun FTE); tidak mencakup SSAF, akomodasi, asuransi, buku",
-    "amount": "Potongan tuition 50%",
-    "eligibility": "Mahasiswa internasional baru penuh waktu mulai 2027; untuk lulusan SMA/SMK Indonesia min. 90% rata-rata semester 5 & 6 (setara ATAR 90), atau GPA 6.5/7; bukan penerima sponsor/beasiswa UTAS lain.",
-    "english_test": "",
-    "deadline": "2026-11-30",
-    "notes": "Ronde Semester 1 2027: dibuka 14 Sep 2026, tenggat DIPERPANJANG sampai 30 Nov 2026 menurut halaman resmi (sebelumnya 15 Nov). Ronde Semester 2 2027: tanggal buka TBC, tutup 30 April 2027. Wajib sudah menerima offer UTAS; pendaftar yang memenuhi syarat diundang mengisi formulir, personal statement 300-500 kata, dan wawancara. Daftar lewat konsultan Talented."
-   }
   }
  ]
 }

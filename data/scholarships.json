@@ -1,6 +1,6 @@
 {
- "version": "2026-12-20",
- "updated_at": "2026-12-20T06:22:09+07:00",
+ "version": "2026-12-21",
+ "updated_at": "2026-12-21T06:20:29+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 151,
  "counts": {
@@ -2168,12 +2168,12 @@
    "english_test": "",
    "status": "Buka",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-31",
    "intake": "2027",
-   "url": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "source_checked": "2026-12-14",
+   "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
+   "source_checked": "2026-12-21",
    "partner": true,
-   "notes": "Harus mendaftar dan menerima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah.",
+   "notes": "Harus mendaftar dan menerima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026). Kuota 100 pendaftar pertama intake 2027.",
    "i18n": {
     "en": {
      "name": "AIH Australian Next Gen Award (30%)",
@@ -2184,7 +2184,7 @@
      "amount": "30% tuition reduction (up to AUD 16,080)",
      "eligibility": "Offshore applicants with a strong academic record for Bachelor programmes; limited to the first 100 applicants for the 2027 intake.",
      "intake": "2027",
-     "notes": "You must apply and receive an offer before 31 December 2026. The official page is still titled '2026 Scholarships and Bursaries'; no separate 2027 scholarship page found yet."
+     "notes": "You must apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026). Limited to the first 100 applicants for 2027 intakes."
     }
    }
   },
@@ -2205,12 +2205,12 @@
    "english_test": "",
    "status": "Buka",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-31",
    "intake": "2027",
-   "url": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "source_checked": "2026-12-14",
+   "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
+   "source_checked": "2026-12-21",
    "partner": true,
-   "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah.",
+   "notes": "Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026).",
    "i18n": {
     "en": {
      "name": "AIH Global Access Award (15%)",
@@ -2221,7 +2221,7 @@
      "amount": "15% tuition reduction",
      "eligibility": "International students applying from overseas for postgraduate programmes, starting in 2026/2027.",
      "intake": "2027",
-     "notes": "Apply and accept an offer before 31 December 2026. The official page is still titled '2026 Scholarships and Bursaries'; no separate 2027 scholarship page found yet."
+     "notes": "Apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026)."
     }
    }
   },
@@ -2243,12 +2243,12 @@
    "english_test": "",
    "status": "Buka",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-31",
    "intake": "2027",
-   "url": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "source_checked": "2026-12-14",
+   "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
+   "source_checked": "2026-12-21",
    "partner": true,
-   "notes": "Untuk WNI yang sudah berada di Australia. Halaman resmi masih berjudul '2026 Scholarships and Bursaries'; belum ditemukan halaman beasiswa 2027 terpisah.",
+   "notes": "Untuk WNI yang sudah berada di Australia. Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH, dicek 21/12/2026).",
    "i18n": {
     "en": {
      "name": "AIH International Support Bursary (20%, students already in Australia)",
@@ -2259,7 +2259,7 @@
      "amount": "20% tuition reduction",
      "eligibility": "Onshore international students (already in Australia) at Bachelor's/Master's level starting in 2026/2027.",
      "intake": "2027",
-     "notes": "For Indonesians already in Australia. The official page is still titled '2026 Scholarships and Bursaries'; no separate 2027 scholarship page found yet."
+     "notes": "For Indonesians already in Australia. Apply and accept an offer before 31 December 2026 (official AIH page, checked 21/12/2026)."
     }
    }
   },
@@ -2280,10 +2280,10 @@
    "english_test": "",
    "status": "Buka",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-31",
    "intake": "2027",
-   "url": "https://explore.aih.edu.au/2025-scholarships-and-bursaries",
-   "source_checked": "2026-12-14",
+   "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
+   "source_checked": "2026-12-21",
    "partner": true,
    "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Dikonfirmasi ulang dari materi resmi AIH (Partner Insights Day, 04/12/2026). Halaman resmi AIH hanya menyebut Master of Research (ICT) (dicek 05/12/2026).",
    "i18n": {
@@ -2650,8 +2650,8 @@
    "open_date": "",
    "deadline": "2027-02-15",
    "intake": "Semester 2 2027 (Ronde 1 tutup 15 Feb 2027; Ronde 2 tutup 22 Mar 2027; Ronde 3 tutup 3 Mei 2027)",
-   "url": "https://www.sydney.edu.au/content/corporate/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
-   "source_checked": "2026-11-21",
+   "url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+   "source_checked": "2026-12-21",
    "partner": false,
    "notes": "Ronde 3 Semester 1 2027 ditutup 16 Nov 2026; putaran tambahan untuk lulusan IB (setelah hasil 16 Des 2026) dan pendaftar UAC (setelah offer 23 Des 2026). Ronde berikutnya: Semester 2 2027 Ronde 1 tutup 15 Feb 2027. Tanpa aplikasi; otomatis dinilai bagi pemegang offer tanpa syarat sebelum tanggal tutup. Penerima beasiswa Pemerintah Australia tidak memenuhi syarat.",
    "i18n": {
@@ -5725,7 +5725,7 @@
    "deadline": "2027-01-06",
    "intake": "September 2027",
    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-   "source_checked": "2026-12-14",
+   "source_checked": "2026-12-21",
    "partner": false,
    "notes": "Call 2027 dibuka Oktober 2026; tenggat kampus mengirim berkas ke Campus France 6 Jan 2027 (halaman berita Campus France juga menyebut 8 Jan 2027 - pakai tanggal paling awal), sehingga tenggat internal kampus lebih awal. Mahasiswa tidak bisa mendaftar langsung. Hasil mulai 12 Apr 2027.",
    "i18n": {

@@ -1,5 +1,7 @@
 {
  "items": [
+  "social/library/talented-umum/career-day-immanuel-006.jpg",
+  "social/photos/49ae9196acd9d88e.jpg",
   "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "social/library/topic-school/2.jpg",
   "social/library/talented-umum/career-day-immanuel-004.jpg",
@@ -31,9 +33,7 @@
   "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/library/talented-umum/career-day.jpg",
   "social/photos/5488e103133fcb35.jpg",
-  "social/library/talented-umum/career-day-immanuel-006.jpg",
   "social/photos/34e893e94cb2cf7b.jpg",
-  "social/photos/49ae9196acd9d88e.jpg",
   "social/library/kings-own-institute/seminar-pontianak-085.jpg",
   "social/library/sit-new-zealand/1.jpg",
   "social/photos/1070be64af583db2.jpg",
@@ -201,6 +201,7 @@
   "scholarship:uk-lincoln-south-east-asia-2027|open": "social/library/topic-school/1.jpg",
   "post:blog-syarat-visa-pelajar-australia-genuine-student-gs": "social/library/talented-umum/career-day-immanuel-004.jpg",
   "trust:2026-12-21": "social/library/topic-school/2.jpg",
-  "mix:2026-12-21:info": "social/library/talented-umum/expo-gembala-baik-011.jpg"
+  "mix:2026-12-21:info": "social/library/talented-umum/expo-gembala-baik-011.jpg",
+  "post:2026-w52-1": "social/library/talented-umum/career-day-immanuel-006.jpg"
  }
 }

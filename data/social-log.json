@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 295,
-   "date": "2026-11-27",
-   "key": "scholarship:au-vu-sydney-brisbane-welcome-grant-2027|open",
-   "file": "Talented Victoria University Beasiswa November 2026.png",
-   "provider": "Victoria University -",
-   "layout": "B",
-   "palette": "N7",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + panel",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "grid",
-   "cta": "split",
-   "sig": "f06fcb45a983",
-   "rendered_at": "2026-11-27T19:08:24+07:00"
-  },
-  {
    "no": 296,
    "date": "2026-11-27",
    "key": "scholarship:au-ecu-asean-international-2027|open",
@@ -5705,6 +5686,25 @@
    "cta": "app",
    "sig": "417db398035f",
    "rendered_at": "2026-12-21T05:54:44+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-20",
+   "key": "post:2026-w52-1",
+   "file": "Talented William Angliss Institute Program Desember 2026.png",
+   "provider": "William Angliss Institute",
+   "layout": "B",
+   "palette": "N12",
+   "format": "Feed 4:5",
+   "layout_name": "Foto penuh + panel",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "anton",
+   "deco": "stripes",
+   "cta": "pill",
+   "sig": "117a474c61c8",
+   "rendered_at": "2026-12-21T06:04:26+07:00"
   }
  ]
 }

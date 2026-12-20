@@ -1,5 +1,5 @@
 {
- "version": "2026-12-21T06:23:14+07:00",
+ "version": "2026-12-21T06:33:58+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "trust:2026-12-21",
+   "kind": "promo",
+   "date": "2026-12-21",
+   "title": "Paham Aturan Perlindungan Pelajar - Talented Education Group",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%207.png",
+   "link": "https://pricelist.talentededucationgroup.com",
+   "source": null,
+   "caption": "📘 Tim Talented menyelesaikan pelatihan ESOS Act & National Code (Agent Academy).",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%207%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Promo%20Desember%202026%207%20Reel.mp4"
+  },
+  {
+   "id": "post:blog-syarat-visa-pelajar-australia-genuine-student-gs",
+   "kind": "marketing",
+   "date": "2026-12-21",
+   "title": "Syarat visa pelajar Australia: cara menjawab pertanyaan Genuine Student",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2013.png",
+   "link": "https://info.talentededucationgroup.com/blog/syarat-visa-pelajar-australia-genuine-student-gs/",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement",
+   "caption": "Syarat visa pelajar Australia yang sering disepelekan: jawaban Genuine Student (GS), maksimal 150 kata per pertanyaan. Tanya gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2013%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2013%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-20:site-06",
    "kind": "marketing",
@@ -444,32 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-wa-premiers-university-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-09",
-   "title": "Beasiswa dibuka: Western Australian Premier's University Scholarship 2027 (deadline 2027-03-19)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Western%20Australian%20Premier%27s%20University%20Scholarship%202027",
-   "source": "https://www.wa.gov.au/organisation/department-of-energy-and-economic-diversification/international-education-western-australian-premiers-university-scholarship-program",
-   "caption": "Western Australian Premier's University Scholarship 2027 sedang dibuka, pendaftaran ditutup 19 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Negara%20Bagian%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:au-unsw-international-scientia-coursework|open",
-   "kind": "scholarship",
-   "date": "2026-12-09",
-   "title": "Beasiswa dibuka: UNSW International Scientia Coursework Scholarship (deadline 2027-02-26)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=UNSW%20International%20Scientia%20Coursework%20Scholarship",
-   "source": "https://www.scholarships.unsw.edu.au/scholarships/id/2017",
-   "caption": "UNSW International Scientia Coursework Scholarship sedang dibuka, pendaftaran ditutup 26 Februari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Australia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UNSW%20Sydney%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

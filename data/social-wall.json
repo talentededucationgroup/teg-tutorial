@@ -1,5 +1,5 @@
 {
- "version": "2026-12-21T06:33:58+07:00",
+ "version": "2026-12-21T06:38:13+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -184,6 +184,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2013%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2013%20Reel.mp4"
+  },
+  {
+   "id": "post:2026-w52-1",
+   "kind": "marketing",
+   "date": "2026-12-21",
+   "title": "William Angliss biaya kuliah 2027: S1 Hotel & Kuliner Melbourne AUD 11.800/semester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20William%20Angliss%20Institute%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=William%20Angliss%20Institute",
+   "source": "https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf",
+   "caption": "William Angliss Institute biaya kuliah 2027 untuk S1 Resort and Hotel Management di Melbourne adalah AUD 11.800 per semester. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20William%20Angliss%20Institute%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20William%20Angliss%20Institute%20Program%20Desember%202026%20Reel.mp4"
   },
   {
    "id": "site:2026-12-20:site-06",
@@ -457,19 +470,6 @@
    "country": "GB",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-10:testi",
-   "kind": "marketing",
-   "date": "2026-12-10",
-   "title": "Hasil asli siswa VSA",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203.png",
-   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
-   "source": null,
-   "caption": "🎉 Hasil asli Siswa VSA: Overall 79 di PTE Academic (Speaking 84 · Reading 72).",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%203%20Reel.mp4"
   }
  ]
 }

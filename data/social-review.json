@@ -2742,14 +2742,15 @@
    "source": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
   },
   "post:2026-w52-1": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 4,
    "reasons": [
-    "A: angka cocok dengan PDF resmi 2027_international_course_fee_list.pdf (WebFetch 21/12/2026): Bachelor Resort & Hotel Mgmt & Culinary Mgmt AUD 11.800/semester, 3 tahun, total AUD 70.800, intake Feb & Jul; Cert III Commercial Cookery AUD 11.500/semester.",
-    "E: link 'Ketentuan resmi' memakai nama file dengan tanda hubung (2027-international-course-fee-list.pdf) yang tidak muncul di hasil pencarian domain resmi; diperbaiki otomatis ke 2027_international_course_fee_list.pdf di data/social-posts.json, menunggu render ulang lalu cek ulang."
+    "A: angka cocok dengan PDF resmi 2027_international_course_fee_list.pdf (WebFetch 21/12/2026): Bachelor Resort & Hotel Mgmt & Culinary Mgmt AUD 11.800/semester, 3 tahun, total AUD 70.800 (6 semester), intake Feb & Jul 2027; Cert III Commercial Cookery AUD 11.500/semester. A2: poster & caption sama-sama William Angliss Melbourne.",
+    "Diperbaiki otomatis: link 'Ketentuan resmi' diganti ke nama file resmi 2027_international_course_fee_list.pdf (commit fd13e8b); caption baru di social-feed.xml dicek ulang, poster tidak berubah (rendered_at 06:04).",
+    "B/C/D/E: tanpa master agent/komisi/klaim jaminan; logo Talented jelas; 3 hashtag; tanpa nomor telepon. F: 4 - harga 2027 resmi & spesifik."
    ],
-   "fix": "Auto-koreksi source_url; cek ulang setelah render.",
-   "checked_at": "2026-12-21T06:50:00+07:00",
+   "fix": "",
+   "checked_at": "2026-12-21T06:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf"
   }

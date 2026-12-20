@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20T22:20:49+07:00",
+ "version": "2026-12-20T22:47:23+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -161,6 +161,31 @@
     "deadline": "",
     "notes": "Tidak perlu mendaftar terpisah. Halaman resmi tidak mencantumkan tenggat dan jumlah penerima; cek syarat dan ketentuan sebelum membayar deposit. Siapkan IELTS bersama Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-20-127",
+   "kind": "jobs",
+   "date": "2026-12-20",
+   "priority": 1,
+   "title": {
+    "id": "💼 127 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "en": "💼 127 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 127 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "vi": "💼 127 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "zh": "💼 127 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ja": "💼 海外の新着求人 127 件 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 127건 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 127 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "fr": "💼 127 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "pt": "💼 127 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "es": "💼 127 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "de": "💼 127 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "it": "💼 127 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "nl": "💼 127 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ru": "💼 127 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-20-163",
@@ -2634,31 +2659,6 @@
    },
    "tab": "accommodation",
    "url": "https://pricelist.talentededucationgroup.com/?tab=accommodation"
-  },
-  {
-   "id": "jobs:2026-11-30-150",
-   "kind": "jobs",
-   "date": "2026-11-30",
-   "priority": 1,
-   "title": {
-    "id": "💼 150 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "en": "💼 150 new overseas job listings (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 150 ตำแหน่ง (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "vi": "💼 150 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "zh": "💼 150 个新的海外职位 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "ja": "💼 海外の新着求人 150 件 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "ko": "💼 새 해외 채용 공고 150건 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 150 (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "fr": "💼 150 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "pt": "💼 150 novas vagas no exterior (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "es": "💼 150 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "de": "💼 150 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "it": "💼 150 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "nl": "💼 150 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)",
-    "ru": "💼 150 новых вакансий за рубежом (Germany, Australia, United Kingdom, France, Canada, Spain, Singapore)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

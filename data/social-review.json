@@ -2702,6 +2702,56 @@
    "checked_at": "2026-12-20T06:25:34+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "post:blog-syarat-visa-pelajar-australia-genuine-student-gs": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: immi.homeaffairs.gov.au GS requirement (salinan WebFetch 20/12/2026 19:46 UTC): berlaku untuk aplikasi sejak 23 Maret 2024, batas 150 kata per jawaban - cocok poster & caption.",
+    "B/C: tanpa master agent/komisi/jaminan visa. D: logo Talented jelas, teks tidak terpotong, foto booth TEG. E: link resmi, penutup, 3 hashtag, tanpa nomor telepon.",
+    "F: 4 - spesifik & bermanfaat untuk calon pemohon visa."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-21T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+  },
+  "trust:2026-12-21": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: badge Agent Academy ESOS Act & National Code ada di data/badges.json; isi ESOS (hak refund, informasi kursus jujur, perlindungan bila sekolah tutup) sesuai kerangka ESOS umum, tanpa angka.",
+    "B/C: aman, tanpa klaim jaminan. D: logo Talented + badge jelas, foto perpustakaan CC0 tanpa wajah, teks tidak terpotong. E: penutup ada, 3 hashtag.",
+    "F: 3 - topik ESOS belum tayang 7 hari terakhir (trust 15/12 & 18/12 = PIER/QEAC)."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-21T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "data/badges.json (agent-academy-esos)"
+  },
+  "mix:2026-12-21:info": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: fakta cocok (homeaffairs.gov.au news Dec 2026: tes poin 189/190/491 mulai 1 Juli 2027; F2026L01742 terdaftar 15/12/2026), TETAPI satu-satunya butir = berita au-points-test-2027-07-01 bertanda social:false di news.json - pola sama OA-29a (content_mix.py belum menyaring social:false), kali ke-4.",
+    "F: 2 - hanya 1 butir, topik visa kerja (bukan pelajar), rangkuman ulang tab Berita."
+   ],
+   "fix": "Sesi dev: filter social is False di scripts/content_mix.py (OA-29a); QA tidak boleh mengubah scripts/ atau flag social.",
+   "checked_at": "2026-12-21T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
+  },
+  "post:2026-w52-1": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "A: angka cocok dengan PDF resmi 2027_international_course_fee_list.pdf (WebFetch 21/12/2026): Bachelor Resort & Hotel Mgmt & Culinary Mgmt AUD 11.800/semester, 3 tahun, total AUD 70.800, intake Feb & Jul; Cert III Commercial Cookery AUD 11.500/semester.",
+    "E: link 'Ketentuan resmi' memakai nama file dengan tanda hubung (2027-international-course-fee-list.pdf) yang tidak muncul di hasil pencarian domain resmi; diperbaiki otomatis ke 2027_international_course_fee_list.pdf di data/social-posts.json, menunggu render ulang lalu cek ulang."
+   ],
+   "fix": "Auto-koreksi source_url; cek ulang setelah render.",
+   "checked_at": "2026-12-21T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf"
   }
  }
 }

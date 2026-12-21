@@ -1,12 +1,12 @@
 {
- "version": "2026-12-21",
- "updated_at": "2026-12-21T06:20:29+07:00",
+ "version": "2026-12-22",
+ "updated_at": "2026-12-22T06:40:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 151,
  "counts": {
-  "Buka": 99,
+  "Buka": 100,
   "Tahunan - jadwal berikutnya belum diumumkan": 47,
-  "Segera dibuka": 5
+  "Segera dibuka": 4
  },
  "ui": {
   "title": {
@@ -5253,14 +5253,14 @@
    "amount": "Tunjangan HUF 43.700/bulan (±EUR 120) x 12 bulan (S1/S2/non-gelar); S3 HUF 140.000/bulan (4 semester pertama) lalu HUF 180.000/bulan (4 semester berikutnya); asrama gratis atau HUF 40.000/bulan; asuransi tambahan s.d. HUF 65.000/tahun",
    "eligibility": "WNI dari negara mitra pengirim (Indonesia terdaftar sebagai Sending Partner); memenuhi syarat program yang dipilih.",
    "english_test": "Sesuai syarat program (ditentukan kampus tujuan)",
-   "status": "Segera dibuka",
-   "open_date": "",
+   "status": "Buka",
+   "open_date": "2026-12-14",
    "deadline": "2027-01-15",
    "intake": "September 2027 (2027/28)",
    "url": "https://stipendiumhungaricum.hu/apply/",
-   "source_checked": "2026-12-16",
+   "source_checked": "2026-12-22",
    "partner": false,
-   "notes": "Call for Applications resmi 2027/2028 (S1, S2, one-tier master, non-gelar) dan call terpisah untuk S3 sudah terbit; Indonesia terdaftar di keduanya. Berkas lengkap paling lambat 15 Jan 2027 pukul 14.00 CET; Sending Partner Indonesia bisa menetapkan tenggat lebih awal. Usia minimal 18 tahun per 31 Agt 2027 (S1/S2). Sistem pendaftaran online: berita resmi terakhir (11 Des 2026) menyebut segera dibuka, belum ada pengumuman pembukaan. Siapkan dokumen dari sekarang - konsultasi dengan Talented.",
+   "notes": "Beasiswa Stipendium Hungaricum 2027/2028 resmi DIBUKA: berita resmi 14 Des 2026 \"Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme\" (dicek 22 Des 2026). Call for Applications S1, S2, one-tier master, non-gelar dan S3 terbit; Indonesia terdaftar di keduanya. Berkas lengkap paling lambat 15 Jan 2027 pukul 14.00 CET; Sending Partner Indonesia bisa menetapkan tenggat lebih awal. Usia minimal 18 tahun per 31 Agt 2027 (S1/S2). Daftar lewat sistem online resmi - konsultasi dengan Talented.",
    "i18n": {
     "en": {
      "name": "Stipendium Hungaricum Scholarship",
@@ -5271,7 +5271,7 @@
      "eligibility": "Citizens of sending partner countries (Indonesia is listed as a Sending Partner); meet the chosen programme's requirements.",
      "english_test": "As per programme requirements (set by the host university)",
      "intake": "September 2027 (2027/28)",
-     "notes": "The official 2027/2028 Call for Applications (Bachelor, Master, one-tier Master, non-degree) and a separate PhD call have been published; Indonesia is listed in both. Complete applications are due 15 Jan 2027, 2 p.m. CET; the Indonesian Sending Partner may set an earlier deadline. Minimum age 18 by 31 Aug 2027 (Bachelor/Master). Online application system: the latest official news (11 Dec 2026) says it opens soon; no opening announcement yet. Prepare your documents now - consult Talented.",
+     "notes": "Stipendium Hungaricum 2027/2028 is now OPEN: official news of 14 Dec 2026 \"Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme\" (checked 22 Dec 2026). Calls for Bachelor, Master, one-tier Master, non-degree and PhD have been published; Indonesia is listed in both. Complete applications are due 15 Jan 2027, 2 p.m. CET; the Indonesian Sending Partner may set an earlier deadline. Minimum age 18 by 31 Aug 2027 (Bachelor/Master). Apply via the official online system - consult Talented.",
      "amount": "Stipend HUF 43,700/month (~EUR 120) x 12 months (Bachelor/Master/non-degree); PhD HUF 140,000/month (first 4 semesters) then HUF 180,000/month (next 4 semesters); free dormitory place or HUF 40,000/month; supplementary insurance up to HUF 65,000/year"
     }
    }

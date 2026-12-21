@@ -2,25 +2,6 @@
  "note": "LOG desain sosmed otomatis (Panduan: layout/palet bergilir).",
  "items": [
   {
-   "no": 298,
-   "date": "2026-11-27",
-   "key": "scholarship:au-monash-vc-asean-award|open",
-   "file": "Talented Monash University Beasiswa November 2026.png",
-   "provider": "Monash University",
-   "layout": "K",
-   "palette": "N6",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + harga besar di bawah",
-   "photo": "tanpa foto",
-   "v": 13,
-   "credit": null,
-   "font": "mont",
-   "deco": "rings",
-   "cta": "ticket",
-   "sig": "40f04c63f238",
-   "rendered_at": "2026-11-27T19:08:34+07:00"
-  },
-  {
    "no": 299,
    "date": "2026-11-30",
    "key": "scholarship:nz-waikato-vcies-sea-2027|open",
@@ -5705,6 +5686,25 @@
    "cta": "split",
    "sig": "ab4c39938908",
    "rendered_at": "2026-12-22T02:13:14+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-21",
+   "key": "scholarship:hu-stipendium-hungaricum|open",
+   "file": "Talented Pemerintah Hongaria Beasiswa Desember 2026.png",
+   "provider": "Pemerintah Hongaria",
+   "layout": "E",
+   "palette": "N10",
+   "format": "Feed 4:5",
+   "layout_name": "Majalah/editorial",
+   "photo": "Foto: Szalax / Wikimedia Commons, CC0",
+   "v": 13,
+   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
+   "font": "anton",
+   "deco": "stripes",
+   "cta": "pill",
+   "sig": "f6f20f15221e",
+   "rendered_at": "2026-12-22T06:24:07+07:00"
   }
  ]
 }

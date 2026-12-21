@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22T02:55:34+07:00",
+ "version": "2026-12-22T06:24:01+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,48 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:hu-stipendium-hungaricum|open",
+   "kind": "scholarship",
+   "date": "2026-12-22",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "en": "🎓 Scholarship open: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "th": "🎓 เปิดรับทุน: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "vi": "🎓 Học bổng đang mở: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "zh": "🎓 奖学金开放申请：Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "ja": "🎓 奨学金募集中：Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "ko": "🎓 장학금 모집 중: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "fr": "🎓 Bourse ouverte : Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "pt": "🎓 Bolsa aberta: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "es": "🎓 Beca abierta: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "de": "🎓 Stipendium offen: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "it": "🎓 Borsa aperta: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "nl": "🎓 Beurs open: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+    "ru": "🎓 Открыт приём на стипендию: Stipendium Hungaricum Scholarship (deadline 2027-01-15)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Stipendium%20Hungaricum%20Scholarship",
+   "country": "Hongaria",
+   "provider": "Pemerintah Hongaria (Tempus Public Foundation)",
+   "source": "https://stipendiumhungaricum.hu/apply/",
+   "facts": {
+    "levels": [
+     "S1",
+     "S2",
+     "S3",
+     "Short course/Non-gelar"
+    ],
+    "coverage": "Pembebasan tuition, tunjangan bulanan, akomodasi/bantuan akomodasi, asuransi kesehatan",
+    "amount": "Tunjangan HUF 43.700/bulan (±EUR 120) x 12 bulan (S1/S2/non-gelar); S3 HUF 140.000/bulan (4 semester pertama) lalu HUF 180.000/bulan (4 semester berikutnya); asrama gratis atau HUF 40.000/bulan; asuransi tambahan s.d. HUF 65.000/tahun",
+    "eligibility": "WNI dari negara mitra pengirim (Indonesia terdaftar sebagai Sending Partner); memenuhi syarat program yang dipilih.",
+    "english_test": "Sesuai syarat program (ditentukan kampus tujuan)",
+    "deadline": "2027-01-15",
+    "notes": "Beasiswa Stipendium Hungaricum 2027/2028 resmi DIBUKA: berita resmi 14 Des 2026 \"Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme\" (dicek 22 Des 2026). Call for Applications S1, S2, one-tier master, non-gelar dan S3 terbit; Indonesia terdaftar di keduanya. Berkas lengkap paling lambat 15 Jan 2027 pukul 14.00 CET; Sending Partner Indonesia bisa menetapkan tenggat lebih awal. Usia minimal 18 tahun per 31 Agt 2027 (S1/S2). Daftar lewat sistem online resmi - konsultasi dengan Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-22-244",
    "kind": "jobs",
@@ -2619,45 +2661,6 @@
     "english_test": "Sesuai syarat kampus/supervisor di Swiss",
     "deadline": "",
     "notes": "Putaran 2027-2028 sudah ditutup (batas untuk Indonesia 30 Nov 2026). Jadwal putaran 2028-2029 belum diumumkan; pendaftaran lewat portal GO ESKAS. Cari supervisor di kampus Swiss sedini mungkin."
-   }
-  },
-  {
-   "id": "scholarship:cn-yenching-academy-pku",
-   "kind": "scholarship",
-   "date": "2026-12-01",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Yenching Academy Scholarship - Peking University",
-    "en": "🎓 New scholarship: Yenching Academy Scholarship - Peking University",
-    "th": "🎓 ทุนใหม่: Yenching Academy Scholarship - Peking University",
-    "vi": "🎓 Học bổng mới: Yenching Academy Scholarship - Peking University",
-    "zh": "🎓 新奖学金：Yenching Academy Scholarship - Peking University",
-    "ja": "🎓 新しい奨学金：Yenching Academy Scholarship - Peking University",
-    "ko": "🎓 새 장학금: Yenching Academy Scholarship - Peking University",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Yenching Academy Scholarship - Peking University",
-    "fr": "🎓 Nouvelle bourse : Yenching Academy Scholarship - Peking University",
-    "pt": "🎓 Nova bolsa: Yenching Academy Scholarship - Peking University",
-    "es": "🎓 Nueva beca: Yenching Academy Scholarship - Peking University",
-    "de": "🎓 Neues Stipendium: Yenching Academy Scholarship - Peking University",
-    "it": "🎓 Nuova borsa: Yenching Academy Scholarship - Peking University",
-    "nl": "🎓 Nieuwe beurs: Yenching Academy Scholarship - Peking University",
-    "ru": "🎓 Новая стипендия: Yenching Academy Scholarship - Peking University"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Yenching%20Academy%20Scholarship%20-%20Peking%20University",
-   "country": "Tiongkok",
-   "provider": "Yenching Academy, Peking University",
-   "source": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Tuition, akomodasi, tunjangan bulanan, satu kali tiket pesawat PP, biaya studi lapangan",
-    "amount": "",
-    "eligibility": "Minimal S1 bidang apa pun (atau mahasiswa tingkat akhir yang lulus paling lambat Agustus tahun masuk), prestasi akademik unggul, minat kuat pada studi Tiongkok, serta prestasi kepemimpinan/kemasyarakatan.",
-    "english_test": "IELTS Academic 7,0 / TOEFL iBT 100 / Cambridge C1 Advanced 185 (dikecualikan bagi penutur asli atau lulusan program berbahasa Inggris)",
-    "deadline": "",
-    "notes": "Pendaftaran angkatan 2027 sudah ditutup (tenggat kandidat internasional 30 Nov 2026). Jadwal angkatan berikutnya belum diumumkan."
    }
   }
  ]

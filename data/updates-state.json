@@ -111,6 +111,7 @@
 "hk-belt-and-road-scholarship-hku",
 "hk-belt-and-road-scholarship-hku|open",
 "hu-stipendium-hungaricum",
+"hu-stipendium-hungaricum|open",
 "id-beasiswa-garuda-sarjana",
 "id-beasiswa-garuda-sarjana|open",
 "id-beasiswa-talenta-indonesia",
@@ -13102,7 +13103,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-12-08-170",
 "jobs:2026-12-08-199",
 "scholarship:au-unsw-international-scientia-coursework|open",
 "scholarship:au-wa-premiers-university-scholarship-2027|open",
@@ -13151,6 +13151,7 @@
 "jobs:2026-12-20-163",
 "jobs:2026-12-20-127",
 "jobs:2026-12-21-165",
-"jobs:2026-12-22-244"
+"jobs:2026-12-22-244",
+"scholarship:hu-stipendium-hungaricum|open"
 ]
 }

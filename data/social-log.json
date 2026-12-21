@@ -5613,7 +5613,7 @@
   },
   {
    "no": 301,
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "key": "mix:2026-12-21:info",
    "file": "Talented Australia Program Desember 2026 14.png",
    "provider": "-",
@@ -5624,11 +5624,11 @@
    "photo": "tanpa foto",
    "v": 13,
    "credit": null,
-   "font": "mont",
-   "deco": "plus",
+   "font": "poppins",
+   "deco": "grid",
    "cta": "app",
-   "sig": "417db398035f",
-   "rendered_at": "2026-12-21T05:54:44+07:00"
+   "sig": "be10862bc04b",
+   "rendered_at": "2026-12-22T06:25:21+07:00"
   },
   {
    "no": 301,

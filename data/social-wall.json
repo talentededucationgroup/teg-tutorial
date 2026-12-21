@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22T06:25:17+07:00",
+ "version": "2026-12-22T06:32:04+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:hu-stipendium-hungaricum|open",
+   "kind": "scholarship",
+   "date": "2026-12-22",
+   "title": "Beasiswa dibuka: Stipendium Hungaricum Scholarship (deadline 2027-01-15)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Hongaria%20Beasiswa%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Stipendium%20Hungaricum%20Scholarship",
+   "source": "https://stipendiumhungaricum.hu/apply/",
+   "caption": "Stipendium Hungaricum Scholarship sedang dibuka, pendaftaran ditutup 15 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Hongaria",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Hongaria%20Beasiswa%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pemerintah%20Hongaria%20Beasiswa%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-22:blog:waktu-terbaik-ajukan-visa-pelajar-austra",
+   "kind": "marketing",
+   "date": "2026-12-22",
+   "title": "Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2015.png",
+   "link": "https://info.talentededucationgroup.com/blog/waktu-terbaik-ajukan-visa-pelajar-australia-2027/",
+   "source": null,
+   "caption": "📝 Dari blog Talented: Kapan waktu terbaik mengajukan visa pelajar Australia untuk kuliah 2027?",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2015%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2015%20Reel.mp4"
+  },
   {
    "id": "trust:2026-12-21",
    "kind": "promo",
@@ -444,32 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-10-oa10-cdu-ess",
-   "kind": "marketing",
-   "date": "2026-12-10",
-   "title": "Bachelor of Exercise and Sport Science di CDU: AUD 35.584/tahun (2027)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?q=Charles%20Darwin%20University",
-   "source": "https://www.cdu.edu.au/study/course/bachelor-exercise-sport-science-wess02",
-   "caption": "Suka olahraga dan kesehatan? Bachelor of Exercise and Sport Science di Charles Darwin University: tuition AUD 35.584 per tahun untuk kuliah full-time 2027 (biaya resmi CDU), 3 tahun.",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20CDU%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "news:gb-hc791-settlement-10-years-2027-01-27",
-   "kind": "news",
-   "date": "2026-12-10",
-   "title": "Inggris: masa menuju settlement (ILR) jadi 10 tahun mulai 27 Jan 2027, penting untuk kerja setelah lulus",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "source": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
-   "caption": "Inggris: masa menuju settlement (ILR) jadi 10 tahun mulai 27 Jan 2027, penting untuk kerja setelah lulus. Ringkasan dan link sumber resminya ada di https://linktr.ee/talentededucationgroup",
-   "country": "GB",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Inggris%20Info%20Visa%20Desember%202026%202%20Reel.mp4"
   }
  ]
 }

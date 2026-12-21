@@ -799,8 +799,11 @@ if(/[?&]debug=1\b/.test(location.search))window.__mt={get RUN(){return RUN},rend
    for 14 days, and in print. Nothing is sent anywhere; the choice is kept in this browser only. */
 let INSTALL_EVT=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INSTALL_EVT=e;const b=$('#apInstall');if(b)b.hidden=false});
-window.addEventListener('appinstalled',()=>{const p=$('#appPop');p&&p.remove();const b=$('#appDl');b&&b.remove();store.set('app_pop_until',Date.now()+3650*864e5)});
-function appDlBtn(){const b=$('#appDl');if(!b)return;try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){b.remove();return}}catch(_){}
+window.addEventListener('appinstalled',()=>{const p=$('#appPop');p&&p.remove();const b=$('#appDl');b&&b.remove();store.set('app_pop_until',Date.now()+3650*864e5);store.set('app_installed',1)});
+/* Pemilik 21/12/2026: yang sudah membuka dari app tidak perlu pop-up lagi, juga saat membuka link di browser. */
+try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||/[?&]src=app\b/.test(location.search)||document.referrer.startsWith('android-app://')){store.set('app_pop_until',Date.now()+3650*864e5);store.set('app_installed',1)}}catch(_){}
+try{navigator.getInstalledRelatedApps&&navigator.getInstalledRelatedApps().then(a=>{if(a&&a.length){store.set('app_pop_until',Date.now()+3650*864e5);store.set('app_installed',1);const p=$('#appPop');p&&p.remove();const b=$('#appDl');b&&b.remove()}}).catch(()=>{})}catch(_){}
+function appDlBtn(){const b=$('#appDl');if(!b)return;try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||store.get('app_installed',0)){b.remove();return}}catch(_){}
   b.onclick=async()=>{if(INSTALL_EVT){INSTALL_EVT.prompt();try{const r=await INSTALL_EVT.userChoice;if(r&&r.outcome==='accepted'){b.remove();const p=$('#appPop');p&&p.remove()}}catch(_){}INSTALL_EVT=null;return}const p=$('#appPop');if(p){p.scrollIntoView({block:'nearest'});return}appPrompt(true)}}
 function appPrompt(force){
   try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;if(!force&&Date.now()<(store.get('app_pop_until',0)||0))return}catch(_){}

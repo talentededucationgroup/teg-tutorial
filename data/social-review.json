@@ -2753,6 +2753,48 @@
    "checked_at": "2026-12-21T06:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.angliss.edu.au/siteassets/pdf-files/fees/2027_international_course_fee_list.pdf"
+  },
+  "scholarship:hu-stipendium-hungaricum|open": {
+   "verdict": "LOLOS",
+   "score": 5,
+   "reasons": [
+    "A: tenggat 15 Jan 2027 cocok dengan stipendiumhungaricum.hu/apply (dibuka 22/12/2026); tunjangan HUF 43.700/bln (S1/S2/non-gelar), S3 HUF 140.000 lalu 180.000 cocok dengan stipendiumhungaricum.hu/about",
+    "A2/A4: poster Hongaria/Stipendium Hungaricum sama dengan caption; foto perpustakaan (bukan banner AU)",
+    "B/C/D/E: tanpa rahasia bisnis/jaminan; logo Talented terlihat; link resmi ada; 3 hashtag",
+    "F: beasiswa pemerintah besar, baru dibuka 14/12, tenggat 24 hari lagi",
+    "Catatan kecil: '±EUR 120' adalah konversi perkiraan (kurs kini ±EUR 110-115), tidak ada di sumber resmi - boleh dirapikan jadi '±EUR 110' pada update beasiswa berikutnya"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-22T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://stipendiumhungaricum.hu/apply/"
+  },
+  "mix:2026-12-22:blog:waktu-terbaik-ajukan-visa-pelajar-austra": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: MD115 berlaku untuk pengajuan offshore sejak 14/11/2025, 3 tingkat prioritas (80% & 115%), pengajuan 15 Nov-31 Des dihitung ke alokasi tahun berikutnya - cocok dengan immi.homeaffairs.gov.au Student visa processing priorities (diperbarui 5/11/2026, dibuka 22/12/2026)",
+    "A4: foto booth 'Study in Australia' sesuai konten AU",
+    "B/C/D/E: tanpa rahasia/jaminan ('perkiraan, bukan jaminan' di artikel); poster rapi; link blog ada; 3 hashtag",
+    "F: relevan & tepat waktu (jendela 15 Nov-31 Des tinggal 9 hari)"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-22T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa"
+  },
+  "site:2026-12-22:site-03": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "Promo fitur generik tab Beasiswa (jenis sama dengan site:2026-12-18:site-01 yang ditahan); kata 'BEASISWA' berulang di headline poster ('BEASISWA AKTIF DI SATU TEMPAT' + 'BEASISWA')",
+    "A4: foto booth 'Study in Australia' untuk konten beasiswa semua negara - kurang sesuai",
+    "Fakta & rahasia: aman; tidak ada klaim jaminan"
+   ],
+   "fix": "Tidak perlu tayang hari ini (sudah ada beasiswa Hungaria & blog visa skor tinggi). Bila ingin dipakai: hilangkan pita 'BEASISWA' ganda dan pakai foto netral/kampus multi-negara.",
+   "checked_at": "2026-12-22T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

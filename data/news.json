@@ -1,6 +1,6 @@
 {
- "version": "2026-12-17",
- "updated_at": "2026-12-17T06:40:00+07:00",
+ "version": "2026-12-22",
+ "updated_at": "2026-12-22T06:40:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -432,6 +432,58 @@
     {
      "label": "Minister for Home Affairs: New skilled migration points test (15 Dec 2026)",
      "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/new-skilled-migration-points-test-to-strengthen-australias-future-workforce.aspx",
+     "official": true
+    }
+   ]
+  },
+  {
+   "id": "au-tred-college-cricos-cancelled-2026-12-15",
+   "date": "2026-12-15",
+   "effective": "2026-12-15",
+   "effective_date": "2026-12-15",
+   "deadline": null,
+   "country": "AU",
+   "category": "school",
+   "status": "in_force",
+   "social": false,
+   "title": {
+    "id": "Australia: registrasi CRICOS TrEd College (Canberra) dibatalkan 15 Des 2026, kampus berhenti beroperasi",
+    "en": "Australia: TrEd College (Canberra) CRICOS registration cancelled on 15 Dec 2026; the college has ceased operating",
+    "th": "ออสเตรเลีย: TrEd College (แคนเบอร์รา) ถูกยกเลิกการจดทะเบียน CRICOS เมื่อ 15 ธ.ค. 2026 และหยุดดำเนินการแล้ว",
+    "vi": "Úc: TrEd College (Canberra) bị hủy đăng ký CRICOS ngày 15/12/2026, trường đã ngừng hoạt động",
+    "zh": "澳大利亚：TrEd College（堪培拉）CRICOS 注册于 2026年12月15日被取消，学校已停止运营",
+    "ja": "オーストラリア：TrEd College（キャンベラ）の CRICOS 登録が2026年12月15日に取り消され、運営を停止",
+    "ko": "호주: TrEd College(캔버라) CRICOS 등록 2026년 12월 15일 취소, 학교 운영 중단",
+    "km": "អូស្ត្រាលី៖ ការចុះឈ្មោះ CRICOS របស់ TrEd College (Canberra) ត្រូវបានលុបចោលនៅថ្ងៃ 15 ធ្នូ 2026 ហើយសាលាបានឈប់ដំណើរការ",
+    "fr": "Australie : l'enregistrement CRICOS de TrEd College (Canberra) annulé le 15 déc. 2026, l'établissement a cessé ses activités",
+    "pt": "Austrália: registro CRICOS do TrEd College (Camberra) cancelado em 15 dez. 2026; a instituição encerrou as atividades",
+    "es": "Australia: cancelado el registro CRICOS de TrEd College (Canberra) el 15 dic. 2026; el centro dejó de operar",
+    "de": "Australien: CRICOS-Registrierung des TrEd College (Canberra) am 15. Dez. 2026 aufgehoben, Betrieb eingestellt",
+    "it": "Australia: cancellata il 15 dic. 2026 la registrazione CRICOS del TrEd College (Canberra), l'istituto ha cessato l'attività",
+    "nl": "Australië: CRICOS-registratie van TrEd College (Canberra) op 15 dec. 2026 ingetrokken; de school is gestopt",
+    "ru": "Австралия: регистрация CRICOS колледжа TrEd College (Канберра) аннулирована 15 дек. 2026, колледж прекратил работу"
+   },
+   "summary": {
+    "id": "Registrasi CRICOS Tred Consultants Pty Ltd (TrEd College, kode 03741E) dibatalkan pada 15 Desember 2026 dan kampus telah berhenti beroperasi. Tuition Protection Service (TPS) menghubungi kampus terkait kewajibannya kepada pelajar; pelajar disarankan segera meminta salinan catatan studi terbaru, dan ASQA dapat membantu catatan unit yang sudah selesai. Pertanyaan biaya kuliah ke TPS (support@tps.gov.au), pertanyaan visa ke Department of Home Affairs.",
+    "en": "The CRICOS registration of Tred Consultants Pty Ltd (TrEd College, code 03741E) was cancelled on 15 December 2026 and the college has ceased operating. The Tuition Protection Service (TPS) is contacting the college about its obligations to students; students should request an up-to-date copy of their study records, and ASQA may help with records of completed units. Tuition questions go to TPS (support@tps.gov.au) and visa questions to the Department of Home Affairs.",
+    "th": "การจดทะเบียน CRICOS ของ Tred Consultants Pty Ltd (TrEd College รหัส 03741E) ถูกยกเลิกเมื่อ 15 ธันวาคม 2026 และวิทยาลัยหยุดดำเนินการแล้ว Tuition Protection Service (TPS) กำลังติดต่อวิทยาลัยเรื่องภาระผูกพันต่อนักเรียน นักเรียนควรขอสำเนาบันทึกการเรียนล่าสุด และ ASQA อาจช่วยเรื่องบันทึกยูนิตที่เรียนจบแล้ว คำถามเรื่องค่าเรียนติดต่อ TPS (support@tps.gov.au) เรื่องวีซ่าติดต่อ Department of Home Affairs",
+    "vi": "Đăng ký CRICOS của Tred Consultants Pty Ltd (TrEd College, mã 03741E) bị hủy ngày 15/12/2026 và trường đã ngừng hoạt động. Tuition Protection Service (TPS) đang liên hệ trường về nghĩa vụ với sinh viên; sinh viên nên xin bản sao hồ sơ học tập mới nhất, và ASQA có thể hỗ trợ hồ sơ các học phần đã hoàn thành. Câu hỏi học phí liên hệ TPS (support@tps.gov.au), câu hỏi visa liên hệ Department of Home Affairs.",
+    "zh": "Tred Consultants Pty Ltd（TrEd College，代码 03741E）的 CRICOS 注册已于2026年12月15日被取消，学校已停止运营。Tuition Protection Service（TPS）正在就学校对学生的义务与其联系；学生应尽快索取最新的学习记录副本，ASQA 可协助提供已完成单元的记录。学费问题请联系 TPS（support@tps.gov.au），签证问题请联系 Department of Home Affairs。",
+    "ja": "Tred Consultants Pty Ltd（TrEd College、コード 03741E）の CRICOS 登録は2026年12月15日に取り消され、学校は運営を停止しました。Tuition Protection Service（TPS）が学生への義務について学校に連絡しています。学生は最新の学習記録のコピーを請求してください。修了済みユニットの記録は ASQA が支援する場合があります。学費の質問は TPS（support@tps.gov.au）、ビザの質問は Department of Home Affairs へ。",
+    "ko": "Tred Consultants Pty Ltd(TrEd College, 코드 03741E)의 CRICOS 등록이 2026년 12월 15일 취소되었고 학교는 운영을 중단했습니다. Tuition Protection Service(TPS)가 학생에 대한 의무와 관련해 학교에 연락 중이며, 학생은 최신 학업 기록 사본을 요청해야 하고 이수한 유닛 기록은 ASQA가 도울 수 있습니다. 학비 문의는 TPS(support@tps.gov.au), 비자 문의는 Department of Home Affairs로 하십시오.",
+    "km": "ការចុះឈ្មោះ CRICOS របស់ Tred Consultants Pty Ltd (TrEd College លេខកូដ 03741E) ត្រូវបានលុបចោលនៅថ្ងៃទី 15 ខែធ្នូ ឆ្នាំ 2026 ហើយសាលាបានឈប់ដំណើរការ។ Tuition Protection Service (TPS) កំពុងទាក់ទងសាលាអំពីកាតព្វកិច្ចចំពោះសិស្ស; សិស្សគួរស្នើសុំច្បាប់ចម្លងកំណត់ត្រាសិក្សាចុងក្រោយ ហើយ ASQA អាចជួយកំណត់ត្រាមុខវិជ្ជាដែលបានបញ្ចប់។ សំណួរអំពីថ្លៃសិក្សាទាក់ទង TPS (support@tps.gov.au) សំណួរទិដ្ឋាការទាក់ទង Department of Home Affairs។",
+    "fr": "L'enregistrement CRICOS de Tred Consultants Pty Ltd (TrEd College, code 03741E) a été annulé le 15 décembre 2026 et l'établissement a cessé ses activités. Le Tuition Protection Service (TPS) contacte l'établissement au sujet de ses obligations envers les étudiants ; les étudiants doivent demander une copie à jour de leurs relevés d'études, et l'ASQA peut aider pour les unités terminées. Questions sur les frais : TPS (support@tps.gov.au) ; questions de visa : Department of Home Affairs.",
+    "pt": "O registro CRICOS da Tred Consultants Pty Ltd (TrEd College, código 03741E) foi cancelado em 15 de dezembro de 2026 e a instituição encerrou as atividades. O Tuition Protection Service (TPS) está contatando a instituição sobre suas obrigações com os alunos; os alunos devem solicitar uma cópia atualizada do histórico de estudos, e a ASQA pode ajudar com registros de unidades concluídas. Dúvidas sobre mensalidades: TPS (support@tps.gov.au); dúvidas sobre visto: Department of Home Affairs.",
+    "es": "El registro CRICOS de Tred Consultants Pty Ltd (TrEd College, código 03741E) se canceló el 15 de diciembre de 2026 y el centro dejó de operar. El Tuition Protection Service (TPS) está contactando al centro sobre sus obligaciones con los estudiantes; los estudiantes deben solicitar una copia actualizada de su expediente, y ASQA puede ayudar con los registros de unidades completadas. Preguntas sobre matrícula: TPS (support@tps.gov.au); preguntas de visa: Department of Home Affairs.",
+    "de": "Die CRICOS-Registrierung von Tred Consultants Pty Ltd (TrEd College, Code 03741E) wurde am 15. Dezember 2026 aufgehoben, das College hat den Betrieb eingestellt. Der Tuition Protection Service (TPS) kontaktiert das College zu seinen Pflichten gegenüber Studierenden; Studierende sollten eine aktuelle Kopie ihrer Studiennachweise anfordern, ASQA kann bei abgeschlossenen Units helfen. Fragen zu Studiengebühren an TPS (support@tps.gov.au), Visafragen an das Department of Home Affairs.",
+    "it": "La registrazione CRICOS di Tred Consultants Pty Ltd (TrEd College, codice 03741E) è stata cancellata il 15 dicembre 2026 e l'istituto ha cessato l'attività. Il Tuition Protection Service (TPS) sta contattando l'istituto sui suoi obblighi verso gli studenti; gli studenti dovrebbero richiedere una copia aggiornata dei propri registri di studio e ASQA può aiutare per le unità completate. Domande sulle tasse: TPS (support@tps.gov.au); domande sul visto: Department of Home Affairs.",
+    "nl": "De CRICOS-registratie van Tred Consultants Pty Ltd (TrEd College, code 03741E) is op 15 december 2026 ingetrokken en de school is gestopt. De Tuition Protection Service (TPS) neemt contact op met de school over haar verplichtingen aan studenten; studenten moeten een actuele kopie van hun studiegegevens opvragen, en ASQA kan helpen met afgeronde units. Vragen over collegegeld: TPS (support@tps.gov.au); visumvragen: Department of Home Affairs.",
+    "ru": "Регистрация CRICOS компании Tred Consultants Pty Ltd (TrEd College, код 03741E) аннулирована 15 декабря 2026 года, колледж прекратил работу. Tuition Protection Service (TPS) связывается с колледжем по поводу его обязательств перед студентами; студентам следует запросить актуальную копию учебных записей, ASQA может помочь с записями о завершённых модулях. Вопросы об оплате обучения — в TPS (support@tps.gov.au), вопросы о визе — в Department of Home Affairs."
+   },
+   "links": [
+    {
+     "label": "Department of Education - TPS notice: TrEd College",
+     "url": "https://www.education.gov.au/node/21061",
      "official": true
     }
    ]
@@ -1830,7 +1882,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-17",
+ "checked": "2026-12-22",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

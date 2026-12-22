@@ -2795,6 +2795,19 @@
    "checked_at": "2026-12-22T06:45:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "mix:2026-12-23:school:laurus-education-nz": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A2: poster & judul menyebut 'Laurus Higher Education' (provider Melbourne, 2 program) padahal logo, foto & link pricelist q=Laurus Education NZ (Auckland, 4 program) - dua sekolah digabung jadi '6 program, Auckland, Melbourne'",
+    "Penyebab: alias 'Laurus' di social/library/providers.json ikut mencocokkan 'Laurus Higher Education'; hashtag #KuliahDiAustralia untuk sekolah NZ",
+    "Diperbaiki otomatis: alias 'Laurus' dihapus; menunggu poster dibuat ulang lalu QA ulang"
+   ],
+   "fix": "Alias 'Laurus' dihapus dari providers.json; regenerasi poster",
+   "checked_at": "2026-12-23T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/sekolah/laurus-education-nz-auckland/"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22T06:32:04+07:00",
+ "version": "2026-12-22T10:27:15+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -164,6 +164,31 @@
     "deadline": "2027-01-15",
     "notes": "Beasiswa Stipendium Hungaricum 2027/2028 resmi DIBUKA: berita resmi 14 Des 2026 \"Applications are now open for the 2027/28 Stipendium Hungaricum Scholarship Programme\" (dicek 22 Des 2026). Call for Applications S1, S2, one-tier master, non-gelar dan S3 terbit; Indonesia terdaftar di keduanya. Berkas lengkap paling lambat 15 Jan 2027 pukul 14.00 CET; Sending Partner Indonesia bisa menetapkan tenggat lebih awal. Usia minimal 18 tahun per 31 Agt 2027 (S1/S2). Daftar lewat sistem online resmi - konsultasi dengan Talented."
    }
+  },
+  {
+   "id": "jobs:2026-12-22-157",
+   "kind": "jobs",
+   "date": "2026-12-22",
+   "priority": 1,
+   "title": {
+    "id": "💼 157 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "en": "💼 157 new overseas job listings (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 157 ตำแหน่ง (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "vi": "💼 157 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "zh": "💼 157 个新的海外职位 (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "ja": "💼 海外の新着求人 157 件 (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "ko": "💼 새 해외 채용 공고 157건 (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 157 (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "fr": "💼 157 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "pt": "💼 157 novas vagas no exterior (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "es": "💼 157 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "de": "💼 157 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "it": "💼 157 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "nl": "💼 157 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)",
+    "ru": "💼 157 новых вакансий за рубежом (Germany, United Kingdom, Canada, Singapore, France, Australia, New Zealand, Switzerland, Spain)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   },
   {
    "id": "jobs:2026-12-22-244",
@@ -2623,45 +2648,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:ch-eskas-2027",
-   "kind": "scholarship",
-   "date": "2026-12-01",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "en": "🎓 New scholarship: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "th": "🎓 ทุนใหม่: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "vi": "🎓 Học bổng mới: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "zh": "🎓 新奖学金：Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "ja": "🎓 新しい奨学金：Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "ko": "🎓 새 장학금: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "fr": "🎓 Nouvelle bourse : Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "pt": "🎓 Nova bolsa: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "es": "🎓 Nueva beca: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "de": "🎓 Neues Stipendium: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "it": "🎓 Nuova borsa: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "nl": "🎓 Nieuwe beurs: Swiss Government Excellence Scholarships 2027-2028 (Research)",
-    "ru": "🎓 Новая стипендия: Swiss Government Excellence Scholarships 2027-2028 (Research)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Swiss%20Government%20Excellence%20Scholarships%202027-2028%20%28Research%29",
-   "country": "Swiss",
-   "provider": "Pemerintah Swiss (SERI / FCS)",
-   "source": "https://www.sbfi.admin.ch/scholarships_eng",
-   "facts": {
-    "levels": [
-     "S3"
-    ],
-    "coverage": "Tunjangan bulanan CHF 2.450 selama masa beasiswa",
-    "amount": "CHF 2.450/bulan",
-    "eligibility": "Untuk Indonesia: Research Fellowship & PhD. Peneliti muda yang sudah lulus S2 (paling lambat 31 Jul 2027), lahir setelah 31 Des 1991; wajib rencana riset dan surat dukungan supervisor di kampus Swiss.",
-    "english_test": "Sesuai syarat kampus/supervisor di Swiss",
-    "deadline": "",
-    "notes": "Putaran 2027-2028 sudah ditutup (batas untuk Indonesia 30 Nov 2026). Jadwal putaran 2028-2029 belum diumumkan; pendaftaran lewat portal GO ESKAS. Cari supervisor di kampus Swiss sedini mungkin."
-   }
   }
  ]
 }

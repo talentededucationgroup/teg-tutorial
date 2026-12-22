@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22",
- "updated_at": "2026-12-22T06:40:00+07:00",
+ "version": "2026-12-23",
+ "updated_at": "2026-12-23T06:40:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -610,6 +610,63 @@
     "headline": "SETTLEMENT INGGRIS JADI 10 TAHUN",
     "hero": "10 tahun"
    }
+  },
+  {
+   "id": "us-eo14442-visa-screening-2026-12-09",
+   "date": "2026-12-09",
+   "effective": null,
+   "effective_date": null,
+   "deadline": null,
+   "country": "US",
+   "category": "visa",
+   "status": "announced",
+   "social": false,
+   "title": {
+    "id": "AS: Perintah Eksekutif 14442 menambah kriteria pemeriksaan semua pemohon visa, termasuk calon pelajar",
+    "en": "US: Executive Order 14442 adds screening criteria for all visa applicants, including prospective students",
+    "th": "สหรัฐฯ: คำสั่งฝ่ายบริหาร 14442 เพิ่มเกณฑ์การคัดกรองผู้ยื่นขอวีซ่าทุกคน รวมถึงผู้ที่จะมาเรียน",
+    "vi": "Mỹ: Sắc lệnh 14442 bổ sung tiêu chí sàng lọc cho mọi người xin thị thực, kể cả du học sinh tương lai",
+    "zh": "美国：第14442号行政令为所有签证申请人增加审查标准，包括准留学生",
+    "ja": "米国：大統領令14442号、留学希望者を含む全ビザ申請者の審査基準を追加",
+    "ko": "미국: 행정명령 14442호, 유학 준비생을 포함한 모든 비자 신청자 심사 기준 추가",
+    "km": "សហរដ្ឋអាមេរិក៖ បទបញ្ជាប្រតិបត្តិ 14442 បន្ថែមលក្ខណៈវិនិច្ឆ័យត្រួតពិនិត្យអ្នកដាក់ពាក្យសុំទិដ្ឋាការទាំងអស់ រួមទាំងសិស្សនាពេលអនាគត",
+    "fr": "États-Unis : le décret 14442 ajoute des critères de contrôle pour tous les demandeurs de visa, y compris les futurs étudiants",
+    "pt": "EUA: Ordem Executiva 14442 acrescenta critérios de triagem para todos os solicitantes de visto, incluindo futuros estudantes",
+    "es": "EE. UU.: la Orden Ejecutiva 14442 añade criterios de control para todos los solicitantes de visa, incluidos futuros estudiantes",
+    "de": "USA: Executive Order 14442 führt zusätzliche Prüfkriterien für alle Visumantragsteller ein, auch für künftige Studierende",
+    "it": "USA: l'Ordine esecutivo 14442 aggiunge criteri di controllo per tutti i richiedenti visto, compresi i futuri studenti",
+    "nl": "VS: Executive Order 14442 voegt screeningscriteria toe voor alle visumaanvragers, ook toekomstige studenten",
+    "ru": "США: указ 14442 вводит дополнительные критерии проверки для всех заявителей на визу, включая будущих студентов"
+   },
+   "summary": {
+    "id": "Perintah Eksekutif 14442 (ditandatangani 9 Des 2026, terbit di Federal Register 15 Des 2026) meminta petugas konsuler AS mempertimbangkan apakah pemohon visa pernah terlibat dalam atau mendukung hal-hal tertentu, antara lain kekerasan, perdagangan manusia, penipuan terhadap pemerintah AS, dan sikap permusuhan terhadap warga atau institusi AS. Teks perintah berlaku untuk pengajuan visa secara umum dan tidak menyebut visa pelajar F-1/J-1 secara khusus, sehingga calon pelajar juga dapat terdampak. Perintah ini tidak menyebut tanggal berlaku atau jadwal pelaksanaan.",
+    "en": "Executive Order 14442 (signed 9 Dec 2026, published in the Federal Register on 15 Dec 2026) directs US consular officers to consider whether visa applicants have engaged in or supported certain conduct, including violence, human trafficking, fraud against the US government and hostility toward Americans or US institutions. The order applies to visa applications in general and does not name F-1/J-1 student visas specifically, so prospective students may also be affected. The order does not state an effective date or implementation timeline.",
+    "th": "คำสั่งฝ่ายบริหาร 14442 (ลงนาม 9 ธ.ค. 2026 ประกาศใน Federal Register 15 ธ.ค. 2026) สั่งให้เจ้าหน้าที่กงสุลสหรัฐฯ พิจารณาว่าผู้ยื่นขอวีซ่าเคยมีส่วนร่วมหรือสนับสนุนพฤติกรรมบางอย่างหรือไม่ เช่น ความรุนแรง การค้ามนุษย์ การฉ้อโกงรัฐบาลสหรัฐฯ และความเป็นปฏิปักษ์ต่อชาวอเมริกันหรือสถาบันของสหรัฐฯ คำสั่งนี้ใช้กับการยื่นขอวีซ่าทั่วไปและไม่ได้ระบุวีซ่านักเรียน F-1/J-1 โดยเฉพาะ จึงอาจกระทบผู้ที่จะมาเรียนด้วย คำสั่งไม่ได้ระบุวันมีผลบังคับหรือกำหนดการดำเนินการ",
+    "vi": "Sắc lệnh 14442 (ký ngày 9/12/2026, đăng trên Federal Register ngày 15/12/2026) yêu cầu viên chức lãnh sự Mỹ xem xét người xin thị thực có từng tham gia hoặc ủng hộ một số hành vi nhất định hay không, như bạo lực, buôn người, gian lận với chính phủ Mỹ và thái độ thù địch với người Mỹ hoặc các thể chế Mỹ. Sắc lệnh áp dụng cho hồ sơ thị thực nói chung và không nêu riêng thị thực du học F-1/J-1, nên du học sinh tương lai cũng có thể bị ảnh hưởng. Sắc lệnh không nêu ngày có hiệu lực hay lộ trình thực hiện.",
+    "zh": "第14442号行政令（2026年12月9日签署，2026年12月15日刊登于Federal Register）要求美国领事官员考虑签证申请人是否参与或支持特定行为，包括暴力、人口贩运、欺诈美国政府以及敌视美国人或美国机构。该行政令适用于一般签证申请，未特别提及F-1/J-1学生签证，因此准留学生也可能受到影响。行政令未说明生效日期或实施时间表。",
+    "ja": "大統領令14442号（2026年12月9日署名、2026年12月15日 Federal Register に掲載）は、米国領事官に対し、ビザ申請者が暴力、人身売買、米国政府に対する詐欺、米国人や米国の機関への敵意など特定の行為に関与・支持したかどうかを考慮するよう指示しています。命令はビザ申請全般に適用され、F-1/J-1学生ビザを特に名指ししていないため、留学希望者も影響を受ける可能性があります。命令には施行日や実施スケジュールの記載はありません。",
+    "ko": "행정명령 14442호(2026년 12월 9일 서명, 2026년 12월 15일 Federal Register 게재)는 미국 영사관이 비자 신청자가 폭력, 인신매매, 미국 정부 대상 사기, 미국인 또는 미국 기관에 대한 적대 등 특정 행위에 관여하거나 지지했는지를 고려하도록 지시합니다. 이 명령은 비자 신청 전반에 적용되며 F-1/J-1 학생 비자를 따로 언급하지 않으므로 유학 준비생도 영향을 받을 수 있습니다. 명령에는 시행일이나 이행 일정이 명시되어 있지 않습니다.",
+    "km": "បទបញ្ជាប្រតិបត្តិ 14442 (ចុះហត្ថលេខា 9 ធ្នូ 2026 ផ្សព្វផ្សាយក្នុង Federal Register 15 ធ្នូ 2026) ណែនាំមន្ត្រីកុងស៊ុលអាមេរិកឱ្យពិចារណាថាតើអ្នកដាក់ពាក្យសុំទិដ្ឋាការធ្លាប់ចូលរួម ឬគាំទ្រអំពើមួយចំនួន ដូចជា អំពើហិង្សា ការជួញដូរមនុស្ស ការក្លែងបន្លំរដ្ឋាភិបាលអាមេរិក និងអរិភាពចំពោះជនជាតិអាមេរិក ឬស្ថាប័នអាមេរិកឬទេ។ បទបញ្ជានេះអនុវត្តចំពោះពាក្យសុំទិដ្ឋាការជាទូទៅ ហើយមិនបានលើកឡើងទិដ្ឋាការសិស្ស F-1/J-1 ជាពិសេសទេ ដូច្នេះសិស្សនាពេលអនាគតក៏អាចរងផលប៉ះពាល់ដែរ។ បទបញ្ជាមិនបានបញ្ជាក់កាលបរិច្ឆេទចូលជាធរមាន ឬកាលវិភាគអនុវត្តទេ។",
+    "fr": "Le décret 14442 (signé le 9 déc. 2026, publié au Federal Register le 15 déc. 2026) demande aux agents consulaires américains d'examiner si les demandeurs de visa ont participé à certains actes ou les ont soutenus, notamment la violence, la traite des êtres humains, la fraude envers le gouvernement américain et l'hostilité envers les Américains ou les institutions américaines. Le décret s'applique aux demandes de visa en général et ne cite pas spécifiquement les visas étudiants F-1/J-1 ; les futurs étudiants peuvent donc aussi être concernés. Le décret ne précise ni date d'entrée en vigueur ni calendrier de mise en œuvre.",
+    "pt": "A Ordem Executiva 14442 (assinada em 9 dez. 2026, publicada no Federal Register em 15 dez. 2026) orienta os oficiais consulares dos EUA a considerar se os solicitantes de visto participaram ou apoiaram certas condutas, incluindo violência, tráfico de pessoas, fraude contra o governo dos EUA e hostilidade contra americanos ou instituições dos EUA. A ordem se aplica a pedidos de visto em geral e não cita especificamente os vistos de estudante F-1/J-1, portanto futuros estudantes também podem ser afetados. A ordem não informa data de vigência nem cronograma de implementação.",
+    "es": "La Orden Ejecutiva 14442 (firmada el 9 dic. 2026, publicada en el Federal Register el 15 dic. 2026) indica a los funcionarios consulares de EE. UU. que consideren si los solicitantes de visa han participado en ciertas conductas o las han apoyado, como violencia, trata de personas, fraude contra el gobierno de EE. UU. y hostilidad hacia los estadounidenses o sus instituciones. La orden se aplica a las solicitudes de visa en general y no menciona específicamente las visas de estudiante F-1/J-1, por lo que los futuros estudiantes también pueden verse afectados. La orden no indica fecha de entrada en vigor ni calendario de aplicación.",
+    "de": "Die Executive Order 14442 (unterzeichnet am 9. Dez. 2026, veröffentlicht im Federal Register am 15. Dez. 2026) weist US-Konsularbeamte an zu prüfen, ob Visumantragsteller an bestimmten Handlungen beteiligt waren oder diese unterstützt haben, darunter Gewalt, Menschenhandel, Betrug gegenüber der US-Regierung und Feindseligkeit gegenüber Amerikanern oder US-Institutionen. Die Anordnung gilt für Visumanträge allgemein und nennt die Studentenvisa F-1/J-1 nicht ausdrücklich, sodass auch künftige Studierende betroffen sein können. Ein Inkrafttretensdatum oder ein Umsetzungszeitplan wird nicht genannt.",
+    "it": "L'Ordine esecutivo 14442 (firmato il 9 dic. 2026, pubblicato nel Federal Register il 15 dic. 2026) chiede ai funzionari consolari statunitensi di valutare se i richiedenti visto abbiano partecipato o sostenuto determinate condotte, tra cui violenza, tratta di esseri umani, frode ai danni del governo USA e ostilità verso gli americani o le istituzioni statunitensi. L'ordine si applica alle domande di visto in generale e non nomina specificamente i visti per studenti F-1/J-1, quindi anche i futuri studenti possono essere interessati. L'ordine non indica una data di entrata in vigore né un calendario di attuazione.",
+    "nl": "Executive Order 14442 (ondertekend op 9 dec. 2026, gepubliceerd in het Federal Register op 15 dec. 2026) draagt Amerikaanse consulaire ambtenaren op na te gaan of visumaanvragers betrokken waren bij of steun gaven aan bepaalde gedragingen, waaronder geweld, mensenhandel, fraude tegen de Amerikaanse overheid en vijandigheid tegenover Amerikanen of Amerikaanse instellingen. Het besluit geldt voor visumaanvragen in het algemeen en noemt de studentenvisa F-1/J-1 niet specifiek, dus ook toekomstige studenten kunnen worden geraakt. Het besluit vermeldt geen ingangsdatum of uitvoeringsplanning.",
+    "ru": "Указ 14442 (подписан 9 дек. 2026, опубликован в Federal Register 15 дек. 2026) обязывает консульских сотрудников США учитывать, участвовал ли заявитель на визу в определённых действиях или поддерживал их, включая насилие, торговлю людьми, мошенничество против правительства США и враждебность к американцам или институтам США. Указ распространяется на заявления на визу в целом и не называет отдельно студенческие визы F-1/J-1, поэтому будущие студенты также могут быть затронуты. Дата вступления в силу и график реализации в указе не указаны."
+   },
+   "links": [
+    {
+     "label": "Federal Register - Executive Order 14442: Protecting Americans From Foreign Extremism (signed 9 Dec 2026, published 15 Dec 2026)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm",
+     "official": true
+    },
+    {
+     "label": "The White House - Fact Sheet (10 Dec 2026)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+     "official": true
+    }
+   ]
   },
   {
    "id": "gb-bnu-sponsor-licence-revoked-2026-12-03",
@@ -1882,7 +1939,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

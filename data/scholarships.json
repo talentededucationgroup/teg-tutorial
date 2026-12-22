@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22",
- "updated_at": "2026-12-22T06:40:00+07:00",
+ "version": "2026-12-23",
+ "updated_at": "2026-12-23T06:45:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 151,
  "counts": {
@@ -5492,7 +5492,7 @@
    "deadline": "2027-02-22",
    "intake": "",
    "url": "https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship/indonesia",
-   "source_checked": "2026-12-16",
+   "source_checked": "2026-12-23",
    "partner": false,
    "notes": "Halaman resmi MOE (diperbarui 18 Nov 2026): jendela aplikasi 2027 untuk Indonesia Senin 4 Jan - Senin 22 Feb 2027 (TENTATIF), dibuka Januari 2027. Tanggal bisa berubah - cek halaman resmi sebelum mendaftar. Bisa daftar mailing list MOE untuk notifikasi.",
    "i18n": {

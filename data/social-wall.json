@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23T06:41:46+07:00",
+ "version": "2026-12-23T06:44:33+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "mix:2026-12-23:school:laurus-education-nz",
+   "kind": "marketing",
+   "date": "2026-12-23",
+   "title": "Kenalan dengan Laurus Education NZ - Auckland",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Laurus%20Education%20NZ%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=Laurus%20Education%20NZ",
+   "source": null,
+   "caption": "🏫 Kenalan dengan Laurus Education NZ - Auckland: 4 program di pricelist Talented (Auckland).",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Laurus%20Education%20NZ%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Laurus%20Education%20NZ%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "scholarship:hu-stipendium-hungaricum|open",
    "kind": "scholarship",
@@ -457,19 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-10-promo-pte-10",
-   "kind": "marketing",
-   "date": "2026-12-10",
-   "title": "Promo PTE Academic diskon 10% di Indonesia s.d. 31 Desember 2026",
-   "image": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026.png",
-   "link": "https://linktr.ee/talentededucationgroup",
-   "source": "https://www.pearsonpte.com/",
-   "caption": "Tes PTE Academic di Indonesia sekarang bisa lebih hemat 10% sampai 31 Desember 2026. Kode promonya bisa diminta gratis ke konsultan TEG: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/promo-pte-10-des2026%20Reel.mp4"
   }
  ]
 }

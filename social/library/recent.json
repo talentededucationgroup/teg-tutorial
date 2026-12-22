@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/library/laurus-education-nz/3.jpg",
   "social/library/topic-school/3.jpg",
   "social/photos/63984cb88688b7d0.jpg",
   "social/library/talented-umum/career-day-immanuel-009.jpg",
@@ -58,8 +59,7 @@
   "social/library/massey-university/2.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
   "social/photos/e97f02c824d9fa48.jpg",
-  "social/photos/1a6360f010f3b77c.jpg",
-  "social/photos/5c16a7fcdf45d843.jpg"
+  "social/photos/1a6360f010f3b77c.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -205,6 +205,7 @@
   "post:2026-w52-1": "social/library/talented-umum/career-day-immanuel-006.jpg",
   "site:2026-12-22:site-03": "social/library/talented-umum/career-day.jpg",
   "mix:2026-12-22:blog:waktu-terbaik-ajukan-visa-pelajar-austra": "social/library/talented-umum/career-day-immanuel-009.jpg",
-  "scholarship:hu-stipendium-hungaricum|open": "social/library/topic-school/3.jpg"
+  "scholarship:hu-stipendium-hungaricum|open": "social/library/topic-school/3.jpg",
+  "mix:2026-12-23:school:laurus-education-nz": "social/library/laurus-education-nz/3.jpg"
  }
 }

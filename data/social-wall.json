@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T06:36:38+07:00",
+ "version": "2026-12-24T06:39:53+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-w52-2",
+   "kind": "marketing",
+   "date": "2026-12-24",
+   "title": "Auckland Institute of Studies biaya kuliah 2027: S1 Business NZD 22.000 per 120 kredit",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Auckland%20Institute%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=Auckland%20Institute%20of%20Studies",
+   "source": "https://www.ais.ac.nz/programmes/business/bachelor-of-business/",
+   "caption": "Auckland Institute of Studies biaya kuliah 2027 untuk Bachelor of Business di Auckland adalah NZD 22.000 per 120 kredit. Detail: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Auckland%20Institute%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Auckland%20Institute%20Program%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "mix:2026-12-24:tips",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-12-11-oa10-torrens-mba",
-   "kind": "marketing",
-   "date": "2026-12-11",
-   "title": "MBA di Torrens University Adelaide: ±AUD 36.000/tahun",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?q=Torrens",
-   "source": null,
-   "caption": "S2 Bisnis di Adelaide: Master of Business Administration di Torrens University Australia, total AUD 54.000 untuk 1,5 tahun (±AUD 36.000 per tahun, fee schedule resmi 2026; Torrens bisa menaikkan biaya tiap tahun kalender). Torrens menagih per trimester sesuai jumlah subject yang diambil.",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

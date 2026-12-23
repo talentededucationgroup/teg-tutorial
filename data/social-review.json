@@ -2836,6 +2836,20 @@
    "checked_at": "2026-12-24T06:50:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.education.gov.au/esos-framework/registration-cricos"
+  },
+  "post:2026-w52-2": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: ais.ac.nz/bbus (dibuka 24/12/2026): '2027 Tuition Fee: NZ$22,000 per 120 credits', resource & enrolment NZ$2,000 (Year 1), intake 02 Feb, 24 May, 13 Sep 2027, IELTS 6.0 (no band <5.5) / PTE 50 (no band <42) - poster & caption cocok.",
+    "Auto-koreksi 24/12 (49df302): baris harga ganda kini 'NZD 22.000 / 120 kredit'; caption PTE dilengkapi '(tanpa band di bawah 42)'. Poster dirender ulang 06:36 (67f7a7a) dan dicek ulang.",
+    "A2/B/C/D/E: logo AIS & Talented terlihat, sekolah/kota sama di poster & caption, foto dari AIS, tanpa rahasia bisnis/klaim jaminan, link resmi ada, 3 hashtag.",
+    "F: 4 - harga 2027 spesifik dengan intake jelas."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-24T06:38:38+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.ais.ac.nz/bbus"
   }
  }
 }

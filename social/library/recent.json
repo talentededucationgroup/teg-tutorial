@@ -1,5 +1,8 @@
 {
  "items": [
+  "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "social/library/topic-school/4.jpg",
+  "social/library/auckland-institute-of-studies/1.jpg",
   "social/library/laurus-education-nz/3.jpg",
   "social/library/topic-school/3.jpg",
   "social/photos/63984cb88688b7d0.jpg",
@@ -27,12 +30,10 @@
   "social/photos/6ed3181599018c1c.jpg",
   "social/photos/5f2e3bd88236cd56.jpg",
   "social/photos/2ece5484e760f667.jpg",
-  "social/library/topic-school/4.jpg",
   "social/photos/3a417bde8c7b5963.jpg",
   "social/photos/c1d00a32fe9fb68e.jpg",
   "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
-  "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/photos/87c23f7d1d33fab4.jpg",
   "social/photos/5488e103133fcb35.jpg",
   "social/photos/34e893e94cb2cf7b.jpg",
@@ -58,8 +59,7 @@
   "social/library/kaplan-business-school/b2.jpg",
   "social/library/massey-university/2.jpg",
   "social/library/topic-childcare/dba972c6ba.jpg",
-  "social/photos/e97f02c824d9fa48.jpg",
-  "social/photos/1a6360f010f3b77c.jpg"
+  "social/photos/e97f02c824d9fa48.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -206,6 +206,9 @@
   "site:2026-12-22:site-03": "social/library/talented-umum/career-day.jpg",
   "mix:2026-12-22:blog:waktu-terbaik-ajukan-visa-pelajar-austra": "social/library/talented-umum/career-day-immanuel-009.jpg",
   "scholarship:hu-stipendium-hungaricum|open": "social/library/topic-school/3.jpg",
-  "mix:2026-12-23:school:laurus-education-nz": "social/library/laurus-education-nz/3.jpg"
+  "mix:2026-12-23:school:laurus-education-nz": "social/library/laurus-education-nz/3.jpg",
+  "post:2026-w52-2": "social/library/auckland-institute-of-studies/1.jpg",
+  "trust:2026-12-24": "social/library/topic-school/4.jpg",
+  "mix:2026-12-24:tips": "social/library/talented-umum/seminar-pontianak-045.jpg"
  }
 }

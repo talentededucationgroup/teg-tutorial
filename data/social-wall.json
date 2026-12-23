@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T06:25:55+07:00",
+ "version": "2026-12-24T06:36:38+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "mix:2026-12-24:tips",
+   "kind": "marketing",
+   "date": "2026-12-24",
+   "title": "Cek Sekolahmu Terdaftar Cricos",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2016.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://cricos.education.gov.au/",
+   "caption": "💡 Visa pelajar Australia hanya untuk kursus yang terdaftar di CRICOS. Sebelum bayar, cek kode CRICOS sekolah & kursusmu. Tab 'Sekolah lain' di pricelist Talented memuat data register CRICOS resmi.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2016%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2016%20Reel.mp4"
+  },
   {
    "id": "mix:2026-12-23:school:laurus-education-nz",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Torrens%20University%20Australia%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-11:kami",
-   "kind": "marketing",
-   "date": "2026-12-11",
-   "title": "Semua info Talented di satu tempat",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "📲 Semua info Talented di satu tempat: cek biaya kuliah 1 menit di pricelist (bisa dipasang jadi app gratis), beasiswa aktif, berita visa resmi, lowongan & akomodasi pelajar, sampai free mock test IELTS/PTE.",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%204%20Reel.mp4"
   }
  ]
 }

@@ -2809,6 +2809,33 @@
    "checked_at": "2026-12-23T06:47:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://pricelist.talentededucationgroup.com/sekolah/laurus-education-nz-auckland/"
+  },
+  "trust:2026-12-24": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A/B: kredensial Pearson PTE Elite Partner 2026 sesuai data/badges.json; tanpa rahasia bisnis.",
+    "C/A: caption 'bisa ikut kelas & mock test PTE/IELTS gratis' menyiratkan KELAS gratis - tidak ada sumber (yang gratis hanya mock test; caption AIS hari ini: 'Kelas IELTS dan PTE ada di VSA' tanpa 'gratis'). Teks dari scripts/trust_posts.py baris 56 (QA tidak boleh mengubah scripts/; sama dengan trust:2026-12-03, OA-29).",
+    "D/F: foto taman Wikimedia tidak terkait tema PTE; headline mengulang 'Pearson PTE'/'PTE Elite 2026' 3x; topik Pearson berulang."
+   ],
+   "fix": "Sesi dev (OA-29): ubah trust_posts.py:56 jadi 'kelas persiapan PTE/IELTS dan mock test gratis' atau hanya 'mock test PTE/IELTS gratis', pakai foto bertema tes/belajar, lalu render ulang.",
+   "checked_at": "2026-12-24T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "data/badges.json"
+  },
+  "mix:2026-12-24:tips": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: education.gov.au/esos-framework/registration-cricos (dibuka 24/12/2026): institusi 'can only enrol and deliver education services to students in Australia on a student visa if they are registered on' CRICOS - caption & poster cocok; tab 'Sekolah lain' memuat data CRICOS (data/cricos.json).",
+    "B/C/E: tanpa rahasia bisnis, tanpa klaim jaminan; link resmi cricos.education.gov.au ada; 3 hashtag; penutup ada.",
+    "D: logo terlihat, foto acara Talented sendiri; kata 'CRICOS' tampil 2x (judul + hero) - kosmetik, dari scripts/content_mix.py.",
+    "F: 3 - tips praktis anti-penipuan, topik CRICOS belum tayang 7 hari terakhir."
+   ],
+   "fix": "Opsional (sesi dev): hero jangan mengulang kata terakhir judul.",
+   "checked_at": "2026-12-24T06:50:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.education.gov.au/esos-framework/registration-cricos"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25T00:23:25+07:00",
+ "version": "2026-12-25T06:36:58+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,19 @@
   }
  },
  "items": [
+  {
+   "id": "mix:2026-12-25:tips",
+   "kind": "marketing",
+   "date": "2026-12-25",
+   "title": "Asuransi Wajib Pelajar Australia",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2017.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
+   "caption": "💡 Pelajar internasional di Australia wajib punya Overseas Student Health Cover (OSHC) selama masa visa. Di pricelist Talented kamu bisa membandingkan tarif ahm, Allianz Care, Bupa, Medibank dan nib per bulan.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2017%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2017%20Reel.mp4"
+  },
   {
    "id": "post:testi-yonatan-devi-2026-12",
    "kind": "marketing",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-13:site-02",
-   "kind": "marketing",
-   "date": "2026-12-13",
-   "title": "Hitung Dana Awal & Rekening Koran",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/",
-   "source": null,
-   "caption": "Mau tahu berapa saldo rekening koran yang disarankan untuk visa pelajar? Pricelist Talented menghitungnya otomatis. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Reel.mp4"
   }
  ]
 }

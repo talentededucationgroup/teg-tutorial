@@ -5703,6 +5703,54 @@
    "cta": "pill",
    "sig": "af2ef1f54f8a",
    "rendered_at": "2026-12-24T00:29:12+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-24",
+   "key": "post:testi-yonatan-devi-2026-12",
+   "file": "Talented Testimoni Yonatan Devi Desember 2026.png",
+   "provider": "Talented Education Group",
+   "layout": "CUSTOM",
+   "palette": "-",
+   "format": "Feed 4:5",
+   "layout_name": "Poster khusus (cuplikan video testimoni)",
+   "photo": "cuplikan video testimoni asli",
+   "v": 10,
+   "credit": null,
+   "sig": "332242fba077",
+   "rendered_at": "2026-12-24T13:48:04+07:00"
+  },
+  {
+   "no": 302,
+   "date": "2026-12-24",
+   "key": "post:testi-olivia-2026-12",
+   "file": "Talented Testimoni Olivia Desember 2026.png",
+   "provider": "Talented Education Group",
+   "layout": "CUSTOM",
+   "palette": "-",
+   "format": "Feed 4:5",
+   "layout_name": "Poster khusus (cuplikan video testimoni)",
+   "photo": "cuplikan video testimoni asli",
+   "v": 10,
+   "credit": null,
+   "sig": "89ff848e971c",
+   "rendered_at": "2026-12-24T13:48:04+07:00"
+  },
+  {
+   "no": 303,
+   "date": "2026-12-24",
+   "key": "post:testi-visa-granted-2026-12",
+   "file": "Talented Testimoni Visa Granted Desember 2026.png",
+   "provider": "Talented Education Group",
+   "layout": "CUSTOM",
+   "palette": "-",
+   "format": "Feed 4:5",
+   "layout_name": "Poster khusus (cuplikan video testimoni)",
+   "photo": "cuplikan video testimoni asli",
+   "v": 10,
+   "credit": null,
+   "sig": "c0db342298db",
+   "rendered_at": "2026-12-24T13:48:04+07:00"
   }
  ]
 }

@@ -134,7 +134,10 @@
  },
  "jobs_note": "QA 24/11/2026: postingan loker maks. 2 per minggu; judul \"LOKER LUAR NEGERI\" (bukan part-time/pelajar), semua negara, atribusi \"Jobs by Adzuna\".",
  "do_not_post": [
-  "mix:2026-11-28:info"
+  "mix:2026-11-28:info",
+  "post:testi-yonatan-devi-2026-12",
+  "post:testi-olivia-2026-12",
+  "post:testi-visa-granted-2026-12"
  ],
- "do_not_post_note": "GUID yang TIDAK boleh dikirim ke Buffer lagi (feed/story/reel), mis. sudah tayang lalu posternya dirender ulang. 29/11/2026: mix:2026-11-28:info sudah tayang 28/11 - render ulang hanya perbaikan poster (teks tidak lagi terpotong)."
+ "do_not_post_note": "GUID yang TIDAK boleh dikirim ke Buffer lagi (feed/story/reel), mis. sudah tayang lalu posternya dirender ulang. 29/11/2026: mix:2026-11-28:info sudah tayang 28/11 - render ulang hanya perbaikan poster (teks tidak lagi terpotong). 24/12/2026: post:testi-* (3 video testimoni) sudah dijadwalkan manual di Buffer 26-28/12 - feed hanya untuk Kit Tim."
 }

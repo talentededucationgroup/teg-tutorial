@@ -2850,6 +2850,42 @@
    "checked_at": "2026-12-24T06:38:38+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ais.ac.nz/bbus"
+  },
+  "post:testi-yonatan-devi-2026-12": {
+   "verdict": "LOLOS",
+   "reasons": [
+    "Video testimoni asli dari pemilik (24/12/2026), siswa sungguhan dengan surat 'Congratulations & Welcome to Australia'; bukan testimoni karangan",
+    "Caption tidak menjanjikan visa ('keputusan visa sepenuhnya dari imigrasi'), tanpa komisi/nama master agent, penutup baku 5 baris, 3 hashtag, 1 emoji",
+    "Poster: cuplikan video + footer baku, QR terbaca (linktr.ee/talentededucationgroup); Reel = video asli 9:16"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-24T13:48:04+07:00",
+   "model": "claude (QA sesi pemilik)",
+   "source": null
+  },
+  "post:testi-olivia-2026-12": {
+   "verdict": "LOLOS",
+   "reasons": [
+    "Video testimoni asli dari pemilik (24/12/2026), siswa sungguhan dengan surat 'Congratulations & Welcome to Australia'; bukan testimoni karangan",
+    "Caption tidak menjanjikan visa ('keputusan visa sepenuhnya dari imigrasi'), tanpa komisi/nama master agent, penutup baku 5 baris, 3 hashtag, 1 emoji",
+    "Poster: cuplikan video + footer baku, QR terbaca (linktr.ee/talentededucationgroup); Reel = video asli 9:16"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-24T13:48:04+07:00",
+   "model": "claude (QA sesi pemilik)",
+   "source": null
+  },
+  "post:testi-visa-granted-2026-12": {
+   "verdict": "LOLOS",
+   "reasons": [
+    "Video testimoni asli dari pemilik (24/12/2026), siswa sungguhan dengan surat 'Congratulations & Welcome to Australia'; bukan testimoni karangan",
+    "Caption tidak menjanjikan visa ('keputusan visa sepenuhnya dari imigrasi'), tanpa komisi/nama master agent, penutup baku 5 baris, 3 hashtag, 1 emoji",
+    "Poster: cuplikan video + footer baku, QR terbaca (linktr.ee/talentededucationgroup); Reel = video asli 9:16"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-24T13:48:04+07:00",
+   "model": "claude (QA sesi pemilik)",
+   "source": null
   }
  }
 }

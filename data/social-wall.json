@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T09:49:29+07:00",
+ "version": "2026-12-24T13:49:47+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,45 @@
   }
  },
  "items": [
+  {
+   "id": "post:testi-yonatan-devi-2026-12",
+   "kind": "marketing",
+   "date": "2026-12-24",
+   "title": "Cerita Yonatan & Devi: visa pelajar Australia granted",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Yonatan%20Devi%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "Yonatan dan Devi sudah memegang visa pelajar Australia 🎓 Di video ini mereka berbagi cerita singkat setelah visa granted. Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Yonatan%20Devi%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Yonatan%20Devi%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:testi-visa-granted-2026-12",
+   "kind": "marketing",
+   "date": "2026-12-24",
+   "title": "Cerita siswa Talented: visa pelajar Australia granted",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Visa%20Granted%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "Dua cerita siswa Talented yang visa pelajar Australianya sudah granted 🎓 Dengarkan pengalaman mereka di video ini. Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Visa%20Granted%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Visa%20Granted%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "post:testi-olivia-2026-12",
+   "kind": "marketing",
+   "date": "2026-12-24",
+   "title": "Cerita Olivia: visa pelajar Australia granted",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Olivia%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": null,
+   "caption": "Selamat untuk Olivia yang visa pelajar Australianya sudah granted 🎓 Simak cerita singkatnya di video ini. Info: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Olivia%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Testimoni%20Olivia%20Desember%202026%20Reel.mp4"
+  },
   {
    "id": "post:2026-w52-2",
    "kind": "marketing",
@@ -431,45 +470,6 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Hitung%20Dana%20Awal%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:se-kth-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-12",
-   "title": "Beasiswa dibuka: KTH Scholarship 2027 (deadline 2027-01-15)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KTH%20Scholarship%202027",
-   "source": "https://www.kth.se/en/studies/2.25746/kth-scholarship-1.72827",
-   "caption": "KTH Scholarship 2027 sedang dibuka, pendaftaran ditutup 15 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Swedia",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KTH%20Royal%20Institute%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w50-3",
-   "kind": "marketing",
-   "date": "2026-12-12",
-   "title": "Syarat visa pelajar New Zealand: bukti dana hidup NZD 20.000 per tahun",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
-   "caption": "Syarat visa pelajar New Zealand: kamu perlu menunjukkan dana biaya hidup NZD 20.000 per tahun, di luar biaya kuliah. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Education%20Group%20Program%20Desember%202026%202%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-11:site-07",
-   "kind": "marketing",
-   "date": "2026-12-11",
-   "title": "Jemput Bandara Saat Tiba",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=airport",
-   "source": null,
-   "caption": "Baru pertama kali tiba di Australia atau NZ? Cek tab Jemput Bandara di pricelist Talented, banyak kampus menjemput gratis. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%20Reel.mp4"
   }
  ]
 }

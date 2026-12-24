@@ -2886,6 +2886,33 @@
    "checked_at": "2026-12-24T13:48:04+07:00",
    "model": "claude (QA sesi pemilik)",
    "source": null
+  },
+  "mix:2026-12-25:tips": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm (dibuka 25/12/2026, salinan tersimpan): 'a condition of your visa to maintain Overseas Student Health Cover (OSHC) for the duration of your visa' - cocok dengan poster & caption ('wajib selama masa visa').",
+    "Halaman resmi mencantumkan 6 insurer (ahm, Allianz Care, Bupa, CBHS International Health, Medibank, nib); caption/poster '5 provider di pricelist Talented' cocok karena CBHS ditandai tutup di pricelist - klaim tentang pricelist, bukan daftar pemerintah.",
+    "Poster: logo Talented terlihat, teks tidak terpotong, foto acara expo Talented sendiri (umum, sesuai). Tanpa rahasia bisnis, tanpa klaim jaminan, 3 hashtag, tanpa nomor telepon, link resmi ada.",
+    "Skor 3: tips evergreen yang bermanfaat; topik OSHC belum tayang 7 hari terakhir."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-25T06:40:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+  },
+  "site:2026-12-25:site-04": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "D: foto poster = koridor bandara/stasiun yang buram dengan papan toilet & 'Way Out' - tidak sesuai tema mock test (foto yang sama sudah membuat site:2026-12-18:site-01 ditahan).",
+    "Isi teks cocok dengan data/site-promo.json site-04; mock test memang gratis (bukan kelas). Tanpa rahasia bisnis/klaim jaminan; 3 hashtag; tanpa nomor telepon.",
+    "Skor 2: promo fitur generik dengan poster kurang menarik."
+   ],
+   "fix": "Ganti foto (blokir foto koridor bandara di pustaka foto / topik khusus 'english' untuk mock test) lalu render ulang - perlu sesi dev karena pemilihan foto ada di scripts/ & social-photos.json (di luar izin QA).",
+   "checked_at": "2026-12-25T06:40:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/?tab=mocktest"
   }
  }
 }

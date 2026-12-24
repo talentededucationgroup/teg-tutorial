@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T23:38:27+07:00",
+ "version": "2026-12-25T00:23:25+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-25-215",
+   "kind": "jobs",
+   "date": "2026-12-25",
+   "priority": 1,
+   "title": {
+    "id": "💼 215 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "en": "💼 215 new overseas job listings (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 215 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "vi": "💼 215 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "zh": "💼 215 个新的海外职位 (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "ja": "💼 海外の新着求人 215 件 (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "ko": "💼 새 해외 채용 공고 215건 (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 215 (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "fr": "💼 215 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "pt": "💼 215 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "es": "💼 215 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "de": "💼 215 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "it": "💼 215 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "nl": "💼 215 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)",
+    "ru": "💼 215 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, France, Singapore, New Zealand, Switzerland, Spain)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-24-134",
    "kind": "jobs",
@@ -2585,45 +2610,6 @@
     "english_test": "",
     "deadline": "",
     "notes": "Putaran intake Agustus 2027 ditutup 1 Des 2026. Menurut pola resmi dua jendela per tahun (intake Agustus: 2 Jun-1 Des; intake Januari: 2 Des-1 Jun), jendela intake Januari 2028 seharusnya dibuka mulai 2 Des 2026, tetapi tanggal ini belum dapat diverifikasi di halaman resmi A*STAR saat pengecekan 2 Des 2026 - cek a-star.edu.sg sebelum mendaftar. Institusi: A*STAR, NUS, NTU, SUTD, SMU, SIT."
-   }
-  },
-  {
-   "id": "scholarship:nl-leiden-excellence-scholarship",
-   "kind": "scholarship",
-   "date": "2026-12-02",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: Leiden University Excellence Scholarship (LExS)",
-    "en": "🎓 New scholarship: Leiden University Excellence Scholarship (LExS)",
-    "th": "🎓 ทุนใหม่: Leiden University Excellence Scholarship (LExS)",
-    "vi": "🎓 Học bổng mới: Leiden University Excellence Scholarship (LExS)",
-    "zh": "🎓 新奖学金：Leiden University Excellence Scholarship (LExS)",
-    "ja": "🎓 新しい奨学金：Leiden University Excellence Scholarship (LExS)",
-    "ko": "🎓 새 장학금: Leiden University Excellence Scholarship (LExS)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ Leiden University Excellence Scholarship (LExS)",
-    "fr": "🎓 Nouvelle bourse : Leiden University Excellence Scholarship (LExS)",
-    "pt": "🎓 Nova bolsa: Leiden University Excellence Scholarship (LExS)",
-    "es": "🎓 Nueva beca: Leiden University Excellence Scholarship (LExS)",
-    "de": "🎓 Neues Stipendium: Leiden University Excellence Scholarship (LExS)",
-    "it": "🎓 Nuova borsa: Leiden University Excellence Scholarship (LExS)",
-    "nl": "🎓 Nieuwe beurs: Leiden University Excellence Scholarship (LExS)",
-    "ru": "🎓 Новая стипендия: Leiden University Excellence Scholarship (LExS)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Leiden%20University%20Excellence%20Scholarship%20%28LExS%29",
-   "country": "Belanda",
-   "provider": "Universiteit Leiden, Belanda",
-   "source": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Potongan sebagian tuition",
-    "amount": "EUR 10.000 / 15.000 / 17.500 / 18.500 / 19.000",
-    "eligibility": "Pemegang paspor non-EEA/EFTA (termasuk WNI), sekitar 10% lulusan terbaik, mendaftar program Master Leiden mulai September; belum memiliki gelar Master Leiden. Sekitar 25 penerima per tahun.",
-    "english_test": "Sesuai syarat program",
-    "deadline": "",
-    "notes": "Putaran untuk mulai kuliah September ditutup 1 Des 2026 (aplikasi terlambat tidak diterima); notifikasi akhir Maret 2027. Jadwal putaran berikutnya belum diumumkan. Cara daftar: ajukan admisi dulu, lalu lengkapi bagian beasiswa + motivation letter maks. 500 kata."
    }
   }
  ]

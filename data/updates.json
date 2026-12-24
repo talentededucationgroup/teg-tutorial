@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24T06:39:53+07:00",
+ "version": "2026-12-24T09:49:29+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-24-134",
+   "kind": "jobs",
+   "date": "2026-12-24",
+   "priority": 1,
+   "title": {
+    "id": "💼 134 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "en": "💼 134 new overseas job listings (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 134 ตำแหน่ง (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "vi": "💼 134 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "zh": "💼 134 个新的海外职位 (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "ja": "💼 海外の新着求人 134 件 (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "ko": "💼 새 해외 채용 공고 134건 (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 134 (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "fr": "💼 134 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "pt": "💼 134 novas vagas no exterior (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "es": "💼 134 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "de": "💼 134 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "it": "💼 134 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "nl": "💼 134 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)",
+    "ru": "💼 134 новых вакансий за рубежом (Germany, United Kingdom, Australia, France, Canada, New Zealand, Switzerland, Spain, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-24-261",
    "kind": "jobs",
@@ -2599,45 +2624,6 @@
     "english_test": "Sesuai syarat program",
     "deadline": "",
     "notes": "Putaran untuk mulai kuliah September ditutup 1 Des 2026 (aplikasi terlambat tidak diterima); notifikasi akhir Maret 2027. Jadwal putaran berikutnya belum diumumkan. Cara daftar: ajukan admisi dulu, lalu lengkapi bagian beasiswa + motivation letter maks. 500 kata."
-   }
-  },
-  {
-   "id": "scholarship:ie-lpdp-ucd-scholarship-2027",
-   "kind": "scholarship",
-   "date": "2026-12-02",
-   "priority": 1,
-   "title": {
-    "id": "🎓 Beasiswa baru: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "en": "🎓 New scholarship: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "th": "🎓 ทุนใหม่: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "vi": "🎓 Học bổng mới: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "zh": "🎓 新奖学金：LPDP-UCD Scholarship Programme (Co-Funding)",
-    "ja": "🎓 新しい奨学金：LPDP-UCD Scholarship Programme (Co-Funding)",
-    "ko": "🎓 새 장학금: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "km": "🎓 អាហារូបករណ៍ថ្មី៖ LPDP-UCD Scholarship Programme (Co-Funding)",
-    "fr": "🎓 Nouvelle bourse : LPDP-UCD Scholarship Programme (Co-Funding)",
-    "pt": "🎓 Nova bolsa: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "es": "🎓 Nueva beca: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "de": "🎓 Neues Stipendium: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "it": "🎓 Nuova borsa: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "nl": "🎓 Nieuwe beurs: LPDP-UCD Scholarship Programme (Co-Funding)",
-    "ru": "🎓 Новая стипендия: LPDP-UCD Scholarship Programme (Co-Funding)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=LPDP-UCD%20Scholarship%20Programme%20%28Co-Funding%29",
-   "country": "Irlandia",
-   "provider": "University College Dublin (UCD) & LPDP (Kemenkeu RI)",
-   "source": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/lpdp",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Beasiswa 100% tuition dan stipend untuk biaya hidup di Dublin",
-    "amount": "",
-    "eligibility": "WNI, berstatus non-EU untuk biaya kuliah, sudah memegang offer program Master taught 1 tahun yang memenuhi syarat di UCD (offer wajib diterima sebelum mengajukan beasiswa), studi di Dublin dan tidak ada bagian program yang diberikan institusi lain.",
-    "english_test": "Sesuai syarat masuk program UCD (tidak disebutkan di halaman beasiswa)",
-    "deadline": "",
-    "notes": "Pendaftaran 2026/27 (28 Okt-1 Des 2026, via portal LPDP; wajib sudah punya offer UCD) sudah ditutup. Wawancara kandidat terpilih 25 Jan-11 Feb 2027; pengumuman akhir April 2027. Jadwal putaran berikutnya belum diumumkan. Bagian dari program LPDP Co-Funding 2026. Kontak: internationalscholarships@ucd.ie."
    }
   }
  ]

@@ -1,5 +1,8 @@
 {
  "items": [
+  "social/library/talented-umum/seminar-pontianak-024.jpg",
+  "social/library/talented-umum/expo-gembala-baik-005.jpg",
+  "social/photos/f403657f506f5288.jpg",
   "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
   "social/library/talented-umum/seminar-pontianak-045.jpg",
@@ -24,9 +27,7 @@
   "social/photos/73ab0045fdae5e25.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
   "social/photos/bcc575da2a33cafe.jpg",
-  "social/library/talented-umum/seminar-pontianak-024.jpg",
   "social/photos/5f2dd1aee28895bb.jpg",
-  "social/library/talented-umum/expo-gembala-baik-005.jpg",
   "social/photos/26b813c7af766c3f.jpg",
   "social/library/topic-school/6.jpg",
   "social/photos/6ed3181599018c1c.jpg",
@@ -43,7 +44,6 @@
   "social/photos/73a32667c7ee3f8c.jpg",
   "social/photos/69e6a34e609546a3.jpg",
   "social/photos/a54df837b3ba7db5.jpg",
-  "social/photos/f403657f506f5288.jpg",
   "social/library/abm-further-education/a2.jpg",
   "social/library/massey-university/4.jpg",
   "social/library/abm-further-education/a3.jpg",
@@ -211,6 +211,8 @@
   "trust:2026-12-24": "social/library/topic-school/4.jpg",
   "mix:2026-12-24:tips": "social/library/talented-umum/seminar-pontianak-045.jpg",
   "site:2026-12-25:site-04": "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
-  "mix:2026-12-25:tips": "social/library/talented-umum/career-day-immanuel-012.jpg"
+  "mix:2026-12-25:tips": "social/library/talented-umum/career-day-immanuel-012.jpg",
+  "post:2026-w52-3": "social/library/talented-umum/expo-gembala-baik-005.jpg",
+  "mix:2026-12-26:testi": "social/library/talented-umum/seminar-pontianak-024.jpg"
  }
 }

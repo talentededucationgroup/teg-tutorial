@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26T06:37:01+07:00",
+ "version": "2026-12-26T06:40:41+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-w52-3",
+   "kind": "marketing",
+   "date": "2026-12-26",
+   "title": "Biaya kuliah di New Zealand: S1 Akuntansi Otago Polytechnic Dunedin NZD 11.700/semester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Otago%20Polytechnic%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=Otago%20Polytechnic",
+   "source": "https://www.op.ac.nz/programmes/nzqa/bachelor-of-applied-management-accounting-2",
+   "caption": "Biaya kuliah di New Zealand untuk S1 Akuntansi di Otago Polytechnic, Dunedin, sekitar NZD 11.700 per semester. Cek detailnya: https://linktr.ee/talentededucationgroup",
+   "country": "NZ",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Otago%20Polytechnic%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Otago%20Polytechnic%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-26:testi",
+   "kind": "marketing",
+   "date": "2026-12-26",
+   "title": "Hasil asli siswa VSA",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%207.png",
+   "link": "https://pricelist.talentededucationgroup.com/?lang=id#mocktest",
+   "source": null,
+   "caption": "🎉 Hasil asli Siswa VSA: Overall 85 di PTE Academic (Speaking 90 · Listening 80).",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%207%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Talented%20Umum%20Program%20Desember%202026%207%20Reel.mp4"
+  },
   {
    "id": "mix:2026-12-25:tips",
    "kind": "marketing",
@@ -444,32 +470,6 @@
    "country": "Australia",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Murdoch%20University%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Murdoch%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:blog-rekening-koran-visa-pelajar-new-zealand",
-   "kind": "marketing",
-   "date": "2026-12-14",
-   "title": "Rekening koran visa pelajar New Zealand: cara menghitung bukti dana",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026.png",
-   "link": "https://info.talentededucationgroup.com/blog/rekening-koran-visa-pelajar-new-zealand/",
-   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
-   "caption": "Rekening koran visa pelajar New Zealand bisa dihitung sendiri: biaya hidup NZD 20.000 per tahun, plus dana tiket pulang. Tanya gratis: https://linktr.ee/talentededucationgroup",
-   "country": "NZ",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20New%20Zealand%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w51-1",
-   "kind": "marketing",
-   "date": "2026-12-14",
-   "title": "King's Own Institute biaya kuliah 2027: S1 di Sydney & Newcastle mulai AUD 7.500 per trimester",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=King%27s%20Own%20Institute",
-   "source": "https://koi.edu.au/courses/course-summary/",
-   "caption": "King's Own Institute biaya kuliah 2027 untuk S1 di Sydney dan Newcastle mulai AUD 7.500 per trimester. Konsultasi gratis: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20KOI%20Program%20Desember%202026%20Reel.mp4"
   }
  ]
 }

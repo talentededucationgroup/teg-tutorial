@@ -2981,6 +2981,20 @@
    "checked_at": "2026-12-27T06:55:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://pricelist.talentededucationgroup.com/"
+  },
+  "scholarship:jp-okayama-discovery-mext-oct2027|open": {
+   "verdict": "LOLOS",
+   "score": 5,
+   "reasons": [
+    "A: cocok dengan discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/ (dibuka 27/12/2026): tunjangan JPY 117.000/bulan, 6 penerima (ASEAN & Afrika), tuition/admission/biaya pendaftaran ditanggung, tiket PP awal & akhir S1 4 tahun, lahir >= 2 Apr 2002, GPA 2,30, CEFR B2 semua komponen atau JLPT N2",
+    "A: halaman international-application: Periode 2 (khusus Oktober 2027) 21 Des 2026 - 8 Jan 2027 17.00 JST, biaya JPY 17.000, hasil awal 19 Feb, wawancara 6 Mar, hasil akhir 19 Mar 2027; Application Guide 2027 PDF: skor tes setelah Sep 2024, Duolingo tidak diterima. Deadline belum lewat (12 hari)",
+    "Diperbaiki otomatis: judul poster sebelumnya terpotong ('masuk Oktobe') -> nama di scholarships.json dipersingkat, poster dibuat ulang (497181f0) dan kini utuh; logo Talented terlihat, foto kota Jepang sesuai negara",
+    "B/C/E: tanpa rahasia bisnis/jaminan, 3 hashtag, link resmi ada, penutup ada, tanpa nomor telepon; F: beasiswa penuh pemerintah, deadline dekat -> 5"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-27T06:43:45+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/"
   }
  }
 }

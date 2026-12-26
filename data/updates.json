@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26T22:46:31+07:00",
+ "version": "2026-12-26T23:32:42+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-26-115",
+   "kind": "jobs",
+   "date": "2026-12-26",
+   "priority": 1,
+   "title": {
+    "id": "💼 115 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "en": "💼 115 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 115 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "vi": "💼 115 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "zh": "💼 115 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ja": "💼 海外の新着求人 115 件 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 115건 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 115 (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "fr": "💼 115 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "pt": "💼 115 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "es": "💼 115 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "de": "💼 115 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "it": "💼 115 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "nl": "💼 115 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand)",
+    "ru": "💼 115 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-26-113",
    "kind": "jobs",
@@ -2556,47 +2581,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:tw-icdf-higher-education|open",
-   "kind": "scholarship",
-   "date": "2026-12-02",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "en": "🎓 Scholarship open: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "th": "🎓 เปิดรับทุน: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "vi": "🎓 Học bổng đang mở: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "zh": "🎓 奖学金开放申请：TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "ja": "🎓 奨学金募集中：TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "ko": "🎓 장학금 모집 중: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "fr": "🎓 Bourse ouverte : TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "pt": "🎓 Bolsa aberta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "es": "🎓 Beca abierta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "de": "🎓 Stipendium offen: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "it": "🎓 Borsa aperta: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "nl": "🎓 Beurs open: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)",
-    "ru": "🎓 Открыт приём на стипендию: TaiwanICDF International Higher Education Scholarship Program (deadline 2027-03-15)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=TaiwanICDF%20International%20Higher%20Education%20Scholarship%20Program",
-   "country": "Taiwan",
-   "provider": "Taiwan International Cooperation and Development Fund (TaiwanICDF)",
-   "source": "https://www.icdf.org.tw/wSite/np?ctNode=31566&CtUnit=368&BaseDSD=7&mp=2",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2",
-     "S3"
-    ],
-    "coverage": "Tiket pesawat PP, asrama, tuition, asuransi, buku, tunjangan bulanan",
-    "amount": "Tunjangan NTD 18.000/bulan (S2), NTD 20.000/bulan (S3)",
-    "eligibility": "WNI (Indonesia termasuk negara Asia Pasifik yang eligible) dan memenuhi syarat program studi ICDF yang dipilih.",
-    "english_test": "Sesuai syarat program (program berbahasa Inggris)",
-    "deadline": "2027-03-15",
-    "notes": "Pendaftaran 2027 DIBUKA 1 Des 2026-15 Mar 2027 (laman resmi Apply Now TaiwanICDF, diperbarui 1 Des 2026) lewat sistem aplikasi online TaiwanICDF. Katalog 2027: 35 program (3 S3, 27 S2, 5 S1) di 21 universitas Taiwan, a.l. National Taiwan University, National Tsing Hua University, National Cheng Kung University, Taipei Medical University; tenggat aplikasi ke universitas berbeda per program (21 Feb-31 Mar 2027, waktu Taiwan) - cek tenggat program pilihan. Nominal tunjangan & daftar negara eligible mengikuti Guidebook 2027 (konfirmasi di Guidebook resmi)."
-   }
   }
  ]
 }

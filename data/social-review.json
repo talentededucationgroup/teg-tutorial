@@ -2942,6 +2942,45 @@
    "checked_at": "2026-12-26T06:48:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "assets/testimoni-pte/pte-85.jpg"
+  },
+  "site:2026-12-27:site-09": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A: klaim app gratis tanpa Play Store & 15 bahasa sesuai fitur pricelist (PWA, menu Bahasa 15 bahasa)",
+    "B/C/E: tanpa rahasia bisnis, tanpa klaim jaminan, 3 hashtag, penutup Talented ada, tanpa nomor telepon",
+    "F: promo fitur generik & topiknya sama dengan mix:2026-12-27:kami (app Talented) di hari yang sama; foto expo sekolah tidak menunjukkan app -> skor 2 (tidak diposting)"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-27T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "trust:2026-12-27": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A: alamat Sydney Level 21, 133 Castlereagh Street + kantor Pontianak & Singkawang cocok dengan data Talented (refund.json, banner kantor di foto poster lain)",
+    "D/A4: foto = kampus musim gugur dari pustaka topic-school (kredit 'Rick Obst from Eugene, United States'), bukan kantor Sydney/Kalbar - tidak sesuai tema 'Kantor di Australia & Indonesia'",
+    "Tidak bisa diperbaiki dari file data yang boleh diubah (foto dipilih scripts/trust_posts.py + social/library)"
+   ],
+   "fix": "Pakai foto asli kantor Sydney/Pontianak/Singkawang untuk tema kantor (butuh foto/keputusan pemilik)",
+   "checked_at": "2026-12-27T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "mix:2026-12-27:kami": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: fitur yang disebut (pricelist, app gratis, beasiswa, berita visa, lowongan & akomodasi, mock test) memang ada di pricelist.talentededucationgroup.com",
+    "A4/D: foto stand Talented dengan banner 'Study in Australia' - boleh untuk konten umum; logo terlihat, teks tidak terpotong",
+    "B/C/E: tanpa rahasia bisnis/jaminan, 3 hashtag, penutup ada, tanpa nomor telepon; F: rangkuman layanan, cukup (3)"
+   ],
+   "fix": "",
+   "checked_at": "2026-12-27T06:55:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://pricelist.talentededucationgroup.com/"
   }
  }
 }

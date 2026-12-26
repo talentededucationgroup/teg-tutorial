@@ -2952,7 +2952,7 @@
     "F: promo fitur generik & topiknya sama dengan mix:2026-12-27:kami (app Talented) di hari yang sama; foto expo sekolah tidak menunjukkan app -> skor 2 (tidak diposting)"
    ],
    "fix": "",
-   "checked_at": "2026-12-27T06:55:00+07:00",
+   "checked_at": "2026-12-27T06:40:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   },
@@ -2965,7 +2965,7 @@
     "Tidak bisa diperbaiki dari file data yang boleh diubah (foto dipilih scripts/trust_posts.py + social/library)"
    ],
    "fix": "Pakai foto asli kantor Sydney/Pontianak/Singkawang untuk tema kantor (butuh foto/keputusan pemilik)",
-   "checked_at": "2026-12-27T06:55:00+07:00",
+   "checked_at": "2026-12-27T06:40:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
   },
@@ -2978,7 +2978,7 @@
     "B/C/E: tanpa rahasia bisnis/jaminan, 3 hashtag, penutup ada, tanpa nomor telepon; F: rangkuman layanan, cukup (3)"
    ],
    "fix": "",
-   "checked_at": "2026-12-27T06:55:00+07:00",
+   "checked_at": "2026-12-27T06:40:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://pricelist.talentededucationgroup.com/"
   },

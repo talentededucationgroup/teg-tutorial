@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26T06:40:41+07:00",
+ "version": "2026-12-26T09:30:40+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-26-113",
+   "kind": "jobs",
+   "date": "2026-12-26",
+   "priority": 1,
+   "title": {
+    "id": "💼 113 lowongan kerja luar negeri baru (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "en": "💼 113 new overseas job listings (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 113 ตำแหน่ง (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "vi": "💼 113 tin tuyển dụng nước ngoài mới (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "zh": "💼 113 个新的海外职位 (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "ja": "💼 海外の新着求人 113 件 (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "ko": "💼 새 해외 채용 공고 113건 (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 113 (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "fr": "💼 113 nouvelles offres d'emploi à l'étranger (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "pt": "💼 113 novas vagas no exterior (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "es": "💼 113 nuevas ofertas de empleo en el extranjero (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "de": "💼 113 neue Stellenangebote im Ausland (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "it": "💼 113 nuove offerte di lavoro all'estero (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "nl": "💼 113 nieuwe vacatures in het buitenland (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)",
+    "ru": "💼 113 новых вакансий за рубежом (Germany, Australia, France, United Kingdom, Canada, Singapore, Spain, Switzerland)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-26-206",
    "kind": "jobs",
@@ -2572,31 +2597,6 @@
     "deadline": "2027-03-15",
     "notes": "Pendaftaran 2027 DIBUKA 1 Des 2026-15 Mar 2027 (laman resmi Apply Now TaiwanICDF, diperbarui 1 Des 2026) lewat sistem aplikasi online TaiwanICDF. Katalog 2027: 35 program (3 S3, 27 S2, 5 S1) di 21 universitas Taiwan, a.l. National Taiwan University, National Tsing Hua University, National Cheng Kung University, Taipei Medical University; tenggat aplikasi ke universitas berbeda per program (21 Feb-31 Mar 2027, waktu Taiwan) - cek tenggat program pilihan. Nominal tunjangan & daftar negara eligible mengikuti Guidebook 2027 (konfirmasi di Guidebook resmi)."
    }
-  },
-  {
-   "id": "jobs:2026-12-02-198",
-   "kind": "jobs",
-   "date": "2026-12-02",
-   "priority": 1,
-   "title": {
-    "id": "💼 198 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "en": "💼 198 new overseas job listings (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 198 ตำแหน่ง (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "vi": "💼 198 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "zh": "💼 198 个新的海外职位 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ja": "💼 海外の新着求人 198 件 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ko": "💼 새 해외 채용 공고 198건 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 198 (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "fr": "💼 198 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "pt": "💼 198 novas vagas no exterior (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "es": "💼 198 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "de": "💼 198 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "it": "💼 198 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "nl": "💼 198 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
-    "ru": "💼 198 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
   }
  ]
 }

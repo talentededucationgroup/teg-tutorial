@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27T06:40:26+07:00",
+ "version": "2026-12-27T06:44:57+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -171,6 +171,19 @@
    "country": "ANY",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Pasang%20Jadi%20App%20Desember%202026%202%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Pasang%20Jadi%20App%20Desember%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "scholarship:jp-okayama-discovery-mext-oct2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-27",
+   "title": "Beasiswa dibuka: Beasiswa MEXT Okayama University Discovery Program (S1, Okt 2027) (deadline 2027-01-08)",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20MEXT%20Okayama%20University%20-%20Discovery%20Program%20%28S1%2C%20masuk%20Oktober%202027%29",
+   "source": "https://discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/",
+   "caption": "Beasiswa MEXT Okayama University Discovery Program (S1, Okt 2027) sedang dibuka, pendaftaran ditutup 8 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
+   "country": "Jepang",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%202%20Reel.mp4"
   },
   {
    "id": "mix:2026-12-27:kami",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:jp-mext-japanese-studies-teacher-training|open",
-   "kind": "scholarship",
-   "date": "2026-12-15",
-   "title": "Beasiswa dibuka: MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) (deadline 2027-01-13)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20Pemerintah%20Jepang%20%28MEXT%29%202027%20-%20Japanese%20Studies%20%26%20Teacher%20Training%20%28rekomendasi%20Kedutaan%29",
-   "source": "https://www.id.emb-japan.go.jp/itpr_id/sch_js.html",
-   "caption": "MEXT 2027 - Japanese Studies & Teacher Training (rekomendasi Kedutaan) sedang dibuka, pendaftaran ditutup 13 Januari 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Jepang",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20MEXT%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

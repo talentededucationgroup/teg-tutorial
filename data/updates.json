@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27T06:25:42+07:00",
+ "version": "2026-12-27T06:40:26+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -129,7 +129,7 @@
    "date": "2026-12-27",
    "priority": 2,
    "title": {
-    "id": "🎓 Beasiswa dibuka: Beasiswa MEXT Okayama University - Discovery Program (S1, masuk Oktober 2027) (deadline 2027-01-08)",
+    "id": "🎓 Beasiswa dibuka: Beasiswa MEXT Okayama University Discovery Program (S1, Okt 2027) (deadline 2027-01-08)",
     "en": "🎓 Scholarship open: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
     "th": "🎓 เปิดรับทุน: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
     "vi": "🎓 Học bổng đang mở: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",

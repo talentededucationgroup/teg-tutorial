@@ -137,6 +137,7 @@
 "jp-mext-research-student",
 "jp-mext-undergraduate",
 "jp-nomura-foundation-scholarship",
+"jp-okayama-discovery-mext-oct2027|open",
 "kr-gks-graduate",
 "kr-gks-undergraduate",
 "kr-kaist-scholarship-undergraduate-2027|open",
@@ -14815,7 +14816,6 @@
 },
 "push_log": [],
 "pending": [
-"jobs:2026-12-12-228",
 "jobs:2026-12-12-213",
 "jobs:2026-12-13-171",
 "jobs:2026-12-13-131",
@@ -14864,6 +14864,7 @@
 "jobs:2026-12-25-137",
 "jobs:2026-12-26-206",
 "jobs:2026-12-26-113",
-"jobs:2026-12-26-115"
+"jobs:2026-12-26-115",
+"scholarship:jp-okayama-discovery-mext-oct2027|open"
 ]
 }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27T06:23:29+07:00",
+ "version": "2026-12-27T06:25:42+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,45 @@
   }
  },
  "items": [
+  {
+   "id": "scholarship:jp-okayama-discovery-mext-oct2027|open",
+   "kind": "scholarship",
+   "date": "2026-12-27",
+   "priority": 2,
+   "title": {
+    "id": "🎓 Beasiswa dibuka: Beasiswa MEXT Okayama University - Discovery Program (S1, masuk Oktober 2027) (deadline 2027-01-08)",
+    "en": "🎓 Scholarship open: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "th": "🎓 เปิดรับทุน: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "vi": "🎓 Học bổng đang mở: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "zh": "🎓 奖学金开放申请：Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "ja": "🎓 奨学金募集中：Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "ko": "🎓 장학금 모집 중: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "km": "🎓 អាហារូបករណ៍បើក៖ Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "fr": "🎓 Bourse ouverte : Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "pt": "🎓 Bolsa aberta: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "es": "🎓 Beca abierta: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "de": "🎓 Stipendium offen: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "it": "🎓 Borsa aperta: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "nl": "🎓 Beurs open: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)",
+    "ru": "🎓 Открыт приём на стипендию: Okayama University MEXT Scholarship - Discovery Program (Bachelor's, October 2027 entry) (deadline 2027-01-08)"
+   },
+   "tab": "scholarships",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Beasiswa%20MEXT%20Okayama%20University%20-%20Discovery%20Program%20%28S1%2C%20masuk%20Oktober%202027%29",
+   "country": "Jepang",
+   "provider": "Pemerintah Jepang (MEXT) melalui Okayama University",
+   "source": "https://discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/",
+   "facts": {
+    "levels": [
+     "S1"
+    ],
+    "coverage": "Biaya pendaftaran, biaya masuk (admission fee), tuition penuh, tunjangan bulanan, tiket pesawat PP di awal & akhir program S1 4 tahun (tidak berlaku bagi yang sudah tinggal di Jepang)",
+    "amount": "JPY 117.000/bulan; 6 penerima",
+    "eligibility": "Warga negara ASEAN (termasuk Indonesia) atau Afrika, lahir pada/setelah 2 Apr 2002, IPK/nilai min. 2,30 (dipertahankan saat masuk), tidak sedang terdaftar sebagai mahasiswa internasional di universitas Jepang lain dan belum pernah menerima beasiswa Pemerintah Jepang. Penerima dipilih dari pendaftar terbaik yang lulus seleksi masuk Oktober 2027.",
+    "english_test": "Min. CEFR B2 bahasa Inggris di semua komponen atau JLPT N2; skor resmi tes setelah Sep 2024 (IELTS Academic, TOEFL iBT, Cambridge, dll.; Duolingo & IELTS General tidak diterima)",
+    "deadline": "2027-01-08",
+    "notes": "Beasiswa S1 luar negeri di Jepang: pendaftaran Periode 2 (khusus masuk Oktober 2027) DIBUKA 21 Des 2026-8 Jan 2027 pukul 17.00 JST (15.00 WIB). Biaya pendaftaran JPY 17.000. Jadwal: hasil seleksi awal 19 Feb 2027, wawancara 6 Mar 2027, hasil akhir 19 Mar 2027. Panduan pendaftaran 2027: discovery.okayama-u.ac.jp (2027 Application Guide). Panduan kuliah ke luar negeri: pricelist.talentededucationgroup.com/panduan-studi/ - konsultasi dengan Talented."
+   }
+  },
   {
    "id": "jobs:2026-12-26-115",
    "kind": "jobs",
@@ -2553,31 +2592,6 @@
     "it": "💼 196 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
     "nl": "💼 196 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)",
     "ru": "💼 196 новых вакансий за рубежом (Germany, United Kingdom, Canada, Australia, New Zealand, Singapore)"
-   },
-   "tab": "jobs",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "jobs:2026-12-03-213",
-   "kind": "jobs",
-   "date": "2026-12-03",
-   "priority": 1,
-   "title": {
-    "id": "💼 213 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "en": "💼 213 new overseas job listings (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "th": "💼 ประกาศงานต่างประเทศใหม่ 213 ตำแหน่ง (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "vi": "💼 213 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "zh": "💼 213 个新的海外职位 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "ja": "💼 海外の新着求人 213 件 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "ko": "💼 새 해외 채용 공고 213건 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "km": "💼 ការងារនៅបរទេសថ្មី 213 (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "fr": "💼 213 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "pt": "💼 213 novas vagas no exterior (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "es": "💼 213 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "de": "💼 213 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "it": "💼 213 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "nl": "💼 213 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)",
-    "ru": "💼 213 новых вакансий за рубежом (Germany, Australia, United Kingdom, Spain, France, Canada, Switzerland, Singapore, New Zealand)"
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"

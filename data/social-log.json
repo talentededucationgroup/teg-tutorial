@@ -4,25 +4,6 @@
   {
    "no": 301,
    "date": "2026-11-27",
-   "key": "scholarship:sg-ntu-asean-undergraduate-scholarship|open",
-   "file": "Talented NTU Beasiswa November 2026.png",
-   "provider": "NTU",
-   "layout": "G",
-   "palette": "N1",
-   "format": "Feed 4:5",
-   "layout_name": "Kalender deadline",
-   "photo": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
-   "v": 13,
-   "credit": "Foto: Rick Obst from Eugene, United States / Wikimedia Commons, CC BY 2.0",
-   "font": "mont",
-   "deco": "rings",
-   "cta": "split",
-   "sig": "4da2b74853b6",
-   "rendered_at": "2026-11-27T19:09:21+07:00"
-  },
-  {
-   "no": 301,
-   "date": "2026-11-27",
    "key": "scholarship:nl-university-of-twente-scholarship|open",
    "file": "Talented University of Twente Beasiswa November 2026.png",
    "provider": "University of Twente",
@@ -5694,6 +5675,25 @@
    "cta": "split",
    "sig": "30242deb5000",
    "rendered_at": "2026-12-27T06:23:40+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-26",
+   "key": "scholarship:jp-okayama-discovery-mext-oct2027|open",
+   "file": "Talented MEXT Beasiswa Desember 2026 2.png",
+   "provider": "MEXT",
+   "layout": "G",
+   "palette": "N12",
+   "format": "Feed 4:5",
+   "layout_name": "Kalender deadline",
+   "photo": "Foto: ╬ಠ益ಠ) / Wikimedia Commons, CC0",
+   "v": 13,
+   "credit": "Foto: ╬ಠ益ಠ) / Wikimedia Commons, CC0",
+   "font": "anton",
+   "deco": "dots",
+   "cta": "sticker",
+   "sig": "20ebfe15a844",
+   "rendered_at": "2026-12-27T06:25:48+07:00"
   }
  ]
 }

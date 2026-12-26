@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/photos/405aabd1762ef4d9.jpg",
   "social/library/talented-umum/seminar.jpg",
   "social/library/topic-school/6.jpg",
   "social/library/talented-umum/expo-gembala-baik-002.jpg",
@@ -58,8 +59,7 @@
   "social/library/kaplan-business-school/b1.jpg",
   "social/library/kaplan-business-school/b2.jpg",
   "social/library/massey-university/2.jpg",
-  "social/library/topic-childcare/dba972c6ba.jpg",
-  "social/photos/e97f02c824d9fa48.jpg"
+  "social/library/topic-childcare/dba972c6ba.jpg"
  ],
  "by_seed": {
   "site:2026-11-29:site-04": "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -216,6 +216,7 @@
   "mix:2026-12-26:testi": "social/library/talented-umum/seminar-pontianak-024.jpg",
   "site:2026-12-27:site-09": "social/library/talented-umum/expo-gembala-baik-002.jpg",
   "trust:2026-12-27": "social/library/topic-school/6.jpg",
-  "mix:2026-12-27:kami": "social/library/talented-umum/seminar.jpg"
+  "mix:2026-12-27:kami": "social/library/talented-umum/seminar.jpg",
+  "scholarship:jp-okayama-discovery-mext-oct2027|open": "social/photos/405aabd1762ef4d9.jpg"
  }
 }

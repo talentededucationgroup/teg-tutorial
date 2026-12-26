@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26",
- "updated_at": "2026-12-26T07:10:00+07:00",
+ "version": "2026-12-27",
+ "updated_at": "2026-12-27T06:35:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -1098,7 +1098,7 @@
     }
    ],
    "effective": "2026-11-23",
-   "fee_checked": "2026-11-25",
+   "fee_checked": "2026-12-27",
    "card": {
     "headline": "VISA KERJA LULUSAN NZ 6 BULAN",
     "hero": "NZD 5.000"
@@ -1944,7 +1944,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

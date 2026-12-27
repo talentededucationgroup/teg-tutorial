@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28T06:33:49+07:00",
+ "version": "2026-12-28T06:35:37+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "post:2026-w53-1",
+   "kind": "marketing",
+   "date": "2026-12-28",
+   "title": "TAFE NSW biaya kuliah 2027: S1 Pendidikan Anak Usia Dini AUD 8.440/semester",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20TAFE%20NSW%20Program%20Desember%202026.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=programs&q=TAFE%20NSW",
+   "source": "https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Fees/Higher-Education-Tuition-Fees-2027.pdf",
+   "caption": "TAFE NSW biaya kuliah 2027 untuk S1 Pendidikan Anak Usia Dini sekitar AUD 8.440 per semester. Rinciannya bisa dicek bareng tim kami: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20TAFE%20NSW%20Program%20Desember%202026%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20TAFE%20NSW%20Program%20Desember%202026%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-28:kuis",
+   "kind": "marketing",
+   "date": "2026-12-28",
+   "title": "Kuis: Boleh Kerja Sambil Kuliah?",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2018.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500.html",
+   "caption": "🤔 Kuis: Boleh Kerja Sambil Kuliah?\nA) 24 jam  B) 48 jam  C) tanpa batas",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2018%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2018%20Reel.mp4"
+  },
   {
    "id": "site:2026-12-27:site-09",
    "kind": "marketing",
@@ -444,32 +470,6 @@
    "country": "New Zealand",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "post:2026-w51-2",
-   "kind": "marketing",
-   "date": "2026-12-17",
-   "title": "Beasiswa kuliah di Australia: University of Tasmania potongan 30% tuition untuk mulai 2027",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=University%20of%20Tasmania",
-   "source": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship",
-   "caption": "Beasiswa kuliah di Australia dari University of Tasmania: potongan 30% tuition selama masa studi untuk mahasiswa internasional baru tahun 2027. Info: https://linktr.ee/talentededucationgroup",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20UTAS%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "mix:2026-12-17:blog:persiapan-berangkat-kuliah-ke-australia",
-   "kind": "marketing",
-   "date": "2026-12-17",
-   "title": "Persiapan berangkat kuliah ke Australia: checklist sebelum terbang & minggu pertama",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011.png",
-   "link": "https://info.talentededucationgroup.com/blog/persiapan-berangkat-kuliah-ke-australia/",
-   "source": null,
-   "caption": "📝 Dari blog Talented: Persiapan berangkat kuliah ke Australia: checklist sebelum terbang & minggu pertama",
-   "country": "AU",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2011%20Reel.mp4"
   }
  ]
 }

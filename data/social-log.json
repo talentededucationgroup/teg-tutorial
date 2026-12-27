@@ -4,25 +4,6 @@
   {
    "no": 301,
    "date": "2026-11-27",
-   "key": "scholarship:cn-yenching-academy-pku|open",
-   "file": "Talented Yenching Academy Beasiswa November 2026.png",
-   "provider": "Yenching Academy",
-   "layout": "K",
-   "palette": "N4",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + harga besar di bawah",
-   "photo": "Foto: Guywelch2000 / Wikimedia Commons, CC BY 4.0",
-   "v": 13,
-   "credit": "Foto: Guywelch2000 / Wikimedia Commons, CC BY 4.0",
-   "font": "mont",
-   "deco": "grid",
-   "cta": "app",
-   "sig": "883890c5062a",
-   "rendered_at": "2026-11-27T19:09:31+07:00"
-  },
-  {
-   "no": 301,
-   "date": "2026-11-27",
    "key": "scholarship:au-torrens-family-scholarship|open",
    "file": "Talented Torrens University Australia Beasiswa November 2026.png",
    "provider": "Torrens University Australia",
@@ -5694,6 +5675,25 @@
    "cta": "sticker",
    "sig": "898e823ed690",
    "rendered_at": "2026-12-28T05:50:40+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-27",
+   "key": "post:2026-w53-1",
+   "file": "Talented TAFE NSW Program Desember 2026.png",
+   "provider": "TAFE NSW",
+   "layout": "J",
+   "palette": "N7",
+   "format": "Feed 4:5",
+   "layout_name": "Kolase polaroid",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "poppins",
+   "deco": "grid",
+   "cta": "split",
+   "sig": "3405b48ea4b8",
+   "rendered_at": "2026-12-28T05:52:50+07:00"
   }
  ]
 }

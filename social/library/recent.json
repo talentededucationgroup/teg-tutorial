@@ -1,5 +1,6 @@
 {
  "items": [
+  "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
   "social/library/talented-umum/bandara-tiba-sydney.jpg",
   "social/photos/405aabd1762ef4d9.jpg",
   "social/library/talented-umum/seminar.jpg",
@@ -25,7 +26,6 @@
   "social/library/talented-umum/career-day-immanuel-004.jpg",
   "social/library/topic-school/1.jpg",
   "social/photos/3d0fe8aa5585f31e.jpg",
-  "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg",
   "social/library/topic-school/5.jpg",
   "social/photos/73ab0045fdae5e25.jpg",
   "social/photos/bcc575da2a33cafe.jpg",
@@ -218,6 +218,7 @@
   "trust:2026-12-27": "social/library/topic-school/6.jpg",
   "mix:2026-12-27:kami": "social/library/talented-umum/seminar.jpg",
   "scholarship:jp-okayama-discovery-mext-oct2027|open": "social/photos/405aabd1762ef4d9.jpg",
-  "mix:2026-12-28:kuis": "social/library/talented-umum/bandara-tiba-sydney.jpg"
+  "mix:2026-12-28:kuis": "social/library/talented-umum/bandara-tiba-sydney.jpg",
+  "post:blog-beasiswa-kuliah-di-australia-2027-pelajar-indonesia": "social/library/talented-umum/bandara-keberangkatan-soekarno-hatta.jpg"
  }
 }

@@ -4,25 +4,6 @@
   {
    "no": 301,
    "date": "2026-11-27",
-   "key": "scholarship:nl-leiden-excellence-scholarship|open",
-   "file": "Talented Universiteit Leiden Beasiswa November 2026.png",
-   "provider": "Universiteit Leiden",
-   "layout": "F",
-   "palette": "N3",
-   "format": "Feed 4:5",
-   "layout_name": "Tiket boarding pass",
-   "photo": "Foto: Szalax / Wikimedia Commons, CC0",
-   "v": 13,
-   "credit": "Foto: Szalax / Wikimedia Commons, CC0",
-   "font": "mont",
-   "deco": "plus",
-   "cta": "app",
-   "sig": "68705ae168d4",
-   "rendered_at": "2026-11-27T19:09:28+07:00"
-  },
-  {
-   "no": 301,
-   "date": "2026-11-27",
    "key": "scholarship:cn-yenching-academy-pku|open",
    "file": "Talented Yenching Academy Beasiswa November 2026.png",
    "provider": "Yenching Academy",
@@ -5694,6 +5675,25 @@
    "cta": "pill",
    "sig": "bcb6ba58a097",
    "rendered_at": "2026-12-28T00:06:00+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-27",
+   "key": "post:blog-beasiswa-kuliah-di-australia-2027-pelajar-indonesia",
+   "file": "Talented Australia Program Desember 2026 19.png",
+   "provider": "-",
+   "layout": "F",
+   "palette": "N1",
+   "format": "Feed 4:5",
+   "layout_name": "Tiket boarding pass",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "mont",
+   "deco": "arc",
+   "cta": "sticker",
+   "sig": "898e823ed690",
+   "rendered_at": "2026-12-28T05:50:40+07:00"
   }
  ]
 }

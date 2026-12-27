@@ -2995,6 +2995,43 @@
    "checked_at": "2026-12-27T06:43:45+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/"
+  },
+  "post:blog-beasiswa-kuliah-di-australia-2027-pelajar-indonesia": {
+   "verdict": "REVISI",
+   "score": 4,
+   "reasons": [
+    "SUMBER_TIDAK_TERBUKA: halaman ECU 2027 ASEAN International Scholarship tidak bisa dibuka 28/12 (izin WebFetch tidak terjawab; halaman pencarian ECU robots_disallowed); halaman ECU North Asia (skema serupa) terbuka: potongan 20% tuition, dinilai otomatis.",
+    "Data beasiswa terverifikasi 27/11 (data/scholarships.json au-ecu-asean-international-2027) menyebut syarat paket pathway dengan mitra resmi ECU; artikel blog 28/12 tidak menyebut syarat ini - caption sudah diperhalus otomatis (3785080) menjadi 'program dan jalur pendaftaran yang memenuhi syarat'.",
+    "Poster: logo ada, teks rapi, tanpa rahasia bisnis/klaim jaminan; hashtag 3."
+   ],
+   "fix": "Cek ulang halaman resmi ECU ASEAN di run berikutnya; bila syarat pathway masih berlaku, artikel blog perlu menyebutnya.",
+   "checked_at": "2026-12-28T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
+  },
+  "post:2026-w53-1": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "Halaman resmi kursus TAFE NSW HE20610 (dibuka 28/12): total AUD 62.080-67.520, 4 tahun, jalur Diploma 2,5 tahun dengan unit penghubung ECIAS200A AUD 2.110, biaya tambahan AUD 300-1.000 - cocok dengan caption (67.520 = 32 unit x 2.110; 8.440 = 4 unit x 2.110; 42.200 = 20 unit x 2.110). Fee schedule HE 2027 resmi ada di cd.tafensw.edu.au (hasil pencarian domain resmi).",
+    "Poster cocok caption (TAFE NSW, NSW, AUD 8.440/semester), logo Talented & TAFE, footnote cara hitung; tanpa rahasia bisnis; hashtag 3."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-28T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.tafensw.edu.au/international/courses/bachelor-of-early-childhood-education-and-care-birth-5--HE20610"
+  },
+  "mix:2026-12-28:kuis": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "Study Australia (studyaustralia.gov.au, salinan 27/12): kerja maks. 48 jam per dua minggu saat kuliah berjalan, tanpa batas saat libur resmi - cocok dengan jawaban caption.",
+    "Poster: logo ada, foto SYD (konten AU), opsi A/B/C terbaca; opsi tanpa 'per dua minggu' tapi dijelaskan di caption. Kuis rutin = skor 3."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-28T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
   }
  }
 }

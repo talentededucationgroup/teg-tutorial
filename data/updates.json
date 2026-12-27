@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27T23:22:34+07:00",
+ "version": "2026-12-28T00:05:55+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-28-187",
+   "kind": "jobs",
+   "date": "2026-12-28",
+   "priority": 1,
+   "title": {
+    "id": "💼 187 lowongan kerja luar negeri baru (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "en": "💼 187 new overseas job listings (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 187 ตำแหน่ง (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "vi": "💼 187 tin tuyển dụng nước ngoài mới (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "zh": "💼 187 个新的海外职位 (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "ja": "💼 海外の新着求人 187 件 (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "ko": "💼 새 해외 채용 공고 187건 (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 187 (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "fr": "💼 187 nouvelles offres d'emploi à l'étranger (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "pt": "💼 187 novas vagas no exterior (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "es": "💼 187 nuevas ofertas de empleo en el extranjero (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "de": "💼 187 neue Stellenangebote im Ausland (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "it": "💼 187 nuove offerte di lavoro all'estero (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "nl": "💼 187 nieuwe vacatures in het buitenland (Germany, Australia, United Kingdom, Canada, Singapore)",
+    "ru": "💼 187 новых вакансий за рубежом (Germany, Australia, United Kingdom, Canada, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "scholarship:jp-okayama-discovery-mext-oct2027|open",
    "kind": "scholarship",
@@ -2555,45 +2580,6 @@
    "card": null,
    "facts": {
     "summary": "Home Office mencabut izin sponsor pelajar internasional Buckinghamshire New University (diumumkan 3 Des 2026) karena tingkat kelulusan kursus hanya 73%, di bawah batas minimum 85%. Pelajar internasional yang sedang kuliah tidak harus langsung berhenti; banyak yang bisa menyelesaikan kursusnya, dan satuan tugas akan membantu yang lain pindah ke universitas lain di Inggris. Pelajar yang membutuhkan sponsor baru sebaiknya menghubungi universitasnya terlebih dahulu."
-   }
-  },
-  {
-   "id": "scholarship:au-ecu-phd-breast-cancer-supportive-care-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-03",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "en": "🎓 Scholarship open: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "th": "🎓 เปิดรับทุน: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "vi": "🎓 Học bổng đang mở: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "zh": "🎓 奖学金开放申请：International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "ja": "🎓 奨学金募集中：International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "ko": "🎓 장학금 모집 중: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "fr": "🎓 Bourse ouverte : International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "pt": "🎓 Bolsa aberta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "es": "🎓 Beca abierta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "de": "🎓 Stipendium offen: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "it": "🎓 Borsa aperta: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "nl": "🎓 Beurs open: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)",
-    "ru": "🎓 Открыт приём на стипендию: International PhD Scholarship: Breast Cancer Outcomes and Supportive Care Needs (deadline 2027-01-25)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=International%20PhD%20Scholarship%3A%20Breast%20Cancer%20Outcomes%20and%20Supportive%20Care%20Needs",
-   "country": "Australia",
-   "provider": "Edith Cowan University (ECU)",
-   "source": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs",
-   "facts": {
-    "levels": [
-     "S3"
-    ],
-    "coverage": "Sponsor tuition hingga 4 tahun; tunjangan hidup AUD 37.500/tahun hingga 3 tahun (dibayar 2 mingguan); penggantian sebagian biaya visa; OSHC single (bila berlaku)",
-    "amount": "Tuition penuh + AUD 37.500/tahun",
-    "eligibility": "Pendaftar internasional (termasuk WNI) yang mulai PhD full-time di ECU tahun 2027, punya proyek riset Honours atau Master (atau pengalaman riset setara yang diterima ECU). Tersedia 1 beasiswa.",
-    "english_test": "Sesuai syarat bahasa Inggris PhD ECU (School of Nursing and Midwifery)",
-    "deadline": "2027-01-25",
-    "notes": "Daftar dengan mengirim email expression of interest ke principal supervisor (kontak di halaman resmi): CV + 2 referee akademik, pernyataan 1 halaman sesuai kriteria seleksi, transkrip & ijazah, bukti bahasa Inggris. Tutup 25 Jan 2027. Proyek kedua ECU (AI in Cancer Survivorship) sudah tutup 30/06/2026."
    }
   }
  ]

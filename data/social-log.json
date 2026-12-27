@@ -4,25 +4,6 @@
   {
    "no": 301,
    "date": "2026-11-27",
-   "key": "scholarship:nl-university-of-twente-scholarship|open",
-   "file": "Talented University of Twente Beasiswa November 2026.png",
-   "provider": "University of Twente",
-   "layout": "B",
-   "palette": "N11",
-   "format": "Feed 4:5",
-   "layout_name": "Foto penuh + panel",
-   "photo": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "v": 13,
-   "credit": "Foto: ノボホショコロトソ / Wikimedia Commons, CC BY 4.0",
-   "font": "mont",
-   "deco": "plus",
-   "cta": "split",
-   "sig": "ba28518da6e5",
-   "rendered_at": "2026-11-27T19:09:25+07:00"
-  },
-  {
-   "no": 301,
-   "date": "2026-11-27",
    "key": "scholarship:nl-leiden-excellence-scholarship|open",
    "file": "Talented Universiteit Leiden Beasiswa November 2026.png",
    "provider": "Universiteit Leiden",
@@ -5694,6 +5675,25 @@
    "cta": "ticket",
    "sig": "02589ea52bee",
    "rendered_at": "2026-12-27T06:40:31+07:00"
+  },
+  {
+   "no": 301,
+   "date": "2026-12-27",
+   "key": "mix:2026-12-28:kuis",
+   "file": "Talented Australia Program Desember 2026 18.png",
+   "provider": "-",
+   "layout": "K",
+   "palette": "N10",
+   "format": "Feed 4:5",
+   "layout_name": "Foto penuh + harga besar di bawah",
+   "photo": "tanpa foto",
+   "v": 13,
+   "credit": null,
+   "font": "anton",
+   "deco": "blob",
+   "cta": "pill",
+   "sig": "bcb6ba58a097",
+   "rendered_at": "2026-12-28T00:06:00+07:00"
   }
  ]
 }

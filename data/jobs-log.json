@@ -1,6 +1,15 @@
 {
  "runs": [
   {
+   "time": "2026-12-27T08:41:13+07:00",
+   "result": "berhasil",
+   "published": 272,
+   "held": 0,
+   "failed": [],
+   "added": 114,
+   "removed": 99
+  },
+  {
    "time": "2026-12-26T23:28:39+07:00",
    "result": "berhasil",
    "published": 257,
@@ -849,15 +858,6 @@
    "failed": [],
    "added": 197,
    "removed": 196
-  },
-  {
-   "time": "2026-11-12T06:10:27+07:00",
-   "result": "berhasil",
-   "published": 263,
-   "held": 0,
-   "failed": [],
-   "added": 185,
-   "removed": 172
   }
  ]
 }

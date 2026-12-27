@@ -1,6 +1,20 @@
 {
  "runs": [
   {
+   "time": "2026-12-27T23:59:45+07:00",
+   "result": "berhasil",
+   "published": 325,
+   "held": 0,
+   "failed": [
+    {
+     "city": "Canberra",
+     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
+    }
+   ],
+   "added": 189,
+   "removed": 136
+  },
+  {
    "time": "2026-12-27T08:41:13+07:00",
    "result": "berhasil",
    "published": 272,
@@ -849,15 +863,6 @@
    "failed": [],
    "added": 182,
    "removed": 185
-  },
-  {
-   "time": "2026-11-12T18:16:26+07:00",
-   "result": "berhasil",
-   "published": 264,
-   "held": 0,
-   "failed": [],
-   "added": 197,
-   "removed": 196
   }
  ]
 }

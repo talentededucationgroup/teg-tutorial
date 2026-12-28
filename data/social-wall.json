@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T03:57:52+07:00",
+ "version": "2026-12-29T06:38:15+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -159,6 +159,32 @@
   }
  },
  "items": [
+  {
+   "id": "site:2026-12-29:site-07",
+   "kind": "marketing",
+   "date": "2026-12-29",
+   "title": "Jemput Bandara Saat Tiba",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%202.png",
+   "link": "https://pricelist.talentededucationgroup.com/?tab=airport",
+   "source": null,
+   "caption": "Baru pertama kali tiba di Australia atau NZ? Cek tab Jemput Bandara di pricelist Talented, banyak kampus menjemput gratis. Info: https://linktr.ee/talentededucationgroup",
+   "country": "ANY",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%202%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Jemput%20Bandara%20Saat%20Desember%202026%202%20Reel.mp4"
+  },
+  {
+   "id": "mix:2026-12-29:tips",
+   "kind": "marketing",
+   "date": "2026-12-29",
+   "title": "Biaya Hidup Untuk Visa Australia",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2020.png",
+   "link": "https://pricelist.talentededucationgroup.com/",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "caption": "💡 Untuk visa pelajar Australia, bukti dana biaya hidup yang diminta pemerintah adalah AUD 29.710 per tahun untuk pelajar (belum termasuk tuition, tiket, dan tanggungan). Di pricelist Talented saran saldo rekening koran sudah dihitung otomatis per program.",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2020%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2020%20Reel.mp4"
+  },
   {
    "id": "post:2026-w53-1",
    "kind": "marketing",
@@ -444,32 +470,6 @@
    "country": "Belanda",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Radboud%20University%20Beasiswa%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Radboud%20University%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:uk-great-scholarships-indonesia|open",
-   "kind": "scholarship",
-   "date": "2026-12-17",
-   "title": "Beasiswa dibuka: GREAT Scholarships 2027-28 - Indonesia (deadline 2027-03-31)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=GREAT%20Scholarships%202027-28%20-%20Indonesia",
-   "source": "https://study-uk.britishcouncil.org/scholarships/great-scholarships/indonesia",
-   "caption": "GREAT Scholarships 2027-28 - Indonesia sedang dibuka, pendaftaran ditutup 31 Maret 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "Inggris",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20British%20Council%20Beasiswa%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "scholarship:nz-aut-international-scholarship-sea-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-17",
-   "title": "Beasiswa dibuka: AUT International Scholarship - Southeast Asia 2027 (deadline 2027-05-23)",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=AUT%20International%20Scholarship%20-%20Southeast%20Asia%202027",
-   "source": "https://www.aut.ac.nz/__data/assets/pdf_file/0003/1157556/AUT-International-Scholarships-Southeast-Asia-Regulations_FINAL.pdf",
-   "caption": "AUT International Scholarship - Southeast Asia 2027 sedang dibuka, pendaftaran ditutup 23 Mei 2027. Info lengkap: https://linktr.ee/talentededucationgroup",
-   "country": "New Zealand",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20AUT%20Beasiswa%20Desember%202026%20Reel.mp4"
   }
  ]
 }

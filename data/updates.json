@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28T06:35:37+07:00",
+ "version": "2026-12-28T09:18:17+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2026-12-28-128",
+   "kind": "jobs",
+   "date": "2026-12-28",
+   "priority": 1,
+   "title": {
+    "id": "💼 128 lowongan kerja luar negeri baru (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "en": "💼 128 new overseas job listings (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 128 ตำแหน่ง (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "vi": "💼 128 tin tuyển dụng nước ngoài mới (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "zh": "💼 128 个新的海外职位 (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "ja": "💼 海外の新着求人 128 件 (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "ko": "💼 새 해외 채용 공고 128건 (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 128 (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "fr": "💼 128 nouvelles offres d'emploi à l'étranger (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "pt": "💼 128 novas vagas no exterior (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "es": "💼 128 nuevas ofertas de empleo en el extranjero (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "de": "💼 128 neue Stellenangebote im Ausland (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "it": "💼 128 nuove offerte di lavoro all'estero (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "nl": "💼 128 nieuwe vacatures in het buitenland (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)",
+    "ru": "💼 128 новых вакансий за рубежом (Australia, Germany, Canada, United Kingdom, Singapore, France, Switzerland, Spain)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-28-187",
    "kind": "jobs",
@@ -2547,40 +2572,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "news:gb-bnu-sponsor-licence-revoked-2026-12-03",
-   "kind": "news",
-   "date": "2026-12-03",
-   "priority": 2,
-   "title": {
-    "id": "📰 Inggris: izin sponsor pelajar internasional Buckinghamshire New University dicabut",
-    "en": "📰 UK: Buckinghamshire New University's licence to sponsor international students revoked",
-    "th": "📰 สหราชอาณาจักร: เพิกถอนใบอนุญาตสปอนเซอร์นักศึกษาต่างชาติของ Buckinghamshire New University",
-    "vi": "📰 Anh: Buckinghamshire New University bị thu hồi giấy phép bảo lãnh sinh viên quốc tế",
-    "zh": "📰 英国：Buckinghamshire New University 的国际学生担保资格被撤销",
-    "ja": "📰 英国：Buckinghamshire New University の留学生スポンサーライセンスが取り消し",
-    "ko": "📰 영국: Buckinghamshire New University 유학생 스폰서 라이선스 취소",
-    "km": "📰 ចក្រភពអង់គ្លេស៖ អាជ្ញាប័ណ្ណឧបត្ថម្ភនិស្សិតអន្តរជាតិរបស់ Buckinghamshire New University ត្រូវបានដកហូត",
-    "fr": "📰 Royaume-Uni : la licence de parrainage d'étudiants internationaux de Buckinghamshire New University est révoquée",
-    "pt": "📰 Reino Unido: licença de patrocínio de estudantes internacionais da Buckinghamshire New University é revogada",
-    "es": "📰 Reino Unido: revocada la licencia de patrocinio de estudiantes internacionales de Buckinghamshire New University",
-    "de": "📰 Vereinigtes Königreich: Sponsorlizenz für internationale Studierende der Buckinghamshire New University widerrufen",
-    "it": "📰 Regno Unito: revocata la licenza di sponsor per studenti internazionali della Buckinghamshire New University",
-    "nl": "📰 VK: sponsorlicentie voor internationale studenten van Buckinghamshire New University ingetrokken",
-    "ru": "📰 Великобритания: у Buckinghamshire New University отозвана лицензия спонсора иностранных студентов"
-   },
-   "tab": "news",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=news",
-   "country": "GB",
-   "source": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
-   "category": "school",
-   "effective": "2026-12-03",
-   "fee_checked": null,
-   "card": null,
-   "facts": {
-    "summary": "Home Office mencabut izin sponsor pelajar internasional Buckinghamshire New University (diumumkan 3 Des 2026) karena tingkat kelulusan kursus hanya 73%, di bawah batas minimum 85%. Pelajar internasional yang sedang kuliah tidak harus langsung berhenti; banyak yang bisa menyelesaikan kursusnya, dan satuan tugas akan membantu yang lain pindah ke universitas lain di Inggris. Pelajar yang membutuhkan sponsor baru sebaiknya menghubungi universitasnya terlebih dahulu."
-   }
   }
  ]
 }

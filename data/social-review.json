@@ -3000,12 +3000,12 @@
    "verdict": "REVISI",
    "score": 4,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: halaman ECU 2027 ASEAN International Scholarship tidak bisa dibuka 28/12 (izin WebFetch tidak terjawab; halaman pencarian ECU robots_disallowed); halaman ECU North Asia (skema serupa) terbuka: potongan 20% tuition, dinilai otomatis.",
-    "Data beasiswa terverifikasi 27/11 (data/scholarships.json au-ecu-asean-international-2027) menyebut syarat paket pathway dengan mitra resmi ECU; artikel blog 28/12 tidak menyebut syarat ini - caption sudah diperhalus otomatis (3785080) menjadi 'program dan jalur pendaftaran yang memenuhi syarat'.",
-    "Poster: logo ada, teks rapi, tanpa rahasia bisnis/klaim jaminan; hashtag 3."
+    "SUMBER_TIDAK_TERBUKA: cek ulang 29/12 - WebFetch halaman ECU 2027 ASEAN International Scholarship ditolak (izin tidak terjawab, 'do not retry'); WebSearch allowed_domains ecu.edu.au hanya mengembalikan judul tanpa cuplikan; sumber-resmi/status.json tidak memuat ECU.",
+    "Caption sudah diperhalus 28/12 (3785080): 'program dan jalur pendaftaran yang memenuhi syarat'; syarat paket pathway mitra ECU (data/scholarships.json, terverifikasi 27/11) belum dapat dikonfirmasi ulang.",
+    "Poster/caption: logo ada, tanpa rahasia bisnis/klaim jaminan; 3 hashtag."
    ],
-   "fix": "Cek ulang halaman resmi ECU ASEAN di run berikutnya; bila syarat pathway masih berlaku, artikel blog perlu menyebutnya.",
-   "checked_at": "2026-12-28T06:45:00+07:00",
+   "fix": "Cek ulang halaman resmi ECU di run berikutnya; bila tetap tidak terbuka, minta pemilik screenshot/PDF halaman ECU ASEAN 2027.",
+   "checked_at": "2026-12-29T06:36:54+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },
@@ -3032,6 +3032,32 @@
    "checked_at": "2026-12-28T06:45:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+  },
+  "site:2026-12-29:site-07": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A/A2: tanpa angka; klaim 'banyak kampus jemput gratis' diberi syarat '*Syarat gratis berbeda tiap kampus' di poster & caption; teks poster cocok caption.",
+    "B/C/E: tanpa rahasia bisnis, tanpa klaim jaminan, tanpa nomor telepon; 3 hashtag; penutup Talented ada. D: logo terlihat, teks tidak terpotong.",
+    "F: skor 2 - promo fitur generik yang sama dengan site:2026-12-11:site-07 (skor 2); foto expo Pontianak kurang sesuai tema bandara."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-29T06:36:54+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
+  },
+  "mix:2026-12-29:tips": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A/A3: AUD 29.710 per tahun = angka bukti dana biaya hidup pelajar resmi (F2019L01366, kompilasi 10/05/2024), terakhir terbaca dari sumber resmi 17/12 dan dipantau 'tetap' di radar visa 28/12/2026; tidak ada perubahan 1 Juli 2026. Halaman immi student-500 (dicoba 29/12) hanya kerangka navigasi, last updated 4/12/2026.",
+    "Caption benar menyebut belum termasuk tuition, tiket & tanggungan; link resmi Home Affairs ada; poster cocok caption; logo terlihat, teks rapi, foto konten umum (A4 ok).",
+    "B/C/E: tanpa rahasia bisnis/klaim jaminan; 3 hashtag; penutup ada. F: skor 4 - spesifik & bermanfaat, topik tidak berulang dalam 7 hari."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-29T06:36:54+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
   }
  }
 }

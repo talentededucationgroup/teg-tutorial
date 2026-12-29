@@ -3000,12 +3000,12 @@
    "verdict": "REVISI",
    "score": 4,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: cek ulang 29/12 19.00 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED, izin tidak terjawab); sebelumnya 13:53 & 06:36 gagal; sumber-resmi/status.json tidak memuat ECU.",
+    "SUMBER_TIDAK_TERBUKA: cek ulang 30/12 06.45 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED); WebSearch allowed_domains ecu.edu.au hanya mengonfirmasi URL halaman masih ada (tanpa cuplikan isi 20%/ASEAN/otomatis); sumber-resmi/status.json tidak memuat ECU. Sebelumnya 29/12 06:36, 13:53, 19:00 gagal.",
     "Caption sudah diperhalus 28/12 (3785080): 'program dan jalur pendaftaran yang memenuhi syarat'; syarat paket pathway mitra ECU (data/scholarships.json, terverifikasi 27/11) belum dapat dikonfirmasi ulang.",
     "Poster/caption: logo ada, tanpa rahasia bisnis/klaim jaminan; 3 hashtag."
    ],
    "fix": "Cek ulang halaman resmi ECU di run berikutnya; bila tetap tidak terbuka, minta pemilik screenshot/PDF halaman ECU ASEAN 2027.",
-   "checked_at": "2026-12-29T19:00:00+07:00",
+   "checked_at": "2026-12-30T06:45:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },
@@ -3058,6 +3058,35 @@
    "checked_at": "2026-12-29T06:36:54+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  },
+  "trust:2026-12-30": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A: '4.697+ program / 170+ sekolah AU & NZ' dihitung otomatis scripts/trust_posts.py dari pricelist publik (tidak bisa dihitung ulang di run ini: pricelist.talentededucationgroup.com diblokir proxy 403); naik wajar dari 4.664+/168+ (09/12).",
+    "A4/D: foto poster = Central Lawn, Sapporo Campus, Hokkaido University (Jepang) - Wikimedia, ノボホショコロトソ, CC BY 4.0 (social/library/topic-school/4.jpg) di bawah judul '170+ SEKOLAH AUSTRALIA & NEW ZEALAND' -> menyesatkan; preseden REVISI trust:2026-12-09 (foto kampus AS). Foto dipilih skrip/pustaka foto, bukan file data -> di luar izin QA.",
+    "B/C/E: tanpa rahasia bisnis/klaim jaminan; logo ada; 3 hashtag; penutup ada; tanpa nomor telepon.",
+    "F: 3 - postingan kepercayaan, angka spesifik."
+   ],
+   "fix": "Ganti foto tema trust 'SEKOLAH AUSTRALIA & NEW ZEALAND' dengan foto kampus Australia/NZ (keluarkan foto Hokkaido/kampus non-AU-NZ dari social/library/topic-school untuk tema ini) lalu render ulang.",
+   "checked_at": "2026-12-30T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://commons.wikimedia.org/wiki/File:Central_Lawn_of_Sapporo_Campus,_Hokkaido_University_06.jpg"
+  },
+  "mix:2026-12-30:tips": {
+   "verdict": "REVISI",
+   "score": 3,
+   "reasons": [
+    "A/A3: NZD 20.000 per tahun / NZD 1.667 per bulan (<1 tahun) + dana tiket keluar NZ terpisah dari biaya hidup = cocok dengan sumber-resmi/snapshot/nz-student.txt (immigration.govt.nz/visas/fee-paying-student-visa/, dicek 29/12/2026 03:35 UTC, tidak berubah sejak 09/12). WebFetch langsung gagal (PROVENANCE_REQUIRED).",
+    "E: link 'Ketentuan resmi' di caption memakai alamat lama immigration.govt.nz/new-zealand-visas/visas/visa/student-visa (hardcode scripts/content_mix.py baris 48); alamat ini tidak muncul di indeks pencarian domain resmi - halaman resmi saat ini /visas/fee-paying-student-visa/ dan /process-to-apply/.../student-fund-requirements/. Risiko link mati; tidak bisa diperbaiki dari file data (scripts/ di luar izin QA). Ragu = REVISI.",
+    "A4/D: foto banner 'Study in Australia' (Career Day 2026) untuk konten NZ - masih diizinkan A4 (AU/NZ/umum); logo ada, teks poster = caption, tidak terpotong.",
+    "B/C: tanpa rahasia bisnis/klaim jaminan; 3 hashtag; penutup ada.",
+    "F: 3 - angka resmi spesifik, tapi topik bukti dana mirip 'Biaya Hidup Visa Australia' (29/12)."
+   ],
+   "fix": "Ganti src topik 'fees' NZ di scripts/content_mix.py menjadi https://www.immigration.govt.nz/visas/fee-paying-student-visa/ lalu render ulang; setelah itu bisa LOLOS 3.",
+   "checked_at": "2026-12-30T06:45:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
   }
  }
 }

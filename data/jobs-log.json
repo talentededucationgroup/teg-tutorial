@@ -1,6 +1,15 @@
 {
  "runs": [
   {
+   "time": "2026-12-29T11:16:14+07:00",
+   "result": "berhasil",
+   "published": 313,
+   "held": 1,
+   "failed": [],
+   "added": 71,
+   "removed": 76
+  },
+  {
    "time": "2026-12-29T03:51:51+07:00",
    "result": "berhasil",
    "published": 318,
@@ -845,24 +854,6 @@
    "failed": [],
    "added": 202,
    "removed": 209
-  },
-  {
-   "time": "2026-11-14T06:00:03+07:00",
-   "result": "berhasil",
-   "published": 281,
-   "held": 0,
-   "failed": [
-    {
-     "city": "Sydney",
-     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
-    },
-    {
-     "city": "Hobart",
-     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
-    }
-   ],
-   "added": 175,
-   "removed": 185
   }
  ]
 }

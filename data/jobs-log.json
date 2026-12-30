@@ -1,6 +1,15 @@
 {
  "runs": [
   {
+   "time": "2026-12-31T00:43:00+07:00",
+   "result": "berhasil",
+   "published": 376,
+   "held": 0,
+   "failed": [],
+   "added": 294,
+   "removed": 259
+  },
+  {
    "time": "2026-12-30T09:47:26+07:00",
    "result": "berhasil",
    "published": 341,
@@ -840,20 +849,6 @@
    "failed": [],
    "added": 124,
    "removed": 127
-  },
-  {
-   "time": "2026-11-15T17:57:38+07:00",
-   "result": "berhasil",
-   "published": 290,
-   "held": 0,
-   "failed": [
-    {
-     "city": "Berlin",
-     "error": "HTTP 503 <!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
-    }
-   ],
-   "added": 166,
-   "removed": 156
   }
  ]
 }

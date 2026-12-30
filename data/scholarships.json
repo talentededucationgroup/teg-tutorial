@@ -1,12 +1,12 @@
 {
- "version": "2026-12-28",
- "updated_at": "2026-12-28T06:23:00+07:00",
+ "version": "2026-12-31",
+ "updated_at": "2026-12-31T07:30:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 152,
  "counts": {
-  "Buka": 101,
-  "Tahunan - jadwal berikutnya belum diumumkan": 47,
-  "Segera dibuka": 4
+  "Buka": 97,
+  "Segera dibuka": 8,
+  "Tahunan - jadwal berikutnya belum diumumkan": 47
  },
  "ui": {
   "title": {
@@ -523,14 +523,14 @@
    "amount": "",
    "eligibility": "WNI; Magister IPK min. 3,00 dan usia maks. 35 th, Doktor IPK 3,25 dan usia maks. 40 th (kriteria Umum); ada kriteria Afirmasi (Papua, Daerah Afirmasi, Prasejahtera, Disabilitas) dengan syarat lebih ringan; LN Magister IELTS 6.5, Doktor IELTS 7.0 (Afirmasi IELTS 6.0).",
    "english_test": "Magister: IELTS 6.5 / TOEFL iBT 80 / PTE 58 / Duolingo 120; Doktor: IELTS 7.0 / TOEFL iBT 94 / PTE 65 (Afirmasi: IELTS 6.0 / iBT 61 / PTE 50)",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
-   "intake": "",
-   "url": "https://lpdp-belakang.kemenkeu.go.id/storage/programs/files/dcvSCKIBS9X6A0kL9Ra36hKPrlSaG4eEyeyTa96r.pdf",
-   "source_checked": "2026-11-23",
+   "status": "Segera dibuka",
+   "open_date": "2027-01-06",
+   "deadline": "2027-02-01",
+   "intake": "Paling cepat Jun/Jul 2027",
+   "url": "https://lpdp.kemenkeu.go.id/informasi/berita/pendaftaran-beasiswa-tahap-1-tahun-2027-mulai-6-januari-2027-hadirkan-54-perguruan-tinggi-dalam-negeri-dan-30-kampus-top",
+   "source_checked": "2026-12-31",
    "partner": false,
-   "notes": "Tahap 2 2026 ditutup (pendaftaran 30 Jun-31 Jul 2026; seleksi substansi 14 Okt-20 Nov 2026, pengumuman 30 Nov 2026; kuliah paling cepat Jan 2027). Jadwal tahap 1 2027 belum diumumkan di sumber resmi yang dapat diakses. Pemegang LoA unconditional dikecualikan dari syarat sertifikat bahasa Inggris. Situs utama lpdp.kemenkeu.go.id tidak dapat diakses saat pengecekan; data diverifikasi dari buku panduan resmi LPDP.",
+   "notes": "Tahap 1 2027: pendaftaran 6 Jan-1 Feb 2027 (siaran pers resmi LPDP 28/12/2026). Kuota min. 80% untuk STEM; Talenta Riset & Inovasi digabung ke skema STEM (wajib rekomendasi BRIN, usia Doktor maks. 40 th). Doktor dengan LoA unconditional dibebaskan dari syarat IPK minimum di beberapa skema; min. 25% kuota untuk kelompok afirmasi. Pengumuman hasil substansi: 25 Mei 2027 (dengan LoA, kuliah paling cepat Jun 2027) / 23 Jun 2027 (tanpa LoA, paling cepat Jul 2027). Syarat rinci mengikuti booklet resmi Tahap 1 2027 (data syarat di atas dari booklet 2026).",
    "i18n": {
     "en": {
      "name": "LPDP STEM Strategic Industries Scholarship (Master's & Doctorate)",
@@ -540,7 +540,8 @@
      "coverage": "Full scheme: application fees, tuition, books, thesis/dissertation research, transport, visa, health insurance, arrival allowance, monthly living allowance; partial schemes also available (General and civil servant/military/police criteria)",
      "eligibility": "Indonesian citizens; Master's GPA min. 3.00 and max. age 35, Doctorate GPA 3.25 and max. age 40 (General criteria); Affirmative criteria (Papua, affirmative regions, low-income, disability) with lighter requirements; overseas Master's IELTS 6.5, Doctorate IELTS 7.0 (Affirmative IELTS 6.0).",
      "english_test": "Master's: IELTS 6.5 / TOEFL iBT 80 / PTE 58 / Duolingo 120; Doctorate: IELTS 7.0 / TOEFL iBT 94 / PTE 65 (Affirmative: IELTS 6.0 / iBT 61 / PTE 50)",
-     "notes": "2026 Round 2 is closed (registration 30 Jun-31 Jul 2026; substantive selection 14 Oct-20 Nov 2026, announcement 30 Nov 2026; studies start January 2027 at the earliest). The 2027 Round 1 schedule has not been announced in accessible official sources. Holders of an unconditional LoA are exempt from the English certificate requirement. The main site lpdp.kemenkeu.go.id could not be accessed at the time of checking; data verified from the official LPDP guidebook."
+     "notes": "Stage 1 2027: registration 6 Jan-1 Feb 2027 (official LPDP press release, 28/12/2026). At least 80% of places for STEM; Talenta Riset & Inovasi has been merged into the STEM scheme (BRIN recommendation letter required, max. doctoral age 40). Doctoral applicants with an unconditional LoA are exempt from the minimum GPA in several schemes; at least 25% of places for affirmative groups. Substantive selection results: 25 May 2027 (with LoA, study from June 2027 at the earliest) / 23 June 2027 (without LoA, from July 2027 at the earliest). Detailed requirements follow the official Stage 1 2027 booklet (requirements above are from the 2026 booklet).",
+     "intake": "Jun/Jul 2027 at the earliest"
     }
    }
   },
@@ -560,14 +561,14 @@
    "amount": "",
    "eligibility": "WNI kriteria Umum, CPNS/PNS/TNI/POLRI, atau Afirmasi (Papua, Daerah Afirmasi, Prasejahtera, Disabilitas); LN Magister IELTS 6.5, Doktor IELTS 7.0 (Afirmasi IELTS 6.0); Putra-Putri Papua tidak wajib sertifikat bahasa Inggris.",
    "english_test": "Magister: IELTS 6.5 / TOEFL iBT 80 / PTE 58; Doktor: IELTS 7.0 / TOEFL iBT 94 / PTE 65 (Afirmasi: IELTS 6.0 / iBT 61 / PTE 50)",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
-   "intake": "",
-   "url": "https://lpdp-belakang.kemenkeu.go.id/storage/programs/files/5b3blkreyD7WlTTsCmM07JPFbCnKHYF7l6tcWrzi.pdf",
-   "source_checked": "2026-11-23",
+   "status": "Segera dibuka",
+   "open_date": "2027-01-06",
+   "deadline": "2027-02-01",
+   "intake": "Paling cepat Jun/Jul 2027",
+   "url": "https://lpdp.kemenkeu.go.id/informasi/berita/pendaftaran-beasiswa-tahap-1-tahun-2027-mulai-6-januari-2027-hadirkan-54-perguruan-tinggi-dalam-negeri-dan-30-kampus-top",
+   "source_checked": "2026-12-31",
    "partner": false,
-   "notes": "Periode 2026 tahap 2 (pendaftaran 30 Jun-31 Jul 2026) sudah ditutup; seleksi substansi 14 Okt-20 Nov 2026, pengumuman 30 Nov 2026. Jadwal 2027 belum diumumkan di sumber resmi yang dapat diakses. Situs utama lpdp.kemenkeu.go.id tidak dapat diakses saat pengecekan; data dari buku panduan resmi LPDP.",
+   "notes": "Tahap 1 2027: pendaftaran 6 Jan-1 Feb 2027 (siaran pers resmi LPDP 28/12/2026). Kuota SHARE maks. 20% dari total; min. 25% kuota untuk kelompok afirmasi. Pengumuman hasil substansi: 25 Mei 2027 (dengan LoA, kuliah paling cepat Jun 2027) / 23 Jun 2027 (tanpa LoA, paling cepat Jul 2027). Syarat rinci mengikuti booklet resmi Tahap 1 2027 (data syarat di atas dari booklet 2026).",
    "i18n": {
     "en": {
      "name": "LPDP SHARE Scholarship (Social, Humanities, Art for People, Religious Study, Education)",
@@ -577,7 +578,8 @@
      "coverage": "Full scheme: education funds (application, tuition, books, research) and support funds (transport, visa, insurance, living allowance); partial scheme for General and civil servant/military/police criteria",
      "eligibility": "Indonesian citizens under General, civil servant/military/police, or Affirmative criteria (Papua, affirmative regions, low-income, disability); overseas Master's IELTS 6.5, Doctorate IELTS 7.0 (Affirmative IELTS 6.0); Papuan applicants do not need an English certificate.",
      "english_test": "Master's: IELTS 6.5 / TOEFL iBT 80 / PTE 58; Doctorate: IELTS 7.0 / TOEFL iBT 94 / PTE 65 (Affirmative: IELTS 6.0 / iBT 61 / PTE 50)",
-     "notes": "The 2026 Round 2 period (registration 30 Jun-31 Jul 2026) is closed; substantive selection 14 Oct-20 Nov 2026, announcement 30 Nov 2026. The 2027 schedule has not been announced in accessible official sources. The main site lpdp.kemenkeu.go.id could not be accessed at the time of checking; data from the official LPDP guidebook."
+     "notes": "Stage 1 2027: registration 6 Jan-1 Feb 2027 (official LPDP press release, 28/12/2026). SHARE capped at 20% of all places; at least 25% of places for affirmative groups. Substantive selection results: 25 May 2027 (with LoA, study from June 2027 at the earliest) / 23 June 2027 (without LoA, from July 2027 at the earliest). Detailed requirements follow the official Stage 1 2027 booklet (requirements above are from the 2026 booklet).",
+     "intake": "Jun/Jul 2027 at the earliest"
     }
    }
   },
@@ -597,14 +599,14 @@
    "amount": "",
    "eligibility": "WNI yang sudah memegang LoA (wajib untuk Magister) dari daftar Universitas Unggulan LPDP; Doktor tanpa LoA wajib IELTS 7.0 / TOEFL iBT 94 / PTE 65.",
    "english_test": "Magister: tidak disyaratkan; Doktor dengan LoA: tanpa minimum; Doktor tanpa LoA: IELTS 7.0 / TOEFL iBT 94 / PTE 65",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
-   "intake": "",
-   "url": "https://lpdp-belakang.kemenkeu.go.id/storage/programs/files/FNS968McQZPkuDB44CkKn5mPQnWBf8XfnpbVpJeq.pdf",
-   "source_checked": "2026-11-23",
+   "status": "Segera dibuka",
+   "open_date": "2027-01-06",
+   "deadline": "2027-02-01",
+   "intake": "Jan/Apr/Sep 2027 (PTUD); paling cepat Jun/Jul 2027",
+   "url": "https://lpdp.kemenkeu.go.id/informasi/berita/pendaftaran-beasiswa-tahap-1-tahun-2027-mulai-6-januari-2027-hadirkan-54-perguruan-tinggi-dalam-negeri-dan-30-kampus-top",
+   "source_checked": "2026-12-31",
    "partner": false,
-   "notes": "Putaran 2026 (pendaftaran 6-27 Mar 2026, kuliah paling cepat Jul 2026) sudah ditutup. Jadwal putaran berikutnya belum diumumkan. Magister: tidak ada syarat sertifikat bahasa Inggris (wajib LoA). Daftar universitas unggulan mencakup kampus top di AS, Inggris, Jerman, Jepang, Singapura, dll.",
+   "notes": "Tahap 1 2027: pendaftaran 6 Jan-1 Feb 2027 (siaran pers resmi LPDP 28/12/2026). Tahap 1 2027 membuka skema Akselerasi Magister (3+1+1, kini dengan co-funding) dan Perguruan Tinggi Utama Dunia (PTUD: 30 kampus dunia untuk semua bidang, mis. NUS, Tsinghua, IE University, UNSW, UST Korea, University of Dundee, Chongqing University; wajib LoA unconditional; intake Jan/Apr/Sep 2027). Pengumuman hasil substansi: 25 Mei 2027 (dengan LoA, kuliah paling cepat Jun 2027) / 23 Jun 2027 (tanpa LoA, paling cepat Jul 2027). Syarat rinci mengikuti booklet resmi Tahap 1 2027 (data syarat di atas dari booklet 2026).",
    "i18n": {
     "en": {
      "name": "LPDP Acceleration Scholarship at Leading Universities",
@@ -614,7 +616,8 @@
      "coverage": "Application, tuition, books, research, international seminars & publications, transport, visa, insurance, arrival allowance, living allowance, family allowance (doctorate)",
      "eligibility": "Indonesian citizens holding an LoA (required for Master's) from LPDP's list of leading universities; Doctorate applicants without an LoA need IELTS 7.0 / TOEFL iBT 94 / PTE 65.",
      "english_test": "Master's: not required; Doctorate with LoA: no minimum; Doctorate without LoA: IELTS 7.0 / TOEFL iBT 94 / PTE 65",
-     "notes": "The 2026 round (registration 6-27 Mar 2026, studies from July 2026 at the earliest) is closed. The next round has not been announced. Master's: no English certificate required (LoA mandatory). The list of top universities includes leading campuses in the US, UK, Germany, Japan, Singapore and others."
+     "notes": "Stage 1 2027: registration 6 Jan-1 Feb 2027 (official LPDP press release, 28/12/2026). Stage 1 2027 opens the Akselerasi Magister scheme (3+1+1, now with co-funding) and Perguruan Tinggi Utama Dunia (PTUD: 30 world universities for all fields, e.g. NUS, Tsinghua, IE University, UNSW, UST Korea, University of Dundee, Chongqing University; unconditional LoA required; intakes Jan/Apr/Sep 2027). Substantive selection results: 25 May 2027 (with LoA, study from June 2027 at the earliest) / 23 June 2027 (without LoA, from July 2027 at the earliest). Detailed requirements follow the official Stage 1 2027 booklet (requirements above are from the 2026 booklet).",
+     "intake": "Jan/Apr/Sep 2027 (PTUD); Jun/Jul 2027 at the earliest"
     }
    }
   },
@@ -669,14 +672,14 @@
    "amount": "",
    "eligibility": "WNI lulusan S2 (atau D4/S1 langsung doktor dengan LoA unconditional) untuk program doctor by research; LN IELTS 7.0 / TOEFL iBT 94 / PTE 65.",
    "english_test": "IELTS 7.0 / TOEFL iBT 94 / PTE 65",
-   "status": "Tahunan - jadwal berikutnya belum diumumkan",
-   "open_date": "",
-   "deadline": "",
-   "intake": "",
-   "url": "https://lpdp-belakang.kemenkeu.go.id/storage/programs/files/Dy2k6jIRTFrSmJ77EE70wpDyvYqYUnjLP0Uj4HCY.pdf",
-   "source_checked": "2026-11-23",
+   "status": "Segera dibuka",
+   "open_date": "2027-01-06",
+   "deadline": "2027-02-01",
+   "intake": "Paling cepat Jun/Jul 2027",
+   "url": "https://lpdp.kemenkeu.go.id/informasi/berita/pendaftaran-beasiswa-tahap-1-tahun-2027-mulai-6-januari-2027-hadirkan-54-perguruan-tinggi-dalam-negeri-dan-30-kampus-top",
+   "source_checked": "2026-12-31",
    "partner": false,
-   "notes": "Putaran 2026 (pendaftaran 6-27 Mar 2026, pengumuman akhir 22 Jun 2026) sudah ditutup. Terbuka untuk PNS, tidak untuk CPNS/TNI/POLRI; usia maks. 40 th (Umum) / 42 th (PNS). Daftar 2026: 94 program dalam negeri dan 19 program luar negeri (Inggris, Australia, Rusia, Prancis, Belanda). Jadwal berikutnya belum diumumkan.",
+   "notes": "Tahap 1 2027: pendaftaran 6 Jan-1 Feb 2027 (siaran pers resmi LPDP 28/12/2026). Doctor by Research ditambah 39 program dalam negeri dan 1 program luar negeri; Talenta Riset & Inovasi digabung ke skema STEM (wajib rekomendasi BRIN, usia Doktor maks. 40 th); batas usia 47 th untuk PNS peneliti/perekayasa yang juga dosen ber-NIDN. Pengumuman hasil substansi: 25 Mei 2027 (dengan LoA, kuliah paling cepat Jun 2027) / 23 Jun 2027 (tanpa LoA, paling cepat Jul 2027). Syarat rinci mengikuti booklet resmi Tahap 1 2027 (data syarat di atas dari booklet 2026).",
    "i18n": {
     "en": {
      "name": "BRIN National Research & Innovation Talent Doctoral Scholarship - Doctor by Research",
@@ -686,7 +689,8 @@
      "coverage": "Application, tuition, international seminars & publications, transport (overseas), visa, health insurance, emergency fund",
      "eligibility": "Indonesian citizens with a Master's (or D4/Bachelor's going straight to doctorate with an unconditional LoA) for a doctor-by-research programme; overseas IELTS 7.0 / TOEFL iBT 94 / PTE 65.",
      "english_test": "IELTS 7.0 / TOEFL iBT 94 / PTE 65",
-     "notes": "The 2026 round (registration 6-27 Mar 2026, final announcement 22 Jun 2026) is closed. Open to civil servants (PNS), not to CPNS/TNI/POLRI; maximum age 40 (General) / 42 (PNS). 2026 list: 94 domestic and 19 overseas programs (UK, Australia, Russia, France, Netherlands). The next schedule has not been announced."
+     "notes": "Stage 1 2027: registration 6 Jan-1 Feb 2027 (official LPDP press release, 28/12/2026). Doctor by Research adds 39 domestic programs and 1 overseas program; Talenta Riset & Inovasi has been merged into the STEM scheme (BRIN recommendation letter required, max. doctoral age 40); age limit 47 for civil-servant researchers/engineers who are also lecturers with an NIDN. Substantive selection results: 25 May 2027 (with LoA, study from June 2027 at the earliest) / 23 June 2027 (without LoA, from July 2027 at the earliest). Detailed requirements follow the official Stage 1 2027 booklet (requirements above are from the 2026 booklet).",
+     "intake": "Jun/Jul 2027 at the earliest"
     }
    }
   },
@@ -2166,14 +2170,14 @@
    "amount": "Potongan tuition 30% (hingga AUD 16.080)",
    "eligibility": "Pendaftar offshore dengan rekam akademik kuat untuk program Bachelor; terbatas 100 pendaftar pertama intake 2027.",
    "english_test": "",
-   "status": "Buka",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "",
    "intake": "2027",
    "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
-   "source_checked": "2026-12-21",
+   "source_checked": "2026-12-31",
    "partner": true,
-   "notes": "Harus mendaftar dan menerima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026). Kuota 100 pendaftar pertama intake 2027.",
+   "notes": "Harus mendaftar dan menerima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026). Kuota 100 pendaftar pertama intake 2027. Putaran intake 2027 ditutup 30/12/2026; putaran berikutnya belum diumumkan.",
    "i18n": {
     "en": {
      "name": "AIH Australian Next Gen Award (30%)",
@@ -2184,7 +2188,7 @@
      "amount": "30% tuition reduction (up to AUD 16,080)",
      "eligibility": "Offshore applicants with a strong academic record for Bachelor programmes; limited to the first 100 applicants for the 2027 intake.",
      "intake": "2027",
-     "notes": "You must apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026). Limited to the first 100 applicants for 2027 intakes."
+     "notes": "You must apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026). Limited to the first 100 applicants for 2027 intakes. The 2027-intake round closed on 30 December 2026; the next round has not been announced."
     }
    }
   },
@@ -2203,14 +2207,14 @@
    "amount": "Potongan tuition 15%",
    "eligibility": "Mahasiswa internasional yang mendaftar dari luar negeri untuk program pascasarjana, mulai 2026/2027.",
    "english_test": "",
-   "status": "Buka",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "",
    "intake": "2027",
    "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
-   "source_checked": "2026-12-21",
+   "source_checked": "2026-12-31",
    "partner": true,
-   "notes": "Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026).",
+   "notes": "Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH '2026 Scholarships and Bursaries', dicek 21/12/2026). Putaran intake 2027 ditutup 30/12/2026; putaran berikutnya belum diumumkan.",
    "i18n": {
     "en": {
      "name": "AIH Global Access Award (15%)",
@@ -2221,7 +2225,7 @@
      "amount": "15% tuition reduction",
      "eligibility": "International students applying from overseas for postgraduate programmes, starting in 2026/2027.",
      "intake": "2027",
-     "notes": "Apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026)."
+     "notes": "Apply and accept an offer before 31 December 2026 (official AIH page '2026 Scholarships and Bursaries', checked 21/12/2026). The 2027-intake round closed on 30 December 2026; the next round has not been announced."
     }
    }
   },
@@ -2241,14 +2245,14 @@
    "amount": "Potongan tuition 20%",
    "eligibility": "Mahasiswa internasional onshore (sudah di Australia) jenjang S1/S2 yang mulai 2026/2027.",
    "english_test": "",
-   "status": "Buka",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "",
    "intake": "2027",
    "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
-   "source_checked": "2026-12-21",
+   "source_checked": "2026-12-31",
    "partner": true,
-   "notes": "Untuk WNI yang sudah berada di Australia. Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH, dicek 21/12/2026).",
+   "notes": "Untuk WNI yang sudah berada di Australia. Daftar dan terima offer sebelum 31 Desember 2026 (halaman resmi AIH, dicek 21/12/2026). Putaran intake 2027 ditutup 30/12/2026; putaran berikutnya belum diumumkan.",
    "i18n": {
     "en": {
      "name": "AIH International Support Bursary (20%, students already in Australia)",
@@ -2259,7 +2263,7 @@
      "amount": "20% tuition reduction",
      "eligibility": "Onshore international students (already in Australia) at Bachelor's/Master's level starting in 2026/2027.",
      "intake": "2027",
-     "notes": "For Indonesians already in Australia. Apply and accept an offer before 31 December 2026 (official AIH page, checked 21/12/2026)."
+     "notes": "For Indonesians already in Australia. Apply and accept an offer before 31 December 2026 (official AIH page, checked 21/12/2026). The 2027-intake round closed on 30 December 2026; the next round has not been announced."
     }
    }
   },
@@ -2278,14 +2282,14 @@
    "amount": "Potongan tuition 30% (hingga AUD 21.600)",
    "eligibility": "Mahasiswa internasional program Master of Research (ICT); terbatas 100 pendaftar pertama.",
    "english_test": "",
-   "status": "Buka",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
    "open_date": "",
-   "deadline": "2026-12-30",
+   "deadline": "",
    "intake": "2027",
    "url": "https://explore.aih.edu.au/2026-scholarships-and-bursaries",
-   "source_checked": "2026-12-21",
+   "source_checked": "2026-12-31",
    "partner": true,
-   "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Dikonfirmasi ulang dari materi resmi AIH (Partner Insights Day, 04/12/2026). Halaman resmi AIH hanya menyebut Master of Research (ICT) (dicek 05/12/2026).",
+   "notes": "Daftar dan terima offer sebelum 31 Desember 2026. Dikonfirmasi ulang dari materi resmi AIH (Partner Insights Day, 04/12/2026). Halaman resmi AIH hanya menyebut Master of Research (ICT) (dicek 05/12/2026). Putaran intake 2027 ditutup 30/12/2026; putaran berikutnya belum diumumkan.",
    "i18n": {
     "en": {
      "name": "AIH Future Innovator Scholarship (30%)",
@@ -2296,7 +2300,7 @@
      "amount": "30% tuition reduction (up to AUD 21,600)",
      "eligibility": "International students in the Master of Research (ICT); limited to the first 100 applicants.",
      "intake": "2027",
-     "notes": "Apply and accept an offer before 31 December 2026. Re-confirmed from official AIH materials (Partner Insights Day, 04/12/2026)."
+     "notes": "Apply and accept an offer before 31 December 2026. Re-confirmed from official AIH materials (Partner Insights Day, 04/12/2026). The 2027-intake round closed on 30 December 2026; the next round has not been announced."
     },
     "th": {
      "name": "AIH Future Innovator Scholarship (30%)",
@@ -2304,7 +2308,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "นักศึกษานานาชาติในหลักสูตร Master of Research (ICT); จำกัด 100 ผู้สมัครแรก",
-     "notes": "สมัครและตอบรับ offer ก่อน 31 ธันวาคม 2026 ยืนยันอีกครั้งจากเอกสารทางการของ AIH (04/12/2026)",
+     "notes": "สมัครและตอบรับ offer ก่อน 31 ธันวาคม 2026 ยืนยันอีกครั้งจากเอกสารทางการของ AIH (04/12/2026) รอบรับสมัครสำหรับปี 2027 ปิดแล้วเมื่อวันที่ 30 ธันวาคม 2026 ยังไม่มีการประกาศรอบถัดไป",
      "coverage": "ลดค่าเล่าเรียนทุกปีการศึกษา",
      "amount": "ลดค่าเล่าเรียน 30% (สูงสุด AUD 21,600)",
      "intake": "2027"
@@ -2315,7 +2319,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Sinh viên quốc tế học Master of Research (ICT); giới hạn 100 người nộp hồ sơ đầu tiên.",
-     "notes": "Nộp hồ sơ và chấp nhận offer trước 31/12/2026. Đã xác nhận lại từ tài liệu chính thức của AIH (04/12/2026).",
+     "notes": "Nộp hồ sơ và chấp nhận offer trước 31/12/2026. Đã xác nhận lại từ tài liệu chính thức của AIH (04/12/2026). Đợt xét tuyển cho kỳ nhập học 2027 đã đóng ngày 30/12/2026; đợt tiếp theo chưa được công bố.",
      "coverage": "Giảm học phí mỗi năm học",
      "amount": "Giảm 30% học phí (tối đa AUD 21,600)",
      "intake": "2027"
@@ -2326,7 +2330,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "就读 Master of Research (ICT) 的国际学生；限前 100 名申请者。",
-     "notes": "须在 2026 年 12 月 31 日前申请并接受 offer。已根据 AIH 官方资料再次确认（2026/12/04）。",
+     "notes": "须在 2026 年 12 月 31 日前申请并接受 offer。已根据 AIH 官方资料再次确认（2026/12/04）。 2027年入学批次已于2026年12月30日截止；下一轮尚未公布。",
      "coverage": "每个学年减免学费",
      "amount": "学费减免 30%（最高 AUD 21,600）",
      "intake": "2027"
@@ -2337,7 +2341,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Master of Research (ICT) の留学生。先着100名まで。",
-     "notes": "2026年12月31日までに出願しオファーを受諾してください。AIH公式資料で再確認済み（2026/12/04）。",
+     "notes": "2026年12月31日までに出願しオファーを受諾してください。AIH公式資料で再確認済み（2026/12/04）。 2027年入学向けの募集は2026年12月30日に締め切られました。次回の募集は未発表です。",
      "coverage": "在学中の毎年、授業料を減額",
      "amount": "授業料30%減額（最大 AUD 21,600）",
      "intake": "2027"
@@ -2348,7 +2352,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Master of Research (ICT) 과정 유학생; 선착순 100명 한정.",
-     "notes": "2026년 12월 31일 전에 지원하고 offer를 수락해야 합니다. AIH 공식 자료로 재확인(2026/12/04).",
+     "notes": "2026년 12월 31일 전에 지원하고 offer를 수락해야 합니다. AIH 공식 자료로 재확인(2026/12/04). 2027년 입학 모집은 2026년 12월 30일에 마감되었으며, 다음 모집 일정은 아직 발표되지 않았습니다.",
      "coverage": "재학 기간 매년 학비 감면",
      "amount": "학비 30% 감면(최대 AUD 21,600)",
      "intake": "2027"
@@ -2359,7 +2363,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "និស្សិតអន្តរជាតិក្នុងកម្មវិធី Master of Research (ICT); កំណត់ត្រឹមអ្នកដាក់ពាក្យ 100 នាក់ដំបូង។",
-     "notes": "ដាក់ពាក្យ និងទទួល offer មុន 31 ធ្នូ 2026។ បានបញ្ជាក់ម្ដងទៀតពីឯកសារផ្លូវការ AIH (04/12/2026)។",
+     "notes": "ដាក់ពាក្យ និងទទួល offer មុន 31 ធ្នូ 2026។ បានបញ្ជាក់ម្ដងទៀតពីឯកសារផ្លូវការ AIH (04/12/2026)។ ជុំសម្រាប់ការចូលរៀនឆ្នាំ 2027 បានបិទនៅថ្ងៃទី 30 ខែធ្នូ ឆ្នាំ 2026; ជុំបន្ទាប់មិនទាន់ប្រកាសនៅឡើយទេ។",
      "coverage": "កាត់បន្ថយថ្លៃសិក្សារៀងរាល់ឆ្នាំសិក្សា",
      "amount": "កាត់បន្ថយថ្លៃសិក្សា 30% (រហូតដល់ AUD 21,600)",
      "intake": "2027"
@@ -2370,7 +2374,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Étudiants internationaux en Master of Research (ICT) ; limité aux 100 premiers candidats.",
-     "notes": "Postuler et accepter une offre avant le 31 décembre 2026. Reconfirmé à partir des documents officiels d'AIH (04/12/2026).",
+     "notes": "Postuler et accepter une offre avant le 31 décembre 2026. Reconfirmé à partir des documents officiels d'AIH (04/12/2026). La session pour la rentrée 2027 a fermé le 30 décembre 2026 ; la prochaine session n'a pas encore été annoncée.",
      "coverage": "Réduction des frais de scolarité chaque année d'études",
      "amount": "Réduction de 30 % des frais de scolarité (jusqu'à 21 600 AUD)",
      "intake": "2027"
@@ -2381,7 +2385,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Estudantes internacionais do Master of Research (ICT); limitado aos 100 primeiros candidatos.",
-     "notes": "Inscreva-se e aceite a offer antes de 31 de dezembro de 2026. Reconfirmado a partir de materiais oficiais da AIH (04/12/2026).",
+     "notes": "Inscreva-se e aceite a offer antes de 31 de dezembro de 2026. Reconfirmado a partir de materiais oficiais da AIH (04/12/2026). A rodada para o ingresso em 2027 foi encerrada em 30 de dezembro de 2026; a próxima rodada ainda não foi anunciada.",
      "coverage": "Redução da mensalidade em cada ano de estudo",
      "amount": "Redução de 30% na mensalidade (até AUD 21.600)",
      "intake": "2027"
@@ -2392,7 +2396,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Estudiantes internacionales del Master of Research (ICT); limitado a los primeros 100 solicitantes.",
-     "notes": "Solicita y acepta la offer antes del 31 de diciembre de 2026. Reconfirmado con materiales oficiales de AIH (04/12/2026).",
+     "notes": "Solicita y acepta la offer antes del 31 de diciembre de 2026. Reconfirmado con materiales oficiales de AIH (04/12/2026). La convocatoria para el ingreso 2027 cerró el 30 de diciembre de 2026; la próxima convocatoria aún no se ha anunciado.",
      "coverage": "Reducción de matrícula cada año de estudio",
      "amount": "Reducción del 30 % de la matrícula (hasta AUD 21.600)",
      "intake": "2027"
@@ -2403,7 +2407,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Internationale Studierende im Master of Research (ICT); begrenzt auf die ersten 100 Bewerber.",
-     "notes": "Bewerbung und Annahme des Angebots vor dem 31. Dezember 2026. Anhand offizieller AIH-Unterlagen erneut bestätigt (04.12.2026).",
+     "notes": "Bewerbung und Annahme des Angebots vor dem 31. Dezember 2026. Anhand offizieller AIH-Unterlagen erneut bestätigt (04.12.2026). Die Runde für den Studienbeginn 2027 endete am 30. Dezember 2026; die nächste Runde wurde noch nicht angekündigt.",
      "coverage": "Studiengebührenermäßigung in jedem Studienjahr",
      "amount": "30 % Ermäßigung der Studiengebühren (bis zu 21.600 AUD)",
      "intake": "2027"
@@ -2414,7 +2418,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Studenti internazionali del Master of Research (ICT); limitato ai primi 100 candidati.",
-     "notes": "Candidarsi e accettare l'offerta entro il 31 dicembre 2026. Riconfermato dai materiali ufficiali AIH (04/12/2026).",
+     "notes": "Candidarsi e accettare l'offerta entro il 31 dicembre 2026. Riconfermato dai materiali ufficiali AIH (04/12/2026). Il bando per l'ingresso 2027 si è chiuso il 30 dicembre 2026; il prossimo bando non è ancora stato annunciato.",
      "coverage": "Riduzione delle tasse ogni anno di studio",
      "amount": "Riduzione del 30% delle tasse (fino a 21.600 AUD)",
      "intake": "2027"
@@ -2425,7 +2429,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Internationale studenten in de Master of Research (ICT); beperkt tot de eerste 100 aanvragers.",
-     "notes": "Aanmelden en het aanbod accepteren vóór 31 december 2026. Opnieuw bevestigd via officieel AIH-materiaal (04-12-2026).",
+     "notes": "Aanmelden en het aanbod accepteren vóór 31 december 2026. Opnieuw bevestigd via officieel AIH-materiaal (04-12-2026). De ronde voor instroom 2027 sloot op 30 december 2026; de volgende ronde is nog niet aangekondigd.",
      "coverage": "Korting op collegegeld elk studiejaar",
      "amount": "30% korting op collegegeld (tot AUD 21.600)",
      "intake": "2027"
@@ -2436,7 +2440,7 @@
      "country": "Australia",
      "fields": "Master of Research (ICT)",
      "eligibility": "Иностранные студенты программы Master of Research (ICT); только первые 100 заявителей.",
-     "notes": "Подайте заявку и примите offer до 31 декабря 2026 г. Повторно подтверждено по официальным материалам AIH (04.12.2026).",
+     "notes": "Подайте заявку и примите offer до 31 декабря 2026 г. Повторно подтверждено по официальным материалам AIH (04.12.2026). Приём на 2027 год закрылся 30 декабря 2026 года; следующий раунд пока не объявлен.",
      "coverage": "Скидка на обучение каждый год учебы",
      "amount": "Скидка 30% на обучение (до AUD 21 600)",
      "intake": "2027"

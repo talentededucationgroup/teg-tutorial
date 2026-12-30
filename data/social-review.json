@@ -3101,6 +3101,20 @@
    "checked_at": "2026-12-31T06:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": null
+  },
+  "post:2026-w53-2": {
+   "verdict": "LOLOS",
+   "score": 4,
+   "reasons": [
+    "A: unitec.ac.nz Bachelor of Business (Management) & Bachelor of Computing Systems (dibuka 31/12/2026): international fee NZD 27.207,20 per ±120 kredit (incl. GST), 3 tahun/360 kredit, intake Februari atau Juli 2027 -> NZD 13.604/semester = ÷2, berlabel 'sekitar', cara hitung di footnote. Halaman international-fees sendiri tidak terbuka (PROVENANCE_REQUIRED).",
+    "Diperbaiki otomatis (commit 802d675): klaim 'dan Student Services Fee' dihapus dari caption (tidak tercantum di halaman resmi); caption baru sudah ada di social-feed.xml (7c47670).",
+    "A2/A4/D: poster = caption (NZD 13.604/semester, Accounting·Business·Computing, Auckland, intake Feb/Jul 2027); foto stand Talented berbanner 'Study in Australia' - boleh untuk konten NZ; logo jelas, teks tidak terpotong.",
+    "B/C/E: tanpa rahasia bisnis/jaminan; link resmi, penutup Talented, 3 hashtag, tanpa nomor telepon. F: 4 - biaya resmi 2027 spesifik."
+   ],
+   "fix": "",
+   "checked_at": "2026-12-31T07:08:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "https://www.unitec.ac.nz/career-and-study-options/business/management/bachelor-of-business-management/"
   }
  }
 }

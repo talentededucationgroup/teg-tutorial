@@ -3000,12 +3000,12 @@
    "verdict": "REVISI",
    "score": 4,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: cek ulang 30/12 19.00 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED, izin tidak terjawab). Sebelumnya 29/12 06:36, 13:53, 19:00 dan 30/12 06:45, 14:00 gagal.",
+    "SUMBER_TIDAK_TERBUKA: cek ulang 31/12 06.55 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED); WebSearch domain ecu.edu.au hanya menemukan judul halaman tanpa cuplikan isi. Sebelumnya 29/12 (3x) dan 30/12 (3x) gagal.",
     "Caption sudah diperhalus 28/12 (3785080): 'program dan jalur pendaftaran yang memenuhi syarat'; syarat paket pathway mitra ECU (data/scholarships.json, terverifikasi 27/11) belum dapat dikonfirmasi ulang.",
     "Poster/caption: logo ada, tanpa rahasia bisnis/klaim jaminan; 3 hashtag."
    ],
    "fix": "Cek ulang halaman resmi ECU di run berikutnya; bila tetap tidak terbuka, minta pemilik screenshot/PDF halaman ECU ASEAN 2027.",
-   "checked_at": "2026-12-30T19:10:00+07:00",
+   "checked_at": "2026-12-31T06:58:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },
@@ -3087,6 +3087,20 @@
    "checked_at": "2026-12-30T06:45:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  "mix:2026-12-31:kami": {
+   "verdict": "LOLOS",
+   "score": 2,
+   "reasons": [
+    "A/B/C: fitur yang disebut (pricelist, app gratis, beasiswa, berita visa, lowongan & akomodasi, mock test) sesuai situs; tanpa rahasia bisnis/jaminan; 'GRATIS' sesuai fitur publik.",
+    "D: logo Talented jelas, teks tidak terpotong; foto ruang acara buram/kurang tajam.",
+    "E: link resmi, 3 hashtag, penutup ada, tanpa nomor telepon.",
+    "F: 2 - promo fitur generik mingguan, topik sama tayang 27/12 (4 hari lalu)."
+   ],
+   "fix": "Pakai screenshot app/pricelist atau foto acara yang tajam",
+   "checked_at": "2026-12-31T06:58:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": null
   }
  }
 }

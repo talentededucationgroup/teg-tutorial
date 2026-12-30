@@ -1,5 +1,8 @@
 {
  "items": [
+  "social/library/talented-umum/seminar-pontianak-045.jpg",
+  "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "social/photos/a54df837b3ba7db5.jpg",
   "social/library/talented-umum/career-day.jpg",
   "social/library/topic-school/5.jpg",
   "social/library/talented-umum/career-day-immanuel-006.jpg",
@@ -18,13 +21,11 @@
   "social/photos/f403657f506f5288.jpg",
   "social/library/talented-umum/career-day-immanuel-012.jpg",
   "social/library/talented-umum/bandara-kedatangan-sydney.jpg",
-  "social/library/talented-umum/seminar-pontianak-045.jpg",
   "social/library/topic-school/4.jpg",
   "social/library/auckland-institute-of-studies/1.jpg",
   "social/library/laurus-education-nz/3.jpg",
   "social/library/topic-school/3.jpg",
   "social/photos/63984cb88688b7d0.jpg",
-  "social/library/talented-umum/career-day-immanuel-009.jpg",
   "social/photos/49ae9196acd9d88e.jpg",
   "social/library/topic-school/2.jpg",
   "social/library/topic-school/1.jpg",
@@ -44,7 +45,6 @@
   "social/photos/1070be64af583db2.jpg",
   "social/photos/73a32667c7ee3f8c.jpg",
   "social/photos/69e6a34e609546a3.jpg",
-  "social/photos/a54df837b3ba7db5.jpg",
   "social/library/abm-further-education/a2.jpg",
   "social/library/massey-university/4.jpg",
   "social/library/abm-further-education/a3.jpg",
@@ -225,6 +225,8 @@
   "site:2026-12-29:site-07": "social/library/talented-umum/expo-gembala-baik-011.jpg",
   "mix:2026-12-29:tips": "social/library/talented-umum/career-day-immanuel-006.jpg",
   "trust:2026-12-30": "social/library/topic-school/5.jpg",
-  "mix:2026-12-30:tips": "social/library/talented-umum/career-day.jpg"
+  "mix:2026-12-30:tips": "social/library/talented-umum/career-day.jpg",
+  "post:2026-w53-2": "social/library/talented-umum/career-day-immanuel-009.jpg",
+  "mix:2026-12-31:kami": "social/library/talented-umum/seminar-pontianak-045.jpg"
  }
 }

@@ -3000,12 +3000,12 @@
    "verdict": "REVISI",
    "score": 4,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: cek ulang 30/12 06.45 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED); WebSearch allowed_domains ecu.edu.au hanya mengonfirmasi URL halaman masih ada (tanpa cuplikan isi 20%/ASEAN/otomatis); sumber-resmi/status.json tidak memuat ECU. Sebelumnya 29/12 06:36, 13:53, 19:00 gagal.",
+    "SUMBER_TIDAK_TERBUKA: cek ulang 30/12 14.00 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED, izin tidak terjawab). Sebelumnya 29/12 06:36, 13:53, 19:00 dan 30/12 06:45 gagal.",
     "Caption sudah diperhalus 28/12 (3785080): 'program dan jalur pendaftaran yang memenuhi syarat'; syarat paket pathway mitra ECU (data/scholarships.json, terverifikasi 27/11) belum dapat dikonfirmasi ulang.",
     "Poster/caption: logo ada, tanpa rahasia bisnis/klaim jaminan; 3 hashtag."
    ],
    "fix": "Cek ulang halaman resmi ECU di run berikutnya; bila tetap tidak terbuka, minta pemilik screenshot/PDF halaman ECU ASEAN 2027.",
-   "checked_at": "2026-12-30T06:45:00+07:00",
+   "checked_at": "2026-12-30T14:02:03+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },

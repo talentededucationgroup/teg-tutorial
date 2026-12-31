@@ -1,6 +1,6 @@
 {
  "version": "2026-12-31",
- "updated_at": "2026-12-31T07:30:00+07:00",
+ "updated_at": "2026-12-31T19:00:00+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 152,
  "counts": {
@@ -11575,16 +11575,16 @@
    "funding": "Sebagian",
    "coverage": "Selama durasi standar program (hanya tuition)",
    "amount": "Potongan tuition 20%",
-   "eligibility": "Warga ASEAN (termasuk Indonesia) yang terdaftar di paket pathway dengan mitra pathway resmi ECU menuju S1/S2 ECU 2027; kuliah di kampus Joondalup, City atau South West; full-fee, tanpa beasiswa pemerintah/sponsor.",
+   "eligibility": "Warga ASEAN (termasuk Indonesia) yang mulai S1 atau Master by Coursework yang memenuhi syarat di ECU tahun 2027 (direct entry), atau terdaftar di paket pathway dengan mitra pathway resmi ECU tahun 2027; memenuhi syarat masuk ECU; kuliah di kampus Joondalup, City atau South West; full-fee, tanpa beasiswa pemerintah/sponsor.",
    "english_test": "Sesuai syarat masuk program ECU",
    "status": "Buka",
    "open_date": "2026-07-01",
    "deadline": "2027-12-31",
    "intake": "Semua intake 2027 (tidak bisa ditunda)",
    "url": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship",
-   "source_checked": "2026-11-27",
+   "source_checked": "2026-12-31",
    "partner": true,
-   "notes": "Halaman resmi mewajibkan paket pathway dan tidak menyebut direct entry - konfirmasi ke ECU. Tanpa aplikasi terpisah: otomatis dinilai, tercantum di Letter of Offer. Wajib full-time; tidak bisa ditunda.",
+   "notes": "Bisa lewat direct entry maupun paket pathway mitra resmi ECU (halaman resmi dicek 31/12/2026). Tanpa aplikasi terpisah: otomatis dinilai, tercantum di Letter of Offer. Hanya untuk tuition; wajib full-time on-campus; tidak bisa ditunda.",
    "i18n": {
     "en": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11593,10 +11593,10 @@
      "fields": "CRICOS Bachelor courses (excl. 1-year Honours, all WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) and selected Master by Coursework courses",
      "coverage": "For the standard course duration (tuition only)",
      "amount": "20% tuition reduction",
-     "eligibility": "ASEAN citizens (incl. Indonesia) enrolled in a packaged pathway course with an ECU registered pathway partner leading to a 2027 ECU degree; study at Joondalup, City or South West campus; full-fee, not sponsored.",
+     "eligibility": "ASEAN citizens (incl. Indonesia) commencing an eligible Bachelor or Master by Coursework at ECU in 2027 (direct entry), or enrolled in a packaged pathway course with an ECU registered pathway partner in 2027; meet ECU admission requirements; study at Joondalup, City or South West campus; full-fee, not sponsored.",
      "english_test": "As per ECU course entry requirements",
      "intake": "All 2027 intakes (cannot be deferred)",
-     "notes": "The official page requires a packaged pathway and does not mention direct entry - confirm with ECU. No separate application: assessed automatically, shown in the Letter of Offer. Full-time required; cannot be deferred."
+     "notes": "Available via direct entry or a packaged pathway with an ECU registered partner (official page checked 31/12/2026). No separate application: assessed automatically, shown in the Letter of Offer. Tuition only; full-time on-campus required; cannot be deferred."
     },
     "th": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11605,10 +11605,10 @@
      "fields": "ปริญญาตรี CRICOS (ยกเว้น Honours 1 ปี, WAAPA ทั้งหมด, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) และปริญญาโทแบบ coursework ที่กำหนด",
      "coverage": "ตลอดระยะเวลามาตรฐานของหลักสูตร (เฉพาะค่าเล่าเรียน)",
      "amount": "ลดค่าเล่าเรียน 20%",
-     "eligibility": "พลเมืองอาเซียน (รวมอินโดนีเซีย) ที่ลงทะเบียนในแพ็กเกจ pathway กับพันธมิตร pathway ที่จดทะเบียนกับ ECU สู่ปริญญา ECU ปี 2027; เรียนที่วิทยาเขต Joondalup, City หรือ South West; จ่ายค่าเรียนเต็ม ไม่มีผู้สนับสนุน",
+     "eligibility": "พลเมืองอาเซียน (รวมอินโดนีเซีย) ที่เริ่มเรียนปริญญาตรีหรือ Master by Coursework ที่เข้าเกณฑ์ที่ ECU ในปี 2027 (เข้าเรียนตรง) หรือลงทะเบียนในแพ็กเกจ pathway กับพันธมิตร pathway ที่จดทะเบียนกับ ECU ในปี 2027; ผ่านเกณฑ์รับเข้าของ ECU; เรียนที่วิทยาเขต Joondalup, City หรือ South West; จ่ายค่าเรียนเต็ม ไม่มีผู้สนับสนุน",
      "english_test": "ตามเกณฑ์รับเข้าหลักสูตรของ ECU",
      "intake": "ทุกรอบปี 2027 (เลื่อนไม่ได้)",
-     "notes": "หน้าเว็บทางการกำหนดให้ต้องเรียนแพ็กเกจ pathway และไม่กล่าวถึงการเข้าเรียนตรง - โปรดยืนยันกับ ECU ไม่ต้องสมัครแยก พิจารณาอัตโนมัติและแจ้งใน Letter of Offer ต้องเรียนเต็มเวลา เลื่อนไม่ได้"
+     "notes": "สมัครได้ทั้งแบบเข้าเรียนตรงและแพ็กเกจ pathway กับพันธมิตรที่จดทะเบียนกับ ECU (ตรวจหน้าเว็บทางการ 31/12/2026) ไม่ต้องสมัครแยก พิจารณาอัตโนมัติและแจ้งใน Letter of Offer เฉพาะค่าเล่าเรียน ต้องเรียนเต็มเวลาในวิทยาเขต เลื่อนไม่ได้"
     },
     "vi": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11617,10 +11617,10 @@
      "fields": "Cử nhân CRICOS (trừ Honours 1 năm, toàn bộ WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) và một số Thạc sĩ coursework",
      "coverage": "Trong thời gian tiêu chuẩn của khóa học (chỉ học phí)",
      "amount": "Giảm 20% học phí",
-     "eligibility": "Công dân ASEAN (gồm Indonesia) đăng ký khóa pathway trọn gói với đối tác pathway chính thức của ECU dẫn tới bằng ECU năm 2027; học tại cơ sở Joondalup, City hoặc South West; tự đóng học phí, không được tài trợ.",
+     "eligibility": "Công dân ASEAN (gồm Indonesia) bắt đầu chương trình Cử nhân hoặc Master by Coursework đủ điều kiện tại ECU năm 2027 (nhập học trực tiếp), hoặc đăng ký khóa pathway trọn gói với đối tác pathway chính thức của ECU năm 2027; đáp ứng điều kiện đầu vào của ECU; học tại cơ sở Joondalup, City hoặc South West; tự đóng học phí, không được tài trợ.",
      "english_test": "Theo yêu cầu đầu vào của ECU",
      "intake": "Tất cả kỳ nhập học 2027 (không bảo lưu)",
-     "notes": "Trang chính thức yêu cầu khóa pathway trọn gói và không đề cập nhập học trực tiếp - hãy xác nhận với ECU. Không cần nộp đơn riêng: tự động xét, ghi trong Letter of Offer. Bắt buộc toàn thời gian; không thể hoãn."
+     "notes": "Áp dụng cho cả nhập học trực tiếp và khóa pathway trọn gói với đối tác chính thức của ECU (đã kiểm tra trang chính thức 31/12/2026). Không cần nộp đơn riêng: tự động xét, ghi trong Letter of Offer. Chỉ áp dụng cho học phí; bắt buộc toàn thời gian tại cơ sở; không thể hoãn."
     },
     "zh": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11629,10 +11629,10 @@
      "fields": "CRICOS 学士课程（不含一年制 Honours、全部 WAAPA、Design P79、Visual Arts F23、Early Childhood Studies、Education Primary/Secondary、Counter Terrorism、Cybercrime、Imaging Science、Occupational Therapy、Speech Pathology、Paramedical Science、Nursing、Nursing/Midwifery）及指定授课型硕士",
      "coverage": "课程标准学制内（仅限学费）",
      "amount": "学费减免 20%",
-     "eligibility": "东盟公民（含印尼），已就读 ECU 注册衔接合作方的打包衔接课程并于 2027 年升读 ECU 学位；在 Joondalup、City 或 South West 校区就读；全额自费、无资助。",
+     "eligibility": "东盟公民（含印尼），2027 年直录入读 ECU 符合条件的本科或授课型硕士，或 2027 年就读 ECU 注册衔接合作方的打包衔接课程；符合 ECU 入学要求；在 Joondalup、City 或 South West 校区就读；全额自费、无资助。",
      "english_test": "按 ECU 课程入学要求",
      "intake": "2027 年所有入学批次（不可延期）",
-     "notes": "官方页面要求就读打包衔接课程，未提及直录 —— 请向 ECU 确认。无需单独申请：自动评估并在 Letter of Offer 中注明。须全日制；不可延期。"
+     "notes": "直录或通过 ECU 注册合作方的打包衔接课程均可（官方页面已于 2026/12/31 核对）。无需单独申请：自动评估并在 Letter of Offer 中注明。仅限学费；须全日制在校就读；不可延期。"
     },
     "ja": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11641,10 +11641,10 @@
      "fields": "CRICOS学士課程（1年制Honours、WAAPA全課程、Design P79、Visual Arts F23、Early Childhood Studies、Education Primary/Secondary、Counter Terrorism、Cybercrime、Imaging Science、Occupational Therapy、Speech Pathology、Paramedical Science、Nursing、Nursing/Midwiferyを除く）と指定のコースワーク修士",
      "coverage": "コースの標準修業期間中（授業料のみ）",
      "amount": "授業料 20% 減額",
-     "eligibility": "ASEAN国民（インドネシア含む）で、ECU登録パスウェイ提携校のパッケージ・パスウェイに在籍し2027年にECUの学位へ進学する方。Joondalup、CityまたはSouth Westキャンパスで就学。全額自費・スポンサーなし。",
+     "eligibility": "2027年にECUの対象学士課程またはMaster by Courseworkへ直接入学する、または2027年にECU登録パスウェイ提携校のパッケージ・パスウェイに在籍するASEAN国民（インドネシア含む）。ECUの入学要件を満たすこと。Joondalup、CityまたはSouth Westキャンパスで就学。全額自費・スポンサーなし。",
      "english_test": "ECU の入学要件に準ずる",
      "intake": "2027年の全入学時期（延期不可）",
-     "notes": "公式ページはパッケージ・パスウェイを必須としており、直接入学には言及していません。ECUに確認してください。別途申請不要：自動審査でLetter of Offerに記載。全日制必須、延期不可。"
+     "notes": "直接入学でもECU登録提携校のパッケージ・パスウェイでも対象（公式ページ確認日 2026/12/31）。別途申請不要：自動審査でLetter of Offerに記載。授業料のみ対象。キャンパスでの全日制必須、延期不可。"
     },
     "ko": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11653,10 +11653,10 @@
      "fields": "CRICOS 학사 과정(1년 Honours, WAAPA 전체, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery 제외) 및 지정 코스워크 석사",
      "coverage": "과정 표준 기간 동안(학비만 해당)",
      "amount": "등록금 20% 감면",
-     "eligibility": "ECU 등록 패스웨이 파트너의 패키지 패스웨이 과정에 등록해 2027년 ECU 학위로 진학하는 ASEAN 시민(인도네시아 포함); Joondalup, City 또는 South West 캠퍼스 수학; 전액 자비, 후원 없음.",
+     "eligibility": "2027년 ECU의 대상 학사 또는 Master by Coursework에 직접 입학하거나, 2027년 ECU 등록 패스웨이 파트너의 패키지 패스웨이 과정에 등록한 ASEAN 시민(인도네시아 포함); ECU 입학 요건 충족; Joondalup, City 또는 South West 캠퍼스 수학; 전액 자비, 후원 없음.",
      "english_test": "ECU 과정 입학 요건에 따름",
      "intake": "2027년 모든 입학 시기(연기 불가)",
-     "notes": "공식 페이지는 패키지 패스웨이를 필수로 하며 직접 입학은 언급하지 않음 - ECU에 확인하세요. 별도 신청 없음: 자동 심사, Letter of Offer에 기재. 풀타임 필수; 연기 불가."
+     "notes": "직접 입학 또는 ECU 등록 파트너의 패키지 패스웨이 모두 가능(공식 페이지 2026/12/31 확인). 별도 신청 없음: 자동 심사, Letter of Offer에 기재. 학비에만 적용; 캠퍼스 풀타임 필수; 연기 불가."
     },
     "km": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11665,10 +11665,10 @@
      "fields": "បរិញ្ញាបត្រ CRICOS (លើកលែង Honours 1 ឆ្នាំ, WAAPA ទាំងអស់, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) និងអនុបណ្ឌិត coursework មួយចំនួន",
      "coverage": "ក្នុងរយៈពេលស្តង់ដារនៃវគ្គសិក្សា (តែថ្លៃសិក្សា)",
      "amount": "បញ្ចុះថ្លៃសិក្សា ២០%",
-     "eligibility": "ពលរដ្ឋអាស៊ាន (រួមឥណ្ឌូនេស៊ី) ដែលចុះឈ្មោះក្នុងកញ្ចប់ pathway ជាមួយដៃគូ pathway ផ្លូវការរបស់ ECU ឆ្ពោះទៅសញ្ញាបត្រ ECU ឆ្នាំ 2027; សិក្សានៅសាខា Joondalup, City ឬ South West; បង់ថ្លៃពេញ គ្មានអ្នកឧបត្ថម្ភ។",
+     "eligibility": "ពលរដ្ឋអាស៊ាន (រួមឥណ្ឌូនេស៊ី) ដែលចាប់ផ្តើមថ្នាក់បរិញ្ញាបត្រ ឬ Master by Coursework ដែលមានសិទ្ធិនៅ ECU ក្នុងឆ្នាំ 2027 (ចូលរៀនផ្ទាល់) ឬចុះឈ្មោះក្នុងកញ្ចប់ pathway ជាមួយដៃគូ pathway ផ្លូវការរបស់ ECU ក្នុងឆ្នាំ 2027; បំពេញលក្ខខណ្ឌចូលរៀនរបស់ ECU; សិក្សានៅសាខា Joondalup, City ឬ South West; បង់ថ្លៃពេញ គ្មានអ្នកឧបត្ថម្ភ។",
      "english_test": "តាមលក្ខខណ្ឌចូលរៀនរបស់ ECU",
      "intake": "គ្រប់វគ្គចូលរៀនឆ្នាំ 2027 (មិនអាចពន្យារ)",
-     "notes": "ទំព័រផ្លូវការតម្រូវកញ្ចប់ pathway ហើយមិននិយាយពីការចូលរៀនផ្ទាល់ទេ - សូមបញ្ជាក់ជាមួយ ECU។ មិនចាំបាច់ដាក់ពាក្យដាច់ដោយឡែក៖ វាយតម្លៃដោយស្វ័យប្រវត្តិ បញ្ជាក់ក្នុង Letter of Offer។ ត្រូវពេញម៉ោង; មិនអាចពន្យារបាន។"
+     "notes": "អាចចូលតាមការចូលរៀនផ្ទាល់ ឬកញ្ចប់ pathway ជាមួយដៃគូផ្លូវការរបស់ ECU (បានពិនិត្យទំព័រផ្លូវការ 31/12/2026)។ មិនចាំបាច់ដាក់ពាក្យដាច់ដោយឡែក៖ វាយតម្លៃដោយស្វ័យប្រវត្តិ បញ្ជាក់ក្នុង Letter of Offer។ សម្រាប់ថ្លៃសិក្សាតែប៉ុណ្ណោះ; ត្រូវរៀនពេញម៉ោងនៅសាខា; មិនអាចពន្យារបាន។"
     },
     "fr": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11677,10 +11677,10 @@
      "fields": "Licences CRICOS (hors Honours d'un an, tout WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) et certains Master by Coursework",
      "coverage": "Pendant la durée standard du programme (frais de scolarité uniquement)",
      "amount": "Réduction de 20 % des frais de scolarité",
-     "eligibility": "Citoyens de l'ASEAN (dont l'Indonésie) inscrits dans un parcours pathway packagé avec un partenaire pathway enregistré d'ECU menant à un diplôme ECU en 2027 ; études à Joondalup, City ou South West ; plein tarif, sans sponsor.",
+     "eligibility": "Citoyens de l'ASEAN (dont l'Indonésie) commençant en 2027 un Bachelor ou un Master by Coursework éligible à ECU (admission directe), ou inscrits en 2027 dans un parcours pathway packagé avec un partenaire pathway enregistré d'ECU ; conditions d'admission d'ECU remplies ; études à Joondalup, City ou South West ; plein tarif, sans sponsor.",
      "english_test": "Selon les conditions d'admission d'ECU",
      "intake": "Toutes les rentrées 2027 (report impossible)",
-     "notes": "La page officielle exige un pathway packagé et ne mentionne pas l'admission directe - à confirmer avec ECU. Sans candidature séparée : évaluation automatique, indiquée dans la Letter of Offer. Temps plein requis ; non reportable."
+     "notes": "Accessible en admission directe ou via un pathway packagé avec un partenaire enregistré d'ECU (page officielle vérifiée le 31/12/2026). Sans candidature séparée : évaluation automatique, indiquée dans la Letter of Offer. Frais de scolarité uniquement ; temps plein sur le campus requis ; non reportable."
     },
     "pt": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11689,10 +11689,10 @@
      "fields": "Bacharelados CRICOS (exceto Honours de 1 ano, todo WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) e alguns Master by Coursework",
      "coverage": "Durante a duração padrão do curso (somente anuidade)",
      "amount": "Redução de 20% da anuidade",
-     "eligibility": "Cidadãos da ASEAN (incl. Indonésia) matriculados em pacote pathway com parceiro pathway registrado da ECU rumo a um curso da ECU em 2027; estudo nos campi Joondalup, City ou South West; pagante integral, sem patrocínio.",
+     "eligibility": "Cidadãos da ASEAN (incl. Indonésia) que iniciem em 2027 um Bachelor ou Master by Coursework elegível na ECU (entrada direta), ou matriculados em 2027 em pacote pathway com parceiro pathway registrado da ECU; cumprir os requisitos de admissão da ECU; estudo nos campi Joondalup, City ou South West; pagante integral, sem patrocínio.",
      "english_test": "Conforme requisitos de admissão da ECU",
      "intake": "Todas as entradas de 2027 (não pode ser adiada)",
-     "notes": "A página oficial exige pacote pathway e não menciona entrada direta - confirme com a ECU. Sem inscrição separada: avaliação automática, informada na Letter of Offer. Tempo integral obrigatório; não pode ser adiada."
+     "notes": "Vale para entrada direta ou pacote pathway com parceiro registrado da ECU (página oficial verificada em 31/12/2026). Sem inscrição separada: avaliação automática, informada na Letter of Offer. Somente mensalidade (tuition); tempo integral presencial obrigatório; não pode ser adiada."
     },
     "es": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11701,10 +11701,10 @@
      "fields": "Grados CRICOS (excepto Honours de 1 año, todo WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) y algunos Master by Coursework",
      "coverage": "Durante la duración estándar del curso (solo matrícula)",
      "amount": "Reducción del 20% de la matrícula",
-     "eligibility": "Ciudadanos de la ASEAN (incl. Indonesia) inscritos en un paquete pathway con un socio pathway registrado de ECU que conduce a un título de ECU en 2027; estudio en Joondalup, City o South West; tarifa completa, sin patrocinio.",
+     "eligibility": "Ciudadanos de la ASEAN (incl. Indonesia) que comiencen en 2027 un Bachelor o Master by Coursework elegible en ECU (ingreso directo), o inscritos en 2027 en un paquete pathway con un socio pathway registrado de ECU; cumplir los requisitos de admisión de ECU; estudio en Joondalup, City o South West; tarifa completa, sin patrocinio.",
      "english_test": "Según requisitos de admisión de ECU",
      "intake": "Todas las entradas de 2027 (no aplazable)",
-     "notes": "La página oficial exige un paquete pathway y no menciona el ingreso directo: confirma con ECU. Sin solicitud aparte: evaluación automática, indicada en la Letter of Offer. Tiempo completo obligatorio; no se puede aplazar."
+     "notes": "Válida por ingreso directo o paquete pathway con un socio registrado de ECU (página oficial revisada el 31/12/2026). Sin solicitud aparte: evaluación automática, indicada en la Letter of Offer. Solo matrícula (tuition); tiempo completo presencial obligatorio; no se puede aplazar."
     },
     "de": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11713,10 +11713,10 @@
      "fields": "CRICOS-Bachelorstudiengänge (außer 1-jähriges Honours, alle WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) und ausgewählte Master by Coursework",
      "coverage": "Für die Regelstudienzeit (nur Studiengebühren)",
      "amount": "20 % Studiengebührenermäßigung",
-     "eligibility": "ASEAN-Staatsbürger (inkl. Indonesien) in einem Pathway-Paket mit einem registrierten ECU-Pathway-Partner, das 2027 zu einem ECU-Studium führt; Studium an Joondalup, City oder South West; voll zahlend, nicht gesponsert.",
+     "eligibility": "ASEAN-Staatsbürger (inkl. Indonesien), die 2027 ein förderfähiges Bachelor- oder Master-by-Coursework-Studium an der ECU beginnen (Direktzulassung) oder 2027 in einem Pathway-Paket mit einem registrierten ECU-Pathway-Partner eingeschrieben sind; ECU-Zulassungsvoraussetzungen erfüllt; Studium an Joondalup, City oder South West; voll zahlend, nicht gesponsert.",
      "english_test": "Gemäß ECU-Zulassungsvoraussetzungen",
      "intake": "Alle Intakes 2027 (nicht verschiebbar)",
-     "notes": "Die offizielle Seite verlangt ein Pathway-Paket und erwähnt keine Direktzulassung - bei ECU bestätigen. Keine separate Bewerbung: automatische Prüfung, Angabe im Letter of Offer. Vollzeit erforderlich; nicht verschiebbar."
+     "notes": "Gilt für Direktzulassung oder ein Pathway-Paket mit einem registrierten ECU-Partner (offizielle Seite geprüft am 31.12.2026). Keine separate Bewerbung: automatische Prüfung, Angabe im Letter of Offer. Nur Studiengebühren; Vollzeit vor Ort erforderlich; nicht verschiebbar."
     },
     "it": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11725,10 +11725,10 @@
      "fields": "Lauree CRICOS (esclusi Honours di 1 anno, tutto WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) e alcuni Master by Coursework",
      "coverage": "Per la durata standard del corso (solo retta)",
      "amount": "Riduzione delle tasse del 20%",
-     "eligibility": "Cittadini ASEAN (inclusa l'Indonesia) iscritti a un pacchetto pathway con un partner pathway registrato ECU che porta a una laurea ECU nel 2027; studio a Joondalup, City o South West; retta piena, senza sponsor.",
+     "eligibility": "Cittadini ASEAN (inclusa l'Indonesia) che iniziano nel 2027 un Bachelor o Master by Coursework idoneo presso ECU (accesso diretto), oppure iscritti nel 2027 a un pacchetto pathway con un partner pathway registrato ECU; requisiti di ammissione ECU soddisfatti; studio a Joondalup, City o South West; retta piena, senza sponsor.",
      "english_test": "Secondo i requisiti di ammissione ECU",
      "intake": "Tutti gli ingressi 2027 (non rinviabile)",
-     "notes": "La pagina ufficiale richiede un pacchetto pathway e non menziona l'accesso diretto - conferma con ECU. Nessuna domanda separata: valutazione automatica, indicata nella Letter of Offer. Tempo pieno obbligatorio; non rinviabile."
+     "notes": "Valida con accesso diretto o pacchetto pathway con un partner registrato ECU (pagina ufficiale verificata il 31/12/2026). Nessuna domanda separata: valutazione automatica, indicata nella Letter of Offer. Solo tasse universitarie; tempo pieno in sede obbligatorio; non rinviabile."
     },
     "nl": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11737,10 +11737,10 @@
      "fields": "CRICOS-bacheloropleidingen (excl. 1-jarige Honours, alle WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) en geselecteerde Master by Coursework",
      "coverage": "Voor de standaardduur van de opleiding (alleen collegegeld)",
      "amount": "20% korting op collegegeld",
-     "eligibility": "ASEAN-burgers (incl. Indonesië) ingeschreven in een pathway-pakket met een geregistreerde ECU-pathwaypartner dat leidt tot een ECU-opleiding in 2027; studie op Joondalup, City of South West; volbetalend, niet gesponsord.",
+     "eligibility": "ASEAN-burgers (incl. Indonesië) die in 2027 aan een in aanmerking komende Bachelor of Master by Coursework bij ECU beginnen (directe toelating), of in 2027 ingeschreven zijn in een pathway-pakket met een geregistreerde ECU-pathwaypartner; voldoen aan de toelatingseisen van ECU; studie op Joondalup, City of South West; volbetalend, niet gesponsord.",
      "english_test": "Volgens toelatingseisen van ECU",
      "intake": "Alle instroommomenten 2027 (niet uitstelbaar)",
-     "notes": "De officiële pagina vereist een pathway-pakket en noemt geen directe toelating - bevestig bij ECU. Geen aparte aanvraag: automatisch beoordeeld, vermeld in de Letter of Offer. Voltijd verplicht; niet uitstelbaar."
+     "notes": "Geldt voor directe toelating of een pathway-pakket met een geregistreerde ECU-partner (officiële pagina gecontroleerd op 31-12-2026). Geen aparte aanvraag: automatisch beoordeeld, vermeld in de Letter of Offer. Alleen collegegeld; voltijd op de campus verplicht; niet uitstelbaar."
     },
     "ru": {
      "name": "2027 ECU ASEAN International Scholarship",
@@ -11749,10 +11749,10 @@
      "fields": "Бакалавриат CRICOS (кроме годичного Honours, всех WAAPA, Design P79, Visual Arts F23, Early Childhood Studies, Education Primary/Secondary, Counter Terrorism, Cybercrime, Imaging Science, Occupational Therapy, Speech Pathology, Paramedical Science, Nursing, Nursing/Midwifery) и отдельные Master by Coursework",
      "coverage": "На стандартный срок программы (только обучение)",
      "amount": "Скидка на обучение 20%",
-     "eligibility": "Граждане АСЕАН (включая Индонезию), зачисленные в пакетную программу pathway у зарегистрированного партнёра ECU с переходом на степень ECU в 2027 году; обучение в Joondalup, City или South West; полная оплата, без спонсора.",
+     "eligibility": "Граждане АСЕАН (включая Индонезию), начинающие в 2027 году подходящую программу бакалавриата или Master by Coursework в ECU (прямое поступление) либо зачисленные в 2027 году в пакетную программу pathway у зарегистрированного партнёра ECU; соответствие требованиям ECU к поступлению; обучение в Joondalup, City или South West; полная оплата, без спонсора.",
      "english_test": "Согласно требованиям ECU к поступлению",
      "intake": "Все наборы 2027 года (без переноса)",
-     "notes": "Официальная страница требует пакетную программу pathway и не упоминает прямое поступление - уточните в ECU. Без отдельной заявки: оценивается автоматически, указывается в Letter of Offer. Только очно; перенос невозможен."
+     "notes": "Действует при прямом поступлении или через пакетную программу pathway у зарегистрированного партнёра ECU (официальная страница проверена 31.12.2026). Без отдельной заявки: оценивается автоматически, указывается в Letter of Offer. Только плата за обучение; очно на кампусе; перенос невозможен."
     }
    }
   },

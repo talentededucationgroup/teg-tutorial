@@ -2997,15 +2997,15 @@
    "source": "https://discovery.okayama-u.ac.jp/en/eligibility-and-selection-process-2/"
   },
   "post:blog-beasiswa-kuliah-di-australia-2027-pelajar-indonesia": {
-   "verdict": "REVISI",
+   "verdict": "LOLOS",
    "score": 4,
    "reasons": [
-    "SUMBER_TIDAK_TERBUKA: cek ulang 31/12 14.00 - WebFetch halaman ECU 2027 ASEAN International Scholarship tetap gagal (PROVENANCE_REQUIRED). Sebelumnya 29/12, 30/12 (3x) dan 31/12 06.55 gagal.",
-    "Caption sudah diperhalus 28/12 (3785080): 'program dan jalur pendaftaran yang memenuhi syarat'; syarat paket pathway mitra ECU (data/scholarships.json, terverifikasi 27/11) belum dapat dikonfirmasi ulang.",
-    "Poster/caption: logo ada, tanpa rahasia bisnis/klaim jaminan; 3 hashtag."
+    "Sumber resmi akhirnya terbuka 31/12 19.00 WIB (WebFetch HTTP 200, 'Last reviewed 22 Oct 2026'): ECU 2027 ASEAN International Scholarship = potongan 20% tuition untuk warga ASEAN termasuk Indonesia, direct entry ATAU paket pathway mitra ECU, dinilai otomatis saat apply, kampus Joondalup/City/South West, tutup 31-12-2027. Caption ('program dan jalur pendaftaran yang memenuhi syarat, dinilai otomatis') cocok.",
+    "Auto-koreksi: data/scholarships.json eligibility/notes ECU diperbarui (direct entry kini tercantum resmi) di 15 bahasa.",
+    "Poster: logo Talented terlihat, teks utuh, tanpa rahasia bisnis/klaim jaminan; caption 3 hashtag, link resmi ada."
    ],
-   "fix": "Cek ulang halaman resmi ECU di run berikutnya; bila tetap tidak terbuka, minta pemilik screenshot/PDF halaman ECU ASEAN 2027.",
-   "checked_at": "2026-12-31T14:00:00+07:00",
+   "fix": "",
+   "checked_at": "2026-12-31T19:00:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship"
   },

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31T16:14:03+07:00",
+ "version": "2026-12-31T18:58:11+07:00",
  "note": "Postingan sosmed Talented terbaru untuk ditampilkan di website (dibuat otomatis, sama dengan yang tayang di sosmed).",
  "labels": {
   "title": {
@@ -210,6 +210,19 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2020%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2020%20Reel.mp4"
+  },
+  {
+   "id": "post:blog-beasiswa-kuliah-di-australia-2027-pelajar-indonesia",
+   "kind": "marketing",
+   "date": "2026-12-28",
+   "title": "Beasiswa kuliah di Australia 2027: jenis, contoh dan cara melamar",
+   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2019.png",
+   "link": "https://info.talentededucationgroup.com/blog/beasiswa-kuliah-di-australia-2027-pelajar-indonesia/",
+   "source": "https://www.ecu.edu.au/scholarships/details/2027-asean-international-scholarship",
+   "caption": "Beasiswa kuliah di Australia 2027 tidak selalu lewat esai panjang. Ada kampus yang memberi potongan otomatis saat kamu daftar. Tanya gratis: https://linktr.ee/talentededucationgroup",
+   "country": "AU",
+   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2019%20Story.png",
+   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Australia%20Program%20Desember%202026%2019%20Reel.mp4"
   },
   {
    "id": "post:2026-w53-1",
@@ -457,19 +470,6 @@
    "country": "AU",
    "story": "https://info.talentededucationgroup.com/social/cards/Talented%20William%20Angliss%20Institute%20Program%20Desember%202026%20Story.png",
    "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20William%20Angliss%20Institute%20Program%20Desember%202026%20Reel.mp4"
-  },
-  {
-   "id": "site:2026-12-20:site-06",
-   "kind": "marketing",
-   "date": "2026-12-20",
-   "title": "Cari Akomodasi Pelajar",
-   "image": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%202.png",
-   "link": "https://pricelist.talentededucationgroup.com/?tab=accommodation",
-   "source": null,
-   "caption": "Cari tempat tinggal dekat kampus? Tab Akomodasi di pricelist Talented punya pilihan resmi dengan kisaran harga per minggu. Info: https://linktr.ee/talentededucationgroup",
-   "country": "ANY",
-   "story": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%202%20Story.png",
-   "reel": "https://info.talentededucationgroup.com/social/cards/Talented%20Pricelist%20Cari%20Akomodasi%20Pelajar%20Desember%202026%202%20Reel.mp4"
   }
  ]
 }

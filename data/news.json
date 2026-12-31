@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27",
- "updated_at": "2026-12-27T06:35:00+07:00",
+ "version": "2027-01-01",
+ "updated_at": "2027-01-01T06:40:00+07:00",
  "title": {
   "id": "Berita resmi imigrasi & visa pelajar",
   "en": "Official immigration & student visa news",
@@ -1458,7 +1458,7 @@
    "effective": "2027-01-01",
    "country": "GB",
    "category": "visa",
-   "status": "changed",
+   "status": "in_force",
    "title": {
     "id": "Inggris: Graduate visa 18 bulan mulai 1 Jan 2027, tapi Budget 2026 umumkan 2 tahun untuk universitas tertentu",
     "en": "UK: Graduate visa 18 months from 1 Jan 2027, but Budget 2026 announces 2 years for eligible universities",
@@ -1944,7 +1944,7 @@
   "nl",
   "ru"
  ],
- "checked": "2026-12-27",
+ "checked": "2027-01-01",
  "copyright": "© 2026 Talented Education Group Pty Ltd. Data dikumpulkan & diverifikasi oleh Talented. Dilarang menyalin, menjual ulang atau menampilkan ulang tanpa izin tertulis.",
  "_fp": "teg-a21ed6c36f7d"
 }

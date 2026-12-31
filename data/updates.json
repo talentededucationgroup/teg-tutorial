@@ -1,5 +1,5 @@
 {
- "version": "2027-01-01T00:21:42+07:00",
+ "version": "2027-01-01T01:03:33+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2027-01-01-231",
+   "kind": "jobs",
+   "date": "2027-01-01",
+   "priority": 1,
+   "title": {
+    "id": "💼 231 lowongan kerja luar negeri baru (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "en": "💼 231 new overseas job listings (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 231 ตำแหน่ง (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "vi": "💼 231 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "zh": "💼 231 个新的海外职位 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "ja": "💼 海外の新着求人 231 件 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "ko": "💼 새 해외 채용 공고 231건 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 231 (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "fr": "💼 231 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "pt": "💼 231 novas vagas no exterior (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "es": "💼 231 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "de": "💼 231 neue Stellenangebote im Ausland (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "it": "💼 231 nuove offerte di lavoro all'estero (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "nl": "💼 231 nieuwe vacatures in het buitenland (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)",
+    "ru": "💼 231 новых вакансий за рубежом (Germany, United Kingdom, Australia, Canada, France, Switzerland, Spain, New Zealand, Singapore)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2026-12-31-167",
    "kind": "jobs",
@@ -2531,46 +2556,6 @@
     "english_test": "TOEFL ITP/Prediction 500-523 / TOEFL iBT 58-70 / IELTS 6.0 / Duolingo 100-115 (skor maks. 2 tahun terakhir)",
     "deadline": "2027-01-11",
     "notes": "Beasiswa pertukaran mahasiswa ke Amerika untuk mahasiswa S1/D4 Indonesia (non-gelar, 1 semester). Daftar online di globalugrad.smapply.us paling lambat 11 Jan 2027 pukul 23.59 EST, lalu email ke portal@aminef.or.id dengan subjek \"[Nama Lengkap] - Completed Global UGRAD Online Form\" dan lampirkan skor bahasa Inggris. Semester penempatan tidak dijamin sesuai pilihan. Pertanyaan: infofulbright_ind@aminef.or.id."
-   }
-  },
-  {
-   "id": "scholarship:au-csu-international-student-success-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "en": "🎓 Scholarship open: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "th": "🎓 เปิดรับทุน: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "vi": "🎓 Học bổng đang mở: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "zh": "🎓 奖学金开放申请：Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "ja": "🎓 奨学金募集中：Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "ko": "🎓 장학금 모집 중: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "fr": "🎓 Bourse ouverte : Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "pt": "🎓 Bolsa aberta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "es": "🎓 Beca abierta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "de": "🎓 Stipendium offen: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "it": "🎓 Borsa aperta: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "nl": "🎓 Beurs open: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)",
-    "ru": "🎓 Открыт приём на стипендию: Charles Sturt University International Student Success Scholarship (deadline 2027-12-31)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Charles%20Sturt%20University%20International%20Student%20Success%20Scholarship%202027",
-   "country": "Australia",
-   "provider": "Charles Sturt University",
-   "source": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-scholarship",
-   "facts": {
-    "levels": [
-     "S1",
-     "S2"
-    ],
-    "coverage": "Potongan tuition 15% mulai sesi kedua sampai akhir masa studi",
-    "amount": "Potongan tuition 15%",
-    "eligibility": "Mahasiswa internasional (termasuk WNI) yang mulai kuliah di Charles Sturt University tahun 2027 di program on-campus yang memenuhi syarat, memenuhi syarat masuk & visa; tidak untuk program online, program di institusi partner, mahasiswa exchange, penerima Australia Awards/RTP, atau mahasiswa lanjutan/pindahan.",
-    "english_test": "Sesuai syarat masuk program Charles Sturt University",
-    "deadline": "2027-12-31",
-    "notes": "Beasiswa kuliah di Australia tanpa aplikasi terpisah: dinilai otomatis saat mendaftar program on-campus yang memenuhi syarat. Halaman resmi mencantumkan penutupan 31 Des 2027 pukul 23.59, tetapi FAQ menyebut dibuka sampai ada pemberitahuan lebih lanjut - konfirmasi ke ask@csu.edu.au. Konsultasi gratis pemilihan program dengan Talented."
    }
   }
  ]

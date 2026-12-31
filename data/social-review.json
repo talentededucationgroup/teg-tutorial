@@ -3115,6 +3115,33 @@
    "checked_at": "2026-12-31T07:08:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.unitec.ac.nz/career-and-study-options/business/management/bachelor-of-business-management/"
+  },
+  "site:2027-01-01:site-08": {
+   "verdict": "REVISI",
+   "score": 2,
+   "reasons": [
+    "A/A3: tanpa angka; klaim 'Diperbarui setiap hari' & 'dari situs resmi pemerintah' sesuai data/news.json (tiap item punya tanggal & link resmi; subtugas berita harian, terakhir 864db7e 01/01/2027). B/C/E: tanpa rahasia bisnis/jaminan/nomor telepon; 3 hashtag; penutup Talented ada.",
+    "D: foto poster = koridor bandara/stasiun yang buram dengan papan toilet & 'Way Out' - masalah foto yang sama dengan site:2026-12-25:site-04 (REVISI), kurang menarik untuk feed.",
+    "F: promo fitur generik tab Berita yang sama sudah tayang 06/12 (site:2026-12-06:site-08) - berulang, skor 2 (tidak diposting)."
+   ],
+   "fix": "Ganti foto koridor buram dari pustaka foto topik 'visa' (butuh perubahan pustaka foto/skrip, di luar izin QA); lebih baik promosikan berita resmi baru (mis. uk-graduate-18-months in_force) daripada promo tab generik.",
+   "checked_at": "2027-01-01T06:40:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "data/news.json; https://pricelist.talentededucationgroup.com/?tab=news"
+  },
+  "mix:2027-01-01:testi": {
+   "verdict": "LOLOS",
+   "score": 3,
+   "reasons": [
+    "A: skor cocok dengan poster resmi VSA assets/testimoni-pte/pte-79.jpg (PTE Academic Overall 79, Speaking 84, Reading 72; tes 21 Mei 2026; nama, ID & foto disensor) dan data/videos.json (overall 79).",
+    "C: 'Hasil tiap siswa berbeda' ada di poster & caption, tanpa jaminan skor. B: tanpa data pribadi siswa / rahasia bisnis; tanpa nomor telepon (nomor di poster sumber tidak dipakai).",
+    "D: logo Talented & VSA terlihat, teks utuh, foto booth/meja pameran Talented sesuai. E: link mock test resmi, penutup Talented, 3 hashtag.",
+    "F: testimoni PTE terakhir 26/12 (skor 85) dan 15/12 (64); hasil 79 berbeda - cukup layak, skor 3."
+   ],
+   "fix": "",
+   "checked_at": "2027-01-01T06:40:00+07:00",
+   "model": "claude (QA terjadwal)",
+   "source": "assets/testimoni-pte/pte-79.jpg"
   }
  }
 }

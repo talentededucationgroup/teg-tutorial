@@ -1,379 +1,614 @@
 {
- "date": "2026-12-01",
+ "date": "2027-01-01",
  "changed": [
   {
-   "provider": "ALTEC COLLEGE",
-   "field": "specific_courses",
-   "old": [],
-   "new": "BSB50120 Diploma of Business: IELTS 6.0 (min 5.5 each band)",
-   "source": "https://www.altec.edu.au/courses/business/bsb50120/",
-   "checked": "2026-12-01"
+   "provider": "BAXTER INSTITUTE",
+   "field": "levels",
+   "old": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "5.5 or equivalent",
+     "pte": "",
+     "notes": "Certificate II-IV (excluding ESL). From Baxter Institute's own Course Guide 2013/14 (p.27) - OUTDATED. PTE equivalent not stated."
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5 or equivalent",
+     "pte": "",
+     "notes": "Diploma: IELTS 5.5 or equivalent per Course Guide 2013/14 (outdated). PTE equivalent not stated."
+    }
+   ],
+   "new": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 (no band <6.0)",
+     "pte": "",
+     "notes": "Cert III Light Vehicle Mechanical Technology page: 'Score of IELTS 6.0 each or equivalent' + LLN skills; PTE equivalent not stated"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0 (no band <6.0)",
+     "pte": "",
+     "notes": "Diploma of Engineering - Technical page: 'Score of IELTS 6.0 each or equivalent' + LLN skills; PTE equivalent not stated"
+    }
+   ],
+   "source": "https://baxter.vic.edu.au/international/courses/engineering/diploma-of-engineering-technical",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "ANALYTICS INTITUTE OF AUSTRALIA",
+   "provider": "BAXTER INSTITUTE",
+   "field": "source_url",
+   "old": "https://issuu.com/baxterinstitute/docs/courseguide_15_08_13",
+   "new": "https://baxter.vic.edu.au/international/courses/engineering/diploma-of-engineering-technical",
+   "source": "https://baxter.vic.edu.au/international/courses/engineering/diploma-of-engineering-technical",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "DALTON COLLEGE",
+   "field": "levels",
+   "old": [
+    {
+     "level": "ELICOS / English",
+     "ielts": "3.0 (EAL III) / 4.0 (EAL IV)",
+     "pte": "",
+     "notes": "British Council 'who accepts IELTS' listing only - not school's own document; appears outdated (lists EAL III/IV, not current GE/EAP courses)."
+    },
+    {
+     "level": "Certificate III/IV",
+     "ielts": "4.0 (Cert IV Leadership & Mgmt) / 5.0 (Cert IV Marketing & Communication)",
+     "pte": "",
+     "notes": "British Council listing; outdated course list."
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5",
+     "pte": "",
+     "notes": "British Council listing: Diploma Leadership & Mgmt 5.5, Adv Dip Business 5.5, Adv Dip Marketing & Communication 5.5. Aggregator oneuedu shows Diploma of Business (Leadership) 106566C 'IELTS 6.0 no band below 6.0' - source unclear, not used."
+    }
+   ],
+   "new": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 or equivalent",
+     "pte": "",
+     "notes": "BSB40520 Cert IV Leadership & Management page: 'minimum IELTS test score of 6.0 or equivalent for direct entry into a VET course'; PTE equivalent not stated"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0 or equivalent",
+     "pte": "",
+     "notes": "BSB60420 Advanced Diploma of Leadership & Management page; PTE equivalent not stated; alternatives: Australian foundation/senior secondary/AQF Diploma within 2 years, or Dalton LLN test (AL1-2 countries)"
+    }
+   ],
+   "source": "https://www.daltoncollege.vic.edu.au/course/business-course/bsb60420-advanced-diploma-leadership-management/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "DALTON COLLEGE",
+   "field": "elicos_pathway",
+   "old": "Offers General English I/II and EAP I/II (ELICOS) per third parties.",
+   "new": "IELTS 5.0 + ELICOS up to 30 weeks, or IELTS 5.5 + ELICOS up to 10 weeks, before the VET course (Dalton course pages)",
+   "source": "https://www.daltoncollege.vic.edu.au/course/business-course/bsb60420-advanced-diploma-leadership-management/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "DALTON COLLEGE",
+   "field": "source_url",
+   "old": "https://takeielts.britishcouncil.org/what-is-ielts/who-accepts-ielts/organisations-recognise-ielts/dalton-college",
+   "new": "https://www.daltoncollege.vic.edu.au/course/business-course/bsb60420-advanced-diploma-leadership-management/",
+   "source": "https://www.daltoncollege.vic.edu.au/course/business-course/bsb60420-advanced-diploma-leadership-management/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "GLOBAL COLLEGE OF MANAGEMENT",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0",
+     "pte": "",
+     "notes": "BSB80120 Graduate Diploma of Management (Learning): IELTS 6.0 (test results no more than 2 years old); PTE/TOEFL accepted if equivalent to IELTS 6.0 - PTE equivalent not stated"
+    }
+   ],
+   "source": "https://gcm.edu.au/courses/bsb80120-graduate-diploma-of-management-learning-cricos-course-code113258a",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "GLOBAL COLLEGE OF MANAGEMENT",
+   "field": "source_url",
+   "old": "",
+   "new": "https://gcm.edu.au/courses/bsb80120-graduate-diploma-of-management-learning-cricos-course-code113258a",
+   "source": "https://gcm.edu.au/courses/bsb80120-graduate-diploma-of-management-learning-cricos-course-code113258a",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "GLOBAL COLLEGE OF MANAGEMENT",
    "field": "status",
    "old": "Belum ditemukan",
    "new": "Sebagian",
-   "source": "https://analyticsinstitute.edu.au/admissions-transparency/",
-   "checked": "2026-12-01"
+   "source": "https://gcm.edu.au/courses/bsb80120-graduate-diploma-of-management-learning-cricos-course-code113258a",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "ANALYTICS INTITUTE OF AUSTRALIA",
+   "provider": "LAURUS HIGHER EDUCATION",
    "field": "levels",
    "old": [],
-   "new": "Bachelor & Master: IELTS 6.0 (no band <6.0, course pages) / PTE 50 (no skill <50, Admissions Transparency)",
-   "source": "https://analyticsinstitute.edu.au/banalytics/ ; https://analyticsinstitute.edu.au/mban/ ; https://analyticsinstitute.edu.au/admissions-transparency/",
-   "checked": "2026-12-01"
+   "new": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 (no band <5.5)",
+     "pte": "50 (reading and writing not less than 50)",
+     "notes": "Bachelor of Community Services: Academic IELTS 6.0 no band <5.5; PTE-A 50; TOEFL iBT 60 (writing min 18); OET C all components; Cambridge 169 (no sub-score <162)"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.5 (no band <6.0)",
+     "pte": "58",
+     "notes": "Graduate Diploma in Early Childhood Teaching: Academic IELTS 6.5 no band <6.0; PTE-A 58+; TOEFL iBT 79+; OET C+ all components"
+    }
+   ],
+   "source": "https://lhe.edu.au/courses/bachelor-of-community-services-bcs-crs1401730 ; https://lhe.edu.au/courses/graduate-diploma-in-early-childhood-teaching-gdect-crs1401731",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "AUSTRALIAN COLLEGE OF PROFESSIONAL CAREERS",
-   "field": "status/levels",
-   "old": "Belum ditemukan / []",
-   "new": "Sebagian / Diploma-Adv Dip IELTS 6.0 or equivalent (PTE not stated)",
-   "source": "https://www.acpc.edu.au/diploma-of-leadership-and-management/ ; https://www.acpc.edu.au/advanced-diploma-of-leadership-and-management/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "AUSTRALIAN SKILL MANAGEMENT INSTITUTE",
-   "field": "status/levels",
-   "old": "Sebagian / []",
-   "new": "Terverifikasi / Cert III-IV & Diploma: IELTS 6.0 / PTE 50 (TOEFL iBT 64, CAE 169)",
-   "source": "https://asmitraining.edu.au/courses/business/bsb30120-certificate-iii-in-business ; https://asmitraining.edu.au/courses/business/bsb50120-diploma-of-business/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "AUSTRALIAN WORKPLACE SKILL INSTITUTE",
-   "field": "levels.pte",
-   "old": "'' (PTE score not stated)",
-   "new": "50 (ELICOS 10+ wk: 42; 20+ wk: 36)",
-   "source": "https://www.aws.edu.au/wp-content/uploads/2025/07/Admission-Policy-and-Procedures_V2.1-July-2025.pdf",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "BE QUALIFIED",
-   "field": "levels",
-   "old": "Diploma/Adv Dip only",
-   "new": "+ Certificate III/IV IELTS 6.0 (PTE not stated)",
-   "source": "https://bequalified.edu.au/cpc30220-certificate-iii-in-carpentry/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "MATIC INTERNATIONAL COLLEGE",
-   "field": "status/levels",
-   "old": "Belum ditemukan / []",
-   "new": "Sebagian / Cert III-IV & Grad Dip: IELTS 6.5 / PTE 58 (TOEFL iBT 79)",
-   "source": "https://matic.vic.edu.au/mem40119-certificate-iv-in-engineering/ ; http://matic.vic.edu.au/bsb80120-graduate-diploma-of-management/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "NEW CAMBRIDGE COLLEGE SYDNEY",
-   "field": "levels",
-   "old": "Diploma/Adv Dip only",
-   "new": "+ Certificate III/IV: IELTS 5.5 (PTE not stated)",
-   "source": "https://nccs.nsw.edu.au/business/bsb30120-certificate-iii-in-business-105543g/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "NOVUS COLLEGE",
-   "field": "levels[Certificate III/IV].ielts",
-   "old": "5.5 or 6.0 overall (brochure contradictory)",
-   "new": "6.0 overall",
-   "source": "https://novus.edu.au/sit40521-certificate-iv-in-kitchen-management/ ; https://novus.edu.au/aur30320-certificate-iii-in-automotive-electrical-technology/",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "SYDNEY METROPOLITAN INSTERNATIONAL COLLEGE",
+   "provider": "LAURUS HIGHER EDUCATION",
    "field": "source_url",
-   "old": "https://smic.pages.dev/courses/advanced-diploma-business",
-   "new": "https://smic.edu.au/courses/diploma-business/",
-   "source": "https://smic.edu.au/courses/diploma-business/",
-   "checked": "2026-12-01"
+   "old": "",
+   "new": "https://lhe.edu.au/courses/bachelor-of-community-services-bcs-crs1401730 ; https://lhe.edu.au/courses/graduate-diploma-in-early-childhood-teaching-gdect-crs1401731",
+   "source": "https://lhe.edu.au/courses/bachelor-of-community-services-bcs-crs1401730 ; https://lhe.edu.au/courses/graduate-diploma-in-early-childhood-teaching-gdect-crs1401731",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "SYDNEY METROPOLITAN INSTERNATIONAL COLLEGE",
-   "field": "levels[0].notes",
-   "old": "From BSB60120 Advanced Diploma of Business page (smic.pages.dev mirror, canonical smic.edu.au); PTE not stated",
-   "new": "BSB50120 Diploma of Business page on official site smic.edu.au: \"Verified evidence of IELTS 6.0 with no band less than 5.5 or equivalent\" (same as earlier BSB60120 Advanced Diploma page); PTE equivalent not stated",
-   "source": "https://smic.edu.au/courses/diploma-business/",
-   "checked": "2026-12-01"
+   "provider": "LAURUS HIGHER EDUCATION",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Terverifikasi",
+   "source": "https://lhe.edu.au/courses/bachelor-of-community-services-bcs-crs1401730 ; https://lhe.edu.au/courses/graduate-diploma-in-early-childhood-teaching-gdect-crs1401731",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LEGEND INSTITUTE",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 (Academic)",
+     "pte": "",
+     "notes": "CPC31920 Certificate III in Joinery: IELTS Academic 6.0 overall or equivalent (PTE Academic/TOEFL iBT/internal test accepted, score not stated); alternatives: 5 years education in English-speaking country, 6 months Cert IV+ in Australia, or Oxford placement test B2 - PTE equivalent not stated"
+    }
+   ],
+   "source": "https://legendinstitute.edu.au/certificate-iii-in-joinery",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LEGEND INSTITUTE",
+   "field": "source_url",
+   "old": "",
+   "new": "https://legendinstitute.edu.au/certificate-iii-in-joinery",
+   "source": "https://legendinstitute.edu.au/certificate-iii-in-joinery",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LEGEND INSTITUTE",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Sebagian",
+   "source": "https://legendinstitute.edu.au/certificate-iii-in-joinery",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 overall (Academic or General)",
+     "pte": "47 overall (PTE Academic)",
+     "notes": "SIT30821 Certificate III in Commercial Cookery page: IELTS band 6 overall or equivalent (TOEFL iBT 67, CELPIP 7, LanguageCert Academic 61, Michigan 53, OET 1210); test within 2 years; exemptions listed"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0 overall (Academic or General)",
+     "pte": "47 overall (PTE Academic)",
+     "notes": "SIT50422 Diploma of Hospitality Management page: same table; test within 2 years"
+    }
+   ],
+   "source": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "elicos_pathway",
+   "old": "",
+   "new": "IELTS 5.5 + 10 weeks ELICOS, or IELTS 5.0 + 20 weeks ELICOS",
+   "source": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "source_url",
+   "old": "",
+   "new": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "source": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "document",
+   "old": "",
+   "new": "Le Suisse Academy course pages SIT30821 & SIT50422 - English language requirements",
+   "source": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Terverifikasi",
+   "source": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SHEA",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 (no band <5.5)",
+     "pte": "",
+     "notes": "Undergraduate Admission Requirements page; equivalent test such as TOEFL accepted; PTE equivalent not stated"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 (no band <6.0)",
+     "pte": "",
+     "notes": "Master of Information Technology only (Postgraduate Admission Requirements page); alternative test \"as defined by regulation\"; PTE equivalent not stated"
+    }
+   ],
+   "source": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SHEA",
+   "field": "elicos_pathway",
+   "old": "",
+   "new": "Students who do not meet the English requirement can take an ELICOS program (undergraduate page)",
+   "source": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SHEA",
+   "field": "source_url",
+   "old": "",
+   "new": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "source": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SHEA",
+   "field": "document",
+   "old": "",
+   "new": "SHEA Undergraduate & Postgraduate Admission Requirements pages",
+   "source": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SHEA",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Sebagian",
+   "source": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5 Academic (no band <5.0)",
+     "pte": "42 (no band <36)",
+     "notes": "NZ Diploma Level 5 (Hospitality Management, IT Technical Support); or NZCEL Level 4"
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no band <42)",
+     "notes": "Business & IT; or NZCEL (Academic) Level 4"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no band <42)",
+     "notes": "Graduate Diploma Business & IT; Postgraduate Diploma: IELTS 6.5 (no band <6.0) / PTE 58 (no band <50)"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "58 (no band <50)",
+     "notes": "MBA & MIT; or NZCEL Level 5"
+    }
+   ],
+   "source": "https://www.ais.ac.nz/uploads/images/2026/AIS_Matrix%202026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "source_url",
+   "old": "",
+   "new": "https://www.ais.ac.nz/uploads/images/2026/AIS_Matrix%202026.pdf",
+   "source": "https://www.ais.ac.nz/uploads/images/2026/AIS_Matrix%202026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Terverifikasi",
+   "source": "https://www.ais.ac.nz/uploads/images/2026/AIS_Matrix%202026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "levels",
+   "old": [],
+   "new": [
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5 Academic (no band <5.0)",
+     "pte": "",
+     "notes": "NZ Diploma in Business (Level 5); PTE equivalent not stated"
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "",
+     "notes": "Bachelor of Business Information Systems (incl. Healthcare); PTE equivalent not stated"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "",
+     "notes": "Graduate Diploma in Business; Postgraduate Diplomas (Business / Business Informatics): 6.5 (no band <6.0); PTE equivalent not stated"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "",
+     "notes": "Master of Business Informatics (incl. by Thesis); PTE equivalent not stated"
+    }
+   ],
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "specific_courses",
+   "old": [],
+   "new": [
+    {
+     "course": "Graduate Diploma in Teaching (Early Childhood Education) Level 7",
+     "ielts": "7.0 in all bands",
+     "pte": "",
+     "notes": "or NZQA/Teaching Council approved equivalent"
+    }
+   ],
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "source_url",
+   "old": "",
+   "new": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "status",
+   "old": "Belum ditemukan",
+   "new": "Terverifikasi",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "levels",
+   "old": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "Academic or General IELTS 5.5",
+     "pte": "",
+     "notes": "syarat paling umum untuk jenjang ini di sekolah; cek per program",
+     "notes_en": "most common requirement for this level at the school; check per program",
+     "notes_th": "ข้อกำหนดที่พบบ่อยที่สุดสำหรับระดับนี้ของโรงเรียน; โปรดตรวจสอบแยกตามแต่ละหลักสูตร",
+     "notes_vi": "yêu cầu phổ biến nhất cho cấp học này tại trường; hãy kiểm tra theo từng chương trình",
+     "notes_zh": "该学校此级别最常见的要求；请按具体课程核实",
+     "notes_ja": "その学校のこのレベルで最も一般的な要件です。プログラムごとにご確認ください",
+     "notes_ko": "해당 학교에서 이 레벨에 가장 일반적으로 적용되는 요건입니다. 프로그램별로 확인하세요",
+     "notes_km": "លក្ខខណ្ឌតម្រូវទូទៅបំផុតសម្រាប់កម្រិតនេះនៅសាលា; សូមពិនិត្យតាមកម្មវិធីនីមួយៗ",
+     "notes_fr": "exigence la plus courante pour ce niveau dans l'école ; à vérifier pour chaque programme",
+     "notes_pt": "requisito mais comum para este nível na escola; verifique por programa",
+     "notes_es": "requisito más común para este nivel en la escuela; verifica según el programa",
+     "notes_de": "häufigste Anforderung für dieses Niveau an der Schule; bitte je Programm prüfen",
+     "notes_it": "requisito più comune per questo livello presso la scuola; verifica per ogni programma",
+     "notes_nl": "meest voorkomende eis voor dit niveau bij de school; controleer per programma",
+     "notes_ru": "наиболее распространённое требование для этого уровня в школе; проверяйте для каждой программы"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "IELTS 5.5 Academic",
+     "pte": "",
+     "notes": ""
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "IELTS 6.0 Academic",
+     "pte": "",
+     "notes": ""
+    },
+    {
+     "level": "Master",
+     "ielts": "Academic IELTS 6.5",
+     "pte": "",
+     "notes": ""
+    }
+   ],
+   "new": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "5.0 (Basic certificates) / 5.5 (Intermediate & Superior certificates)",
+     "pte": "",
+     "notes": "PTE equivalent not stated"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "IELTS 5.5 Academic",
+     "pte": "",
+     "notes": "Diplôme de Cuisine/Pâtisserie grouped with certificates on How to Apply page; PTE equivalent not stated"
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5; writing min 6.0)",
+     "pte": "",
+     "notes": "Bachelor of Culinary Arts and Business; PTE equivalent not stated"
+    },
+    {
+     "level": "Master",
+     "ielts": "Academic IELTS 6.5",
+     "pte": "",
+     "notes": "not on How to Apply page (unchanged from previous data)"
+    }
+   ],
+   "source": "https://www.cordonbleu.edu/new-zealand/how-to-apply/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "source_url",
+   "old": "",
+   "new": "https://www.cordonbleu.edu/new-zealand/how-to-apply/en",
+   "source": "https://www.cordonbleu.edu/new-zealand/how-to-apply/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "levels",
+   "old": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.5 (no band below 6.0)",
+     "pte": "",
+     "notes": "syarat paling umum untuk jenjang ini di sekolah; cek per program",
+     "notes_en": "most common requirement for this level at the school; check per program",
+     "notes_th": "ข้อกำหนดที่พบบ่อยที่สุดสำหรับระดับนี้ของโรงเรียน; โปรดตรวจสอบแยกตามแต่ละหลักสูตร",
+     "notes_vi": "yêu cầu phổ biến nhất cho cấp học này tại trường; hãy kiểm tra theo từng chương trình",
+     "notes_zh": "该学校此级别最常见的要求；请按具体课程核实",
+     "notes_ja": "その学校のこのレベルで最も一般的な要件です。プログラムごとにご確認ください",
+     "notes_ko": "해당 학교에서 이 레벨에 가장 일반적으로 적용되는 요건입니다. 프로그램별로 확인하세요",
+     "notes_km": "លក្ខខណ្ឌតម្រូវទូទៅបំផុតសម្រាប់កម្រិតនេះនៅសាលា; សូមពិនិត្យតាមកម្មវិធីនីមួយៗ",
+     "notes_fr": "exigence la plus courante pour ce niveau dans l'école ; à vérifier pour chaque programme",
+     "notes_pt": "requisito mais comum para este nível na escola; verifique por programa",
+     "notes_es": "requisito más común para este nivel en la escuela; verifica según el programa",
+     "notes_de": "häufigste Anforderung für dieses Niveau an der Schule; bitte je Programm prüfen",
+     "notes_it": "requisito più comune per questo livello presso la scuola; verifica per ogni programma",
+     "notes_nl": "meest voorkomende eis voor dit niveau bij de school; controleer per programma",
+     "notes_ru": "наиболее распространённое требование для этого уровня в школе; проверяйте для каждой программы"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 overall, no band below 6.0 (Academic)",
+     "pte": "58 overall, no communicative score below 50",
+     "notes": ""
+    }
+   ],
+   "new": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no communicative score <42)",
+     "notes": "standard 2027 UG requirement; higher for Engineering (Hons), Nursing, Optometry, Pharmacy: IELTS 6.5 (no band <6.0) / PTE 58 (<50); Law Part II & Medical Imaging: 7.0 (<6.5) / PTE 65 (<58); MBChB: 7.5 (<7.0) / PTE 73 (<65); Teaching: 7.0 (all bands 7.0) / PTE 65 (all 65)"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "58 (no communicative score <50)",
+     "notes": "Graduate Diplomas in Arts, Commerce, Engineering (2027 UG English requirements); Graduate Diplomas in Teaching: 7.0 (all bands 7.0) / PTE 65"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 overall, no band below 6.0 (Academic)",
+     "pte": "58 overall, no communicative score below 50",
+     "notes": "unchanged (not re-checked)"
+    }
+   ],
+   "source": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2027-Undergraduate-English-language-requirements-05.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "source_url",
+   "old": "",
+   "new": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2027-Undergraduate-English-language-requirements-05.pdf",
+   "source": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2027-Undergraduate-English-language-requirements-05.pdf",
+   "checked": "2027-01-01"
   }
  ],
  "held_for_owner": [],
  "unreadable": [
   {
-   "key": "APIC",
-   "url": "https://cdn.prod.website-files.com/6a44d370149878dc8cc91c5b/6af16c913bceb5d0378eb23d_PHE006%20Refund%20Policy%20v1.1.pdf",
-   "reason": "WebFetch ditolak (izin URL); halaman www.apic.edu.au/downloads/policy-and-procedures kini menampilkan 'Fees and Refund Policy and Procedure' 09/07/2025 (S3) - perlu konfirmasi dokumen mana yang berlaku"
-  },
-  {
-   "key": "AMERICAN COLLEGE",
-   "url": "https://americancollege.edu.au/wp-content/uploads/2025/05/AC-Student-Handbook-_V1.2-Aug-2024.pdf",
-   "reason": "WebFetch ditolak (izin URL); handbook tidak ditemukan lewat pencarian situs; robots.txt situs tidak terbaca"
-  },
-  {
-   "key": "AUSTRALIAN AGRIBUSINESS INSTITUTE",
-   "url": "https://leaders.edu.au/policies_/refund-policy/",
-   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
-  },
-  {
-   "key": "AUSTRALIAN BUSINESS INSTITUTE",
-   "url": "https://leaders.edu.au/policies_/refund-policy/",
-   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
-  },
-  {
-   "key": "AUSTRALIAN BUSINESS AND CULINARY INSITUTE",
-   "url": "https://www.abcinstitute.edu.au/wp-content/uploads/2025/03/ABCI-Fee-payment-and-refund-policy-V4.1.pdf",
-   "reason": "kuota WebSearch habis sebelum dicek"
-  },
-  {
-   "key": "AUSTRALIAN CATHOLIC UNIVERSITY",
-   "url": "https://policy.acu.edu.au/document/view.php?id=273",
-   "reason": "kuota WebSearch habis sebelum dicek"
-  },
-  {
-   "key": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
-   "url": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
-   "reason": "kuota WebSearch habis sebelum dicek"
-  },
-  {
-   "key": "ALICE SPRINGS COLLEGE (english)",
-   "url": "https://asca.edu.au/doc/policy/6.4-ASCA-Policy-ENGLISH-LANGUAGE-PROFICIENCY-ASSESSMENT-POLICY-AND-PROCEDURE-V1.1.pdf",
-   "reason": "WebFetch ditolak (izin URL); course page Adv Dip Hospitality tetap IELTS 6+, PTE skor tidak disebut"
-  },
-  {
-   "key": "AUSTRALIAN INSTITUTE OF DIGITAL TECHNOLOGY",
-   "url": "https://aidt.edu.au/wp-content/uploads/2026/09/Fees-Charges-and-Refunds-Policy-and-Procedure.pdf",
-   "reason": "WebFetch ditolak (provenance) & kuota WebSearch habis - data lama dipertahankan"
-  },
-  {
-   "key": "AUSTRALIAN SKILL MANAGEMENT INSTITUTE",
-   "url": "https://asmitraining.edu.au/wp-content/uploads/2025/07/P03-Refund-Policy-and-Procedure-V4.1-250525.pdf",
-   "reason": "WebFetch ditolak (provenance); halaman International Students tidak memuat link refund; kuota WebSearch habis"
-  },
-  {
-   "key": "BE QUALIFIED",
-   "url": "http://bequalified.edu.au/wp-content/uploads/2025/11/FEES-MANAGEMENT-REFUND-POLICY-AND-PROCEDURE.pdf",
-   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
-  },
-  {
-   "key": "BERKELEY BUSINESS INSTITUTE",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_Berkeley-Student-Pre-enrolment-Information-V7.0.pdf",
-   "reason": "PDF tidak bisa di-fetch (provenance). Halaman resmi Pre-Enrolment kini menautkan http://wellingtonedu.com.au/wp-content/uploads/2026/05/Berkeley-Student-Pre-enrolment-Information-V7.0.pdf (versi sama V7.0, file berbeda) - juga gagal di-fetch"
-  },
-  {
-   "key": "COLLINS INTERNATIONAL COLLEGE",
-   "url": "https://www.collins.vic.edu.au/src/img/library/doc/Fees-and-Refund-Policy-Procedure-V3.0-Jan-2024.pdf",
-   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
-  },
-  {
-   "key": "CROWN INSTITUTE OF HIGHER EDUCATION",
-   "url": "https://www.cihe.edu.au/wp-content/uploads/2024/05/QA36-Int-Student-Refund-Policy-4.0-FINAL.pdf",
-   "reason": "Versi BARU (v4.0, halaman diperbarui 20 Okt 2026) menggantikan v2.2 yang tersimpan; PDF ditolak WebFetch (izin) - data lama dipertahankan, perlu dibaca ulang"
-  },
-  {
-   "key": "FEDERATION ACADEMY",
-   "url": "https://federationacademy.edu.au/wp-content/uploads/2026/01/FA_Student_Handbook_V2025.2-3.pdf",
-   "reason": "robots.txt tidak terbaca (ROBOTS_UNREACHABLE)"
-  },
-  {
-   "key": "GREENWICH COLLEGE",
-   "url": "https://greenwichcollege.edu.au/hubfs/Terms%20and%20Conditions%20v26.1%20(Feb%202026)-1.pdf",
-   "reason": "Ada dokumen lebih baru (Terms and Conditions v26.1 Feb 2026) vs sumber tersimpan (Application Form Apr 2024); redirect ke hubspotusercontent ditolak WebFetch"
-  },
-  {
-   "key": "GEORGE BROWN COLLEGE",
-   "url": "https://georgebrown.nsw.edu.au/wp-content/uploads/2025/12/Fees-and-Refund-of-Fees-Policy-and-Procedure-V1.1-Nov-2025-1.pdf",
-   "reason": "WebFetch ditolak (izin)"
+   "key": "AUSTRALIAN HARBOUR INTERNATIONAL COLLEGE",
+   "kind": "english",
+   "url": "https://mail.ahic.edu.au/course/CHC50121_Diploma_of_Early_Childhood_Education_and_Care",
+   "reason": "page returns binary/JS-rendered content"
   },
   {
    "key": "ECA COLLEGE",
-   "url": "https://cdn.prod.website-files.com/69780de68f8927319362040d/6a8ba3886cbc7ab80580a47c_ECA-group-fees-and-refund-policy.pdf",
-   "reason": "WebFetch ditolak (izin); dokumen ECA lain (eca.edu.au ECAC Fees and Refunds May 2022) isinya cocok dengan data, tapi sumber tersimpan tidak dibaca - checked_date tidak diubah"
-  },
-  {
-   "key": "HELI",
-   "url": "https://www.heli.edu.au/wp-content/uploads/2026/04/PHE006-Refund-Policy.pdf",
-   "reason": "Link masih dicantumkan di heli.edu.au/policies (nama file sama), PDF ditolak WebFetch (izin)"
-  },
-  {
-   "key": "IMPERIAL INSTITUTE OF SYDNEY",
-   "url": "https://iis.edu.au/wp-content/uploads/2025/07/Fee-Payment-and-Refund-Policy_V3.1-1.pdf",
-   "reason": "Link V3.1 masih dicantumkan di iis.edu.au/useful-links, PDF ditolak WebFetch (izin)"
-  },
-  {
-   "key": "KEYSTONE COLLEGE OF BUSINESS TECHNOLOGY",
-   "url": "http://kcbt.edu.au/wp-content/uploads/2026/03/KCBT-Refund-Policy.-V7-Jan-2026.pdf",
-   "reason": "Link V7 Jan 2026 masih dicantumkan di kcbt.edu.au/policies, PDF ditolak WebFetch (izin)"
-  },
-  {
-   "key": "HARBOURSIDE INSTITUTE OF TECHNOLOGY",
-   "url": "https://harbourside.nsw.edu.au/wp-content/uploads/2026/10/Student-Handbook.VET_.202610.pdf",
-   "reason": "Tidak dibuka (izin WebFetch); halaman enrolment tidak memuat link handbook"
-  },
-  {
-   "key": "IIBT",
-   "url": "https://www.iibt.edu.au/policies-procedures/",
-   "reason": "Redirect berulang https->http, tidak terbaca"
-  },
-  {
-   "key": "INSTITUTE OF VISION AND BUSINESS TECHNOLOGY",
-   "url": "https://ivbt.edu.au/student-support",
-   "reason": "Tombol unduh 'Refund Policy' hanya placeholder (#) - dokumen tidak tersedia publik; tetap Perlu konfirmasi"
-  },
-  {
-   "key": "INUS ZOI",
-   "url": "https://www.inus.edu.au/student-services/home",
-   "reason": "Tidak ada dokumen refund policy; link Student Handbook placeholder (#); tetap Perlu konfirmasi"
-  },
-  {
-   "key": "KAPLAN BUSINESS SCHOOL (english)",
-   "url": "https://kbs.edu.au/admissions/entry-requirements/english-entry-requirements",
-   "reason": "WebFetch ditolak (izin)"
+   "kind": "english",
+   "url": "https://www.ecacollege.edu.au/courses/diploma-in-business",
+   "reason": "akses URL diblokir (provenance/izin)"
   },
   {
    "key": "LE ROSEY",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Pre-enrolment-Information_V1.pdf",
-   "reason": "WebFetch: izin URL tidak tersedia (run otomatis); lerosey.edu.au/pre-enrolment redirect loop https->http"
-  },
-  {
-   "key": "MAGIL COLLEGE SYDNEY",
-   "url": "https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/06/VET-and-ELICOS-Enrolment-Form-v1.2-2.pdf",
-   "reason": "Halaman Student Information tidak lagi menautkan Enrolment Form/Refund Policy; PDF blob tidak bisa diambil (izin). Calon pengganti: VET Pre-enrolment Pack 2026 v10.0 https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/05/Magill-College-Sydney-VET-Pre-enrolment-Pack-2026-v10.0.pdf"
+   "kind": "english",
+   "url": "http://lerosey.edu.au/pre-enrolment/",
+   "reason": "redirect loop http/https"
   },
   {
    "key": "MENZIES INSTITUTE OF TECHNOLOGY",
-   "url": "https://menzies.vic.edu.au/wp-content/uploads/2025/11/MITP10_Refund_Policy_Website_Summary.docx.pdf",
-   "reason": "WebFetch: izin URL tidak tersedia; pencarian hanya menemukan versi lama (Ver 26)"
+   "kind": "english",
+   "url": "https://menzies.vic.edu.au/chc52025-diploma-of-community-services/",
+   "reason": "Konten halaman tidak terbaca (hanya metadata)"
   },
   {
-   "key": "MILLION BROWNS COLLEGE / MBC",
-   "url": "https://millionbrownscollege.com.au/wp-content/uploads/2026/05/Fees-Charges-and-Refunds-Policy-and-Procedure-V2.0.pdf",
-   "reason": "Dokumen yang sama (V2.0) masih ditautkan di halaman policies-and-procedures; isi PDF tidak dibaca ulang (izin)"
+   "key": "SERIDAN COLLEGE",
+   "kind": "english",
+   "url": "https://sheridan.edu.au/index.php/apply/international-application",
+   "reason": "robots.txt tidak terbaca"
   },
   {
-   "key": "NAPS",
-   "url": "https://naps.edu.au/rfilemanager/NAPS-POLICIES/NAPS%20SS005%20International%20Student%20Fee%20Refund%20Policy.pdf",
-   "reason": "Halaman naps.edu.au/pages/refund-policy dimuat JavaScript; PDF SS005 tidak bisa diambil (izin)"
+   "key": "TAFE SA INTERNATIONAL",
+   "kind": "english",
+   "url": "https://www.tafesa.edu.au/international/entry-requirements",
+   "reason": "Salinan tersimpan tanpa tanggal; PTE bertentangan (50/36 vs 47 subskor)"
   },
   {
-   "key": "NEW ERA INSTITUTE",
-   "url": "https://newerainstitute.edu.au/wp-content/uploads/2026/02/Fees-and-Refunds-Policy-Overseas-Students-V1.0-2026.pdf",
-   "reason": "Dokumen yang sama (2026 V1.0) masih ditautkan di halaman Policies & Forms; isi PDF tidak dibaca ulang (izin)"
-  },
-  {
-   "key": "NOVUS COLLEGE",
-   "url": "https://my.novus.edu.au/wp-content/uploads/2023/11/Student-Handbook-.pdf",
-   "reason": "novus.edu.au/forms-and-policies client_error; PDF tidak bisa diambil"
-  },
-  {
-   "key": "NTCA",
-   "url": "https://www.ntca.edu.au/wp-content/uploads/2026/11/Fees-Charges-and-Refunds-Policy-Procedures.pdf",
-   "reason": "PDF ntca.edu.au client_error. Student Handbook v2.13 (Nov 2025) konsisten dengan data (5%/AUD 500; 8+ minggu penuh; 4-8 minggu 60%; <4 minggu tidak ada)"
-  },
-  {
-   "key": "NURSE TRAINING AUSTRALIA",
-   "url": "https://www.nta.edu.au/wp-content/uploads/2025/07/009-Student_Fees-and-Refundsinternational.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "NVR EDUCATION AUSTRALIA",
-   "url": "https://www.nvr.edu.au/wp-content/uploads/2026/03/Fee-Refund-Policy.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "OCEANIA COLLEGE OF TECHNOLOGY",
-   "url": "https://oct.edu.au/wp-content/uploads/2025/10/OCT-SS-FT3-Overseas-Student-Handbook-V2.0.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "OZFORD",
-   "url": "https://www.ozford.edu.au/documents/423/International_Student_Fee_Refund_Policy_2026_QGD4hrN.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
-   "url": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "MASSEY UNIVERSITY",
-   "url": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "OTAGO POLYTECHNIC",
-   "url": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "SKILLS INSTITUTE OF AUSTRALIA",
-   "url": "https://skills.qld.edu.au/pdf/SIA_POL_Refund.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak terjawab); link masih tercantum di https://skills.qld.edu.au/downloads/"
-  },
-  {
-   "key": "SYDNEY METRO COLLEGE",
-   "url": "https://sydneymetrocollege.edu.au/wp-content/uploads/2026/05/SMC-FP1-Student-Refund-Policy-V3.1-31.03.2026.pdf",
-   "reason": "WebFetch ditolak (izin URL); file yang sama (V3.1 31.03.2026) masih tercantum di halaman Downloads"
-  },
-  {
-   "key": "SYDNEY INSTITUTE OF HIGHER EDUCATION",
-   "url": "https://sydneyinstitute.edu.au/wp-content/uploads/Tuition-Fee-Refund-Policy.pdf",
-   "reason": "WebFetch ditolak (izin URL); link masih tercantum di Policy Library"
-  },
-  {
-   "key": "ROSEWOOD INTERNATIONAL COLLEGE",
-   "url": "https://rosewood.nsw.edu.au/wp-content/uploads/2026/02/20260219-Refund-Policy-for-International-Students.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak terjawab); pencarian tidak menampilkan URL ini"
-  },
-  {
-   "key": "UNIVERSITY OF NEW CASTLE",
-   "url": "https://cfr2.hunter.edu.au/uploads/2025/11/SC5-IE-Fees-and-Refunds-PP.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak dijawab); link masih tercantum di hunter.edu.au/policies-procedures/ - isi PDF tidak dibaca ulang"
-  },
-  {
-   "key": "WATTLE COLLEGE",
-   "url": "https://wattle.edu.au/wp-content/uploads/2025/03/Fees-Charges-and-Refund-Policy-and-Procedures.pdf",
-   "reason": "isi PDF tidak dibuka (kuota pencarian habis); link masih tercantum di wattle.edu.au/policies-and-procedures/"
-  },
-  {
-   "key": "WIC",
-   "url": "https://www.wic.edu.au/wp-content/uploads/WIC_Fees&charges_V8.3.pdf",
-   "reason": "robots.txt wic.edu.au tidak terbaca (ROBOTS_UNREACHABLE) - minta pemilik upload PDF; ada dokumen T&C V9.2 di situs: https://www.wic.edu.au/wp-content/uploads/WIC_STD%2009.029%20TermsAndCondition%20V.9.2.pdf"
-  },
-  {
-   "key": "WELLINGTON BERKELEY BUSINESS INSTITUTE",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_BBI-Student-Handbook-V13.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
-  },
-  {
-   "key": "WELLINGTON LE ROSEY",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Handbook-V3.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
-  },
-  {
-   "key": "WELLINGTON YORK BUSINESS INSTITUTE",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_YBI-Student-Handbook-V13.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
-  },
-  {
-   "key": "YORK BUSINESS INSTITUTE",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_York-Student-Pre-enrolment-Information-V7.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "key": "UNIVERSITY OF TASMANIA",
+   "kind": "english",
+   "url": "https://www.utas.edu.au/study/apply/admission-requirements/english-language-requirements",
+   "reason": "Tabel minimum skor tidak terekstrak"
   },
   {
    "key": "WESTERN SYDNEY COLLEGE",
-   "url": "https://westernsydneycollege.s3.ap-southeast-2.amazonaws.com/209/International-Student-Handbook_-V4_Nov-2025.pdf",
-   "reason": "WebFetch ditolak (izin URL); prospectus V1.1 (222/WSC_Prospectus_2026_V1.1.pdf) client_error"
-  },
-  {
-   "key": "WESTERN SYDNEY UNIVERSITY",
-   "url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL4185_RefundAgreementForm_2026.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
-  },
-  {
-   "key": "WHITE HOUSE INTERNATIONAL COLLEGE",
-   "url": "https://whitehousecollege.edu.au/wp-content/uploads/2026/09/BOOK.pdf",
-   "reason": "WebFetch ditolak (izin URL); halaman /refunds-policy/ terbaca dan konsisten dengan data (2 teks berbeda di halaman itu)"
+   "kind": "english",
+   "url": "https://westernsydneycollege.s3.ap-southeast-2.amazonaws.com/222/WSC_Prospectus_2026_V1.1.pdf",
+   "reason": "client error"
   }
  ]
 }

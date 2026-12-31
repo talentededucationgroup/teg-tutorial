@@ -1,370 +1,1316 @@
 {
- "date": "2026-12-01",
+ "date": "2027-01-01",
  "changed": [
   {
-   "provider": "SHAFSTON",
+   "provider": "AIBI HIGHER EDUCATION",
    "field": "visa_refused",
-   "old": "Before course start: full refund of tuition less non-refundable fees, minus Visa Rejection Administration Fee of $500 or 5% of tuition fee, whichever is lower. Requires official Shafston refund form plus copy of visa refusal letter to admissions@shafston.edu. After start: VET - no refund unless Director deems compassionate/compelling circumstances (package: second, not-commenced course deposit refunded less non-refundable fees); ELICOS - refund of tuition and learning material fees for unstudied weeks less admin fees and the $500/5% fee.",
-   "new": "Before course start: full refund of tuition less non-refundable fees, minus a Visa Refusal Fee of $500 or 5% of the tuition fee, whichever is lower; refund paid 28 days after the refund application is approved; requires refund form plus visa refusal letter. After start: single VET enrolment - no refund unless the Director finds compassionate and compelling circumstances; packaged VET - no refund for the first course, deposit for a second not-commenced course refunded less non-refundable fees; ELICOS - tuition and learning material fees for undelivered weeks refunded (additional fees payable).",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
+   "old": "not stated",
+   "new": "Visa not obtained before course start: listed as a 100% refund circumstance. Visa refused after commencement: only unspent fees refunded.",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "SHAFSTON",
+   "provider": "AIBI HIGHER EDUCATION",
    "field": "withdraw_before_start",
-   "old": "More than 28 days before commencement: full refund less non-refundable fees and $500 cancellation fee. Less than 28 days: 50% of tuition paid less non-refundable fees and $500 cancellation fee (plus administration fee). Learning material fee refunded in full in both cases. Packages <28 days: 50% of first course tuition refunded; later courses refunded in full less non-refundable fees.",
-   "new": "More than 28 days before commencement: full tuition refund less non-refundable fees, no cancellation fee (packages refunded on the same basis). Less than 28 days: VET/ELICOS paid in full - 50% of tuition refunded less non-refundable fees; partial payment - 50% of amount paid less non-refundable fees plus $500 cancellation fee; packages - 50% of first course tuition less non-refundable fees plus $500 cancellation fee, later courses refunded in full less non-refundable fees.",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
+   "old": "not stated",
+   "new": "Refund application lodged 28 days or more before course start: 100%; 14-27 days before: 50%; 13 days or less before: 25% (table does not clearly separate international and domestic students).",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "SHAFSTON",
+   "provider": "AIBI HIGHER EDUCATION",
    "field": "withdraw_after_start",
-   "old": "No refund after commencement unless Director deems compassionate and compelling circumstances apply; any exceptional refund is pro rata less $500 cancellation fee with independent evidence.",
-   "new": "No refund after the original start date. Director's discretion for special/extenuating circumstances; chronic illness, disability or death of a close family member: unspent tuition refunded less non-refundable fees with verified documents; discretionary hardship refunds are pro rata less the $500 cancellation fee. No refund for misconduct, unsatisfactory progress or policy breach.",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
+   "old": "not stated",
+   "new": "After census date: 0% refund.",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "SHAFSTON",
+   "provider": "AIBI HIGHER EDUCATION",
    "field": "non_refundable",
-   "old": "All administrative fees and charges; learning material fees after commencement; if application fee waived/discounted $260 deducted on cancellation; homestay/accommodation placement fee once booking confirmed; airport pick-up (unless changes notified 48h before); OSHC once certificate issued; $1,000 deferral holding fee; $100 per course amendment.",
-   "new": "Additional fees; learning material fees once the course starts; admin charge on cancellation if the application fee was waived (amount not stated); accommodation/homestay placement fees once booking confirmed; airport pick-up unless notice given 48 hours before the flight; OSHC once certificate issued; $100 admin charge if payment plan fee was waived; $1,000 deferral holding fee (non-refundable, creditable on return); $100 per course amendment.",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
+   "old": "not stated",
+   "new": "not stated (page lists AUD 250 application processing fee for international students and 3% credit card surcharge)",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "SHAFSTON",
-   "field": "provider_default",
-   "old": "Full refund of tuition and non-tuition fees if course withdrawn before commencement; if not delivered in full after commencement, undelivered units/weeks refunded including learning material fee.",
-   "new": "Course withdrawn before start: full refund of tuition and non-tuition fees (paid 28 days after written approval). Course not fully delivered after start: undelivered units/weeks refunded including learning material fees. If no alternative or refund is available, the Tuition Protection Service (TPS) may assist.",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "SHAFSTON",
-   "field": "source_url",
-   "old": "https://shafston.edu/wp-content/uploads/2023/11/International-Students-Fees-and-Charges-Policy_Nov-2023_v1.1.pdf",
-   "new": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "SHAFSTON",
-   "field": "document",
-   "old": "International Students Fees and Charges Policy - v1.1, Nov 2023",
-   "new": "International Student Fees and Charges Policy - v1.1, Nov 2024 (linked from https://shafston.edu/international-student-fees-and-charges-policy/); consistent with VET Terms and Conditions Jan 2026 v1.0",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
-  },
-  {
-   "provider": "SHAFSTON",
+   "provider": "AIBI HIGHER EDUCATION",
    "field": "summary_id",
-   "old": "Visa ditolak sebelum mulai: refund tuition dikurangi biaya tidak dapat dikembalikan dan fee AUD 500 atau 5% tuition (mana yang lebih kecil). Mundur >28 hari sebelum mulai refund penuh dikurangi cancellation fee AUD 500, <28 hari hanya 50% tuition, setelah mulai umumnya tidak ada refund; biaya admin, OSHC dan placement fee tidak dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
-   "new": "Visa ditolak sebelum mulai: refund tuition dikurangi biaya yang tidak dapat dikembalikan dan Visa Refusal Fee AUD 500 atau 5% tuition (mana yang lebih kecil). Mundur >28 hari sebelum mulai: refund tuition penuh dikurangi biaya yang tidak dapat dikembalikan (tanpa cancellation fee); <28 hari: 50% tuition (ditambah cancellation fee AUD 500 bila baru bayar sebagian); setelah mulai umumnya tidak ada refund, dan biaya tambahan, OSHC serta biaya penempatan akomodasi tidak dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
-   "source": "https://shafston.edu/wp-content/uploads/2024/11/International-Student-Fees-and-Charges-Policy_Nov2024_v1.1.pdf",
-   "checked": "2026-12-01"
+   "old": "",
+   "new": "Visa tidak didapat sebelum kuliah mulai: refund 100%; visa ditolak setelah mulai: hanya biaya yang belum terpakai. Pengajuan mundur 28 hari atau lebih sebelum mulai: 100%, 14-27 hari: 50%, 13 hari atau kurang: 25%; setelah census date: 0%. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "UNISC ADELAIDE 2",
-   "field": "status + summary_id..summary_ru",
-   "old": "Perlu konfirmasi (summary kosong)",
-   "new": "Terverifikasi; ringkasan 15 bahasa = item UNISC ADELAIDE (dokumen resmi yang sama, Last amended 31 Jan 2025, dibaca ulang 01/12/2026)",
-   "source": "https://www.unisc.edu.au/about/policies-and-procedures/student-fees-charges-and-refunds-procedures",
-   "checked": "2026-12-01"
+   "provider": "AIBI HIGHER EDUCATION",
+   "field": "document",
+   "old": "Student Refund Policy (listed on https://aibi.edu.au/policies-procedures-forms/) - not stated",
+   "new": "Fees & Payments page (refund table) - aibi.edu.au",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AIBI HIGHER EDUCATION",
+   "field": "source_url",
+   "old": "https://aibi.edu.au/student-refund-policy",
+   "new": "https://aibi.edu.au/fees-and-payments/",
+   "source": "https://aibi.edu.au/fees-and-payments/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "visa_refused",
+   "old": "not stated",
+   "new": "Visa refused and student did not start (or withdrew on/before start day) because of the refusal: unused course fees refunded less the lesser of 5% of course fees paid or AUD 500. Refused after commencing: refund = weekly tuition x weeks in the default period. No refund if the student did not start, withdrew or did not pay an amount due (other cases).",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "withdraw_before_start",
+   "old": "not stated",
+   "new": "20 days or more before commencement: 50% of tuition paid refunded; less than 20 days: no tuition refund; AUD 300 cancellation fee applies in both cases. Not starting on the agreed date without prior withdrawal: no refund, full study-period fees payable.",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "withdraw_after_start",
+   "old": "not stated",
+   "new": "No refund of tuition paid; fees continue per payment schedule until approved cancellation date or departure from Australia; AUD 500 cancellation fee.",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "non_refundable",
+   "old": "not stated",
+   "new": "Application fee (except if the College cancels the course before it starts); enrolment fee and material fees on pre-start withdrawal.",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "provider_default",
+   "old": "not stated",
+   "new": "College cancels before commencement: full refund of all fees. After commencement: unspent fees refunded (weekly tuition x weeks from default date), paid within 10 working days.",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "summary_id",
+   "old": "",
+   "new": "Jika visa ditolak sebelum mulai, sisa biaya kursus dikembalikan dikurangi 5% biaya yang dibayar atau AUD 500 (mana yang lebih kecil). Mundur 20 hari atau lebih sebelum mulai refund 50% tuition, kurang dari 20 hari tidak ada refund (biaya pembatalan AUD 300); setelah kursus mulai tidak ada refund dan application fee tidak dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "document",
+   "old": "International Student Handbook (not readable) - not stated",
+   "new": "Capital College International Student Handbook - V1.0, Aug 2025 (refund section)",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "source_url",
+   "old": "https://capital.edu.au/wp-content/uploads/2025/09/ISH-disabled.pdf",
+   "new": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "CAPITAL COLLEGE",
+   "field": "status",
+   "old": "Perlu konfirmasi",
+   "new": "Terverifikasi",
+   "source": "https://capital.edu.au/wp-content/uploads/2025/09/ISH.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "visa_refused",
+   "old": "not stated (document not readable)",
+   "new": "Visa refused before start: total course fees minus the lesser of 5% or $500 (no refund if refusal is due to false or misleading information). Visa refused after start: refund of unspent tuition fees (spent portion, material fees and $250 application fee not refunded; admin fee up to 5% or $500).",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "withdraw_before_start",
+   "old": "not stated (document not readable)",
+   "new": "Notice 28 days or more before start: total course fees paid minus 10%. Less than 28 days before start: no refund of the deposit. Material fee and $250 application fee not refundable.",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "withdraw_after_start",
+   "old": "not stated (document not readable)",
+   "new": "No refund of the spent portion of tuition for the current course; outstanding tuition scheduled in the Letter of Offer becomes payable.",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "non_refundable",
+   "old": "not stated (document not readable)",
+   "new": "$250 application fee (all circumstances); material fee on withdrawal/non-commencement; paid RPL assessment fee; enrolment fee.",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "provider_default",
+   "old": "not stated (document not readable)",
+   "new": "Before/on commencement: 100% refund of paid tuition and material fees ($250 application fee not refunded). After commencement: unspent tuition and material fees refunded.",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "summary_id",
+   "old": "",
+   "new": "Jika visa ditolak sebelum mulai, Le Suisse mengembalikan biaya kursus dikurangi 5% atau $500 (mana yang lebih kecil). Pembatalan 28 hari atau lebih sebelum mulai mendapat refund dikurangi 10%, kurang dari 28 hari deposit tidak dikembalikan, dan setelah mulai tidak ada refund untuk bagian yang sudah berjalan; application fee $250 dan material fee tidak dapat dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "document",
+   "old": "Fees and Refund Policy - Le Suisse Academy Pty Ltd (CRICOS 03796A, RTO 40735), linked from https://lesuisse.edu.au/forms-and-policies - not stated",
+   "new": "HPS011 Fees and Refund Policy, Le Suisse Academy - Version 3.0, 01 Jul 2025",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "source_url",
+   "old": "https://lesuisse.app.axcelerate.com/showDoc.cfm?DocID=422388",
+   "new": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LESUISSE ACADEMY",
+   "field": "status",
+   "old": "Perlu konfirmasi",
+   "new": "Terverifikasi",
+   "source": "https://lesuisse.edu.au/wp-content/uploads/2025/07/HPPS011-Fees-and-Refund-Policy-01-Jul-2025.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "NVR EDUCATION AUSTRALIA",
+   "field": "source_url",
+   "old": "https://www.nvr.edu.au/wp-content/uploads/2026/03/Fee-Refund-Policy.pdf",
+   "new": "https://www.nvr.edu.au/wp-content/uploads/2026/11/Fee-Refund-Policy.pdf",
+   "source": "https://www.nvr.edu.au/wp-content/uploads/2026/11/Fee-Refund-Policy.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "NVR EDUCATION AUSTRALIA",
+   "field": "document",
+   "old": "Fee Refund Policy (NVR Education Australia, CRICOS 03794C, RTO 45529). Note: NVR website lists Level 7, 191-199 Thomas St, Haymarket, not the input address (770-772 George St). - Issued 05/12/2025 (no version number)",
+   "new": "Fee Refund Policy (NVR Education Australia, CRICOS 03794C, RTO 45529) - Issued 08/09/2026 (no version number)",
+   "source": "https://www.nvr.edu.au/wp-content/uploads/2026/11/Fee-Refund-Policy.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SACRED HEART INTERNATIONAL COLLEGE",
+   "field": "source_url",
+   "old": "https://www.shic.vic.edu.au/src/img/library/2026/ShicP_Refund%20_Policy.pdf",
+   "new": "https://www.shic.vic.edu.au/src/library/Fees-&-Refund-Policy-V1.1-March_2026.pdf",
+   "source": "https://www.shic.vic.edu.au/src/library/Fees-&-Refund-Policy-V1.1-March_2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "TAFE NSW",
+   "field": "document",
+   "old": "International Refund FAQs (TAFE NSW) - refund policy forms part of the TAFE NSW International Terms and Conditions - August 2026",
+   "new": "International Refund FAQs (TAFE NSW) - refund policy forms part of the TAFE NSW International Terms and Conditions - November 2026",
+   "source": "https://cd.tafensw.edu.au/api/-/media/Files/PDFs/fees/international-refund-FAQs.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "VIA EDUCATION",
+   "field": "visa_refused",
+   "old": "Before start (written request before the agreed course package commencement date): course fees paid in advance less AUD 500 or 5% of fees paid, whichever is lesser; official proof of refusal required. After start: unspent tuition less AUD 300 administration fee (ESOS calculation).",
+   "new": "Unable to start due to visa refusal: tuition and non-tuition fees received refunded less the lesser of AUD 500 or 5% of course fees received. Visa refused after commencing: refund of unspent tuition calculated under section 10(4) of the ESOS (Calculation of Refund) Instrument 2024.",
+   "source": "https://via.edu.au/refund-policy/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "VIA EDUCATION",
+   "field": "withdraw_after_start",
+   "old": "No refund of fees paid in advance. No refund also for not starting without withdrawing, visa cancellation, or enrolment ended by VIA (unpaid fees, visa breach, misconduct etc.).",
+   "new": "Withdrawal on or after the start date: no tuition refund (where withdrawing after commencing, unspent tuition may be calculated under section 10(4) of the 2024 Instrument per the policy table). No refund for visa cancellation, failing to start without withdrawing, or enrolment cancelled by VIA for non-payment, visa breach or misbehaviour.",
+   "source": "https://via.edu.au/refund-policy/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "VIA EDUCATION",
+   "field": "non_refundable",
+   "old": "Enrolment fee (always); OSHC (if paid to VIA) and materials fee once the course package has commenced.",
+   "new": "Enrolment fee non-refundable to the extent administration services have been provided; materials fee refundable only for materials not supplied (less reasonable costs incurred); OSHC arranged through VIA refunded per the OSHC provider's policy; AUD 300 administration fee per refund request on student-default refunds.",
+   "source": "https://via.edu.au/refund-policy/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "VIA EDUCATION",
+   "field": "provider_default",
+   "old": "Refund of unspent tuition or alternative course with written agreement, within 14 calendar days of default; otherwise Tuition Protection Service.",
+   "new": "Course cannot start on the agreed date: full refund of prepaid tuition for the affected course or a suitable alternative course at VIA's expense accepted in writing. Course stops part-way: refund of unspent tuition (section 8 of the 2024 Instrument) or alternative course. Tuition Protection Service assists if VIA cannot.",
+   "source": "https://via.edu.au/refund-policy/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "VIA EDUCATION",
+   "field": "summary_id",
+   "old": "Visa ditolak sebelum mulai: refund biaya dipotong AUD 500 atau 5% (mana yang lebih kecil), wajib bukti resmi. Mundur sebelum mulai: 75% (>28 hari) atau 50% (1–28 hari) dikurangi AUD 300; setelah mulai tidak ada refund; biaya enrolment tidak pernah dikembalikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "new": "Visa ditolak sebelum mulai: biaya dikembalikan dipotong AUD 500 atau 5% (mana yang lebih kecil). Mundur sebelum mulai: 75% (>28 hari) atau 50% (1–28 hari) dari tuition dikurangi AUD 300; setelah mulai umumnya tidak ada refund tuition; enrolment fee tidak dikembalikan bila layanan administrasi sudah diberikan. Yang berlaku adalah written agreement/offer letter sekolah.",
+   "source": "https://via.edu.au/refund-policy/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "document",
+   "old": "",
+   "new": "AIS Enrolment Changes (withdrawal & refund) - official website page",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Full refund if the student visa is declined by Immigration New Zealand (or if AIS cancels). Interim visa declined: fees charged pro rata by weeks attended, balance refunded.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Programmes over 3 months: withdrawal earlier than one month before start - refund less NZD 500 or 10% of fees paid (whichever is lesser); within one month before start - refund less 17.5%.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "Programmes over 3 months: withdrawal within the first 10 working days - refund of payments exceeding up to 25% of fees paid. Shorter programmes: under 5 weeks 50% (before/within first 2 days); 5 weeks to under 3 months 75% (before/within first 5 days). After the refund period: no refund.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Fees after the refund period; fees on expulsion/suspension; withdrawal by AIS for non-attendance retains up to 25% of fees paid. No fee adjustment if student becomes a permanent resident.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "provider_default",
+   "old": "",
+   "new": "Full refund if AIS cancels the programme; other closure arrangements not stated.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "summary_id",
+   "old": "",
+   "new": "Visa ditolak: refund penuh. Mundur lebih dari 1 bulan sebelum mulai: refund dikurangi NZD 500 atau 10% (yang lebih kecil); dalam 1 bulan sebelum mulai: dipotong 17,5%; 10 hari kerja pertama: dipotong maks. 25%; setelah itu tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "source_url",
+   "old": "",
+   "new": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND INSTITUTE OF STUDIES (AIS)",
+   "field": "status",
+   "old": "Perlu konfirmasi",
+   "new": "Terverifikasi",
+   "source": "https://ais.ac.nz/study/study-at-ais/apply-now/enrolment-changes",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "AUT Fee Refunds - official website page",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "visa_refused",
+   "old": "",
+   "new": "not stated (international students must show they meet Immigration NZ visa requirements for transfers/withdrawals)",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Programme: more than 7 days before start - 100% refund less NZD 300 admin charge; from 7 days before start until under 10% of programme duration - 90% refund less NZD 300.",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "From 10% of programme duration onward: no refund (withdrawn / did not complete result recorded). Individual courses: 100% (>7 days before), 90% (to under 10%), admin charge greater of NZD 50 or NZD 10 per course.",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "non_refundable",
+   "old": "",
+   "new": "NZD 300 admin charge (programme) / course admin charge; others not stated.",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
+   "field": "summary_id",
+   "old": "Batal lebih dari 7 hari sebelum mulai: refund 100% dipotong admin NZD 300. Batal 7 hari atau kurang sebelum mulai / sebelum 10% kursus berjalan: refund 90% dipotong NZD 300. Setelah 10% kursus: tidak ada refund. Aturan visa ditolak tidak disebut di halaman ini - cek offer letter.",
+   "new": "Mundur lebih dari 7 hari sebelum mulai: refund 100% dikurangi NZD 300; dari 7 hari sebelum mulai sampai <10% durasi program: refund 90% dikurangi NZD 300; setelah itu tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "document",
+   "old": "",
+   "new": "ICL Graduate Business School Terms and Conditions (29 October 2026)",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Visa declined or enrolment cancelled before arrival/first class: same tiers as withdrawal apply (unless caused by false, misleading or withheld information).",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Refund tiers by course length apply from before start to the deadlines below.",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "Course under 5 weeks: at least 50% if withdrawn by end of day 2. 5-12 weeks: at least 75% by end of day 5. Over 3 months: full tuition less school costs (max 25%) by end of the 10th working day; no refund after these deadlines.",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Enrolment fee; offshore recruitment and visa application expenses; homestay placement/admin fees for the notice period; airport transfer cancelled with 48 hours' notice or less.",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "provider_default",
+   "old": "",
+   "new": "Full refund of all fees if the school cannot offer the course or stops being a provider/Code signatory; course cancelled after start - unused fees refunded pro rata.",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "summary_id",
+   "old": "",
+   "new": "Kursus >3 bulan: mundur s.d. hari kerja ke-10 refund tuition dikurangi biaya sekolah (maks. 25%); setelah itu tidak ada refund. Visa ditolak mengikuti ketentuan yang sama; enrolment fee tidak dikembalikan. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "source_url",
+   "old": "",
+   "new": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "ICL GRADUATE BUSINESS SCHOOL",
+   "field": "status",
+   "old": "Perlu konfirmasi",
+   "new": "Terverifikasi",
+   "source": "https://icl.ac.nz/wp-content/uploads/2026/10/Terms-and-Conditions-29-October-2026.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "document",
+   "old": "",
+   "new": "Le Cordon Bleu New Zealand Refund Policy - official website page",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Initial visa refused: full refund less NZD 600 administration fee. Visa declined for poor attendance/performance/late application: no refund. Extension refused: refund for part without visa less NZD 600.",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "not stated separately (withdrawal rules tied to commencement; deferral needs 28 days' written notice or NZD 600 deferment fee).",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "Course 5 weeks or less: at least 50% if withdrawn by end of day 2. 5 weeks-3 months: at least 75% by end of day 5. Over 3 months: full refund less costs (max 25%) by end of 10th working day; no refund after these deadlines.",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Fees after withdrawal deadlines; deferred fees (no later refund claim); NZD 600 fee on transfer to another Le Cordon Bleu institute; exchange-rate losses/bank fees.",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "provider_default",
+   "old": "",
+   "new": "If the programme is cancelled: alternative programme or full refund if none is suitable.",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "summary_id",
+   "old": "",
+   "new": "Visa pertama ditolak: refund penuh dikurangi NZD 600. Kursus >3 bulan: mundur s.d. hari kerja ke-10 refund dikurangi biaya (maks. 25%); setelah itu tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "source_url",
+   "old": "",
+   "new": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "LE CORDON BLEU NEW ZEALAND",
+   "field": "status",
+   "old": "Perlu konfirmasi",
+   "new": "Terverifikasi",
+   "source": "https://www.cordonbleu.edu/new-zealand/refund-policy/en",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "AM5 Withdrawals and Refunds Policy and Procedures (MIT International Students) V1.0, effective 01/01/2026",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Visa rejected before study starts: 100% tuition and resource fees refunded; form with evidence within 10 working days of notification.",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "At least 10 working days before earliest course start: 100% tuition and resource fees (NZD 500 admin fee may be charged); transfer to another institution with offer letter: 70% of tuition. Less than 10 working days: no refund.",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "No refund percentage stated for withdrawal after start.",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Fees for students who started without/lose a valid visa, defer and do not enrol, or are cancelled for misconduct; no automatic refund for change of mind.",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
+   "field": "summary_id",
+   "old": "Mundur 10 hari kerja atau lebih sebelum mulai: refund penuh (bisa dipotong admin NZD 500). Kurang dari 10 hari kerja / setelah mulai: tidak ada refund (kecuali keadaan luar biasa). Visa ditolak sebelum mulai: refund penuh bila pengajuan + bukti INZ diterima dalam 10 hari kerja. Pindah sekolah 10 hari kerja sebelum mulai: 70% tuition. Biaya asuransi/homestay yang sudah dibayarkan sekolah dipotong.",
+   "new": "Visa ditolak sebelum mulai: refund 100% tuition & resource fee. Mundur minimal 10 hari kerja sebelum mulai: refund 100% (bisa dipotong NZD 500); kurang dari itu atau setelah mulai: tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "Massey University - Fee refunds and credit for withdrawals (official website page)",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Withdrawn without financial or academic penalty; fees credited to student account and eligible credit can be refunded.",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Withdrawal before 17% of the first course has passed counts as on-time: tuition credited/refunded (International Administration Fee may be charged if withdrawing from all study; amount not stated).",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "After 17% of the course: ordinarily no refund or credit.",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "non_refundable",
+   "old": "",
+   "new": "International Students Administration Fee.",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "MASSEY UNIVERSITY",
+   "field": "summary_id",
+   "old": "Mundur sebelum 17% masa kursus berjalan: tuition dikembalikan/dikreditkan (biaya administrasi internasional bisa tidak dikembalikan). Setelah 17%: tidak ada refund kecuali pengajuan keadaan khusus. Aturan visa ditolak tidak disebut di halaman ini - cek offer letter.",
+   "new": "Visa ditolak: dibatalkan tanpa penalti dan biaya dikreditkan/dapat direfund. Mundur sebelum 17% kursus berjalan: tuition dikembalikan (bisa dipotong biaya administrasi internasional); setelah itu umumnya tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "Otago Polytechnic International - Payments (official website page)",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "visa_refused",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Withdrawal before the final withdrawal date (on invoice): refund of tuition less an administration fee (amount not stated).",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "After the final withdrawal date: no refund.",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Administration fee (amount not stated).",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "OTAGO POLYTECHNIC",
+   "field": "summary_id",
+   "old": "Mundur sebelum tanggal batas di invoice: tuition dikembalikan dipotong biaya admin (nominal tidak disebut). Setelah tanggal itu: tidak ada refund. Aturan visa ditolak tidak disebut di halaman publik - cek offer letter.",
+   "new": "Mundur sebelum tanggal batas withdrawal (tertera di invoice): tuition dikembalikan dikurangi biaya administrasi; setelah tanggal itu tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "SIT Policies & Procedures - International Students (official website page)",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Initial visa refused by Immigration NZ: full refund of fees. Visa renewal refused (attendance/performance/late application): may apply for partial refund.",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "14 or more days before commencement: 80% of tuition and resource fees. Less than 14 days: no refund (partial refund may be applied for in exceptional circumstances).",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "No fees refundable after programme commencement.",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Partial refunds retain the resource fee and 40% of tuition; no refund when withdrawn by SIT/INZ/legal directive; deferral removes later refund right.",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "provider_default",
+   "old": "",
+   "new": "Programme cancelled by SIT: alternative offered or full refund.",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "SOUTHERN INSTITUTE OF TECHNOLOGY (SIT)",
+   "field": "summary_id",
+   "old": "Mundur 14 hari atau lebih sebelum mulai: refund 80% tuition & resource fee; kurang dari 14 hari / setelah mulai: tidak ada refund (keadaan luar biasa dipertimbangkan). Visa pelajar pertama ditolak INZ: refund penuh. Kursus dibatalkan SIT tanpa pengganti: refund penuh.",
+   "new": "Visa pertama ditolak: refund penuh. Mundur 14 hari atau lebih sebelum mulai: refund 80% tuition & resource fee; kurang dari 14 hari atau setelah mulai: tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.sit.ac.nz/Home/About-Us/Policies-Procedures",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "Unitec International withdrawals and refunds (official website page)",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "visa_refused",
+   "old": "",
+   "new": "New students: notify within 10 working days of INZ decision with official documents; refund may be considered subject to policy. Returning students declined after starting: no refund.",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "More than 10 working days before first course: full refund less NZD 180 enrolment fee and NZD 500 admin fee; transfer to another provider: 70% (paid to new provider). Less than 10 working days: no refund for current semester.",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "Late withdrawals: no refund for the current semester.",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Withdrawal within first semester when INZ required full-year fees (unless compassionate grounds), after deferral, misconduct exclusion, failure to enrol on student visa; bank charges and exchange losses.",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNITEC",
+   "field": "summary_id",
+   "old": "Mundur lebih dari 10 hari kerja sebelum mulai: refund penuh dipotong enrolment fee NZD 180 + admin NZD 500. Kurang dari 10 hari kerja / setelah mulai: tidak ada refund semester berjalan (kecuali keadaan luar biasa). Visa ditolak (siswa baru): lapor dalam 10 hari kerja dengan bukti INZ, refund dipertimbangkan. Pindah ke sekolah lain >10 hari kerja sebelum mulai: 70% dikirim ke sekolah baru.",
+   "new": "Mundur lebih dari 10 hari kerja sebelum mulai: refund dikurangi enrolment fee NZD 180 dan admin NZD 500; kurang dari itu atau setelah mulai: tidak ada refund semester berjalan. Visa ditolak: refund dapat dipertimbangkan bila dilaporkan dalam 10 hari kerja. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.unitec.ac.nz/international/application-process-for-international-students/international-withdrawals-and-refunds/",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "Terms of enrolment for international students (official website page)",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "visa_refused",
+   "old": "",
+   "new": "If all visa documents were provided and INZ declined the visa: full refund without refund/administration fee.",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Course deletion by the deadline (2nd Friday of semester for one-semester courses; 4th Friday for double-semester): refund of fees paid less NZD 1,060 administration charge.",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "After the deletion deadline: withdrawal, tuition not refunded (late deletion for illness/circumstances beyond control may be applied for).",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "non_refundable",
+   "old": "",
+   "new": "NZD 1,060 administration charge on deletion refunds; tuition after deletion deadline.",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "provider_default",
+   "old": "",
+   "new": "not stated",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "UNIVERSITY OF AUCKLAND",
+   "field": "summary_id",
+   "old": "Mundur/hapus mata kuliah sebelum batas waktu (Jumat ke-2 semester): refund dipotong biaya admin NZD 1.060; setelah batas waktu tidak ada refund kecuali keadaan luar biasa. Visa ditolak INZ (dokumen lengkap): refund penuh tanpa biaya admin. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "new": "Visa ditolak (dokumen lengkap): refund penuh tanpa potongan. Batal kursus sebelum batas (Jumat ke-2 semester): refund dikurangi NZD 1.060; setelah batas: tidak ada refund. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://auckland.ac.nz/en/study/international-students/how-to-apply/terms-of-enrolment-for-international-students.html",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "document",
+   "old": "Halaman/dokumen refund resmi sekolah",
+   "new": "Domestic and International Akonga Withdrawal, Transfers and Refund Policy and Procedure - Version 03, approved 04/02/2025",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "visa_refused",
+   "old": "",
+   "new": "Initial student visa refused: 100% tuition refund less NZD 500 administration fee (official INZ letter required). Extension refused: partial refund at discretion less admin fee.",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "withdraw_before_start",
+   "old": "",
+   "new": "Before programme start: full refund less an administration fee (amount on Offer of Place). Transfer to another institution before commencement: 70% of tuition.",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "withdraw_after_start",
+   "old": "",
+   "new": "No refund unless exceptional circumstances beyond the student's control (Compassionate Refund Form).",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "non_refundable",
+   "old": "",
+   "new": "Registration and homestay placement fees; bank fees/exchange losses.",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "provider_default",
+   "old": "",
+   "new": "Full refund of total fees if WITT cannot run the programme or ceases to be a provider/Code signatory.",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "WITT - WESTERN INSTITUTE OF TECHNOLOGY AT TARANAKI",
+   "field": "summary_id",
+   "old": "Mundur sebelum mulai: refund penuh dipotong biaya admin sesuai Offer of Place. Pindah ke sekolah lain sebelum mulai (pemberitahuan sekitar 2 minggu): 70% tuition. Setelah mulai: tidak ada refund kecuali keadaan luar biasa. Visa pertama ditolak: refund penuh tuition dipotong admin NZD 500 (dengan surat INZ). Komisi agen tidak dikembalikan.",
+   "new": "Visa pertama ditolak: refund 100% tuition dikurangi NZD 500. Mundur sebelum mulai: refund dikurangi biaya admin (tertera di Offer of Place); setelah mulai: tidak ada refund kecuali keadaan luar biasa. Yang berlaku adalah offer letter/ketentuan sekolah.",
+   "source": "https://www.witt.ac.nz/assets/Other-PDF-Documents/Domestic-and-International-Akonga-Withdrawal-Transfers-and-Refund.pdf",
+   "checked": "2027-01-01"
   }
  ],
- "held_for_owner": [
-  {
-   "key": "MATIC INTERNATIONAL COLLEGE",
-   "note": "Halaman BSB80120 Graduate Diploma of Management masih tampil sebagai kursus aktif per 2026-12-01; sesuai catatan pemilik registrasi CRICOS BSB80120 provider VET ditangguhkan/dibatalkan - perlu konfirmasi (tidak ada sekolah tampak tutup)"
-  },
-  {
-   "key": "SACRED HEART INTERNATIONAL COLLEGE",
-   "type": "english",
-   "note": "Halaman kursus resmi BSB40120 & ICT50220 (shic.vic.edu.au/courses/...) kini menyebut IELTS 5.5 / PTE 42 / TOEFL iBT 54-56, sedangkan data (course outline PDF V1.6 Mei 2026) IELTS 6.0 / PTE 50-57. Data TIDAK diubah - perlu konfirmasi sekolah."
-  },
-  {
-   "key": "SYDNEY METRO COLLEGE",
-   "type": "english",
-   "note": "FAQ resmi menyebut band 6.0 no band less than 5.5 (tes tidak disebut); data: IELTS 6.0 Academic (minimum). Tidak diubah."
-  }
- ],
+ "held_for_owner": [],
  "unreadable": [
   {
+   "key": "ABBEY COLLEGE AUSTRALIA",
+   "kind": "refund",
+   "url": "https://abbeycollege.edu.au/wp-content/uploads/2026/08/05.-FEES-CHARGES-REFUNDS-POLICY-Version-4.0.pdf",
+   "reason": "PDF Fees Charges & Refunds Policy v4.0 tidak bisa dibuka (izin fetch); pencarian domain tidak memunculkan URL itu. Data tetap."
+  },
+  {
+   "key": "ABM FURTHER EDUCATION",
+   "kind": "refund",
+   "url": "https://abm.edu.au/wp-content/uploads/2022/05/Fees-and-Refund-Policy.pdf",
+   "reason": "Halaman policies ABM terbaca, tetapi link PDF 'Fees, Charges and Refund Policy' tidak tersedia sebagai URL. Data tetap."
+  },
+  {
+   "key": "ACADEMIA OF TRADE",
+   "kind": "refund",
+   "url": "https://academi.edu.au/student-hub#policies",
+   "reason": "Student Hub: hanya pernyataan umum (sekolah batal = refund penuh); rincian ada di Student Handbook (Google Drive, bukan domain sekolah). Data tetap."
+  },
+  {
+   "key": "ALLIANCE COLLEGE",
+   "kind": "refund",
+   "url": "https://alliancecollege.edu.au/student-resources/",
+   "reason": "Halaman Student Resources: link 'CRICOS International Student Fee Refund Policy' kembali ke halaman sendiri (tanpa dokumen). Data tetap."
+  },
+  {
+   "key": "ALLIED INSTITUTE",
+   "kind": "refund",
+   "url": "https://allied.app.axcelerate.com/showDoc.cfm?DocID=426553",
+   "reason": "Student Handbook (Apr 2024) merujuk ke Fees and Refund Policy terpisah tanpa angka. Data tetap."
+  },
+  {
+   "key": "APEIRO INSTITUTE",
+   "kind": "refund",
+   "url": "https://apeiro.app.axcelerate.com/showDoc.cfm?DocID=449292",
+   "reason": "Link Refund Policy International (axcelerate DocID=449292) dikonfirmasi di halaman Forms & Policies, tetapi dokumen tidak bisa dibuka. Data tetap."
+  },
+  {
    "key": "APIC",
+   "kind": "refund",
    "url": "https://cdn.prod.website-files.com/6a44d370149878dc8cc91c5b/6af16c913bceb5d0378eb23d_PHE006%20Refund%20Policy%20v1.1.pdf",
-   "reason": "WebFetch ditolak (izin URL); halaman www.apic.edu.au/downloads/policy-and-procedures kini menampilkan 'Fees and Refund Policy and Procedure' 09/07/2025 (S3) - perlu konfirmasi dokumen mana yang berlaku"
+   "reason": "Pencarian menemukan dokumen APIC di apicollege.edu.au (QF046 Student Fees Policy v2.3, QF036 Refund Policy) berbeda dari source_url (cdn website-files PHE006) - perlu dicek apakah entitas sama. Data tetap."
   },
   {
-   "key": "AMERICAN COLLEGE",
-   "url": "https://americancollege.edu.au/wp-content/uploads/2025/05/AC-Student-Handbook-_V1.2-Aug-2024.pdf",
-   "reason": "WebFetch ditolak (izin URL); handbook tidak ditemukan lewat pencarian situs; robots.txt situs tidak terbaca"
+   "key": "AROHA COLLEGE",
+   "kind": "refund",
+   "url": "https://aroha.novacore.cloud/doc?doc_no=62900473",
+   "reason": "Halaman International Students kini menautkan dokumen refund baru doc_no=62901208 (bukan 62900473) - tidak bisa dibuka. Data tetap."
   },
   {
-   "key": "AUSTRALIAN AGRIBUSINESS INSTITUTE",
-   "url": "https://leaders.edu.au/policies_/refund-policy/",
-   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
-  },
-  {
-   "key": "AUSTRALIAN BUSINESS INSTITUTE",
-   "url": "https://leaders.edu.au/policies_/refund-policy/",
-   "reason": "WebFetch ditolak (izin URL); kuota WebSearch habis"
+   "key": "ASTRA INSTITUTE OF HIGHER EDUCATION",
+   "kind": "refund",
+   "url": "https://astra.edu.au/about-us/policies/",
+   "reason": "PDF Deferment/Suspension/Cancellation policy kosong saat dibaca; tidak ada kebijakan refund terbaca. Data tetap."
   },
   {
    "key": "AUSTRALIAN BUSINESS AND CULINARY INSITUTE",
+   "kind": "refund",
    "url": "https://www.abcinstitute.edu.au/wp-content/uploads/2025/03/ABCI-Fee-payment-and-refund-policy-V4.1.pdf",
-   "reason": "kuota WebSearch habis sebelum dicek"
+   "reason": "Halaman Policies and Procedures masih menautkan dokumen yang sama (Fee payment and refund policy V4.1); isi PDF tidak dibaca ulang."
   },
   {
-   "key": "AUSTRALIAN CATHOLIC UNIVERSITY",
-   "url": "https://policy.acu.edu.au/document/view.php?id=273",
-   "reason": "kuota WebSearch habis sebelum dicek"
-  },
-  {
-   "key": "AUCKLAND UNIVERSITY OF TECHNOLOGY (AUT)",
-   "url": "https://www.aut.ac.nz/study/fees-and-scholarships/fee-refunds",
-   "reason": "kuota WebSearch habis sebelum dicek"
-  },
-  {
-   "key": "ALICE SPRINGS COLLEGE (english)",
-   "url": "https://asca.edu.au/doc/policy/6.4-ASCA-Policy-ENGLISH-LANGUAGE-PROFICIENCY-ASSESSMENT-POLICY-AND-PROCEDURE-V1.1.pdf",
-   "reason": "WebFetch ditolak (izin URL); course page Adv Dip Hospitality tetap IELTS 6+, PTE skor tidak disebut"
+   "key": "AUSTRALIAN COLLEGE OF PROFESSIONAL CAREERS",
+   "kind": "refund",
+   "url": "https://www.acpc.edu.au/wp-content/uploads/2024/12/Student-Refund-Policy-V2.1.pdf",
+   "reason": "Halaman Fees and Charges: refund ada di student handbook; source_url V2.1 belum dibaca ulang. Data tetap."
   },
   {
    "key": "AUSTRALIAN INSTITUTE OF DIGITAL TECHNOLOGY",
+   "kind": "refund",
    "url": "https://aidt.edu.au/wp-content/uploads/2026/09/Fees-Charges-and-Refunds-Policy-and-Procedure.pdf",
-   "reason": "WebFetch ditolak (provenance) & kuota WebSearch habis - data lama dipertahankan"
+   "reason": "fetch blocked by tool (permission/provenance); not found via site search"
   },
   {
    "key": "AUSTRALIAN SKILL MANAGEMENT INSTITUTE",
+   "kind": "refund",
    "url": "https://asmitraining.edu.au/wp-content/uploads/2025/07/P03-Refund-Policy-and-Procedure-V4.1-250525.pdf",
-   "reason": "WebFetch ditolak (provenance); halaman International Students tidak memuat link refund; kuota WebSearch habis"
+   "reason": "Student Support page still links P03 V4.1 (same file), but PDF fetch blocked by tool"
   },
   {
    "key": "BE QUALIFIED",
+   "kind": "refund",
    "url": "http://bequalified.edu.au/wp-content/uploads/2025/11/FEES-MANAGEMENT-REFUND-POLICY-AND-PROCEDURE.pdf",
-   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
+   "reason": "Policies page still links same PDF, but PDF fetch blocked by tool"
   },
   {
    "key": "BERKELEY BUSINESS INSTITUTE",
+   "kind": "refund",
    "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_Berkeley-Student-Pre-enrolment-Information-V7.0.pdf",
-   "reason": "PDF tidak bisa di-fetch (provenance). Halaman resmi Pre-Enrolment kini menautkan http://wellingtonedu.com.au/wp-content/uploads/2026/05/Berkeley-Student-Pre-enrolment-Information-V7.0.pdf (versi sama V7.0, file berbeda) - juga gagal di-fetch"
+   "reason": "PDF fetch blocked; berkeley.edu.au downloads page redirect loop (https->http)"
   },
   {
-   "key": "COLLINS INTERNATIONAL COLLEGE",
-   "url": "https://www.collins.vic.edu.au/src/img/library/doc/Fees-and-Refund-Policy-Procedure-V3.0-Jan-2024.pdf",
-   "reason": "WebFetch ditolak (provenance); kuota WebSearch habis"
+   "key": "AUSTRALIAN IINSTITUTE OF ADVANCED TECHNOLOGIES",
+   "kind": "refund",
+   "url": "https://aiat.edu.au/wp-content/uploads/2025/04/Refund-Policy.pdf",
+   "reason": "Forms & Policies page links Refund Policy + Refund Procedure PDFs (2025/04), PDF fetch blocked"
   },
   {
-   "key": "CROWN INSTITUTE OF HIGHER EDUCATION",
-   "url": "https://www.cihe.edu.au/wp-content/uploads/2024/05/QA36-Int-Student-Refund-Policy-4.0-FINAL.pdf",
-   "reason": "Versi BARU (v4.0, halaman diperbarui 20 Okt 2026) menggantikan v2.2 yang tersimpan; PDF ditolak WebFetch (izin) - data lama dipertahankan, perlu dibaca ulang"
+   "key": "AUSTRALIAN INSTITUTE OF ADVANCED TECHNOLOGIES",
+   "kind": "refund",
+   "url": "https://aiat.edu.au/wp-content/uploads/2025/04/Refund-Policy.pdf",
+   "reason": "Forms & Policies page links Refund Policy + Refund Procedure PDFs (2025/04), PDF fetch blocked"
   },
   {
-   "key": "FEDERATION ACADEMY",
-   "url": "https://federationacademy.edu.au/wp-content/uploads/2026/01/FA_Student_Handbook_V2025.2-3.pdf",
-   "reason": "robots.txt tidak terbaca (ROBOTS_UNREACHABLE)"
+   "key": "AUSTRALIAN SOVEREIGN COLLEGE",
+   "kind": "refund",
+   "url": "https://www.ausc.edu.au/student/policies",
+   "reason": "Policies page lists POL 1.15 Fees, Charges and Refunds (Download button, no direct link readable); no new amounts found"
   },
   {
-   "key": "GREENWICH COLLEGE",
-   "url": "https://greenwichcollege.edu.au/hubfs/Terms%20and%20Conditions%20v26.1%20(Feb%202026)-1.pdf",
-   "reason": "Ada dokumen lebih baru (Terms and Conditions v26.1 Feb 2026) vs sumber tersimpan (Application Form Apr 2024); redirect ke hubspotusercontent ditolak WebFetch"
+   "key": "CANTERBURY INSTITUTE OF MANAGEMENT",
+   "kind": "refund",
+   "url": "https://ciom.edu.au/policies-and-procedures/",
+   "reason": "'Refund Policy' link on policies page points to '#' (no document)"
   },
   {
-   "key": "GEORGE BROWN COLLEGE",
-   "url": "https://georgebrown.nsw.edu.au/wp-content/uploads/2025/12/Fees-and-Refund-of-Fees-Policy-and-Procedure-V1.1-Nov-2025-1.pdf",
-   "reason": "WebFetch ditolak (izin)"
+   "key": "AUSTRALIAN HARBOUR INTERNATIONAL COLLEGE",
+   "kind": "refund",
+   "url": "https://ahic.edu.au/download",
+   "reason": "site JavaScript-rendered; page returns metadata only, no refund document"
+  },
+  {
+   "key": "CONCORD INSTITUTE",
+   "kind": "refund",
+   "url": "https://concordinstitute.app.axcelerate.com/showDoc.cfm?DocID=460116",
+   "reason": "International fees & refund policy link still points back to student-resources page; handbook (axcelerate) fetch blocked"
+  },
+  {
+   "key": "BAXTER INSTITUTE",
+   "kind": "refund",
+   "url": "https://baxter.vic.edu.au/",
+   "reason": "site moved to baxter.vic.edu.au; site search found no refund policy document (2 searches)"
   },
   {
    "key": "ECA COLLEGE",
+   "kind": "refund",
    "url": "https://cdn.prod.website-files.com/69780de68f8927319362040d/6a8ba3886cbc7ab80580a47c_ECA-group-fees-and-refund-policy.pdf",
-   "reason": "WebFetch ditolak (izin); dokumen ECA lain (eca.edu.au ECAC Fees and Refunds May 2022) isinya cocok dengan data, tapi sumber tersimpan tidak dibaca - checked_date tidak diubah"
+   "reason": "akses URL diblokir (provenance/izin)"
+  },
+  {
+   "key": "GREENWICH COLLEGE",
+   "kind": "refund",
+   "url": "https://www.greenwichcollege.edu.au/hubfs/Deferment,%20Suspension,%20Cancellation,%20and%20Refunds%20Policy_v2.0.pdf?hsLang=en-au",
+   "reason": "redirect ke 493380.fs1.hubspotusercontent-na1.net diblokir; dokumen lebih baru dari source saat ini (juga T&C v26.1 Feb 2026)"
   },
   {
    "key": "HELI",
+   "kind": "refund",
    "url": "https://www.heli.edu.au/wp-content/uploads/2026/04/PHE006-Refund-Policy.pdf",
-   "reason": "Link masih dicantumkan di heli.edu.au/policies (nama file sama), PDF ditolak WebFetch (izin)"
+   "reason": "akses PDF diblokir; link masih aktif di halaman policies"
   },
   {
    "key": "IMPERIAL INSTITUTE OF SYDNEY",
+   "kind": "refund",
    "url": "https://iis.edu.au/wp-content/uploads/2025/07/Fee-Payment-and-Refund-Policy_V3.1-1.pdf",
-   "reason": "Link V3.1 masih dicantumkan di iis.edu.au/useful-links, PDF ditolak WebFetch (izin)"
+   "reason": "akses PDF diblokir; link masih aktif di useful-links"
   },
   {
    "key": "KEYSTONE COLLEGE OF BUSINESS TECHNOLOGY",
+   "kind": "refund",
    "url": "http://kcbt.edu.au/wp-content/uploads/2026/03/KCBT-Refund-Policy.-V7-Jan-2026.pdf",
-   "reason": "Link V7 Jan 2026 masih dicantumkan di kcbt.edu.au/policies, PDF ditolak WebFetch (izin)"
+   "reason": "akses PDF diblokir; link masih aktif di halaman policies"
   },
   {
-   "key": "HARBOURSIDE INSTITUTE OF TECHNOLOGY",
-   "url": "https://harbourside.nsw.edu.au/wp-content/uploads/2026/10/Student-Handbook.VET_.202610.pdf",
-   "reason": "Tidak dibuka (izin WebFetch); halaman enrolment tidak memuat link handbook"
+   "key": "LAURUS HIGHER EDUCATION",
+   "kind": "refund",
+   "url": "https://lhe.edu.au/forms-and-policies",
+   "reason": "Refund Policy berupa dokumen Word di SharePoint (paragonacad.sharepoint.com), butuh akses"
+  },
+  {
+   "key": "LE CULINAIRE",
+   "kind": "refund",
+   "url": "https://www.leculinaire.edu.au/_files/ugd/806eeb_fa9dd025ae7b4d79aa4a5057658d5e4d.pdf",
+   "reason": "International Student Handbook baru gagal dibuka (client_error)"
+  },
+  {
+   "key": "LE PONT INTERNATIONAL COLLEGE",
+   "kind": "refund",
+   "url": "https://www.lepont.edu.au/wp-content/uploads/le-pont-Training-Student-Handbook-3-compressed.pdf",
+   "reason": "gagal dibuka (client_error)"
   },
   {
    "key": "IIBT",
-   "url": "https://www.iibt.edu.au/policies-procedures/",
-   "reason": "Redirect berulang https->http, tidak terbaca"
-  },
-  {
-   "key": "INSTITUTE OF VISION AND BUSINESS TECHNOLOGY",
-   "url": "https://ivbt.edu.au/student-support",
-   "reason": "Tombol unduh 'Refund Policy' hanya placeholder (#) - dokumen tidak tersedia publik; tetap Perlu konfirmasi"
-  },
-  {
-   "key": "INUS ZOI",
-   "url": "https://www.inus.edu.au/student-services/home",
-   "reason": "Tidak ada dokumen refund policy; link Student Handbook placeholder (#); tetap Perlu konfirmasi"
-  },
-  {
-   "key": "KAPLAN BUSINESS SCHOOL (english)",
-   "url": "https://kbs.edu.au/admissions/entry-requirements/english-entry-requirements",
-   "reason": "WebFetch ditolak (izin)"
-  },
-  {
-   "key": "LE ROSEY",
-   "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Pre-enrolment-Information_V1.pdf",
-   "reason": "WebFetch: izin URL tidak tersedia (run otomatis); lerosey.edu.au/pre-enrolment redirect loop https->http"
+   "kind": "refund",
+   "url": "http://www.iibt.edu.au/policies-procedures/",
+   "reason": "redirect loop http/https"
   },
   {
    "key": "MAGIL COLLEGE SYDNEY",
+   "kind": "refund",
    "url": "https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/06/VET-and-ELICOS-Enrolment-Form-v1.2-2.pdf",
-   "reason": "Halaman Student Information tidak lagi menautkan Enrolment Form/Refund Policy; PDF blob tidak bisa diambil (izin). Calon pengganti: VET Pre-enrolment Pack 2026 v10.0 https://magillblobstorage.blob.core.windows.net/wordpress-website/2026/05/Magill-College-Sydney-VET-Pre-enrolment-Pack-2026-v10.0.pdf"
+   "reason": "URL tidak bisa diambil (izin akses tidak tersedia); halaman Student Information tidak menautkan refund policy/enrolment form"
   },
   {
    "key": "MENZIES INSTITUTE OF TECHNOLOGY",
+   "kind": "refund",
    "url": "https://menzies.vic.edu.au/wp-content/uploads/2025/11/MITP10_Refund_Policy_Website_Summary.docx.pdf",
-   "reason": "WebFetch: izin URL tidak tersedia; pencarian hanya menemukan versi lama (Ver 26)"
-  },
-  {
-   "key": "MILLION BROWNS COLLEGE / MBC",
-   "url": "https://millionbrownscollege.com.au/wp-content/uploads/2026/05/Fees-Charges-and-Refunds-Policy-and-Procedure-V2.0.pdf",
-   "reason": "Dokumen yang sama (V2.0) masih ditautkan di halaman policies-and-procedures; isi PDF tidak dibaca ulang (izin)"
+   "reason": "URL tidak bisa diambil (izin akses tidak tersedia); pencarian hanya menemukan versi lama 2019"
   },
   {
    "key": "NAPS",
+   "kind": "refund",
    "url": "https://naps.edu.au/rfilemanager/NAPS-POLICIES/NAPS%20SS005%20International%20Student%20Fee%20Refund%20Policy.pdf",
-   "reason": "Halaman naps.edu.au/pages/refund-policy dimuat JavaScript; PDF SS005 tidak bisa diambil (izin)"
-  },
-  {
-   "key": "NEW ERA INSTITUTE",
-   "url": "https://newerainstitute.edu.au/wp-content/uploads/2026/02/Fees-and-Refunds-Policy-Overseas-Students-V1.0-2026.pdf",
-   "reason": "Dokumen yang sama (2026 V1.0) masih ditautkan di halaman Policies & Forms; isi PDF tidak dibaca ulang (izin)"
+   "reason": "URL tidak bisa diambil (izin akses tidak tersedia); halaman Student Policies tidak memberi link PDF"
   },
   {
    "key": "NOVUS COLLEGE",
+   "kind": "refund",
    "url": "https://my.novus.edu.au/wp-content/uploads/2023/11/Student-Handbook-.pdf",
-   "reason": "novus.edu.au/forms-and-policies client_error; PDF tidak bisa diambil"
+   "reason": "URL tidak bisa diambil; halaman Forms and Policies Novus error (client_error)"
   },
   {
    "key": "NTCA",
+   "kind": "refund",
    "url": "https://www.ntca.edu.au/wp-content/uploads/2026/11/Fees-Charges-and-Refunds-Policy-Procedures.pdf",
-   "reason": "PDF ntca.edu.au client_error. Student Handbook v2.13 (Nov 2025) konsisten dengan data (5%/AUD 500; 8+ minggu penuh; 4-8 minggu 60%; <4 minggu tidak ada)"
+   "reason": "URL tidak bisa diambil (izin akses tidak tersedia); pencarian hanya memberi versi lebih lama (2025/09, 2026/01)"
   },
   {
    "key": "NURSE TRAINING AUSTRALIA",
+   "kind": "refund",
    "url": "https://www.nta.edu.au/wp-content/uploads/2025/07/009-Student_Fees-and-Refundsinternational.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "reason": "Masih ditautkan di halaman Student Policy NTA, tapi PDF tidak bisa diambil (izin akses tidak tersedia)"
   },
   {
-   "key": "NVR EDUCATION AUSTRALIA",
-   "url": "https://www.nvr.edu.au/wp-content/uploads/2026/03/Fee-Refund-Policy.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
-  },
-  {
-   "key": "OCEANIA COLLEGE OF TECHNOLOGY",
-   "url": "https://oct.edu.au/wp-content/uploads/2025/10/OCT-SS-FT3-Overseas-Student-Handbook-V2.0.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "key": "OPULENCE COLLEGE",
+   "kind": "refund",
+   "url": "https://u.pcloud.link/publink/show?code=XZIcbO5ZI0Qp2UcTtfRgGrtOSnUPhbPOwfEX",
+   "reason": "Halaman Policies resmi menautkan kebijakan di pCloud (tidak bisa dibaca). PDF lama di domain sekolah (Management and Refund of Tuition Fees Policy v1.3, 2021) terbaca tapi bukan dokumen yang kini ditautkan - status tidak dinaikkan"
   },
   {
    "key": "OZFORD",
+   "kind": "refund",
    "url": "https://www.ozford.edu.au/documents/423/International_Student_Fee_Refund_Policy_2026_QGD4hrN.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "reason": "Dokumen masih muncul di situs Ozford, tapi pengambilan gagal (client_error)"
   },
   {
-   "key": "MANUKAU INSTITUTE OF TECHNOLOGY (MIT)",
-   "url": "https://www.manukau.ac.nz/wp-content/uploads/2026/01/AM5-Withdrawals-and-Refunds-Policy-and-Procedures-MIT-International-Students_01_20260101.pdf",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "key": "PARAGON POLYTECHNIC",
+   "kind": "refund",
+   "url": "https://paragonpoly.app.axcelerate.com/showDoc.cfm?DocID=420140",
+   "reason": "Halaman Forms & Policies menautkan Fees and Refund Policy di axcelerate; tidak bisa diambil (izin akses tidak tersedia)"
   },
   {
-   "key": "MASSEY UNIVERSITY",
-   "url": "https://www.massey.ac.nz/study/fees-and-funding/fee-refunds-and-credit-for-withdrawals/",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "key": "PAX INSTITUTE OF EDUCATION",
+   "kind": "refund",
+   "url": "https://www.pax.edu.au/wp-content/uploads/2025/01/P-11_PAX_Refund_Policy_and_Procedure-V90.pdf",
+   "reason": "Masih ditautkan di Forms and Policies (V9.0), tapi PDF tidak bisa diambil (izin akses tidak tersedia). Halaman Fees and Refunds hanya menyebut Application Fee $300 non-refundable"
   },
   {
-   "key": "OTAGO POLYTECHNIC",
-   "url": "https://www.op.ac.nz/international/fees-and-scholarship/payments",
-   "reason": "Tidak dicek: kuota WebSearch run habis & URL butuh izin WebFetch"
+   "key": "ROSEHILL COLLEGE",
+   "kind": "refund",
+   "url": "https://rosehillcollege.edu.au/pdfs/RTO-Management-System-CRICOS-and-ELICOS-Pack-V2.1.pdf",
+   "reason": "Masih ditautkan di halaman Fees and Refunds Policy, tapi PDF tidak bisa diambil (izin akses tidak tersedia)"
+  },
+  {
+   "key": "SERIDAN COLLEGE",
+   "kind": "refund",
+   "url": "https://www.sheridan.edu.au/files/student-policies/SIHE%20Refund%20Policy%20for%20Overseas%20Students.pdf",
+   "reason": "Situs sheridan.edu.au menolak akses otomatis (robots.txt tidak terbaca)"
   },
   {
    "key": "SKILLS INSTITUTE OF AUSTRALIA",
+   "kind": "refund",
    "url": "https://skills.qld.edu.au/pdf/SIA_POL_Refund.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak terjawab); link masih tercantum di https://skills.qld.edu.au/downloads/"
+   "reason": "PDF diblokir izin WebFetch; link masih tercantum di skills.qld.edu.au/downloads/"
   },
   {
-   "key": "SYDNEY METRO COLLEGE",
-   "url": "https://sydneymetrocollege.edu.au/wp-content/uploads/2026/05/SMC-FP1-Student-Refund-Policy-V3.1-31.03.2026.pdf",
-   "reason": "WebFetch ditolak (izin URL); file yang sama (V3.1 31.03.2026) masih tercantum di halaman Downloads"
+   "key": "SYDNEY CITY COLLEGE OF MANAGEMENT",
+   "kind": "refund",
+   "url": "https://sccm.edu.au/wp-content/uploads/2025/11/PP2.8-Student-Refund-Policy-and-Associated-Procedure-V2.2.pdf",
+   "reason": "PDF diblokir izin WebFetch; link V2.2 masih tercantum di sccm.edu.au/current-students/resources/"
+  },
+  {
+   "key": "SYDNEY COLLEGE OF PROFESSIONAL EDUCATION",
+   "kind": "refund",
+   "url": "https://www.scpe.edu.au/wp-content/uploads/2026/10/SCPE-Fees-and-Refunds-Policy-and-Procedure-3.1.pdf",
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi"
   },
   {
    "key": "SYDNEY INSTITUTE OF HIGHER EDUCATION",
+   "kind": "refund",
    "url": "https://sydneyinstitute.edu.au/wp-content/uploads/Tuition-Fee-Refund-Policy.pdf",
-   "reason": "WebFetch ditolak (izin URL); link masih tercantum di Policy Library"
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi"
   },
   {
-   "key": "ROSEWOOD INTERNATIONAL COLLEGE",
-   "url": "https://rosewood.nsw.edu.au/wp-content/uploads/2026/02/20260219-Refund-Policy-for-International-Students.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak terjawab); pencarian tidak menampilkan URL ini"
+   "key": "SYDNEY METRO COLLEGE",
+   "kind": "refund",
+   "url": "https://sydneymetrocollege.edu.au/wp-content/uploads/2026/05/SMC-FP1-Student-Refund-Policy-V3.1-31.03.2026.pdf",
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi"
+  },
+  {
+   "key": "SYDNEY METROPOLITAN INSTERNATIONAL COLLEGE",
+   "kind": "refund",
+   "url": "https://smic.edu.au/courses/refund-cancellation/",
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi"
   },
   {
    "key": "UNIVERSITY OF NEW CASTLE",
+   "kind": "refund",
    "url": "https://cfr2.hunter.edu.au/uploads/2025/11/SC5-IE-Fees-and-Refunds-PP.pdf",
-   "reason": "WebFetch ditolak (izin URL tidak dijawab); link masih tercantum di hunter.edu.au/policies-procedures/ - isi PDF tidak dibaca ulang"
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi; halaman hunter.edu.au/policies-procedures/ masih menautkan SC5-IE (URL sama)"
   },
   {
-   "key": "WATTLE COLLEGE",
-   "url": "https://wattle.edu.au/wp-content/uploads/2025/03/Fees-Charges-and-Refund-Policy-and-Procedures.pdf",
-   "reason": "isi PDF tidak dibuka (kuota pencarian habis); link masih tercantum di wattle.edu.au/policies-and-procedures/"
+   "key": "THE CENTRE OF EXCELLENCE",
+   "kind": "refund",
+   "url": "https://thecentreofexcellence.com.au/international/wp-content/uploads/pdf/policies/international_students_handbook.pdf",
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi; halaman forms-policies resmi masih menautkan handbook yang sama"
   },
   {
-   "key": "WIC",
-   "url": "https://www.wic.edu.au/wp-content/uploads/WIC_Fees&charges_V8.3.pdf",
-   "reason": "robots.txt wic.edu.au tidak terbaca (ROBOTS_UNREACHABLE) - minta pemilik upload PDF; ada dokumen T&C V9.2 di situs: https://www.wic.edu.au/wp-content/uploads/WIC_STD%2009.029%20TermsAndCondition%20V.9.2.pdf"
+   "key": "UNIVERSITY OF TASMANIA",
+   "kind": "refund",
+   "url": "https://www.utas.edu.au/__data/assets/pdf_file/0017/1423205/International-Student-Fee-Refund-Procedure.pdf",
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi; halaman version-history prosedur refund UTAS tercatat dimodifikasi 22 Dec 2026 - mungkin ada versi baru, perlu dicek"
   },
   {
    "key": "WELLINGTON BERKELEY BUSINESS INSTITUTE",
+   "kind": "refund",
    "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_BBI-Student-Handbook-V13.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "reason": "WebFetch diblokir izin/tidak muncul di hasil pencarian domain resmi"
+  },
+  {
+   "key": "TAFE SA INTERNATIONAL",
+   "kind": "refund",
+   "url": "https://tafesa.edu.au/international/before-starting/int-policies-responsibilities/int-refund-policy",
+   "reason": "Hanya salinan tersimpan tanpa tanggal; angka admin fee bertentangan (200/300 vs 240/360)"
+  },
+  {
+   "key": "THE INSTITUTE OF INTERNATIONAL STUDIES",
+   "kind": "refund",
+   "url": "https://www.tiis.edu.au/wp-content/uploads/2026/08/Student-Fees-and-Charges-Policy.pdf",
+   "reason": "client_error saat dibuka - kandidat dokumen refund"
   },
   {
    "key": "WELLINGTON LE ROSEY",
+   "kind": "refund",
    "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_LRHI_Student-Handbook-V3.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "reason": "URL tidak bisa dibuka (izin/redirect); dibandingkan dengan versi V3.0 di lerosey.edu.au"
   },
   {
    "key": "WELLINGTON YORK BUSINESS INSTITUTE",
+   "kind": "refund",
    "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_YBI-Student-Handbook-V13.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "reason": "URL diblokir (izin fetch) / redirect loop http-https"
   },
   {
    "key": "YORK BUSINESS INSTITUTE",
+   "kind": "refund",
    "url": "http://wellingtonedu.com.au/wp-content/uploads/2026/10/261001_York-Student-Pre-enrolment-Information-V7.0.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "reason": "redirect loop http-https di wellingtonedu.com.au"
   },
   {
    "key": "WESTERN SYDNEY COLLEGE",
+   "kind": "refund",
    "url": "https://westernsydneycollege.s3.ap-southeast-2.amazonaws.com/209/International-Student-Handbook_-V4_Nov-2025.pdf",
-   "reason": "WebFetch ditolak (izin URL); prospectus V1.1 (222/WSC_Prospectus_2026_V1.1.pdf) client_error"
+   "reason": "URL tidak bisa dibuka (izin fetch)"
   },
   {
-   "key": "WESTERN SYDNEY UNIVERSITY",
-   "url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL4185_RefundAgreementForm_2026.pdf",
-   "reason": "WebFetch ditolak (izin URL)"
+   "key": "WIC",
+   "kind": "refund",
+   "url": "https://www.wic.edu.au/wp-content/uploads/WIC_Fees&charges_V8.3.pdf",
+   "reason": "URL tidak bisa dibuka (izin fetch); T&C V9.2 dibaca tetapi tabel rancu"
   },
   {
-   "key": "WHITE HOUSE INTERNATIONAL COLLEGE",
-   "url": "https://whitehousecollege.edu.au/wp-content/uploads/2026/09/BOOK.pdf",
-   "reason": "WebFetch ditolak (izin URL); halaman /refunds-policy/ terbaca dan konsisten dengan data (2 teks berbeda di halaman itu)"
+   "key": "LAURUS EDUCATION NZ",
+   "kind": "refund",
+   "url": "https://laurus.ac.nz/pages/fees-and-refunds",
+   "reason": "client error"
+  },
+  {
+   "key": "WINTEC - WAIKATO INSTITUTE OF TECHNOLOGY",
+   "kind": "refund",
+   "url": "https://www.wintec.ac.nz/student-resources/policies-and-forms/policies/withdrawals-refunds",
+   "reason": "halaman hanya tautan PDF Part A/B 2023; PDF tidak dibuka"
   }
  ]
 }

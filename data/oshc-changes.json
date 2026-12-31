@@ -1,86 +1,115 @@
 {
- "date": "2026-12-01",
+ "date": "2027-01-01",
  "changed": [
   {
    "provider": "nib",
-   "field": "rates.providers.nib.checked",
-   "old": {
-    "single": "2026-11-18",
-    "couple_single_parent_family": "2026-11-12"
-   },
-   "new": {
-    "single": "2026-12-01",
-    "couple_single_parent_family": "2026-12-01"
-   },
+   "field": "rates.providers.nib.checked + official_price.checked",
+   "old": "2026-12-01",
+   "new": "2027-01-01",
    "source": "https://www.nib.com.au/docs/oshc-core-rate-card",
-   "checked": "2026-12-01"
+   "checked": "2027-01-01",
+   "note": "Angka TIDAK berubah: Single 725.81 / Couple 6402.00 / Family 15979.00 per 12 bulan; 'Pricing correct as of 29 July 2026'; single_parent tidak tercantum (tetap null). Rate card tidak menyebut tanggal mulai polis."
   },
   {
-   "provider": "nib",
-   "field": "official_price.checked",
-   "old": "2026-11-18",
-   "new": "2026-12-01",
-   "source": "https://www.nib.com.au/docs/oshc-core-rate-card",
-   "checked": "2026-12-01"
+   "provider": "Allianz Care",
+   "field": "providers[Allianz Care].docs.policy",
+   "old": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf",
+   "new": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/policy/IMP3731_0726_AllianzCare_OSHC_Standard.pdf",
+   "source": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/policy/IMP3731_0726_AllianzCare_OSHC_Standard.pdf",
+   "checked": "2027-01-01",
+   "note": "Dokumen polis & members guide resmi Standard OSHC IMP3731 versi 07/26, berlaku 1 Juli 2026 (Peoplecare). Isi cocok dengan kartu: GP 100% MBS, spesialis 85% MBS, obat AUD 50/item, AUD 500/tahun single (1.000 dual/family). Link lama tidak terbaca 2 bulan berturut-turut. Tambah document_dates.policy = '2026-07'."
   },
   {
-   "provider": "(semua)",
-   "field": "single_quote.start/end",
-   "old": "2026-12-01 s.d. 2027-11-30",
-   "new": "2027-01-01 s.d. 2027-12-31",
-   "source": "jadwal bulanan",
-   "checked": "2026-12-01"
+   "provider": "Bupa",
+   "field": "providers[Bupa].docs.guide",
+   "old": "https://www.bupa.com.au/health-insurance/oshc/get-bupa/-/media/E967B67EA12D4622A7821C9D402433B5.ashx",
+   "new": "https://www.bupa.com.au/health-insurance/~/-/media/e967b67ea12d4622a7821c9d402433b5.ashx",
+   "source": "https://www.bupa.com.au/health-insurance/~/-/media/e967b67ea12d4622a7821c9d402433b5.ashx",
+   "checked": "2027-01-01",
+   "note": "File sama (media id sama) di path yang terbuka: 'Overseas Student: Your Important Information Guide', kode 11542-06-26, berlaku 30/06/2026 (document_dates.guide tetap 2026-06-30). Policy Bupa (product-info.pdf) terbuka: 'Cover Summary, current as at 1 July 2026'."
   },
   {
-   "provider": "Allianz Care, Bupa, Medibank, nib",
+   "provider": "Allianz Care, Bupa, Medibank, nib, ahm",
    "field": "providers[].checked",
-   "old": "2026-11-16",
-   "new": "2026-12-01",
-   "source": "dokumen polis/panduan di file dibuka ulang",
-   "checked": "2026-12-01"
+   "old": "2026-12-01 (ahm 2026-11-16)",
+   "new": "2027-01-01",
+   "source": "dokumen polis/panduan dibuka ulang (lihat di atas; Medibank Essentials Cover Summary 'current as at January 2025' terbuka; ahm Member Guide cloudfront terbuka 'May 2023'; nib fund rules terbuka, tanggal 29/07/2026)",
+   "checked": "2027-01-01"
   }
  ],
  "held_for_owner": [
   {
    "provider": "ahm, Allianz Care, Bupa, Medibank",
-   "field": "premi Single/Couple/Single parent/Family 12 bulan",
-   "reason": "Quote resmi provider memakai formulir JS/izin akses tidak terjawab; angka tidak diubah (tetap cek 12-18/11/2026, polis mulai 01/12/2026). Minta pemilik screenshot quote polis 01/01/2027-31/12/2027.",
-   "checked": "2026-12-01"
+   "field": "premi 12 bulan Single/Couple/Single parent/Family polis 01/02/2027-31/01/2028",
+   "reason": "Tidak ada rate card publik; quote resmi (my.allianzcare.com/myquote, Bupa quote, ahm/Medibank) berbasis formulir JS - tidak diisi. Angka tetap (Flywire 18/11/2026, polis mulai 01/12/2026). Minta pemilik screenshot quote Flywire/provider untuk polis mulai 01/02/2027.",
+   "checked": "2027-01-01"
   },
   {
    "provider": "Medibank",
    "field": "harga halaman OSHC",
-   "reason": "Halaman resmi menampilkan 'Essentials OSHC from $79.10 per month, or $88.88 per year' (basis tidak jelas, beda >10% dari data AUD 56,92-59,92/bln). Tidak diubah.",
+   "reason": "Halaman resmi masih 'from $79.10 / month $88.88 / year' (panduan saja, basis tidak jelas, >10% beda dari 56.92/bln). Tidak diubah.",
    "source": "https://www.medibank.com.au/overseas-student-health-cover/",
-   "checked": "2026-12-01"
+   "checked": "2027-01-01"
   },
   {
-   "provider": "CBHS International Health",
-   "field": "status",
-   "reason": "Situs resmi bertentangan: banner 'From 1 November 2025, CBHS International policies are no longer sold to new members' tetapi OSHC Essentials 'available for new purchases' dan halaman get-a-quote aktif; privatehealth.gov.au masih mencantumkan CBHS, fact sheet Dept of Health (2026-08) tidak. Status tetap closed.",
-   "source": "https://www.cbhsinternationalhealth.com.au/overseas-students-oshc",
-   "checked": "2026-12-01"
+   "provider": "ahm",
+   "field": "card_rows gp/specialist/pharmacy (saat ini 'Min. 85% MBS*' / 'Min. AUD 50/item, 500/thn*')",
+   "reason": "Member Guide ahm (May 2023) menyatakan GP 100% MBS, spesialis/patologi/x-ray 85% MBS; Cover Summary ahm (medibank.com.au, 'current as at January 2022') menyatakan obat maks AUD 50/item, AUD 300/tahun single (300/anggota, 600/keanggotaan couple/family). Dokumen lama -> tidak diubah otomatis; pemilik putuskan apakah kartu ahm diperbarui (catatan: 300/thn < angka kartu 500/thn).",
+   "source": [
+    "https://d35xmj88c21w5o.cloudfront.net/content/dam/b2c/docs/ahm/ahm_OSHC_Member_Guide.pdf",
+    "https://www.medibank.com.au/content/dam/b2c/docs/ahm/ahm_OSHC_Cover_Summary.pdf"
+   ],
+   "checked": "2027-01-01"
   },
   {
    "provider": "ahm",
    "field": "document_dates.policy",
-   "reason": "Member Guide (salinan cloudfront resmi) menyatakan 'current as at May 2023', data file '2023-11'. Tidak diubah karena URL utama ahmoshc.com.au tidak bisa dibuka.",
-   "checked": "2026-12-01"
+   "reason": "Member Guide 'current as at May 2023' vs file '2023-11'. URL utama ahmoshc.com.au tidak dicek (diblokir). Tidak diubah.",
+   "checked": "2027-01-01"
   },
   {
-   "provider": "nib",
-   "field": "single_parent",
-   "reason": "Tidak tercantum di rate card nib -> tetap null.",
-   "checked": "2026-12-01"
+   "provider": "CBHS International Health",
+   "field": "status",
+   "reason": "Tetap closed. Fact sheet Dept of Health (docx 2026-08) menyebut 5 insurer: Allianz Care Australia, Bupa Australia, Medibank, ahm (part of Medibank), nib OSHC - tanpa CBHS. privatehealth.gov.au (salinan tanpa tanggal) masih mencantumkan CBHS. Tidak ada bukti CBHS menjual lagi.",
+   "source": [
+    "https://www.health.gov.au/sites/default/files/2026-08/overseas-student-health-cover-oshc-fact-sheet.docx",
+    "https://privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "provider": "(pemerintah)",
+   "field": "government_source",
+   "reason": "Ada versi fact sheet baru di health.gov.au: /sites/default/files/2026-12/overseas-student-health-cover-oshc-fact-sheet_0.pdf (muncul di pencarian) tetapi gagal dibuka (client_error). Jangan ganti URL sebelum isinya terbaca; cek bulan depan.",
+   "source": "https://www.health.gov.au/sites/default/files/2026-12/overseas-student-health-cover-oshc-fact-sheet_0.pdf",
+   "checked": "2027-01-01"
   }
  ],
  "unreadable": [
-  "https://www.ahmoshc.com.au/content/dam/b2c/docs/ahm/ahm_OSHC_Member_Guide.pdf",
-  "https://d35xmj88c21w5o.cloudfront.net/content/dam/b2c/docs/ahm/ahm_OSHC_Student_FAQ.pdf",
-  "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf",
-  "https://www.nib.com.au/docs/oshc-fact-sheet",
-  "https://my.allianzcare.com/myquote/1",
-  "https://www.bupa.com.au/health-insurance/overseas-students/quote",
-  "https://www.bupa.com.au/health-insurance/oshc/get-bupa/-/media/E967B67EA12D4622A7821C9D402433B5.ashx"
+  "https://www.health.gov.au/sites/default/files/2026-08/overseas-student-health-cover-oshc-fact-sheet.pdf (diblokir izin; versi .docx terbaca)",
+  "https://www.health.gov.au/sites/default/files/2026-12/overseas-student-health-cover-oshc-fact-sheet_0.pdf (client_error)",
+  "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf (diblokir izin)",
+  "https://www.nib.com.au/docs/oshc-fact-sheet (diblokir izin; bulan lalu juga tidak terbaca)",
+  "https://my.allianzcare.com/myquote/1 (formulir quote, tidak dibuka)",
+  "quote Bupa/ahm/Medibank (formulir, tidak dibuka)",
+  {
+   "provider": "Allianz Care",
+   "url": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf",
+   "status": "tidak terbaca 2 bulan (belum pasti mati - fetch diblokir)",
+   "replacement": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/policy/IMP3731_0726_AllianzCare_OSHC_Standard.pdf"
+  },
+  {
+   "provider": "Bupa",
+   "url": "https://www.bupa.com.au/health-insurance/oshc/get-bupa/-/media/E967B67EA12D4622A7821C9D402433B5.ashx",
+   "status": "tidak terbaca bulan lalu",
+   "replacement": "https://www.bupa.com.au/health-insurance/~/-/media/e967b67ea12d4622a7821c9d402433b5.ashx"
+  },
+  {
+   "provider": "nib",
+   "url": "https://www.nib.com.au/docs/oshc-fact-sheet",
+   "status": "tidak terbaca 2 bulan (fetch diblokir)",
+   "replacement": null,
+   "note": "Alternatif resmi yang terbuka hanya nib-oshc-product-brochure.pdf 'current as at 1 January 2018' (terlalu lama - jangan dipakai). Pertahankan link; minta pemilik cek manual."
+  }
  ]
 }

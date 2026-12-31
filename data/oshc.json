@@ -1,6 +1,6 @@
 {
  "version": "2026-12-03a",
- "checked": "2026-12-01",
+ "checked": "2027-01-01",
  "title": {
   "id": "Perbandingan cover OSHC",
   "en": "OSHC cover comparison"
@@ -126,7 +126,7 @@
    "document_dates": {
     "policy": "2023-11"
    },
-   "checked": "2026-11-16",
+   "checked": "2027-01-01",
    "brand": {
     "color": "#F78E32",
     "color2": "#FBB031",
@@ -207,12 +207,12 @@
     "https://www.allianzcare.com.au/en/student-visa-oshc/cover"
    ],
    "docs": {
-    "policy": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/Allianz_Care_OSHC_Benefits_Flyer_Standard.pdf",
+    "policy": "https://www.allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/policy/IMP3731_0726_AllianzCare_OSHC_Standard.pdf",
     "guide": "https://allianzcare.com.au/content/dam/onemarketing/azpau/allianzcare/docs/IH-0073-OSHC_Simple_Guide.pdf"
    },
    "buy_url": "https://oshcaustralia.com.au?partner=2VR4ZK&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
    "logo": "assets/oshc/allianz-care.png",
-   "checked": "2026-12-01",
+   "checked": "2027-01-01",
    "brand": {
     "color": "#003781",
     "color2": "#003781",
@@ -288,14 +288,14 @@
    ],
    "docs": {
     "policy": "https://www.bupa.com.au/-/media/dotcom/files/oshc/migrated/oshc-cover/overseas_student_health_cover-product-info.pdf",
-    "guide": "https://www.bupa.com.au/health-insurance/oshc/get-bupa/-/media/E967B67EA12D4622A7821C9D402433B5.ashx"
+    "guide": "https://www.bupa.com.au/health-insurance/~/-/media/e967b67ea12d4622a7821c9d402433b5.ashx"
    },
    "buy_url": "https://oshcaustralia.com.au?partner=2VR4ZK&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
    "logo": "assets/oshc/bupa.png",
    "document_dates": {
     "guide": "2026-06-30"
    },
-   "checked": "2026-12-01",
+   "checked": "2027-01-01",
    "brand": {
     "color": "#0079C8",
     "color2": "#0079C8",
@@ -379,7 +379,7 @@
    },
    "buy_url": "https://oshcaustralia.com.au?partner=2VR4ZK&referrer=4c0b186c-e755-47b7-b177-7dc19dd1302c",
    "logo": "assets/oshc/medibank.png",
-   "checked": "2026-12-01",
+   "checked": "2027-01-01",
    "brand": {
     "color": "#DD0822",
     "color2": "#DD0822",
@@ -473,7 +473,7 @@
    "document_dates": {
     "guide": "2026-06-16"
    },
-   "checked": "2026-12-01",
+   "checked": "2027-01-01",
    "brand": {
     "color": "#144A38",
     "color2": "#144A38",

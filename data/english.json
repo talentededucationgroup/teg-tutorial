@@ -1,12 +1,12 @@
 {
  "title": "Syarat Bahasa Inggris (IELTS/PTE) - Sekolah Partner TEG",
- "version": "2026-12-01",
- "updated_at": "2026-12-01T07:30:00+07:00",
+ "version": "2027-01-01",
+ "updated_at": "2027-01-01T07:30:00+07:00",
  "count": 157,
  "counts": {
-  "Terverifikasi": 74,
-  "Sebagian": 66,
-  "Belum ditemukan": 17
+  "Terverifikasi": 78,
+  "Sebagian": 69,
+  "Belum ditemukan": 10
  },
  "disclaimer": "Ringkasan dari sumber resmi sekolah. Syarat bisa berbeda per kampus/intake dan bisa berubah; keputusan akhir mengikuti sekolah. Skor tes berlaku 2 tahun untuk visa.",
  "fallback_text": "Syarat bahasa Inggris sekolah belum tercantum - pakai syarat minimum umum dan konfirmasi ke konsultan TEG.",
@@ -366,7 +366,7 @@
    "elicos_pathway": "English Language Centre offers packaged ELICOS programs for students not meeting requirements",
    "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/",
    "document": "English language proficiency - Adelaide University - Last modified 2026-09-22",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -437,7 +437,7 @@
    "elicos_pathway": "",
    "source_url": "",
    "document": "",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -965,7 +965,7 @@
    "elicos_pathway": "",
    "source_url": "https://adci.edu.au/future-students/entry-requirements/",
    "document": "Entry Requirements - ADCI; Course Prospectus 2026/2027 - Prospectus 2026/2027",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -1354,23 +1354,23 @@
    "levels": [
     {
      "level": "Certificate III/IV",
-     "ielts": "5.5 or equivalent",
+     "ielts": "6.0 (no band <6.0)",
      "pte": "",
-     "notes": "Certificate II-IV (excluding ESL). From Baxter Institute's own Course Guide 2013/14 (p.27) - OUTDATED. PTE equivalent not stated."
+     "notes": "Cert III Light Vehicle Mechanical Technology page: 'Score of IELTS 6.0 each or equivalent' + LLN skills; PTE equivalent not stated"
     },
     {
      "level": "Diploma / Advanced Diploma",
-     "ielts": "5.5 or equivalent",
+     "ielts": "6.0 (no band <6.0)",
      "pte": "",
-     "notes": "Diploma: IELTS 5.5 or equivalent per Course Guide 2013/14 (outdated). PTE equivalent not stated."
+     "notes": "Diploma of Engineering - Technical page: 'Score of IELTS 6.0 each or equivalent' + LLN skills; PTE equivalent not stated"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "2013/14 guide: Certificate III ESL (Further Study) pathway for applicants below IELTS 5.5; current General English course listed by third parties.",
-   "source_url": "https://issuu.com/baxterinstitute/docs/courseguide_15_08_13",
+   "source_url": "https://baxter.vic.edu.au/international/courses/engineering/diploma-of-engineering-technical",
    "document": "Baxter Institute Course Guide 2013/14 ('Embracing Excellence'), published on Baxter Institute's own Issuu account - 2013/14",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "BE QUALIFIED",
@@ -1397,7 +1397,7 @@
    "elicos_pathway": "",
    "source_url": "https://bequalified.edu.au/bsb50420-diploma-of-leadership-and-management/",
    "document": "BSB50420 Diploma of Leadership and Management course page",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": true
   },
   {
@@ -1459,7 +1459,7 @@
    "elicos_pathway": "Applicants without satisfactory score advised to take ELICOS at an approved provider until reaching IELTS 6.0 equivalent",
    "source_url": "https://cambridgecollege.edu.au/sit50422-diploma-of-hospitality-management/",
    "document": "Cambridge College Australia course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -1561,7 +1561,7 @@
    "elicos_pathway": "",
    "source_url": "https://capstone.edu.au/sit50422-diploma-of-hospitality-management/",
    "document": "Capstone course pages",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -1714,7 +1714,7 @@
    "elicos_pathway": "Satisfactory completion of Collins General English at Upper Intermediate level accepted",
    "source_url": "https://www.collins.vic.edu.au/courses/sit50422-diploma-of-hospitality-management",
    "document": "Collins International College course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -1795,7 +1795,7 @@
    "elicos_pathway": "Students not meeting English requirements may complete ELICOS (via sister company CIBT) before commencing; no scores/weeks stated",
    "source_url": "https://www.cihe.edu.au/courses/mba/",
    "document": "CIHE course pages; Student Selection and Admissions Policy and Procedure (QA25) v2.2 - QA25 v2.2 approved 9 Dec 2022",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -1807,30 +1807,24 @@
    "status": "Sebagian",
    "levels": [
     {
-     "level": "ELICOS / English",
-     "ielts": "3.0 (EAL III) / 4.0 (EAL IV)",
-     "pte": "",
-     "notes": "British Council 'who accepts IELTS' listing only - not school's own document; appears outdated (lists EAL III/IV, not current GE/EAP courses)."
-    },
-    {
      "level": "Certificate III/IV",
-     "ielts": "4.0 (Cert IV Leadership & Mgmt) / 5.0 (Cert IV Marketing & Communication)",
+     "ielts": "6.0 or equivalent",
      "pte": "",
-     "notes": "British Council listing; outdated course list."
+     "notes": "BSB40520 Cert IV Leadership & Management page: 'minimum IELTS test score of 6.0 or equivalent for direct entry into a VET course'; PTE equivalent not stated"
     },
     {
      "level": "Diploma / Advanced Diploma",
-     "ielts": "5.5",
+     "ielts": "6.0 or equivalent",
      "pte": "",
-     "notes": "British Council listing: Diploma Leadership & Mgmt 5.5, Adv Dip Business 5.5, Adv Dip Marketing & Communication 5.5. Aggregator oneuedu shows Diploma of Business (Leadership) 106566C 'IELTS 6.0 no band below 6.0' - source unclear, not used."
+     "notes": "BSB60420 Advanced Diploma of Leadership & Management page; PTE equivalent not stated; alternatives: Australian foundation/senior secondary/AQF Diploma within 2 years, or Dalton LLN test (AL1-2 countries)"
     }
    ],
    "specific_courses": [],
-   "elicos_pathway": "Offers General English I/II and EAP I/II (ELICOS) per third parties.",
-   "source_url": "https://takeielts.britishcouncil.org/what-is-ielts/who-accepts-ielts/organisations-recognise-ielts/dalton-college",
+   "elicos_pathway": "IELTS 5.0 + ELICOS up to 30 weeks, or IELTS 5.5 + ELICOS up to 10 weeks, before the VET course (Dalton course pages)",
+   "source_url": "https://www.daltoncollege.vic.edu.au/course/business-course/bsb60420-advanced-diploma-leadership-management/",
    "document": "British Council 'Who accepts IELTS' - Dalton College (third-party, not official) - not stated",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "ECA COLLEGE",
@@ -1897,7 +1891,7 @@
    "elicos_pathway": "",
    "source_url": "https://eton.edu.au/terms-and-conditions-of-enrolment/",
    "document": "Terms and Conditions - International Students / Terms and Conditions of Enrolment",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2002,7 +1996,7 @@
    "elicos_pathway": "",
    "source_url": "https://georgebrown.nsw.edu.au/wp-content/uploads/2025/08/Student-Handbook-V-25-23.06.2026-1.pdf",
    "document": "Student (VET) Handbook, s.26.6 English Entry Requirements - Updated V. 23.06.2026",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2045,14 +2039,21 @@
    "official_name": "Management Institute of Australia Pty Ltd t/a Global College of Management",
    "cricos_code": "04144G (Study Australia provider page for Management Institute of Australia Pty Ltd)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0",
+     "pte": "",
+     "notes": "BSB80120 Graduate Diploma of Management (Learning): IELTS 6.0 (test results no more than 2 years old); PTE/TOEFL accepted if equivalent to IELTS 6.0 - PTE equivalent not stated"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://gcm.edu.au/courses/bsb80120-graduate-diploma-of-management-learning-cricos-course-code113258a",
    "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "GREENWICH COLLEGE",
@@ -2185,7 +2186,7 @@
    "elicos_pathway": "Candidates without formal assessment interviewed and take IIBT internal test; General English articulates into EAP",
    "source_url": "https://www.iibt.edu.au/entry-requirements/",
    "document": "IIBT Entry Requirements page; EAP course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2219,7 +2220,7 @@
    "elicos_pathway": "",
    "source_url": "https://iis.edu.au/sit50422-diploma-of-hospitality-management/",
    "document": "IIS course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2308,7 +2309,7 @@
    "elicos_pathway": "KBS EAP (EAP1 65% -> Diploma/EAP2; EAP2 65% -> Bachelor/PG); approved ELICOS direct-entry providers (Browns, Discover English, ELC, Greenwich, ILSC, Language Links, Lexis, UEC) and university EAP; Foundation Studies with English pass.",
    "source_url": "https://kbs.edu.au/admissions/entry-requirements/english-entry-requirements",
    "document": "English Entry Requirements - Kaplan Business School - Copyright 2026",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2354,7 +2355,7 @@
    "elicos_pathway": "Direct admission without test for completion of approved English courses at partner English schools (English Pathway Partner Provider Register).",
    "source_url": "https://kent.edu.au/kent3/wp-content/uploads/2017/09/DOC-English-Language-Proficiency-Requirements.pdf",
    "document": "English Language Proficiency Requirements - Version 10, 2 Dec 2025 (approved Academic Board 15 Dec 2025)",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2410,7 +2411,7 @@
    "elicos_pathway": "",
    "source_url": "https://kings.nsw.edu.au/entry-requirements/",
    "document": "Entry Requirements - King's School of Culinary Arts",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2453,8 +2454,21 @@
    "official_name": "Laurus Higher Education Pty Ltd",
    "cricos_code": "04375C (third-party oneuedu; unverified)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Terverifikasi",
+   "levels": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 (no band <5.5)",
+     "pte": "50 (reading and writing not less than 50)",
+     "notes": "Bachelor of Community Services: Academic IELTS 6.0 no band <5.5; PTE-A 50; TOEFL iBT 60 (writing min 18); OET C all components; Cambridge 169 (no sub-score <162)"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.5 (no band <6.0)",
+     "pte": "58",
+     "notes": "Graduate Diploma in Early Childhood Teaching: Academic IELTS 6.5 no band <6.0; PTE-A 58+; TOEFL iBT 79+; OET C+ all components"
+    }
+   ],
    "specific_courses": [
     {
      "course": "Bachelor of Community Services (CRICOS 118295M)",
@@ -2464,10 +2478,10 @@
     }
    ],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://lhe.edu.au/courses/bachelor-of-community-services-bcs-crs1401730 ; https://lhe.edu.au/courses/graduate-diploma-in-early-childhood-teaching-gdect-crs1401731",
    "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "LE CORDON BLEU AUSTRALIA",
@@ -2599,14 +2613,21 @@
    "official_name": "LEGEND INSTITUTE",
    "cricos_code": "04002K (Study Australia)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 (Academic)",
+     "pte": "",
+     "notes": "CPC31920 Certificate III in Joinery: IELTS Academic 6.0 overall or equivalent (PTE Academic/TOEFL iBT/internal test accepted, score not stated); alternatives: 5 years education in English-speaking country, 6 months Cert IV+ in Australia, or Oxford placement test B2 - PTE equivalent not stated"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://legendinstitute.edu.au/certificate-iii-in-joinery",
    "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "LESUISSE ACADEMY",
@@ -2614,14 +2635,27 @@
    "official_name": "Le Suisse Academy Pty Ltd (formerly Hilton Academy)",
    "cricos_code": "03796A (Study Australia)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Terverifikasi",
+   "levels": [
+    {
+     "level": "Certificate III/IV",
+     "ielts": "6.0 overall (Academic or General)",
+     "pte": "47 overall (PTE Academic)",
+     "notes": "SIT30821 Certificate III in Commercial Cookery page: IELTS band 6 overall or equivalent (TOEFL iBT 67, CELPIP 7, LanguageCert Academic 61, Michigan 53, OET 1210); test within 2 years; exemptions listed"
+    },
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "6.0 overall (Academic or General)",
+     "pte": "47 overall (PTE Academic)",
+     "notes": "SIT50422 Diploma of Hospitality Management page: same table; test within 2 years"
+    }
+   ],
    "specific_courses": [],
-   "elicos_pathway": "",
-   "source_url": "",
-   "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "elicos_pathway": "IELTS 5.5 + 10 weeks ELICOS, or IELTS 5.0 + 20 weeks ELICOS",
+   "source_url": "https://lesuisse.edu.au/courses/sit50422-diploma-of-hospitality-management",
+   "document": "Le Suisse Academy course pages SIT30821 & SIT50422 - English language requirements",
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "MAGIL COLLEGE SYDNEY",
@@ -2689,7 +2723,7 @@
    "elicos_pathway": "",
    "source_url": "https://matic.vic.edu.au/mem40119-certificate-iv-in-engineering/",
    "document": "MEM40119 Certificate IV in Engineering and BSB80120 Graduate Diploma of Management course pages (checked 2026-12-01)",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": true
   },
   {
@@ -2781,7 +2815,7 @@
    "elicos_pathway": "Completion of recognised ELICOS program at upper-intermediate level accepted as evidence",
    "source_url": "https://midcity.edu.au/bsb50120-diploma-of-business/",
    "document": "BSB50120 Diploma of Business course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -2931,7 +2965,7 @@
    "elicos_pathway": "",
    "source_url": "https://nccs.nsw.edu.au/accounting/fns50222-diploma-of-accounting-cricos-code-111625k/",
    "document": "FNS50222 Diploma of Accounting course page",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": true
   },
   {
@@ -2965,7 +2999,7 @@
    "elicos_pathway": "ELICOS mentioned as alternative if enrolment LLN assessment unfavourable (no scores)",
    "source_url": "https://newerainstitute.edu.au/wp-content/uploads/2026/02/International-Student-Handbook-July-2025.pdf",
    "document": "International Student Handbook - V9.0, July 2025",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3071,7 +3105,7 @@
    "elicos_pathway": "",
    "source_url": "https://www.nvr.edu.au/courses/bsb50420-diploma-of-leadership-and-management/",
    "document": "NVR Education Australia course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3093,7 +3127,7 @@
    "elicos_pathway": "IELTS 5.5 / PTE 42 + 10 weeks ELICOS (or Foundation/Pathway); IELTS 5.0 / PTE 36 + 20 weeks ELICOS",
    "source_url": "https://oct.edu.au/course/certificate-iii-in-light-vehicle-mechanical-technology/",
    "document": "AUR30620 Certificate III in Light Vehicle Mechanical Technology course page",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3121,7 +3155,7 @@
    "elicos_pathway": "",
    "source_url": "https://opc.edu.au/courses/bsb50120-diploma-of-business/",
    "document": "Opulence College course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3168,7 +3202,7 @@
    "elicos_pathway": "EAP min 10 weeks (=IELTS 6.0) for Grad Cert/Dip; EAP min 20 weeks (=IELTS 6.5) for Masters; ELICOS can be packaged for Bachelor",
    "source_url": "https://ozford.edu.au/admissions/entry-requirements/higher-education/",
    "document": "Higher Education Entry Requirements - Ozford Institute of Higher Education",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3196,7 +3230,7 @@
    "elicos_pathway": "IELTS 5.5 + 10 weeks ELICOS; IELTS 5.0 + 20 weeks ELICOS",
    "source_url": "https://paragon.edu.au/courses/certificate-iii-in-light-vehicle-mechanical",
    "document": "Paragon Polytechnic course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3239,7 +3273,7 @@
    "elicos_pathway": "",
    "source_url": "https://rosehillcollege.edu.au/international-students",
    "document": "Rosehill College International Students page",
-   "checked_date": "2026-12-01",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3254,7 +3288,7 @@
    "elicos_pathway": "",
    "source_url": "",
    "document": "",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3391,14 +3425,27 @@
    "official_name": "Skyline Higher Education Australia",
    "cricos_code": "04214J (Study Australia)",
    "country": "Australia",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Sebagian",
+   "levels": [
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 (no band <5.5)",
+     "pte": "",
+     "notes": "Undergraduate Admission Requirements page; equivalent test such as TOEFL accepted; PTE equivalent not stated"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 (no band <6.0)",
+     "pte": "",
+     "notes": "Master of Information Technology only (Postgraduate Admission Requirements page); alternative test \"as defined by regulation\"; PTE equivalent not stated"
+    }
+   ],
    "specific_courses": [],
-   "elicos_pathway": "",
-   "source_url": "",
-   "document": "",
-   "checked_date": "2026-11-10",
-   "auto_updated": false
+   "elicos_pathway": "Students who do not meet the English requirement can take an ELICOS program (undergraduate page)",
+   "source_url": "https://shea.edu.au/undergraduate-admission-requirements/",
+   "document": "SHEA Undergraduate & Postgraduate Admission Requirements pages",
+   "checked_date": "2027-01-01",
+   "auto_updated": true
   },
   {
    "key": "SIGNET INSTITUTE OF AUSTRALIA",
@@ -3412,7 +3459,7 @@
    "elicos_pathway": "Offers General English (Elementary to Advanced) (CRICOS 0100288 per third party).",
    "source_url": "",
    "document": "",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3585,7 +3632,7 @@
    "elicos_pathway": "Completion of English language course at an Australian institution (Country Education Profiles) accepted; ELICOS not explicitly named",
    "source_url": "https://sydneyinstitute.edu.au/english-language-requirements/",
    "document": "SIHE English Language Requirements",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -3965,7 +4012,7 @@
    "elicos_pathway": "Successful completion of UniSC EAP 2 with minimum overall 70% accepted (undergraduate); Tertiary Preparation Pathway / Postgraduate Qualifying Pathway exist",
    "source_url": "https://www.unisc.edu.au/study/how-to-apply/english-language-requirements",
    "document": "UniSC English language requirements",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4373,7 +4420,7 @@
    "elicos_pathway": "",
    "source_url": "https://lerosey.edu.au/diploma-of-hospitality-management-2/",
    "document": "Diploma of Hospitality Management - Le Rosey Hospitality Institute",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4407,7 +4454,7 @@
    "elicos_pathway": "Applicants not meeting English requirement may take an additional English course at York English College (General English).",
    "source_url": "https://york.edu.au/pre-enrolment/",
    "document": "York Business Institute - Pre-Enrolment (Entry Requirements)",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4512,7 +4559,7 @@
    "elicos_pathway": "Western Sydney University English programs (The College) offer pathways; details page could not be retrieved.",
    "source_url": "https://www.westernsydney.edu.au/international/studying/entry-requirements",
    "document": "International entry requirements - Western Sydney University",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4593,7 +4640,7 @@
    "elicos_pathway": "",
    "source_url": "https://www.wic.edu.au/wp-content/uploads/2025_WIC_Course_Guide_V1.1.pdf",
    "document": "Wells International College International Course Guide - V1.1 July 2025 (info correct as of Feb 2025)",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4633,7 +4680,7 @@
    "elicos_pathway": "Students below requirement must study ELICOS at an approved centre (Browns, Discover English, ELC, Hawthorn-Melbourne, ILSC, Impact, Navitas English, UEC) to exit at equivalent level; EAP strongly recommended.",
    "source_url": "https://angliss.edu.au/international/how-to-apply/language-requirements",
    "document": "William Angliss Institute - International - Language requirements",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4661,7 +4708,7 @@
    "elicos_pathway": "",
    "source_url": "https://york.edu.au/all-courses-2/diploma-of-business/",
    "document": "York Business Institute course pages",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false
   },
   {
@@ -4670,14 +4717,39 @@
    "official_name": "",
    "cricos_code": "",
    "country": "New Zealand",
-   "status": "Belum ditemukan",
-   "levels": [],
+   "status": "Terverifikasi",
+   "levels": [
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5 Academic (no band <5.0)",
+     "pte": "42 (no band <36)",
+     "notes": "NZ Diploma Level 5 (Hospitality Management, IT Technical Support); or NZCEL Level 4"
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no band <42)",
+     "notes": "Business & IT; or NZCEL (Academic) Level 4"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no band <42)",
+     "notes": "Graduate Diploma Business & IT; Postgraduate Diploma: IELTS 6.5 (no band <6.0) / PTE 58 (no band <50)"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "58 (no band <50)",
+     "notes": "MBA & MIT; or NZCEL Level 5"
+    }
+   ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://www.ais.ac.nz/uploads/images/2026/AIS_Matrix%202026.pdf",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
-   "auto_updated": false,
+   "checked_date": "2027-01-01",
+   "auto_updated": true,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
    "document_vi": "Brochure/bảng học phí của trường & website chính thức",
@@ -4758,7 +4830,7 @@
    "elicos_pathway": "",
    "source_url": "https://www.aut.ac.nz/study/fees-and-scholarships/fees-to-study-at-aut/international-student-fees-at-aut",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
@@ -4781,14 +4853,46 @@
    "official_name": "",
    "cricos_code": "",
    "country": "New Zealand",
-   "status": "Belum ditemukan",
-   "levels": [],
-   "specific_courses": [],
+   "status": "Terverifikasi",
+   "levels": [
+    {
+     "level": "Diploma / Advanced Diploma",
+     "ielts": "5.5 Academic (no band <5.0)",
+     "pte": "",
+     "notes": "NZ Diploma in Business (Level 5); PTE equivalent not stated"
+    },
+    {
+     "level": "Bachelor",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "",
+     "notes": "Bachelor of Business Information Systems (incl. Healthcare); PTE equivalent not stated"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "",
+     "notes": "Graduate Diploma in Business; Postgraduate Diplomas (Business / Business Informatics): 6.5 (no band <6.0); PTE equivalent not stated"
+    },
+    {
+     "level": "Master",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "",
+     "notes": "Master of Business Informatics (incl. by Thesis); PTE equivalent not stated"
+    }
+   ],
+   "specific_courses": [
+    {
+     "course": "Graduate Diploma in Teaching (Early Childhood Education) Level 7",
+     "ielts": "7.0 in all bands",
+     "pte": "",
+     "notes": "or NZQA/Teaching Council approved equivalent"
+    }
+   ],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://icl.ac.nz/wp-content/uploads/2026/10/ICL-Prospectus-2026-v4_c.pdf",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
-   "auto_updated": false,
+   "checked_date": "2027-01-01",
+   "auto_updated": true,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
    "document_vi": "Brochure/bảng học phí của trường & website chính thức",
@@ -4870,49 +4974,35 @@
    "levels": [
     {
      "level": "Certificate III/IV",
-     "ielts": "Academic or General IELTS 5.5",
+     "ielts": "5.0 (Basic certificates) / 5.5 (Intermediate & Superior certificates)",
      "pte": "",
-     "notes": "syarat paling umum untuk jenjang ini di sekolah; cek per program",
-     "notes_en": "most common requirement for this level at the school; check per program",
-     "notes_th": "ข้อกำหนดที่พบบ่อยที่สุดสำหรับระดับนี้ของโรงเรียน; โปรดตรวจสอบแยกตามแต่ละหลักสูตร",
-     "notes_vi": "yêu cầu phổ biến nhất cho cấp học này tại trường; hãy kiểm tra theo từng chương trình",
-     "notes_zh": "该学校此级别最常见的要求；请按具体课程核实",
-     "notes_ja": "その学校のこのレベルで最も一般的な要件です。プログラムごとにご確認ください",
-     "notes_ko": "해당 학교에서 이 레벨에 가장 일반적으로 적용되는 요건입니다. 프로그램별로 확인하세요",
-     "notes_km": "លក្ខខណ្ឌតម្រូវទូទៅបំផុតសម្រាប់កម្រិតនេះនៅសាលា; សូមពិនិត្យតាមកម្មវិធីនីមួយៗ",
-     "notes_fr": "exigence la plus courante pour ce niveau dans l'école ; à vérifier pour chaque programme",
-     "notes_pt": "requisito mais comum para este nível na escola; verifique por programa",
-     "notes_es": "requisito más común para este nivel en la escuela; verifica según el programa",
-     "notes_de": "häufigste Anforderung für dieses Niveau an der Schule; bitte je Programm prüfen",
-     "notes_it": "requisito più comune per questo livello presso la scuola; verifica per ogni programma",
-     "notes_nl": "meest voorkomende eis voor dit niveau bij de school; controleer per programma",
-     "notes_ru": "наиболее распространённое требование для этого уровня в школе; проверяйте для каждой программы"
+     "notes": "PTE equivalent not stated"
     },
     {
      "level": "Diploma / Advanced Diploma",
      "ielts": "IELTS 5.5 Academic",
      "pte": "",
-     "notes": ""
+     "notes": "Diplôme de Cuisine/Pâtisserie grouped with certificates on How to Apply page; PTE equivalent not stated"
     },
     {
      "level": "Bachelor",
-     "ielts": "IELTS 6.0 Academic",
+     "ielts": "6.0 Academic (no band <5.5; writing min 6.0)",
      "pte": "",
-     "notes": ""
+     "notes": "Bachelor of Culinary Arts and Business; PTE equivalent not stated"
     },
     {
      "level": "Master",
      "ielts": "Academic IELTS 6.5",
      "pte": "",
-     "notes": ""
+     "notes": "not on How to Apply page (unchanged from previous data)"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://www.cordonbleu.edu/new-zealand/how-to-apply/en",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
-   "auto_updated": false,
+   "checked_date": "2027-01-01",
+   "auto_updated": true,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
    "document_vi": "Brochure/bảng học phí của trường & website chính thức",
@@ -5063,7 +5153,7 @@
    "elicos_pathway": "",
    "source_url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
@@ -5569,37 +5659,29 @@
    "levels": [
     {
      "level": "Bachelor",
-     "ielts": "6.5 (no band below 6.0)",
-     "pte": "",
-     "notes": "syarat paling umum untuk jenjang ini di sekolah; cek per program",
-     "notes_en": "most common requirement for this level at the school; check per program",
-     "notes_th": "ข้อกำหนดที่พบบ่อยที่สุดสำหรับระดับนี้ของโรงเรียน; โปรดตรวจสอบแยกตามแต่ละหลักสูตร",
-     "notes_vi": "yêu cầu phổ biến nhất cho cấp học này tại trường; hãy kiểm tra theo từng chương trình",
-     "notes_zh": "该学校此级别最常见的要求；请按具体课程核实",
-     "notes_ja": "その学校のこのレベルで最も一般的な要件です。プログラムごとにご確認ください",
-     "notes_ko": "해당 학교에서 이 레벨에 가장 일반적으로 적용되는 요건입니다. 프로그램별로 확인하세요",
-     "notes_km": "លក្ខខណ្ឌតម្រូវទូទៅបំផុតសម្រាប់កម្រិតនេះនៅសាលា; សូមពិនិត្យតាមកម្មវិធីនីមួយៗ",
-     "notes_fr": "exigence la plus courante pour ce niveau dans l'école ; à vérifier pour chaque programme",
-     "notes_pt": "requisito mais comum para este nível na escola; verifique por programa",
-     "notes_es": "requisito más común para este nivel en la escuela; verifica según el programa",
-     "notes_de": "häufigste Anforderung für dieses Niveau an der Schule; bitte je Programm prüfen",
-     "notes_it": "requisito più comune per questo livello presso la scuola; verifica per ogni programma",
-     "notes_nl": "meest voorkomende eis voor dit niveau bij de school; controleer per programma",
-     "notes_ru": "наиболее распространённое требование для этого уровня в школе; проверяйте для каждой программы"
+     "ielts": "6.0 Academic (no band <5.5)",
+     "pte": "50 (no communicative score <42)",
+     "notes": "standard 2027 UG requirement; higher for Engineering (Hons), Nursing, Optometry, Pharmacy: IELTS 6.5 (no band <6.0) / PTE 58 (<50); Law Part II & Medical Imaging: 7.0 (<6.5) / PTE 65 (<58); MBChB: 7.5 (<7.0) / PTE 73 (<65); Teaching: 7.0 (all bands 7.0) / PTE 65 (all 65)"
+    },
+    {
+     "level": "Graduate Certificate / Graduate Diploma",
+     "ielts": "6.5 Academic (no band <6.0)",
+     "pte": "58 (no communicative score <50)",
+     "notes": "Graduate Diplomas in Arts, Commerce, Engineering (2027 UG English requirements); Graduate Diplomas in Teaching: 7.0 (all bands 7.0) / PTE 65"
     },
     {
      "level": "Master",
      "ielts": "6.5 overall, no band below 6.0 (Academic)",
      "pte": "58 overall, no communicative score below 50",
-     "notes": ""
+     "notes": "unchanged (not re-checked)"
     }
    ],
    "specific_courses": [],
    "elicos_pathway": "",
-   "source_url": "",
+   "source_url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2027-Undergraduate-English-language-requirements-05.pdf",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
-   "auto_updated": false,
+   "checked_date": "2027-01-01",
+   "auto_updated": true,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",
    "document_vi": "Brochure/bảng học phí của trường & website chính thức",
@@ -5836,7 +5918,7 @@
    "elicos_pathway": "",
    "source_url": "https://www.witt.ac.nz/assets/WITT-PDF-Documents/WITT-International-Prospectus.pdf",
    "document": "Brosur/fee schedule & situs resmi sekolah",
-   "checked_date": "2026-11-10",
+   "checked_date": "2027-01-01",
    "auto_updated": false,
    "document_en": "School brochure/fee schedule & official website",
    "document_th": "โบรชัวร์/ตารางค่าเรียนของโรงเรียน และเว็บไซต์ทางการ",

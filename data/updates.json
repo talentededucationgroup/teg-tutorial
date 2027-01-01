@@ -1,5 +1,5 @@
 {
- "version": "2027-01-01T06:38:03+07:00",
+ "version": "2027-01-01T09:56:22+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2027-01-01-103",
+   "kind": "jobs",
+   "date": "2027-01-01",
+   "priority": 1,
+   "title": {
+    "id": "💼 103 lowongan kerja luar negeri baru (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "en": "💼 103 new overseas job listings (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 103 ตำแหน่ง (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "vi": "💼 103 tin tuyển dụng nước ngoài mới (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "zh": "💼 103 个新的海外职位 (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "ja": "💼 海外の新着求人 103 件 (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "ko": "💼 새 해외 채용 공고 103건 (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 103 (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "fr": "💼 103 nouvelles offres d'emploi à l'étranger (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "pt": "💼 103 novas vagas no exterior (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "es": "💼 103 nuevas ofertas de empleo en el extranjero (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "de": "💼 103 neue Stellenangebote im Ausland (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "it": "💼 103 nuove offerte di lavoro all'estero (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "nl": "💼 103 nieuwe vacatures in het buitenland (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)",
+    "ru": "💼 103 новых вакансий за рубежом (Germany, United Kingdom, Canada, France, Australia, Switzerland, New Zealand)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2027-01-01-231",
    "kind": "jobs",
@@ -2517,45 +2542,6 @@
     "english_test": "Wajib bukti kemampuan bahasa Inggris yang baik (tes diambil sebelum 15 Jan 2027, hasil boleh menyusul); dibebaskan bila pernah kuliah program berbahasa Inggris di Australia, Kanada (provinsi berbahasa Inggris), Irlandia, New Zealand, Inggris, atau AS",
     "deadline": "2027-01-15",
     "notes": "Beasiswa S2 luar negeri di Belgia untuk WNI. Hanya 1 penerima. Sekali daftar otomatis ikut 3 beasiswa: KU Leuven ASEAN Scholarship, Inspiring the Outstanding Scholarship, dan Master Mind Scholarship (Pemerintah Flanders). Kirim aplikasi Master lengkap + KU Leuven Scholarships & Master Mind Candidacy Form dan daftar kandidasi online paling lambat 15 Jan 2027 pukul 23.59 CET. Kandidat terpilih diberi tahu paling lambat 10 Mar 2027 dan wajib kirim video motivasi 1 menit s.d. 16 Mar 2027; hasil akhir Maret 2027."
-   }
-  },
-  {
-   "id": "scholarship:us-global-ugrad-aminef-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "en": "🎓 Scholarship open: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "th": "🎓 เปิดรับทุน: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "vi": "🎓 Học bổng đang mở: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "zh": "🎓 奖学金开放申请：Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "ja": "🎓 奨学金募集中：Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "ko": "🎓 장학금 모집 중: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "fr": "🎓 Bourse ouverte : Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "pt": "🎓 Bolsa aberta: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "es": "🎓 Beca abierta: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "de": "🎓 Stipendium offen: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "it": "🎓 Borsa aperta: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "nl": "🎓 Beurs open: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)",
-    "ru": "🎓 Открыт приём на стипендию: Global Undergraduate Exchange Program (Global UGRAD) 2027-2028 (deadline 2027-01-11)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=Global%20Undergraduate%20Exchange%20Program%20%28Global%20UGRAD%29%202027-2028",
-   "country": "Amerika Serikat",
-   "provider": "U.S. Department of State, dikelola di Indonesia oleh AMINEF",
-   "source": "https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/fellowships/global-undergraduate-exchange-program",
-   "facts": {
-    "levels": [
-     "Short course/Non-gelar"
-    ],
-    "coverage": "Beasiswa satu semester dari Pemerintah AS untuk studi non-gelar penuh waktu di kampus AS, dipadukan dengan community service, pengembangan profesional, dan kegiatan budaya. Rincian komponen biaya tidak dicantumkan di halaman resmi - konfirmasi ke AMINEF",
-    "amount": "",
-    "eligibility": "WNI yang tinggal di Indonesia; usia di atas 18 tahun per 1 Agu 2027; mahasiswa S1/D4 penuh waktu di kampus terakreditasi di Indonesia, sudah menyelesaikan minimal 1 semester dan masih punya minimal 1 semester tersisa setelah Des 2027 (diutamakan semester 3-5); program studi bukan sepenuhnya online; bersedia memakai visa J-1 dan kembali ke Indonesia (two-year home residency).",
-    "english_test": "TOEFL ITP/Prediction 500-523 / TOEFL iBT 58-70 / IELTS 6.0 / Duolingo 100-115 (skor maks. 2 tahun terakhir)",
-    "deadline": "2027-01-11",
-    "notes": "Beasiswa pertukaran mahasiswa ke Amerika untuk mahasiswa S1/D4 Indonesia (non-gelar, 1 semester). Daftar online di globalugrad.smapply.us paling lambat 11 Jan 2027 pukul 23.59 EST, lalu email ke portal@aminef.or.id dengan subjek \"[Nama Lengkap] - Completed Global UGRAD Online Form\" dan lampirkan skor bahasa Inggris. Semester penempatan tidak dijamin sesuai pilihan. Pertanyaan: infofulbright_ind@aminef.or.id."
    }
   }
  ]

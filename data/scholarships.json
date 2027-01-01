@@ -1,12 +1,12 @@
 {
- "version": "2026-12-31",
- "updated_at": "2026-12-31T19:00:00+07:00",
+ "version": "2027-01-02",
+ "updated_at": "2027-01-02T06:22:54+07:00",
  "source": "Data beasiswa TEG (diperbarui setiap Senin 06:17 WIB dari situs resmi pemberi beasiswa)",
  "count": 152,
  "counts": {
-  "Buka": 97,
-  "Segera dibuka": 8,
-  "Tahunan - jadwal berikutnya belum diumumkan": 47
+  "Buka": 95,
+  "Segera dibuka": 9,
+  "Tahunan - jadwal berikutnya belum diumumkan": 48
  },
  "ui": {
   "title": {
@@ -6029,14 +6029,14 @@
    "amount": "AUD 2.500",
    "eligibility": "Paspor Indonesia (atau negara lain di daftar); Bachelor of Nursing (CRICOS 095076E) atau Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); terima offer, bayar deposit, dapat CoE, lalu ajukan visa pelajar (subclass 500) Oktober-Desember 2026 untuk mulai Februari atau Agustus 2027; apply dari luar Australia atau dari Greater Sydney.",
    "english_test": "Sesuai syarat bahasa Inggris UCSH untuk program yang dipilih",
-   "status": "Buka",
-   "open_date": "2026-10-01",
-   "deadline": "2026-12-31",
+   "status": "Tahunan - jadwal berikutnya belum diumumkan",
+   "open_date": "",
+   "deadline": "",
    "intake": "Februari / Agustus 2027",
    "url": "https://www.canberra.edu.au",
-   "source_checked": "2026-11-20",
+   "source_checked": "2027-01-02",
    "partner": true,
-   "notes": "Kredit diberikan setelah siswa lulus 2 semester berturut-turut (kuliah terus, progres akademik memenuhi, tidak ada tunggakan). Batal bila mundur, menunda, berhenti, atau pindah kampus. Tidak bisa digabung dengan beasiswa/diskon UCSH lain kecuali disetujui tertulis. Syarat lengkap: minta ke konsultan Talented sebelum menerima offer.",
+   "notes": "Periode terakhir (pengajuan visa Oktober-Desember 2026) ditutup 31 Des 2026; periode berikutnya belum diumumkan di situs resmi UCSH (dicek 02/01/2027). Kredit diberikan setelah siswa lulus 2 semester berturut-turut (kuliah terus, progres akademik memenuhi, tidak ada tunggakan). Batal bila mundur, menunda, berhenti, atau pindah kampus. Tidak bisa digabung dengan beasiswa/diskon UCSH lain kecuali disetujui tertulis. Syarat lengkap: minta ke konsultan Talented sebelum menerima offer.",
    "i18n": {
     "en": {
      "name": "UCSH Welcome Success Reward 2027",
@@ -6045,7 +6045,7 @@
      "amount": "AUD 2,500",
      "eligibility": "Indonesian passport (or another listed country); Bachelor of Nursing (CRICOS 095076E) or Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); accept the offer, pay the deposit, receive a CoE and lodge the student visa (subclass 500) between October and December 2026 for a February or August 2027 start; apply from outside Australia or from Greater Sydney.",
      "intake": "February / August 2027",
-     "notes": "Credit is given after two consecutive semesters completed (continuous enrolment, satisfactory progress, no overdue fees). Lost on withdrawal, deferral, discontinuation or campus transfer. Cannot be combined with other UCSH scholarships or discounts unless approved in writing. Ask your Talented consultant for the full terms before accepting the offer.",
+     "notes": "The last round (visa lodged October-December 2026) closed on 31 Dec 2026; the next round has not been announced on UCSH's official site (checked 02/01/2027). Credit is given after two consecutive semesters completed (continuous enrolment, satisfactory progress, no overdue fees). Lost on withdrawal, deferral, discontinuation or campus transfer. Cannot be combined with other UCSH scholarships or discounts unless approved in writing. Ask your Talented consultant for the full terms before accepting the offer.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australia",
      "english_test": "UCSH English requirements for the chosen course"
@@ -6057,7 +6057,7 @@
      "amount": "AUD 2,500",
      "eligibility": "หนังสือเดินทางอินโดนีเซีย (หรือประเทศอื่นในรายชื่อ); Bachelor of Nursing (CRICOS 095076E) หรือ Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); ตอบรับ offer ชำระมัดจำ ได้รับ CoE และยื่นวีซ่านักเรียน (subclass 500) ระหว่างตุลาคม-ธันวาคม 2026 เพื่อเริ่มเรียนกุมภาพันธ์หรือสิงหาคม 2027; สมัครจากนอกออสเตรเลียหรือใน Greater Sydney",
      "intake": "กุมภาพันธ์ / สิงหาคม 2027",
-     "notes": "ได้รับเครดิตหลังเรียนจบ 2 ภาคการศึกษาติดต่อกัน (ลงทะเบียนต่อเนื่อง ผลการเรียนผ่าน ไม่มีค่าเล่าเรียนค้างชำระ) สิทธิ์หมดหากถอน เลื่อน หยุดเรียน หรือย้ายวิทยาเขต ใช้ร่วมกับทุนหรือส่วนลดอื่นของ UCSH ไม่ได้ เว้นแต่ได้รับอนุมัติเป็นลายลักษณ์อักษร ขอเงื่อนไขฉบับเต็มจากที่ปรึกษา Talented ก่อนตอบรับ offer",
+     "notes": "รอบล่าสุด (ยื่นวีซ่าเดือนตุลาคม-ธันวาคม 2026) ปิดเมื่อ 31 ธ.ค. 2026 รอบถัดไปยังไม่ประกาศบนเว็บไซต์ทางการของ UCSH (ตรวจสอบ 02/01/2027) ได้รับเครดิตหลังเรียนจบ 2 ภาคการศึกษาติดต่อกัน (ลงทะเบียนต่อเนื่อง ผลการเรียนผ่าน ไม่มีค่าเล่าเรียนค้างชำระ) สิทธิ์หมดหากถอน เลื่อน หยุดเรียน หรือย้ายวิทยาเขต ใช้ร่วมกับทุนหรือส่วนลดอื่นของ UCSH ไม่ได้ เว้นแต่ได้รับอนุมัติเป็นลายลักษณ์อักษร ขอเงื่อนไขฉบับเต็มจากที่ปรึกษา Talented ก่อนตอบรับ offer",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "ออสเตรเลีย",
      "english_test": "ตามเกณฑ์ภาษาอังกฤษของ UCSH สำหรับหลักสูตรที่เลือก"
@@ -6069,7 +6069,7 @@
      "amount": "AUD 2.500",
      "eligibility": "Hộ chiếu Indonesia (hoặc quốc gia khác trong danh sách); Bachelor of Nursing (CRICOS 095076E) hoặc Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); chấp nhận offer, đóng cọc, nhận CoE và nộp visa du học (subclass 500) từ tháng 10 đến tháng 12/2026 để nhập học tháng 2 hoặc tháng 8/2027; nộp từ ngoài Úc hoặc tại Greater Sydney.",
      "intake": "Tháng 2 / Tháng 8 năm 2027",
-     "notes": "Tín dụng được cấp sau khi hoàn thành 2 học kỳ liên tiếp (học liên tục, tiến độ đạt yêu cầu, không nợ học phí). Mất quyền nếu rút, hoãn, ngừng học hoặc chuyển cơ sở. Không kết hợp với học bổng/giảm giá khác của UCSH trừ khi được chấp thuận bằng văn bản. Hỏi tư vấn viên Talented điều khoản đầy đủ trước khi nhận offer.",
+     "notes": "Đợt gần nhất (nộp visa tháng 10-12/2026) đã đóng ngày 31/12/2026; đợt tiếp theo chưa được công bố trên trang chính thức của UCSH (kiểm tra 02/01/2027). Tín dụng được cấp sau khi hoàn thành 2 học kỳ liên tiếp (học liên tục, tiến độ đạt yêu cầu, không nợ học phí). Mất quyền nếu rút, hoãn, ngừng học hoặc chuyển cơ sở. Không kết hợp với học bổng/giảm giá khác của UCSH trừ khi được chấp thuận bằng văn bản. Hỏi tư vấn viên Talented điều khoản đầy đủ trước khi nhận offer.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Úc",
      "english_test": "Theo yêu cầu tiếng Anh của UCSH cho chương trình đã chọn"
@@ -6081,7 +6081,7 @@
      "amount": "2,500澳元",
      "eligibility": "印度尼西亚护照（或名单内其他国家）；Bachelor of Nursing（CRICOS 095076E）或 Bachelor of Early Childhood Education (Birth to Five)（CRICOS 113915F）；接受 offer、缴纳押金、取得 CoE，并于2026年10月至12月递交学生签证（subclass 500），2027年2月或8月入学；在澳大利亚境外或大悉尼地区申请。",
      "intake": "2027年2月 / 8月",
-     "notes": "连续完成两个学期（持续注册、学业进度合格、无欠费）后发放抵免。退学、延期、中断或转校区将失去资格。除非书面批准，不可与 UCSH 其他奖学金或折扣叠加。接受 offer 前请向 Talented 顾问索取完整条款。",
+     "notes": "上一轮（2026年10月至12月递交签证）已于2026年12月31日截止；UCSH官方网站尚未公布下一轮（2027年1月2日核查）。 连续完成两个学期（持续注册、学业进度合格、无欠费）后发放抵免。退学、延期、中断或转校区将失去资格。除非书面批准，不可与 UCSH 其他奖学金或折扣叠加。接受 offer 前请向 Talented 顾问索取完整条款。",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "澳大利亚",
      "english_test": "按 UCSH 所选课程的英语要求"
@@ -6093,7 +6093,7 @@
      "amount": "2,500豪ドル",
      "eligibility": "インドネシア旅券（または対象国）; Bachelor of Nursing（CRICOS 095076E）または Bachelor of Early Childhood Education (Birth to Five)（CRICOS 113915F）; offer を受諾し、デポジットを支払い、CoE を取得し、2026年10月〜12月に学生ビザ（subclass 500）を申請して2027年2月または8月に入学; オーストラリア国外またはグレーターシドニーから申請。",
      "intake": "2027年2月 / 8月",
-     "notes": "2学期連続で修了（継続在籍・学業進度良好・未払いなし）後に付与。退学、延期、中断、キャンパス移籍で対象外。書面承認がない限り UCSH の他の奨学金・割引と併用不可。offer 受諾前に Talented のコンサルタントに全条件を確認してください。",
+     "notes": "前回の募集（2026年10月～12月にビザ申請）は2026年12月31日に締め切られました。次回の募集はUCSH公式サイトでまだ発表されていません（2027年1月2日確認）。 2学期連続で修了（継続在籍・学業進度良好・未払いなし）後に付与。退学、延期、中断、キャンパス移籍で対象外。書面承認がない限り UCSH の他の奨学金・割引と併用不可。offer 受諾前に Talented のコンサルタントに全条件を確認してください。",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "オーストラリア",
      "english_test": "選択したコースの UCSH 英語要件"
@@ -6105,7 +6105,7 @@
      "amount": "AUD 2,500",
      "eligibility": "인도네시아 여권(또는 목록 내 다른 국가); Bachelor of Nursing (CRICOS 095076E) 또는 Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); offer 수락, 디파짓 납부, CoE 수령 후 2026년 10~12월에 학생비자(subclass 500) 신청, 2027년 2월 또는 8월 입학; 호주 국외 또는 Greater Sydney에서 지원.",
      "intake": "2027년 2월 / 8월",
-     "notes": "2개 학기 연속 이수(계속 등록, 학업 진도 충족, 미납금 없음) 후 지급. 철회, 연기, 중단, 캠퍼스 이동 시 자격 상실. 서면 승인 없이는 UCSH의 다른 장학금·할인과 중복 불가. offer 수락 전 Talented 상담사에게 전체 조건을 요청하세요.",
+     "notes": "지난 회차(2026년 10~12월 비자 신청)는 2026년 12월 31일에 마감되었으며, 다음 회차는 UCSH 공식 사이트에 아직 발표되지 않았습니다(2027년 1월 2일 확인). 2개 학기 연속 이수(계속 등록, 학업 진도 충족, 미납금 없음) 후 지급. 철회, 연기, 중단, 캠퍼스 이동 시 자격 상실. 서면 승인 없이는 UCSH의 다른 장학금·할인과 중복 불가. offer 수락 전 Talented 상담사에게 전체 조건을 요청하세요.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "호주",
      "english_test": "선택 과정의 UCSH 영어 요건"
@@ -6117,7 +6117,7 @@
      "amount": "AUD 2,500",
      "eligibility": "លិខិតឆ្លងដែនឥណ្ឌូនេស៊ី (ឬប្រទេសផ្សេងក្នុងបញ្ជី); Bachelor of Nursing (CRICOS 095076E) ឬ Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); ទទួល offer បង់ប្រាក់កក់ ទទួល CoE ហើយដាក់ពាក្យទិដ្ឋាការសិស្ស (subclass 500) ខែតុលា-ធ្នូ 2026 ដើម្បីចាប់ផ្តើមខែកុម្ភៈ ឬសីហា 2027; ដាក់ពាក្យពីក្រៅអូស្ត្រាលី ឬនៅ Greater Sydney។",
      "intake": "ខែកុម្ភៈ / សីហា 2027",
-     "notes": "ផ្តល់ឥណទានបន្ទាប់ពីបញ្ចប់ 2 ឆមាសជាប់គ្នា (ចុះឈ្មោះបន្ត វឌ្ឍនភាពល្អ គ្មានថ្លៃជំពាក់)។ បាត់សិទ្ធិបើដកខ្លួន ពន្យារ ឈប់ ឬផ្លាស់សាខា។ មិនអាចរួមជាមួយអាហារូបករណ៍/បញ្ចុះតម្លៃ UCSH ផ្សេង លើកលែងមានការអនុម័តជាលាយលក្ខណ៍អក្សរ។ សុំលក្ខខណ្ឌពេញពីអ្នកប្រឹក្សា Talented មុនទទួល offer។",
+     "notes": "វគ្គចុងក្រោយ (ដាក់ពាក្យទិដ្ឋាការ ខែតុលា-ធ្នូ 2026) បានបិទនៅថ្ងៃទី 31 ធ្នូ 2026; វគ្គបន្ទាប់មិនទាន់ប្រកាសនៅលើគេហទំព័រផ្លូវការរបស់ UCSH ទេ (ពិនិត្យ 02/01/2027)។ ផ្តល់ឥណទានបន្ទាប់ពីបញ្ចប់ 2 ឆមាសជាប់គ្នា (ចុះឈ្មោះបន្ត វឌ្ឍនភាពល្អ គ្មានថ្លៃជំពាក់)។ បាត់សិទ្ធិបើដកខ្លួន ពន្យារ ឈប់ ឬផ្លាស់សាខា។ មិនអាចរួមជាមួយអាហារូបករណ៍/បញ្ចុះតម្លៃ UCSH ផ្សេង លើកលែងមានការអនុម័តជាលាយលក្ខណ៍អក្សរ។ សុំលក្ខខណ្ឌពេញពីអ្នកប្រឹក្សា Talented មុនទទួល offer។",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "អូស្ត្រាលី",
      "english_test": "តាមលក្ខខណ្ឌភាសាអង់គ្លេសរបស់ UCSH សម្រាប់វគ្គដែលបានជ្រើស"
@@ -6129,7 +6129,7 @@
      "amount": "2 500 AUD",
      "eligibility": "Passeport indonésien (ou autre pays de la liste) ; Bachelor of Nursing (CRICOS 095076E) ou Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F) ; accepter l'offre, payer l'acompte, recevoir la CoE et déposer le visa étudiant (subclass 500) entre octobre et décembre 2026 pour une rentrée en février ou août 2027 ; candidature depuis l'étranger ou depuis le Grand Sydney.",
      "intake": "Février / août 2027",
-     "notes": "Crédit accordé après deux semestres consécutifs réussis (inscription continue, progression satisfaisante, aucun impayé). Perdu en cas de retrait, report, abandon ou transfert de campus. Non cumulable avec d'autres bourses ou remises UCSH sauf accord écrit. Demandez les conditions complètes à votre conseiller Talented avant d'accepter l'offre.",
+     "notes": "La dernière session (visa déposé d'octobre à décembre 2026) s'est terminée le 31 déc. 2026 ; la prochaine session n'a pas encore été annoncée sur le site officiel de l'UCSH (vérifié le 02/01/2027). Crédit accordé après deux semestres consécutifs réussis (inscription continue, progression satisfaisante, aucun impayé). Perdu en cas de retrait, report, abandon ou transfert de campus. Non cumulable avec d'autres bourses ou remises UCSH sauf accord écrit. Demandez les conditions complètes à votre conseiller Talented avant d'accepter l'offre.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australie",
      "english_test": "Exigences d'anglais UCSH pour le programme choisi"
@@ -6141,7 +6141,7 @@
      "amount": "AUD 2.500",
      "eligibility": "Passaporte indonésio (ou outro país da lista); Bachelor of Nursing (CRICOS 095076E) ou Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); aceitar a oferta, pagar o depósito, receber a CoE e solicitar o visto de estudante (subclass 500) entre outubro e dezembro de 2026 para início em fevereiro ou agosto de 2027; candidatura de fora da Austrália ou da Grande Sydney.",
      "intake": "Fevereiro / agosto de 2027",
-     "notes": "Crédito concedido após dois semestres consecutivos concluídos (matrícula contínua, progresso satisfatório, sem débitos). Perde-se em caso de desistência, adiamento, interrupção ou transferência de campus. Não acumulável com outras bolsas ou descontos da UCSH, salvo aprovação por escrito. Peça os termos completos ao seu consultor Talented antes de aceitar a oferta.",
+     "notes": "A última rodada (visto solicitado de outubro a dezembro de 2026) encerrou em 31 dez. 2026; a próxima rodada ainda não foi anunciada no site oficial da UCSH (verificado em 02/01/2027). Crédito concedido após dois semestres consecutivos concluídos (matrícula contínua, progresso satisfatório, sem débitos). Perde-se em caso de desistência, adiamento, interrupção ou transferência de campus. Não acumulável com outras bolsas ou descontos da UCSH, salvo aprovação por escrito. Peça os termos completos ao seu consultor Talented antes de aceitar a oferta.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Austrália",
      "english_test": "Requisitos de inglês da UCSH para o curso escolhido"
@@ -6153,7 +6153,7 @@
      "amount": "AUD 2.500",
      "eligibility": "Pasaporte indonesio (u otro país de la lista); Bachelor of Nursing (CRICOS 095076E) o Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); aceptar la oferta, pagar el depósito, recibir la CoE y solicitar la visa de estudiante (subclass 500) entre octubre y diciembre de 2026 para iniciar en febrero o agosto de 2027; solicitud desde fuera de Australia o desde el Gran Sídney.",
      "intake": "Febrero / agosto de 2027",
-     "notes": "El crédito se otorga tras completar dos semestres consecutivos (matrícula continua, progreso satisfactorio, sin deudas). Se pierde por retiro, aplazamiento, abandono o traslado de campus. No combinable con otras becas o descuentos de UCSH salvo aprobación por escrito. Pide los términos completos a tu consultor Talented antes de aceptar la oferta.",
+     "notes": "La última convocatoria (visado solicitado de octubre a diciembre de 2026) cerró el 31 dic. 2026; la siguiente aún no se ha anunciado en el sitio oficial de UCSH (verificado el 02/01/2027). El crédito se otorga tras completar dos semestres consecutivos (matrícula continua, progreso satisfactorio, sin deudas). Se pierde por retiro, aplazamiento, abandono o traslado de campus. No combinable con otras becas o descuentos de UCSH salvo aprobación por escrito. Pide los términos completos a tu consultor Talented antes de aceptar la oferta.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australia",
      "english_test": "Requisitos de inglés de UCSH para el programa elegido"
@@ -6165,7 +6165,7 @@
      "amount": "2.500 AUD",
      "eligibility": "Indonesischer Reisepass (oder anderes Land der Liste); Bachelor of Nursing (CRICOS 095076E) oder Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); Angebot annehmen, Anzahlung leisten, CoE erhalten und Studentenvisum (subclass 500) zwischen Oktober und Dezember 2026 für Studienbeginn Februar oder August 2027 beantragen; Bewerbung von außerhalb Australiens oder aus Greater Sydney.",
      "intake": "Februar / August 2027",
-     "notes": "Gutschrift nach zwei aufeinanderfolgenden abgeschlossenen Semestern (durchgehende Einschreibung, ausreichender Studienfortschritt, keine offenen Gebühren). Entfällt bei Rücktritt, Aufschub, Abbruch oder Campuswechsel. Nicht mit anderen UCSH-Stipendien oder Rabatten kombinierbar, außer mit schriftlicher Genehmigung. Vollständige Bedingungen vor Annahme des Angebots bei Ihrem Talented-Berater anfordern.",
+     "notes": "Die letzte Runde (Visumantrag Oktober-Dezember 2026) endete am 31. Dez. 2026; die nächste Runde ist auf der offiziellen UCSH-Website noch nicht angekündigt (geprüft am 02.01.2027). Gutschrift nach zwei aufeinanderfolgenden abgeschlossenen Semestern (durchgehende Einschreibung, ausreichender Studienfortschritt, keine offenen Gebühren). Entfällt bei Rücktritt, Aufschub, Abbruch oder Campuswechsel. Nicht mit anderen UCSH-Stipendien oder Rabatten kombinierbar, außer mit schriftlicher Genehmigung. Vollständige Bedingungen vor Annahme des Angebots bei Ihrem Talented-Berater anfordern.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australien",
      "english_test": "Englischanforderungen der UCSH für den gewählten Studiengang"
@@ -6177,7 +6177,7 @@
      "amount": "AUD 2.500",
      "eligibility": "Passaporto indonesiano (o altro paese dell'elenco); Bachelor of Nursing (CRICOS 095076E) o Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); accettare l'offerta, pagare il deposito, ricevere la CoE e presentare il visto studentesco (subclass 500) tra ottobre e dicembre 2026 per iniziare a febbraio o agosto 2027; candidatura dall'estero o dalla Greater Sydney.",
      "intake": "Febbraio / agosto 2027",
-     "notes": "Credito concesso dopo due semestri consecutivi completati (iscrizione continua, progresso adeguato, nessun arretrato). Si perde in caso di ritiro, rinvio, interruzione o trasferimento di campus. Non cumulabile con altre borse o sconti UCSH salvo approvazione scritta. Chiedi i termini completi al tuo consulente Talented prima di accettare l'offerta.",
+     "notes": "L'ultima tornata (visto presentato ottobre-dicembre 2026) si è chiusa il 31 dic. 2026; la prossima non è ancora stata annunciata sul sito ufficiale UCSH (verificato il 02/01/2027). Credito concesso dopo due semestri consecutivi completati (iscrizione continua, progresso adeguato, nessun arretrato). Si perde in caso di ritiro, rinvio, interruzione o trasferimento di campus. Non cumulabile con altre borse o sconti UCSH salvo approvazione scritta. Chiedi i termini completi al tuo consulente Talented prima di accettare l'offerta.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australia",
      "english_test": "Requisiti di inglese UCSH per il corso scelto"
@@ -6189,7 +6189,7 @@
      "amount": "AUD 2.500",
      "eligibility": "Indonesisch paspoort (of ander land op de lijst); Bachelor of Nursing (CRICOS 095076E) of Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); aanbod accepteren, aanbetaling doen, CoE ontvangen en studentenvisum (subclass 500) aanvragen tussen oktober en december 2026 voor start in februari of augustus 2027; aanvraag van buiten Australië of vanuit Greater Sydney.",
      "intake": "Februari / augustus 2027",
-     "notes": "Tegoed na twee opeenvolgende afgeronde semesters (doorlopende inschrijving, voldoende voortgang, geen achterstallige betalingen). Vervalt bij terugtrekking, uitstel, stoppen of campuswissel. Niet te combineren met andere UCSH-beurzen of kortingen tenzij schriftelijk goedgekeurd. Vraag de volledige voorwaarden aan je Talented-consultant voordat je het aanbod accepteert.",
+     "notes": "De laatste ronde (visumaanvraag oktober-december 2026) sloot op 31 dec. 2026; de volgende ronde is nog niet aangekondigd op de officiële site van UCSH (gecontroleerd 02/01/2027). Tegoed na twee opeenvolgende afgeronde semesters (doorlopende inschrijving, voldoende voortgang, geen achterstallige betalingen). Vervalt bij terugtrekking, uitstel, stoppen of campuswissel. Niet te combineren met andere UCSH-beurzen of kortingen tenzij schriftelijk goedgekeurd. Vraag de volledige voorwaarden aan je Talented-consultant voordat je het aanbod accepteert.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Australië",
      "english_test": "Engelse taaleisen van UCSH voor de gekozen opleiding"
@@ -6201,7 +6201,7 @@
      "amount": "AUD 2 500",
      "eligibility": "Паспорт Индонезии (или другой страны из списка); Bachelor of Nursing (CRICOS 095076E) или Bachelor of Early Childhood Education (Birth to Five) (CRICOS 113915F); принять offer, внести депозит, получить CoE и подать студенческую визу (subclass 500) в октябре–декабре 2026 г. для начала в феврале или августе 2027 г.; подача из-за пределов Австралии или из Большого Сиднея.",
      "intake": "Февраль / август 2027",
-     "notes": "Кредит предоставляется после двух подряд завершённых семестров (непрерывное обучение, удовлетворительная успеваемость, без задолженностей). Утрачивается при отчислении, отсрочке, прекращении обучения или переводе в другой кампус. Не суммируется с другими стипендиями и скидками UCSH без письменного согласия. Запросите полные условия у консультанта Talented до принятия offer.",
+     "notes": "Последний набор (подача визы в октябре-декабре 2026) закрылся 31 дек. 2026; следующий набор пока не объявлен на официальном сайте UCSH (проверено 02/01/2027). Кредит предоставляется после двух подряд завершённых семестров (непрерывное обучение, удовлетворительная успеваемость, без задолженностей). Утрачивается при отчислении, отсрочке, прекращении обучения или переводе в другой кампус. Не суммируется с другими стипендиями и скидками UCSH без письменного согласия. Запросите полные условия у консультанта Talented до принятия offer.",
      "provider": "University of Canberra – Sydney Hills (UCSH)",
      "country": "Австралия",
      "english_test": "Требования UCSH к английскому для выбранной программы"
@@ -6418,14 +6418,14 @@
    "amount": "100% / 50% biaya kursus",
    "eligibility": "Siswa internasional baru yang terdaftar di salah satu dari 5 program Diploma SIM: Accounting, Banking & Finance, International Business, Management Studies, atau Information Technology; nilai SMA/Year 12 sangat baik. Academic Excellence: kepemimpinan, interpersonal dan komunikasi kuat. Merit: kemampuan komunikasi baik. Yang mendaftar keduanya hanya dipertimbangkan untuk Merit.",
    "english_test": "Sesuai syarat masuk program Diploma SIM",
-   "status": "Buka",
-   "open_date": "2026-10-01",
-   "deadline": "2026-12-31",
-   "intake": "April 2027 (periode berikutnya untuk Oktober 2027: 1 Apr - 30 Jun 2027)",
+   "status": "Segera dibuka",
+   "open_date": "2027-04-01",
+   "deadline": "2027-06-30",
+   "intake": "Oktober 2027",
    "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-global-education-diploma-scholarships",
-   "source_checked": "2026-12-07",
+   "source_checked": "2027-01-02",
    "partner": true,
-   "notes": "Berlaku selama durasi minimum kursus, tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented. Dokumen (scan, di-zip): ijazah/transkrip/rapor (+ terjemahan Inggris), bukti bahasa Inggris (IELTS/TOEFL/PTE dll.), sertifikat kegiatan/prestasi (bila ada), personal statement, paspor, dan bukti aplikasi Diploma SIM.",
+   "notes": "Periode intake April 2027 ditutup 31 Des 2026. Periode berikutnya untuk intake Oktober 2027 sesuai halaman resmi SIM: 1 Apr - 30 Jun (dicek 02/01/2027). Berlaku selama durasi minimum kursus, tanpa ikatan dinas (bond). Ada briefing & pra-asesmen beasiswa online untuk intake 2027; siswa yang mendaftar dan membayar application fee paling lambat 31 Des 2026 bisa ikut pelatihan beasiswa mulai Januari 2027. Daftar lewat konsultan Talented. Dokumen (scan, di-zip): ijazah/transkrip/rapor (+ terjemahan Inggris), bukti bahasa Inggris (IELTS/TOEFL/PTE dll.), sertifikat kegiatan/prestasi (bila ada), personal statement, paspor, dan bukti aplikasi Diploma SIM.",
    "i18n": {
     "en": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6436,8 +6436,8 @@
      "amount": "100% / 50% of course fees",
      "eligibility": "New international students enrolled in one of 5 SIM Diploma programmes: Accounting, Banking & Finance, International Business, Management Studies or Information Technology; excellent high school/Year 12 results. Academic Excellence: strong leadership, interpersonal and communication skills. Merit: good communication skills. Applicants for both are considered for Merit only.",
      "english_test": "As per SIM Diploma entry requirements",
-     "intake": "April 2027 (next window for October 2027: 1 Apr - 30 Jun 2027)",
-     "notes": "Tenable for the minimum course duration, no bond. An online scholarship briefing & pre-assessment runs for the 2027 intake; students who apply and pay the application fee by 31 Dec 2026 can join scholarship training from January 2027. Apply through your Talented consultant. Documents (scanned, zipped): certificates/transcripts/reports (+ English translation), English proof (IELTS/TOEFL/PTE etc.), activity/award certificates (if any), personal statement, passport, and SIM Diploma application acknowledgement."
+     "intake": "October 2027",
+     "notes": "The April 2027 intake round closed on 31 Dec 2026. The next round, for the October 2027 intake, runs 1 Apr - 30 Jun per SIM's official page (checked 02/01/2027). Tenable for the minimum course duration, no bond. An online scholarship briefing & pre-assessment runs for the 2027 intake; students who apply and pay the application fee by 31 Dec 2026 can join scholarship training from January 2027. Apply through your Talented consultant. Documents (scanned, zipped): certificates/transcripts/reports (+ English translation), English proof (IELTS/TOEFL/PTE etc.), activity/award certificates (if any), personal statement, passport, and SIM Diploma application acknowledgement."
     },
     "th": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6446,8 +6446,8 @@
      "fields": "หลักสูตร Diploma ทั้งหมดของ SIM",
      "amount": "100% / 50% ของค่าเรียน",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "เมษายน 2027 (รอบถัดไปสำหรับตุลาคม 2027: 1 เม.ย. - 30 มิ.ย. 2027)",
-     "notes": "ใช้ได้ตลอดระยะเวลาขั้นต่ำของหลักสูตร ไม่มีสัญญาผูกมัด มีการบรรยายและประเมินเบื้องต้นออนไลน์สำหรับรอบ 2027 ผู้ที่สมัครและชำระค่าสมัครภายใน 31 ธ.ค. 2026 เข้าอบรมทุนได้ตั้งแต่ ม.ค. 2027 สมัครผ่านที่ปรึกษา Talented เอกสาร (สแกนและบีบอัด): ใบประกาศ/ใบแสดงผลการเรียน (+ คำแปลภาษาอังกฤษ), หลักฐานภาษาอังกฤษ (IELTS/TOEFL/PTE ฯลฯ), เกียรติบัตรกิจกรรม/รางวัล (ถ้ามี), personal statement, หนังสือเดินทาง และหลักฐานการสมัคร Diploma ของ SIM"
+     "intake": "ตุลาคม 2027",
+     "notes": "รอบสำหรับการเข้าเรียนเดือนเมษายน 2027 ปิดเมื่อ 31 ธ.ค. 2026 รอบถัดไปสำหรับการเข้าเรียนเดือนตุลาคม 2027 คือ 1 เม.ย. - 30 มิ.ย. ตามหน้าเว็บทางการของ SIM (ตรวจสอบ 02/01/2027) ใช้ได้ตลอดระยะเวลาขั้นต่ำของหลักสูตร ไม่มีสัญญาผูกมัด มีการบรรยายและประเมินเบื้องต้นออนไลน์สำหรับรอบ 2027 ผู้ที่สมัครและชำระค่าสมัครภายใน 31 ธ.ค. 2026 เข้าอบรมทุนได้ตั้งแต่ ม.ค. 2027 สมัครผ่านที่ปรึกษา Talented เอกสาร (สแกนและบีบอัด): ใบประกาศ/ใบแสดงผลการเรียน (+ คำแปลภาษาอังกฤษ), หลักฐานภาษาอังกฤษ (IELTS/TOEFL/PTE ฯลฯ), เกียรติบัตรกิจกรรม/รางวัล (ถ้ามี), personal statement, หนังสือเดินทาง และหลักฐานการสมัคร Diploma ของ SIM"
     },
     "vi": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6456,8 +6456,8 @@
      "fields": "Tất cả chương trình Diploma do SIM cấp",
      "amount": "100% / 50% học phí",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Tháng 4/2027 (đợt sau cho tháng 10/2027: 1/4 - 30/6/2027)",
-     "notes": "Áp dụng trong thời gian tối thiểu của khóa học, không ràng buộc. Có buổi giới thiệu & tiền đánh giá học bổng trực tuyến cho kỳ 2027; nộp hồ sơ và đóng phí trước 31/12/2026 được tham gia đào tạo học bổng từ tháng 1/2027. Đăng ký qua tư vấn viên Talented. Hồ sơ (scan, nén zip): bằng/bảng điểm/học bạ (+ bản dịch tiếng Anh), chứng chỉ tiếng Anh (IELTS/TOEFL/PTE...), giấy chứng nhận hoạt động/giải thưởng (nếu có), personal statement, hộ chiếu và xác nhận nộp hồ sơ Diploma SIM."
+     "intake": "Tháng 10/2027",
+     "notes": "Đợt cho kỳ nhập học tháng 4/2027 đã đóng ngày 31/12/2026. Đợt tiếp theo cho kỳ nhập học tháng 10/2027: 1/4 - 30/6 theo trang chính thức của SIM (kiểm tra 02/01/2027). Áp dụng trong thời gian tối thiểu của khóa học, không ràng buộc. Có buổi giới thiệu & tiền đánh giá học bổng trực tuyến cho kỳ 2027; nộp hồ sơ và đóng phí trước 31/12/2026 được tham gia đào tạo học bổng từ tháng 1/2027. Đăng ký qua tư vấn viên Talented. Hồ sơ (scan, nén zip): bằng/bảng điểm/học bạ (+ bản dịch tiếng Anh), chứng chỉ tiếng Anh (IELTS/TOEFL/PTE...), giấy chứng nhận hoạt động/giải thưởng (nếu có), personal statement, hộ chiếu và xác nhận nộp hồ sơ Diploma SIM."
     },
     "zh": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6466,8 +6466,8 @@
      "fields": "SIM 颁发的所有 Diploma 课程",
      "amount": "课程费 100% / 50%",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "2027 年 4 月（2027 年 10 月入学：2027 年 4 月 1 日至 6 月 30 日申请）",
-     "notes": "在课程最短学制内有效，无服务约束。2027 入学有线上奖学金说明会与预评估；2026 年 12 月 31 日前申请并缴纳申请费者可参加 2027 年 1 月起的奖学金培训。请通过 Talented 顾问申请。 材料（扫描并压缩）：证书/成绩单（附英文翻译）、英语证明（IELTS/TOEFL/PTE 等）、课外活动/奖项证书（如有）、personal statement、护照及 SIM Diploma 申请确认。"
+     "intake": "2027年10月",
+     "notes": "2027年4月入学轮次已于2026年12月31日截止。根据SIM官方页面，2027年10月入学的下一轮为4月1日至6月30日（2027年1月2日核查）。 在课程最短学制内有效，无服务约束。2027 入学有线上奖学金说明会与预评估；2026 年 12 月 31 日前申请并缴纳申请费者可参加 2027 年 1 月起的奖学金培训。请通过 Talented 顾问申请。 材料（扫描并压缩）：证书/成绩单（附英文翻译）、英语证明（IELTS/TOEFL/PTE 等）、课外活动/奖项证书（如有）、personal statement、护照及 SIM Diploma 申请确认。"
     },
     "ja": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6476,8 +6476,8 @@
      "fields": "SIM が授与するすべての Diploma プログラム",
      "amount": "受講料の 100% / 50%",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "2027年4月（2027年10月入学は 2027年4月1日〜6月30日に申請）",
-     "notes": "最短修業期間中有効、義務なし。2027年入学向けにオンライン説明会・事前審査あり。2026年12月31日までに出願し出願料を支払うと 2027年1月からの奨学金トレーニングに参加可能。Talented のコンサルタント経由で申請。 書類（スキャンして zip）：卒業証書・成績証明書（英訳付き）、英語力証明（IELTS/TOEFL/PTE 等）、課外活動・受賞の証明（あれば）、personal statement、パスポート、SIM Diploma 出願受付の確認書。"
+     "intake": "2027年10月",
+     "notes": "2027年4月入学の募集は2026年12月31日に締め切られました。SIM公式ページによると、2027年10月入学の次回募集は4月1日～6月30日です（2027年1月2日確認）。 最短修業期間中有効、義務なし。2027年入学向けにオンライン説明会・事前審査あり。2026年12月31日までに出願し出願料を支払うと 2027年1月からの奨学金トレーニングに参加可能。Talented のコンサルタント経由で申請。 書類（スキャンして zip）：卒業証書・成績証明書（英訳付き）、英語力証明（IELTS/TOEFL/PTE 等）、課外活動・受賞の証明（あれば）、personal statement、パスポート、SIM Diploma 出願受付の確認書。"
     },
     "ko": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6486,8 +6486,8 @@
      "fields": "SIM이 수여하는 모든 Diploma 과정",
      "amount": "수업료 100% / 50%",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "2027년 4월 (2027년 10월 입학: 2027년 4월 1일~6월 30일 신청)",
-     "notes": "최소 과정 기간 동안 유효, 의무 복무 없음. 2027년 입학 대상 온라인 장학 설명회·사전 평가가 있으며 2026년 12월 31일까지 지원하고 지원비를 내면 2027년 1월부터 장학 트레이닝 참여 가능. Talented 상담사를 통해 지원. 서류(스캔 후 zip): 졸업장/성적증명서(영문 번역 포함), 영어 증빙(IELTS/TOEFL/PTE 등), 활동/수상 증명서(있는 경우), personal statement, 여권, SIM Diploma 지원 접수 확인서."
+     "intake": "2027년 10월",
+     "notes": "2027년 4월 입학 회차는 2026년 12월 31일에 마감되었습니다. SIM 공식 페이지에 따르면 2027년 10월 입학 다음 회차는 4월 1일~6월 30일입니다(2027년 1월 2일 확인). 최소 과정 기간 동안 유효, 의무 복무 없음. 2027년 입학 대상 온라인 장학 설명회·사전 평가가 있으며 2026년 12월 31일까지 지원하고 지원비를 내면 2027년 1월부터 장학 트레이닝 참여 가능. Talented 상담사를 통해 지원. 서류(스캔 후 zip): 졸업장/성적증명서(영문 번역 포함), 영어 증빙(IELTS/TOEFL/PTE 등), 활동/수상 증명서(있는 경우), personal statement, 여권, SIM Diploma 지원 접수 확인서."
     },
     "km": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6496,8 +6496,8 @@
      "fields": "កម្មវិធី Diploma ទាំងអស់របស់ SIM",
      "amount": "100% / 50% ថ្លៃសិក្សា",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "មេសា 2027 (វគ្គបន្ទាប់សម្រាប់តុលា 2027៖ 1 មេសា - 30 មិថុនា 2027)",
-     "notes": "មានសុពលភាពក្នុងរយៈពេលអប្បបរមានៃវគ្គ គ្មានកាតព្វកិច្ច។ មានវគ្គណែនាំ និងវាយតម្លៃមុនតាមអនឡាញសម្រាប់ឆ្នាំ 2027; ដាក់ពាក្យ និងបង់ថ្លៃមុន 31 ធ្នូ 2026 អាចចូលវគ្គបណ្តុះបណ្តាលពីមករា 2027។ ដាក់ពាក្យតាមអ្នកប្រឹក្សា Talented។ ឯកសារ (ស្កេន និង zip)៖ សញ្ញាបត្រ/ព្រឹត្តិបត្រពិន្ទុ (+ ការបកប្រែជាភាសាអង់គ្លេស), ភស្តុតាងភាសាអង់គ្លេស (IELTS/TOEFL/PTE ។ល។), វិញ្ញាបនបត្រសកម្មភាព/រង្វាន់ (បើមាន), personal statement, លិខិតឆ្លងដែន និងភស្តុតាងនៃការដាក់ពាក្យ Diploma របស់ SIM។"
+     "intake": "ខែតុលា 2027",
+     "notes": "វគ្គសម្រាប់ការចូលរៀនខែមេសា 2027 បានបិទនៅថ្ងៃទី 31 ធ្នូ 2026។ វគ្គបន្ទាប់សម្រាប់ការចូលរៀនខែតុលា 2027 គឺ 1 មេសា - 30 មិថុនា តាមទំព័រផ្លូវការរបស់ SIM (ពិនិត្យ 02/01/2027)។ មានសុពលភាពក្នុងរយៈពេលអប្បបរមានៃវគ្គ គ្មានកាតព្វកិច្ច។ មានវគ្គណែនាំ និងវាយតម្លៃមុនតាមអនឡាញសម្រាប់ឆ្នាំ 2027; ដាក់ពាក្យ និងបង់ថ្លៃមុន 31 ធ្នូ 2026 អាចចូលវគ្គបណ្តុះបណ្តាលពីមករា 2027។ ដាក់ពាក្យតាមអ្នកប្រឹក្សា Talented។ ឯកសារ (ស្កេន និង zip)៖ សញ្ញាបត្រ/ព្រឹត្តិបត្រពិន្ទុ (+ ការបកប្រែជាភាសាអង់គ្លេស), ភស្តុតាងភាសាអង់គ្លេស (IELTS/TOEFL/PTE ។ល។), វិញ្ញាបនបត្រសកម្មភាព/រង្វាន់ (បើមាន), personal statement, លិខិតឆ្លងដែន និងភស្តុតាងនៃការដាក់ពាក្យ Diploma របស់ SIM។"
     },
     "fr": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6506,8 +6506,8 @@
      "fields": "Tous les programmes Diploma délivrés par SIM",
      "amount": "100 % / 50 % des frais de cours",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Avril 2027 (prochaine période pour octobre 2027 : 1er avr. - 30 juin 2027)",
-     "notes": "Valable pour la durée minimale du cours, sans engagement. Briefing et pré-évaluation en ligne pour la rentrée 2027 ; candidature et frais payés avant le 31/12/2026 = formation bourse dès janvier 2027. Candidature via votre conseiller Talented. Documents (scannés, zippés) : diplômes/relevés de notes (+ traduction anglaise), preuve d’anglais (IELTS/TOEFL/PTE etc.), attestations d’activités/prix (le cas échéant), personal statement, passeport et accusé de candidature au Diploma SIM."
+     "intake": "Octobre 2027",
+     "notes": "La session pour la rentrée d'avril 2027 s'est terminée le 31 déc. 2026. La prochaine, pour la rentrée d'octobre 2027, a lieu du 1er avril au 30 juin selon la page officielle de SIM (vérifié le 02/01/2027). Valable pour la durée minimale du cours, sans engagement. Briefing et pré-évaluation en ligne pour la rentrée 2027 ; candidature et frais payés avant le 31/12/2026 = formation bourse dès janvier 2027. Candidature via votre conseiller Talented. Documents (scannés, zippés) : diplômes/relevés de notes (+ traduction anglaise), preuve d’anglais (IELTS/TOEFL/PTE etc.), attestations d’activités/prix (le cas échéant), personal statement, passeport et accusé de candidature au Diploma SIM."
     },
     "pt": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6516,8 +6516,8 @@
      "fields": "Todos os programas de Diploma concedidos pelo SIM",
      "amount": "100% / 50% das taxas do curso",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Abril de 2027 (próxima janela para outubro de 2027: 1 abr - 30 jun 2027)",
-     "notes": "Válida pela duração mínima do curso, sem vínculo. Há briefing e pré-avaliação online para 2027; quem se inscrever e pagar a taxa até 31/12/2026 participa do treinamento a partir de janeiro de 2027. Inscreva-se pelo consultor Talented. Documentos (digitalizados, em zip): diplomas/históricos (+ tradução em inglês), comprovante de inglês (IELTS/TOEFL/PTE etc.), certificados de atividades/prêmios (se houver), personal statement, passaporte e confirmação da candidatura ao Diploma SIM."
+     "intake": "Outubro de 2027",
+     "notes": "A rodada para o ingresso de abril de 2027 encerrou em 31 dez. 2026. A próxima, para o ingresso de outubro de 2027, vai de 1º abr. a 30 jun., conforme a página oficial da SIM (verificado em 02/01/2027). Válida pela duração mínima do curso, sem vínculo. Há briefing e pré-avaliação online para 2027; quem se inscrever e pagar a taxa até 31/12/2026 participa do treinamento a partir de janeiro de 2027. Inscreva-se pelo consultor Talented. Documentos (digitalizados, em zip): diplomas/históricos (+ tradução em inglês), comprovante de inglês (IELTS/TOEFL/PTE etc.), certificados de atividades/prêmios (se houver), personal statement, passaporte e confirmação da candidatura ao Diploma SIM."
     },
     "es": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6526,8 +6526,8 @@
      "fields": "Todos los programas Diploma otorgados por SIM",
      "amount": "100% / 50% de la matrícula",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Abril 2027 (siguiente plazo para octubre 2027: 1 abr - 30 jun 2027)",
-     "notes": "Válida durante la duración mínima del curso, sin compromiso. Hay sesión informativa y preevaluación en línea para 2027; quien postule y pague la tasa antes del 31/12/2026 accede a la formación desde enero 2027. Postula con tu asesor Talented. Documentos (escaneados, en zip): títulos/expedientes (+ traducción al inglés), prueba de inglés (IELTS/TOEFL/PTE etc.), certificados de actividades/premios (si los hay), personal statement, pasaporte y acuse de la solicitud al Diploma de SIM."
+     "intake": "Octubre de 2027",
+     "notes": "La convocatoria para el ingreso de abril de 2027 cerró el 31 dic. 2026. La siguiente, para el ingreso de octubre de 2027, va del 1 abr. al 30 jun. según la página oficial de SIM (verificado el 02/01/2027). Válida durante la duración mínima del curso, sin compromiso. Hay sesión informativa y preevaluación en línea para 2027; quien postule y pague la tasa antes del 31/12/2026 accede a la formación desde enero 2027. Postula con tu asesor Talented. Documentos (escaneados, en zip): títulos/expedientes (+ traducción al inglés), prueba de inglés (IELTS/TOEFL/PTE etc.), certificados de actividades/premios (si los hay), personal statement, pasaporte y acuse de la solicitud al Diploma de SIM."
     },
     "de": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6536,8 +6536,8 @@
      "fields": "Alle von SIM vergebenen Diploma-Programme",
      "amount": "100 % / 50 % der Kursgebühren",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "April 2027 (nächstes Fenster für Oktober 2027: 1. Apr. - 30. Juni 2027)",
-     "notes": "Gilt für die Mindestdauer des Kurses, ohne Bindung. Online-Briefing & Vorprüfung für 2027; wer bis 31.12.2026 bewirbt und die Gebühr zahlt, nimmt ab Januar 2027 am Stipendientraining teil. Bewerbung über deine Talented-Beratung. Unterlagen (gescannt, gezippt): Zeugnisse/Notenübersichten (+ englische Übersetzung), Englischnachweis (IELTS/TOEFL/PTE usw.), Nachweise über Aktivitäten/Auszeichnungen (falls vorhanden), Personal Statement, Reisepass und Bestätigung der SIM-Diploma-Bewerbung."
+     "intake": "Oktober 2027",
+     "notes": "Die Runde für den Studienbeginn April 2027 endete am 31. Dez. 2026. Die nächste Runde für Oktober 2027 läuft laut offizieller SIM-Seite vom 1. Apr. bis 30. Juni (geprüft am 02.01.2027). Gilt für die Mindestdauer des Kurses, ohne Bindung. Online-Briefing & Vorprüfung für 2027; wer bis 31.12.2026 bewirbt und die Gebühr zahlt, nimmt ab Januar 2027 am Stipendientraining teil. Bewerbung über deine Talented-Beratung. Unterlagen (gescannt, gezippt): Zeugnisse/Notenübersichten (+ englische Übersetzung), Englischnachweis (IELTS/TOEFL/PTE usw.), Nachweise über Aktivitäten/Auszeichnungen (falls vorhanden), Personal Statement, Reisepass und Bestätigung der SIM-Diploma-Bewerbung."
     },
     "it": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6546,8 +6546,8 @@
      "fields": "Tutti i programmi Diploma rilasciati da SIM",
      "amount": "100% / 50% delle tasse del corso",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Aprile 2027 (prossima finestra per ottobre 2027: 1 apr - 30 giu 2027)",
-     "notes": "Valida per la durata minima del corso, senza vincoli. Briefing e pre-valutazione online per il 2027; chi si candida e paga la tassa entro il 31/12/2026 accede alla formazione da gennaio 2027. Candidati tramite il tuo consulente Talented. Documenti (scansionati, in zip): diplomi/pagelle (+ traduzione in inglese), certificazione d’inglese (IELTS/TOEFL/PTE ecc.), attestati di attività/premi (se presenti), personal statement, passaporto e conferma della domanda al Diploma SIM."
+     "intake": "Ottobre 2027",
+     "notes": "La tornata per l'inizio di aprile 2027 si è chiusa il 31 dic. 2026. La prossima, per l'inizio di ottobre 2027, va dal 1° apr. al 30 giu. secondo la pagina ufficiale SIM (verificato il 02/01/2027). Valida per la durata minima del corso, senza vincoli. Briefing e pre-valutazione online per il 2027; chi si candida e paga la tassa entro il 31/12/2026 accede alla formazione da gennaio 2027. Candidati tramite il tuo consulente Talented. Documenti (scansionati, in zip): diplomi/pagelle (+ traduzione in inglese), certificazione d’inglese (IELTS/TOEFL/PTE ecc.), attestati di attività/premi (se presenti), personal statement, passaporto e conferma della domanda al Diploma SIM."
     },
     "nl": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6556,8 +6556,8 @@
      "fields": "Alle Diploma-programma’s van SIM",
      "amount": "100% / 50% van het cursusgeld",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "April 2027 (volgende periode voor oktober 2027: 1 apr - 30 jun 2027)",
-     "notes": "Geldig voor de minimale cursusduur, zonder verplichting. Online briefing & pre-assessment voor 2027; wie vóór 31-12-2026 aanmeldt en het inschrijfgeld betaalt, volgt vanaf januari 2027 de beurstraining. Aanmelden via je Talented-consulent. Documenten (gescand, gezipt): diploma's/cijferlijsten (+ Engelse vertaling), bewijs Engels (IELTS/TOEFL/PTE enz.), certificaten van activiteiten/prijzen (indien van toepassing), personal statement, paspoort en ontvangstbevestiging van de SIM-Diploma-aanvraag."
+     "intake": "Oktober 2027",
+     "notes": "De ronde voor de instroom van april 2027 sloot op 31 dec. 2026. De volgende ronde, voor oktober 2027, loopt van 1 apr. tot 30 jun. volgens de officiële SIM-pagina (gecontroleerd 02/01/2027). Geldig voor de minimale cursusduur, zonder verplichting. Online briefing & pre-assessment voor 2027; wie vóór 31-12-2026 aanmeldt en het inschrijfgeld betaalt, volgt vanaf januari 2027 de beurstraining. Aanmelden via je Talented-consulent. Documenten (gescand, gezipt): diploma's/cijferlijsten (+ Engelse vertaling), bewijs Engels (IELTS/TOEFL/PTE enz.), certificaten van activiteiten/prijzen (indien van toepassing), personal statement, paspoort en ontvangstbevestiging van de SIM-Diploma-aanvraag."
     },
     "ru": {
      "name": "SIM Diploma Scholarship 2027 (Academic Excellence 100% / Merit 50%)",
@@ -6566,8 +6566,8 @@
      "fields": "Все программы Diploma, выдаваемые SIM",
      "amount": "100% / 50% стоимости курса",
      "english_test": "SIM Diploma entry requirements",
-     "intake": "Апрель 2027 (следующий приём на октябрь 2027: 1 апр. - 30 июня 2027)",
-     "notes": "Действует в течение минимального срока курса, без обязательств. Онлайн-брифинг и предварительная оценка для набора 2027; подавшие заявку и оплатившие сбор до 31.12.2026 участвуют в подготовке с января 2027. Подача через консультанта Talented. Документы (скан, zip): аттестаты/выписки оценок (+ перевод на английский), подтверждение английского (IELTS/TOEFL/PTE и др.), сертификаты активностей/наград (если есть), personal statement, паспорт и подтверждение подачи заявки на Diploma SIM."
+     "intake": "Октябрь 2027",
+     "notes": "Набор на апрель 2027 закрылся 31 дек. 2026. Следующий набор на октябрь 2027 проходит с 1 апр. по 30 июн. согласно официальной странице SIM (проверено 02/01/2027). Действует в течение минимального срока курса, без обязательств. Онлайн-брифинг и предварительная оценка для набора 2027; подавшие заявку и оплатившие сбор до 31.12.2026 участвуют в подготовке с января 2027. Подача через консультанта Talented. Документы (скан, zip): аттестаты/выписки оценок (+ перевод на английский), подтверждение английского (IELTS/TOEFL/PTE и др.), сертификаты активностей/наград (если есть), personal statement, паспорт и подтверждение подачи заявки на Diploma SIM."
     }
    }
   },

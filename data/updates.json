@@ -1,5 +1,5 @@
 {
- "version": "2027-01-02T00:36:37+07:00",
+ "version": "2027-01-02T01:22:01+07:00",
  "note": "Feed 'Yang baru' untuk website. Dibuat otomatis oleh scripts/build_updates.py (GitHub Actions). Jangan diedit manual.",
  "kinds": {
   "news": {
@@ -123,6 +123,31 @@
   }
  },
  "items": [
+  {
+   "id": "jobs:2027-01-02-243",
+   "kind": "jobs",
+   "date": "2027-01-02",
+   "priority": 1,
+   "title": {
+    "id": "💼 243 lowongan kerja luar negeri baru (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "en": "💼 243 new overseas job listings (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "th": "💼 ประกาศงานต่างประเทศใหม่ 243 ตำแหน่ง (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "vi": "💼 243 tin tuyển dụng nước ngoài mới (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "zh": "💼 243 个新的海外职位 (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "ja": "💼 海外の新着求人 243 件 (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "ko": "💼 새 해외 채용 공고 243건 (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "km": "💼 ការងារនៅបរទេសថ្មី 243 (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "fr": "💼 243 nouvelles offres d'emploi à l'étranger (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "pt": "💼 243 novas vagas no exterior (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "es": "💼 243 nuevas ofertas de empleo en el extranjero (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "de": "💼 243 neue Stellenangebote im Ausland (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "it": "💼 243 nuove offerte di lavoro all'estero (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "nl": "💼 243 nieuwe vacatures in het buitenland (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)",
+    "ru": "💼 243 новых вакансий за рубежом (United Kingdom, Germany, Australia, Canada, France, Switzerland, New Zealand, Spain)"
+   },
+   "tab": "jobs",
+   "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
+  },
   {
    "id": "jobs:2027-01-01-103",
    "kind": "jobs",
@@ -2504,45 +2529,6 @@
    },
    "tab": "jobs",
    "url": "https://pricelist.talentededucationgroup.com/?tab=jobs"
-  },
-  {
-   "id": "scholarship:be-kuleuven-asean-scholarship-2027|open",
-   "kind": "scholarship",
-   "date": "2026-12-06",
-   "priority": 2,
-   "title": {
-    "id": "🎓 Beasiswa dibuka: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "en": "🎓 Scholarship open: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "th": "🎓 เปิดรับทุน: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "vi": "🎓 Học bổng đang mở: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "zh": "🎓 奖学金开放申请：KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "ja": "🎓 奨学金募集中：KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "ko": "🎓 장학금 모집 중: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "km": "🎓 អាហារូបករណ៍បើក៖ KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "fr": "🎓 Bourse ouverte : KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "pt": "🎓 Bolsa aberta: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "es": "🎓 Beca abierta: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "de": "🎓 Stipendium offen: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "it": "🎓 Borsa aperta: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "nl": "🎓 Beurs open: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)",
-    "ru": "🎓 Открыт приём на стипендию: KU Leuven ASEAN Scholarship 2027-2028 (deadline 2027-01-15)"
-   },
-   "tab": "scholarships",
-   "url": "https://pricelist.talentededucationgroup.com/?tab=scholarships&q=KU%20Leuven%20ASEAN%20Scholarship%202027-2028",
-   "country": "Belgia",
-   "provider": "KU Leuven, Belgia",
-   "source": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship",
-   "facts": {
-    "levels": [
-     "S2"
-    ],
-    "coverage": "Bebas tuition penuh (hanya bayar biaya administrasi EUR 140 per tahun) selama 1 tahun (Master 60 ECTS) atau 2 tahun (120 ECTS), plus tunjangan EUR 4.000 untuk seluruh program",
-    "amount": "Bebas tuition + EUR 4.000",
-    "eligibility": "Warga negara ASEAN termasuk WNI yang tinggal di negara asal saat mendaftar; IPK tinggi; ijazah sebelumnya dari institusi di luar Flanders; tidak sedang kuliah di institusi Flanders; tidak digabung dengan beasiswa penuh lain dari KU Leuven, pemerintah Belgia, atau Komisi Eropa.",
-    "english_test": "Wajib bukti kemampuan bahasa Inggris yang baik (tes diambil sebelum 15 Jan 2027, hasil boleh menyusul); dibebaskan bila pernah kuliah program berbahasa Inggris di Australia, Kanada (provinsi berbahasa Inggris), Irlandia, New Zealand, Inggris, atau AS",
-    "deadline": "2027-01-15",
-    "notes": "Beasiswa S2 luar negeri di Belgia untuk WNI. Hanya 1 penerima. Sekali daftar otomatis ikut 3 beasiswa: KU Leuven ASEAN Scholarship, Inspiring the Outstanding Scholarship, dan Master Mind Scholarship (Pemerintah Flanders). Kirim aplikasi Master lengkap + KU Leuven Scholarships & Master Mind Candidacy Form dan daftar kandidasi online paling lambat 15 Jan 2027 pukul 23.59 CET. Kandidat terpilih diberi tahu paling lambat 10 Mar 2027 dan wajib kirim video motivasi 1 menit s.d. 16 Mar 2027; hasil akhir Maret 2027."
-   }
   }
  ]
 }

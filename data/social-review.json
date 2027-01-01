@@ -3149,10 +3149,11 @@
    "reasons": [
     "SUMBER_TIDAK_TERBUKA: WebFetch studyaustralia.gov.au subclass-500 ditolak (izin/provenance, bukan anti-bot); snapshot sumber-resmi tidak punya halaman AU (robots.txt); WebSearch domain resmi hanya memunculkan judul halaman 'Work restrictions for student visa holders' tanpa isi - angka 48 jam/2 minggu & bebas saat libur resmi belum bisa dicocokkan ulang hari ini.",
     "D/C (diperbaiki otomatis): headline poster lama 'LIBUR KULIAH, BOLEH KERJA PENUH 48 JAM' menyesatkan (48 jam berlaku saat masa kuliah, libur = tanpa batas) dan bertentangan dengan caption; diganti 'MASA KULIAH, BOLEH KERJA 48 JAM' + info 'Per dua minggu, termasuk minggu ujian' / 'Libur resmi kampus: tanpa batas jam' di data/social-posts.json.",
+    "D (cek ulang setelah render ulang 06:37 WIB, social-log v13): poster baru 'MASA KULIAH, BOLEH KERJA 48 JAM' + 'Per dua minggu, termasuk minggu ujian' / 'Libur resmi kampus: tanpa batas jam' cocok caption; teks utuh; foto banner 'Study in Australia' Talented sesuai konten AU (A4). Tertahan hanya karena sumber resmi belum bisa dibuka ulang.",
     "D: foto booth Expo SMA Gembala Baik Pontianak kurang sesuai tema kerja part time (pustaka foto, di luar izin QA). B/E: tanpa rahasia bisnis, link resmi ada, 3 hashtag, penutup Talented ada."
    ],
-   "fix": "Run berikutnya: buka sumber resmi, cek poster hasil render ulang, lalu putusan baru.",
-   "checked_at": "2027-01-02T06:50:00+07:00",
+   "fix": "Run berikutnya: buka sumber resmi Study Australia/Home Affairs; bila cocok -> LOLOS skor 3.",
+   "checked_at": "2027-01-02T06:41:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
   },
@@ -3164,7 +3165,7 @@
     "F: 2 - promo VSA/mock test berulang. A/B: fitur mock test gratis sesuai situs Talented; logo Talented & VSA terlihat; tanpa rahasia bisnis."
    ],
    "fix": "Ganti judul di scripts/trust_posts.py jadi 'MOCK TEST IELTS & PTE GRATIS' (OA-29).",
-   "checked_at": "2027-01-02T06:50:00+07:00",
+   "checked_at": "2027-01-02T06:41:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://pricelist.talentededucationgroup.com/?tab=mocktest"
   },
@@ -3177,7 +3178,7 @@
     "B/C/E: tanpa rahasia bisnis/jaminan; 3 hashtag; penutup ada."
    ],
    "fix": "Perbarui artikel blog (ballot 2026 sudah tutup; fokus siapkan skor functional English PTE 24 / IELTS 4.5 untuk undangan 28 hari) sebelum dipakai mix lagi - di luar file yang boleh diubah QA.",
-   "checked_at": "2027-01-02T06:50:00+07:00",
+   "checked_at": "2027-01-02T06:41:00+07:00",
    "model": "claude (QA terjadwal)",
    "source": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/indonesian-passport-holders"
   }
